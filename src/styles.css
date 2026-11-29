@@ -1051,8 +1051,13 @@ button {
 .mg-opts small { font: inherit; }
 /* 좁은 화면(폭 320 휴대폰 — 글자 확대를 켠 아이폰 등): 긴 이름도 한 줄에 들어가게 글자·여백을 줄이고 괄호를 작게, '(묶음)'은 숨긴다(2026-11-29).
    이름 1,319개를 폭 320 칸에 넣어 쟀을 때 두 줄 10개 → 0개 */
+@media (max-width: 369px) {
+  /* 폭 360(갤럭시 기본 폭)에서 두 줄이 되던 긴 이름 둘(이메레티·수아송)이 한 줄에 들어가게 안쪽 여백만 줄인다. 글자는 그대로.
+     지금 배치는 폭 370부터 두 줄이 없다. 폭 341~356에서는 두세 개가 여전히 두 줄(운영자 결정으로 둠) */
+  .mg-opts button { padding-left: 10px; padding-right: 10px; gap: 8px; }
+}
 @media (max-width: 340px) {
-  .mg-opts button { padding-left: 10px; padding-right: 10px; gap: 8px; font-size: 14px; }
+  .mg-opts button { font-size: 14px; }
   .mg-opts small { font-size: 11.5px; font-weight: 500; color: var(--muted); }
   .mg-opts small.grp { display: none; }
 }
