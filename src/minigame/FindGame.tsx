@@ -29,9 +29,11 @@ export function FindGame({ data, q, level, total, outcomes, onView, onNext }: Pl
     if (y !== null) setYear(Math.min(max, Math.max(min, y)));
     setTyped(null);
   };
+  /** 연도 입력 칸의 글: '기원전'을 'BC'로 줄여 쓴다 (2026-11-29) */
+  const boxText = (y: number) => yearText(y).replace('기원전', 'BC');
   const stepButton = (d: number) => (
     <button key={d} type="button" className="mg-ghost" disabled={picked !== null} onClick={() => setYear(Math.min(max, Math.max(min, year + d)))}>
-      {d > 0 ? '+' : '−'}{Math.abs(d)}년
+      {d > 0 ? '+' : '−'}{Math.abs(d)}
     </button>
   );
 
@@ -136,41 +138,49 @@ export function FindGame({ data, q, level, total, outcomes, onView, onNext }: Pl
   };
   const hints = order.map((id) => all[id]);
 
+  const question = <>지도에서 <em>{q.entity.names.ko}</em> 찾기</>;
   return (
     <div className="mg-game">
-      <Status title="나라 찾기" level={level} total={total} outcomes={outcomes} />
+      <Status total={total} outcomes={outcomes} question={question} />
       <div className="mg-mapwrap">
         <FindMap items={items} start={start} area={area} focus={focus} mainId={target?.id} labels={labels} highlightId={borderShown} pendingId={picked === null ? pending : null} centerOn={centerOn} onPick={picked === null ? setPending : undefined} />
         {picked === null && pendingItem && (
           <div className="mg-confirm" role="dialog" aria-label="나라 선택 확인">
             <p>이 국가를 선택하시겠습니까?</p>
-            <div className="mg-row">
-              <button className="mg-primary" onClick={() => pick(pendingItem.id)}>예</button>
-              <button className="mg-ghost" onClick={() => setPending(null)}>아니오</button>
-            </div>
+            <button className="mg-primary" onClick={() => pick(pendingItem.id)}>예</button>
+            <button className="mg-ghost" onClick={() => setPending(null)}>아니오</button>
           </div>
         )}
       </div>
       <aside className="mg-panel">
-        <p className="mg-q">지도에서 <em>{q.entity.names.ko}</em> 찾기</p>
-        <p className="mg-sub">
-          {hard
-            ? '해당 국가가 있는 연도를 찾고 지도에서 선택하세요'
-            : `${yearText(q.year)}의 지도입니다. 나라를 누른 뒤 '예'를 누르면 답이 됩니다. 지도는 끌어서 옮기고, 휠이나 +/− 단추로 확대합니다.`}
+        <p className="mg-q">{question}</p>
+        {/* 다른 두 게임과 같은 가이드 모양(.mg-note, 2026-11-29). 어려움은 해를 스스로 찾아야 하므로 해를 적지 않는다 */}
+        <p className="mg-note">
+          <span>{hard ? '해당 국가가 있는 연도를 찾고 지도에서 선택하세요' : `${yearText(q.year)}의 지도입니다.`}</span>
         </p>
         {hard && (
           <div className="mg-yearpick">
             {/* 연도 막대 위 한 줄(2026-11-28): 가운데에 연도 입력 칸, 왼쪽 끝에 −100년·−10년, 오른쪽 끝에 +10년·+100년 */}
             <form className="mg-yearrow" onSubmit={(e) => { e.preventDefault(); commitYear(); }}>
               {[-100, -10].map(stepButton)}
-              <input
-                aria-label="지도의 해 입력"
-                value={typed ?? yearText(year)}
-                disabled={picked !== null}
-                onFocus={(e) => e.target.select()}
-                onChange={(e) => setTyped(e.target.value)}
-                onBlur={commitYear}
-              />
+              {/* 칸 너비는 가장 긴 글(가장 이른 해)에 맞춘다: 보이지 않는 글(.sizer)이 너비를 정하고 입력 칸이 그 위에 겹친다. 끝에 편집 아이콘 */}
+              <label className="mg-yearbox">
+                <span className="mg-yearbox-in">
+                  <span className="sizer" aria-hidden="true">{boxText(min).length >= boxText(max).length ? boxText(min) : boxText(max)}</span>
+                  <input
+                    aria-label="지도의 해 입력"
+                    value={typed ?? boxText(year)}
+                    disabled={picked !== null}
+                    onFocus={(e) => e.target.select()}
+                    onChange={(e) => setTyped(e.target.value)}
+                    onBlur={commitYear}
+                  />
+                </span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M11 4.5H6a1.5 1.5 0 0 0-1.5 1.5v12A1.5 1.5 0 0 0 6 19.5h12a1.5 1.5 0 0 0 1.5-1.5v-5" />
+                  <path d="M17.6 3.4a1.6 1.6 0 0 1 2.3 2.3L12 13.6l-3 .7.7-3z" />
+                </svg>
+              </label>
               {[10, 100].map(stepButton)}
             </form>
             <input type="range" aria-label="지도의 해" min={min} max={max} value={year} disabled={picked !== null} onChange={(e) => setYear(Number(e.target.value))} />

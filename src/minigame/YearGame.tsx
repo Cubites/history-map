@@ -11,7 +11,7 @@ import { ERA_LABEL, centuryKey, centuryKeyText, centuryText, decadeKey, decadeKe
 /** 옆 나라 힌트의 차례(둘째). 보통·어려움은 이 힌트가 둘레의 육지·바다도 함께 연다 */
 const NEAR_AT = 2;
 
-export function YearGame({ data, q, level, total, outcomes, onView, onNext }: PlayProps) {
+export function YearGame({ data, q, level, total, outcomes, onNext }: PlayProps) {
   const hard = level === 'hard';
   const [opened, setOpened] = useState(0);
   const [text, setText] = useState('');
@@ -59,24 +59,27 @@ export function YearGame({ data, q, level, total, outcomes, onView, onNext }: Pl
   const guessText = guess === null ? '' : hard ? yearText(guess) : centuryKeyText(guess);
   const finish = () => onNext({ q, ok, hints: opened, points, note: `${guessText} → ${keepText}`, max: hard ? POINTS + BONUS : undefined });
 
+  const question = <>이 영토는 <em>{hard ? '어느 해' : '몇 세기'}</em>의 모습일까요?</>;
   return (
-    <div className="mg-game">
-      <Status title="연도 맞추기" level={level} total={total} outcomes={outcomes} />
-      <div className="mg-mapwrap">
-        <FindMap items={items} start={start} mainId={q.entity.id} labels={labels} bare={bare} detail />
-      </div>
-      <aside className="mg-panel">
-        <p className="mg-q">이 영토는 <em>{hard ? '어느 해' : '몇 세기'}</em>의 모습일까요?</p>
+    // 가이드·정답 입력이 지도 위로 올라가 아래 영역에는 힌트만 남는다(.tall — 그만큼 지도를 높이고 아래 영역을 줄인다, 2026-11-29)
+    <div className="mg-game tall">
+      <Status total={total} outcomes={outcomes} question={question} />
+      <div className="mg-mapwrap has-dock">
+        <FindMap items={items} start={start} mainId={q.entity.id} labels={labels} bare={bare} detail padBottom={124} />
+        {/* 지도 아래쪽에 겹쳐 놓는 자리: 답한 뒤의 결과 상자(정답 · 나라 이름 · 다음 문제), 그 아래에 가이드·정답 입력 블럭 */}
+        <div className="mg-dock">
+          {guess !== null && (
+            <Result ok={ok} title={`정답 : ${answerText}`} sub={q.entity.names.ko} last={outcomes.length + 1 === total} onNext={finish} />
+          )}
+          <div className="mg-answer">
         {hard ? (
           <p className="mg-note">
-            <span>10년 단위로 정답 처리</span>
+            <span>10년 단위로 정답 처리. 정확히 맞추면 가산점 부여</span>
             <span>예시: 1432년~1445년 &gt; 1430년, 1440년 둘 다 정답</span>
-            <span>정확히 맞추면 가산점 부여</span>
           </p>
         ) : (
           <p className="mg-note">
-            <span>1세기 = 1년~100년</span>
-            <span>예시: 1801년은 19세기</span>
+            <span>1세기 = 1년~100년 (예: 1801년은 19세기)</span>
             <span>영토가 여러 세기에 걸쳐 있으면 해당 세기 모두 정답</span>
           </p>
         )}
@@ -96,16 +99,11 @@ export function YearGame({ data, q, level, total, outcomes, onView, onNext }: Pl
           <span>{hard ? '년' : '세기'}</span>
           <button className="mg-primary" disabled={guess !== null || !text}>제출</button>
         </form>
-        {guess !== null && (
-          <Result
-            ok={ok}
-            title={`정답 : ${answerText}`}
-            sub={`${ok ? '맞았습니다' : '틀렸습니다'} · 낸 답 ${guessText} · ${q.entity.names.ko} · 영토가 그대로였던 기간 ${keepText} · ${points}점${exact ? ` (가산점 ${BONUS}점 포함)` : ''}`}
-            last={outcomes.length + 1 === total}
-            onView={() => onView(q)}
-            onNext={finish}
-          />
-        )}
+          </div>
+        </div>
+      </div>
+      <aside className="mg-panel">
+        <p className="mg-q">{question}</p>
         <Hints hints={hints} opened={opened} answered={guess !== null} onOpen={() => setOpened(opened + 1)} />
       </aside>
     </div>

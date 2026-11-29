@@ -39,6 +39,8 @@ interface Props {
   focus?: [number, number, number, number] | null;
   /** 주면 그 권역 화면으로 옮긴다 (권역 힌트를 열었을 때. 본 지도의 권역 단추와 같은 화면) */
   area?: Bounds | null;
+  /** 지도 아래쪽에 겹쳐 놓은 블럭(가이드·정답 입력)의 높이(px). 처음 화면에서 나라가 그 블럭에 가리지 않게 위쪽 남은 자리에 맞춘다 (2026-11-29) */
+  padBottom?: number;
   /** 진한 테두리로 그릴 나라 (답한 뒤의 정답) */
   mainId?: string;
   /** 이름표를 붙일 나라 (id → 이름) */
@@ -72,7 +74,7 @@ function seamBox(feature: TerritoryFeature, fallback: Box): Box {
 }
 const clampZoom = (k: number) => Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, k));
 
-export function FindMap({ items, start, focus, area, mainId, labels = NO_LABELS, onPick, bare = false, detail = false, highlightId, pendingId, centerOn }: Props) {
+export function FindMap({ items, start, focus, area, padBottom = 0, mainId, labels = NO_LABELS, onPick, bare = false, detail = false, highlightId, pendingId, centerOn }: Props) {
   const bareRef = useRef(bare);
   bareRef.current = bare;
   const [ref, size] = useElementSize<HTMLDivElement>();
@@ -110,10 +112,13 @@ export function FindMap({ items, start, focus, area, mainId, labels = NO_LABELS,
       if (Array.isArray(start)) return fitBounds(size, s0, start);
       // 한 나라: 영토가 화면에 맞는 시점에서 조금 물러나 둘레가 함께 보이게 한다
       const g = toGeoView(size, s0, fitFocus(size, s0, startBox!));
-      return toView(size, s0, { ...g, k: Math.max(MIN_ZOOM, g.k * 0.6) });
+      // 아래쪽 블럭만큼 쓸 수 있는 높이가 줄었다고 보고 그 비율로 물러난 뒤, 나라를 남은 자리의 가운데로 올린다
+      const pad = Math.min(padBottom, size.height * 0.6);
+      const v = toView(size, s0, { ...g, k: Math.max(MIN_ZOOM, g.k * 0.6 * (1 - pad / size.height)) });
+      return pad ? constrain(size, s0, { ...v, ty: v.ty - pad / 2 }) : v;
     };
     setView((v) => (v ? constrain(size, s0, v) : first()));
-  }, [size, start, startBox]);
+  }, [size, start, startBox]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const s = sizeRef.current;

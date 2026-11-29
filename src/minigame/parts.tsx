@@ -2,7 +2,7 @@
 import { useEffect, useMemo, type ReactNode } from 'react';
 import { loadEntityGeometry, type StaticData } from '../data/staticData.ts';
 import type { MapItem } from './FindMap.tsx';
-import { LEVEL_LABEL, neighborsOf, type Level, type Question } from './questions.ts';
+import { neighborsOf, type Level, type Question } from './questions.ts';
 
 /** 점수 숫자는 임시값이다 */
 export const POINTS = 100;
@@ -56,16 +56,12 @@ export function useQuizItems(data: StaticData, q: Question, showNear: boolean) {
  * 위쪽 상태 줄 (2026-11-27 고침). 첫 줄: 게임 이름·난이도, 오른쪽 끝에 '현재 점수 N점'. 둘째 줄: '문제 N / N'과 그 오른쪽에 진행 점.
  * 연속 정답 표시와 '이번 문제 N점' 표시는 없앴다(2026-11-28)
  */
-export function Status({ title, level, total, outcomes }: { title: string; level?: Level; total: number; outcomes: Outcome[] }) {
+/** question: 문제 글. 휴대폰(세로 배치)에서는 여기(문제 번호 줄 아래)에 보이고, PC에서는 문제 영역 첫 줄의 것이 보인다(styles.css, 2026-11-29) */
+/** 한 줄: 문제 번호·진행 점 | 현재 점수. 게임 이름과 난이도는 맨 위 머리 줄('미니게임' 옆)로 옮겼다(2026-11-29) */
+export function Status({ total, outcomes, question }: { total: number; outcomes: Outcome[]; question?: ReactNode }) {
   const score = outcomes.reduce((sum, o) => sum + o.points, 0);
   return (
     <div className="mg-status">
-      <div className="mg-status-row">
-        <b>{title}</b>
-        {level && <span className="mg-level">{LEVEL_LABEL[level]}</span>}
-        <span className="mg-sp" />
-        <span>현재 점수 <b>{score}</b>점</span>
-      </div>
       <div className="mg-status-row">
         <span>문제 {outcomes.length + 1} / {total}</span>
         <span className="mg-dots">
@@ -73,7 +69,10 @@ export function Status({ title, level, total, outcomes }: { title: string; level
             <i key={i} className={i < outcomes.length ? (outcomes[i].ok ? 'ok' : 'no') : i === outcomes.length ? 'now' : ''} />
           ))}
         </span>
+        <span className="mg-sp" />
+        <span>현재 점수 <b>{score}</b>점</span>
       </div>
+      {question && <p className="mg-q">{question}</p>}
     </div>
   );
 }
@@ -107,14 +106,27 @@ export function Result({ ok, title, sub, last, onView, onNext }: { ok: boolean; 
     return () => window.removeEventListener('keydown', onKey);
   });
   return (
-    <div className={`mg-result${ok ? '' : ' bad'}${sub === undefined ? ' line' : ''}`}>
-      <strong>{title}</strong>
-      {sub !== undefined && <p className="mg-sub">{sub}</p>}
-      <div className="mg-row">
-        {onView && <button className="mg-ghost" onClick={onView}>지도에서 보기</button>}
+    // 지도에서 보기 단추가 없는 것은 한 줄짜리(.line, 2026-11-29): 제목 옆에 옅은 글자(sub), 오른쪽 끝에 다음 문제 단추.
+    // 지도 아래쪽에 겹쳐 뜨고, 나타날 때 맞으면 위로 한 번 튕기고 틀리면 좌우로 한 번 흔들린다(styles.css)
+    onView ? (
+      <div className={`mg-result${ok ? '' : ' bad'}`}>
+        <strong>{title}</strong>
+        {sub !== undefined && <p className="mg-sub">{sub}</p>}
+        <div className="mg-row">
+          <button className="mg-ghost" onClick={onView}>지도에서 보기</button>
+          <button className="mg-primary" onClick={onNext}>{last ? '결과 보기' : '다음 문제'}</button>
+        </div>
+      </div>
+    ) : (
+      <div className={`mg-result line${ok ? '' : ' bad'}`}>
+        {/* 제목과 옅은 글은 한 덩어리의 글로 흐른다: 둘 다 길면 낱말 사이에서 줄이 바뀐다 */}
+        <p className="mg-result-text">
+          <strong>{title}</strong>
+          {sub !== undefined && <span className="mg-sub">{sub}</span>}
+        </p>
         <button className="mg-primary" onClick={onNext}>{last ? '결과 보기' : '다음 문제'}</button>
       </div>
-    </div>
+    )
   );
 }
 

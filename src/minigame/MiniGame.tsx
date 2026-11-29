@@ -204,6 +204,8 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
   const Play = GAMES.find((g) => g.id === game)?.play;
   const index = outcomes.length;
   const done = questions !== null && index >= questions.length;
+  const playing = questions !== null && !done;
+  const playingGame = GAMES.find((g) => g.id === game);
   // 단추는 지도 칸(.app-main) 안에 넣어 지도 영역의 위 가운데에 둔다(화면 전체의 가운데가 아님: PC는 왼쪽에 나라 정보 칸이 있다)
   if (away)
     return createPortal(
@@ -218,15 +220,29 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
     <div className={`mg${questions && !done ? ' playing' : ''}${closing ? ' closing' : ''}${kb ? ' kb' : ''}${kb?.pad ? ' guess' : ''}`} style={kb ? (kb.pad ? { paddingBottom: kb.pad } : { top: kb.top, bottom: 'auto', height: kb.height }) : undefined} onClick={(e) => e.target === e.currentTarget && !done && !kb && performance.now() - kbOffAt.current > 600 && close()}>
       {kbInfo && <div className="mg-kbinfo">{kbInfo}</div>}
     <div className="mg-win" role="dialog" aria-label="미니게임">
-      <header className="mg-top">
-        <strong>미니게임</strong>
-        {questions && <button className="mg-ghost" onClick={() => setQuestions(null)}>처음으로</button>}
-        <button className="mg-ghost mg-back" onClick={close}>
+      {/* 문제를 푸는 동안(.in-game)에는 '미니게임' 옆에 게임 이름과 난이도를 적는다(2026-11-29, 전에는 그 아래 상태 줄에 있었다) */}
+      <header className={`mg-top${playing ? ' in-game' : ''}`}>
+        <strong>미니게임{playing && playingGame ? ' -' : ''}</strong>
+        {playing && playingGame && (
+          <span className="mg-top-game">
+            <b>{playingGame.title}</b>
+            <span className="mg-level">{LEVEL_LABEL[level]}</span>
+          </span>
+        )}
+        {questions && (
+          <button className="mg-ghost mg-home" aria-label="처음으로" title="처음으로" onClick={() => setQuestions(null)}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M3.5 11.5 12 4l8.5 7.5" />
+              <path d="M5.5 10v9.5h4.5v-5.5h4v5.5h4.5V10" />
+            </svg>
+          </button>
+        )}
+        <button className="mg-ghost mg-back" aria-label="지도로" onClick={close}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M3 6.5l6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5z" />
             <path d="M9 4v13.5M15 6.5V20" />
           </svg>
-          지도로
+          <span>지도로</span>
         </button>
       </header>
       {!questions && (
@@ -384,27 +400,41 @@ function NameGame({ data, q, level, total, outcomes, onNext }: PlayProps) {
     if (picked === null && text.trim()) setPicked(text.trim());
   };
 
+  const question = <>화면의 <em>나라 이름</em>은?</>;
   return (
-    <div className="mg-game">
-      <Status title="나라 이름 맞추기" level={level} total={total} outcomes={outcomes} />
-      <div className="mg-mapwrap">
+    // 어려움(.tall): 가이드·정답 입력이 지도 위로 올라가 아래 영역에는 힌트만 남으므로, 그만큼 지도를 높이고 아래 영역을 줄인다(styles.css)
+    <div className={`mg-game${hard ? ' tall' : ''}`}>
+      <Status total={total} outcomes={outcomes} question={question} />
+      <div className="mg-mapwrap has-dock">
         {/* 육지·바다가 보이는 동안에는(쉬움은 처음부터, 보통·어려움은 옆 나라 힌트를 연 뒤) 본 지도처럼 끌어서 옮기고 확대할 수 있다 */}
-        <FindMap items={items} start={start} mainId={q.entity.id} labels={labels} bare={bare} detail />
+        <FindMap items={items} start={start} mainId={q.entity.id} labels={labels} bare={bare} detail padBottom={hard ? 124 : 0} />
+        {/* 지도 아래쪽에 겹쳐 놓는 자리(2026-11-29): 답한 뒤의 결과 상자, 그 아래에 어려움의 가이드·정답 입력 블럭 */}
+        <div className="mg-dock">
+          {picked !== null && (
+            <Result
+              ok={ok}
+              title={ok ? '정답입니다' : hard ? `정답 : ${q.entity.names.ko}` : `정답: ${q.options.findIndex((o) => o.id === q.entity.id) + 1}번`}
+              last={outcomes.length + 1 === total}
+              onNext={() => onNext({ q, ok, hints: opened, points: ok ? points : 0 })}
+            />
+          )}
+          {hard && (
+            <div className="mg-answer">
+              <p className="mg-note">
+                <span>띄어쓰기 무관, 허용 정답 다수</span>
+                <span>예: '잉카 제국'은 '잉카'만 적어도 정답</span>
+              </p>
+              <form className="mg-year mg-name" onSubmit={submit}>
+                <input aria-label="나라 이름" placeholder="나라 이름" value={text} disabled={picked !== null} onChange={(e) => setText(e.target.value)} />
+                <button className="mg-primary" disabled={picked !== null || !text.trim()}>제출</button>
+              </form>
+            </div>
+          )}
+        </div>
       </div>
       <aside className="mg-panel">
-        <p className="mg-q">화면의 <em>나라 이름</em>은?</p>
-        {hard ? (
-          <>
-            <p className="mg-note">
-              <span>띄어쓰기와 괄호 안은 보지 않음</span>
-              <span>예시: '잉카 제국'은 '잉카'만 적어도 정답</span>
-            </p>
-            <form className="mg-year mg-name" onSubmit={submit}>
-              <input aria-label="나라 이름" placeholder="나라 이름" value={text} disabled={picked !== null} onChange={(e) => setText(e.target.value)} />
-              <button className="mg-primary" disabled={picked !== null || !text.trim()}>제출</button>
-            </form>
-          </>
-        ) : (
+        <p className="mg-q">{question}</p>
+        {hard ? null : (
           <div className="mg-opts">
             {q.options.map((o, i) => (
               <button
@@ -418,14 +448,6 @@ function NameGame({ data, q, level, total, outcomes, onNext }: PlayProps) {
               </button>
             ))}
           </div>
-        )}
-        {picked !== null && (
-          <Result
-            ok={ok}
-            title={ok ? '정답입니다' : '틀렸습니다'}
-            last={outcomes.length + 1 === total}
-            onNext={() => onNext({ q, ok, hints: opened, points: ok ? points : 0 })}
-          />
         )}
         <Hints hints={hints} opened={opened} answered={picked !== null} onOpen={() => setOpened(opened + 1)} />
       </aside>
