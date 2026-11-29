@@ -131,6 +131,12 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
     let focusedAt = 0;
     let blind = false;
     let reports = false;
+    // (2026-11-29) 글자판의 자리를 브라우저가 직접 알려 주는 기능(VirtualKeyboard, 안드로이드 크롬 계열)이 있으면 그것을 먼저 쓴다.
+    // 운영자 휴대폰은 글자판이 올라와도 보이는 높이가 줄지 않아 '알려 주지 않는 기기'(blind)로 판정됐고, 그 길은 0.8초 뒤에야 화면 절반 위로 올리며
+    // 글자판이 닫힌 것을 알 수 없어 제자리로 돌아오지 못했다. overlaysContent를 켜면 글자판이 화면을 줄이지 않고 그 위에 겹치며, 자리(boundingRect)와 바뀜(geometrychange)을 알려 준다
+    const vk = (navigator as Navigator & { virtualKeyboard?: EventTarget & { overlaysContent: boolean; boundingRect: DOMRect } }).virtualKeyboard;
+    let vkWorks = false;
+    if (vk) vk.overlaysContent = true;
     const timers: number[] = [];
     const fit = () => {
       const seen = vv ? vv.height : window.innerHeight;
@@ -141,29 +147,35 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
       const el = document.activeElement;
       const typing = el instanceof HTMLInputElement && el.type !== 'range' && !el.disabled && !!el.closest('.mg');
       const shrunk = (!vv || vv.scale < 1.01) && full.height - seen > 120;
+      // 글자판의 위 끝(화면 좌표). 한 번이라도 자리를 알려 준 기기는 그 값만 믿는다(닫히면 높이 0)
+      const vkTop = vk && vk.boundingRect.height > 0 ? vk.boundingRect.top : null;
+      if (vkTop !== null) vkWorks = true;
       // 한 번이라도 높이가 줄어든 기기는 높이를 알려 주는 기기다: 뒤로 가기로 글자판만 내렸을 때 아래를 비우면 안 된다
-      if (shrunk) [blind, reports] = [false, true];
-      else if (!reports && typing && coarse && performance.now() - focusedAt > 700) blind = true;
+      if (shrunk || vkWorks) [blind, reports] = [false, true];
+      else if (!reports && typing && coarse && performance.now() - focusedAt > 450) blind = true;
       const dock = typing ? el.closest<HTMLElement>('.mg-dock') : null;
       // 블럭의 제자리 아래 끝(지도 칸 아래 끝에서 블럭의 bottom 값만큼 위)이 보이는 화면의 아래 끝보다 얼마나 아래인가
-      const seenBottom = shrunk ? top + seen : blind ? full.height * 0.5 : null;
+      const seenBottom = vkWorks ? vkTop : shrunk ? top + seen : blind ? full.height * 0.5 : null;
       const home = dock?.parentElement ? dock.parentElement.getBoundingClientRect().bottom - (parseFloat(getComputedStyle(dock).bottom) || 0) : 0;
       setLift(dock && seenBottom !== null ? Math.max(0, Math.round(home - seenBottom + 8)) : 0);
-      const next = !typing || dock ? null : shrunk ? { height: seen, top, pad: 0 } : blind ? { height: full.height, top: 0, pad: Math.round(full.height * 0.5) } : null;
+      const next = !typing || dock ? null
+        : vkWorks ? (vkTop === null ? null : { height: Math.round(vkTop), top: 0, pad: 0 })
+        : shrunk ? { height: seen, top, pad: 0 } : blind ? { height: full.height, top: 0, pad: Math.round(full.height * 0.5) } : null;
       setKb((cur) => {
         if (cur && !next) kbOffAt.current = performance.now();
         return cur && next && cur.height === next.height && cur.top === next.top && cur.pad === next.pad ? cur : next;
       });
-      if (debug) setKbInfo(`vv ${Math.round(seen)}@${Math.round(top)} x${vv ? vv.scale.toFixed(2) : '-'} in ${window.innerHeight} cl ${document.documentElement.clientHeight} full ${Math.round(full.height)} ${typing ? 'typing' : '-'} ${coarse ? 'coarse' : 'fine'} ${shrunk ? 'shrunk' : blind ? 'blind' : 'none'}`);
+      if (debug) setKbInfo(`vv ${Math.round(seen)}@${Math.round(top)} x${vv ? vv.scale.toFixed(2) : '-'} in ${window.innerHeight} cl ${document.documentElement.clientHeight} full ${Math.round(full.height)} ${typing ? 'typing' : '-'} ${coarse ? 'coarse' : 'fine'} ${vkWorks ? 'vk' : shrunk ? 'shrunk' : blind ? 'blind' : 'none'} vk ${vk ? `${Math.round(vk.boundingRect.top)}+${Math.round(vk.boundingRect.height)}` : 'x'}`);
     };
     const focusIn = () => {
       focusedAt = performance.now();
       fit();
       // 높이 변화 알림이 오지 않는 기기를 위해, 글자판이 다 올라올 즈음까지 몇 번 다시 잰다
-      for (const ms of [150, 400, 800, 1200]) timers.push(window.setTimeout(fit, ms));
+      for (const ms of [150, 300, 480, 800, 1200]) timers.push(window.setTimeout(fit, ms));
     };
     fit();
     vv?.addEventListener('resize', fit);
+    vk?.addEventListener('geometrychange', fit);
     vv?.addEventListener('scroll', fit);
     window.addEventListener('resize', fit);
     document.addEventListener('focusin', focusIn);
@@ -171,6 +183,8 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
     return () => {
       vv?.removeEventListener('resize', fit);
       vv?.removeEventListener('scroll', fit);
+      vk?.removeEventListener('geometrychange', fit);
+      if (vk) vk.overlaysContent = false;
       window.removeEventListener('resize', fit);
       document.removeEventListener('focusin', focusIn);
       document.removeEventListener('focusout', fit);

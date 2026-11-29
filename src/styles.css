@@ -1119,7 +1119,7 @@ button {
 /* 지도 아래쪽에 겹쳐 놓는 자리(2026-11-29): 결과 상자와 가이드·정답 입력 블럭(.mg-answer). 이 자리가 있는 지도는 확대 단추를 오른쪽 위로 올린다 */
 .mg-dock { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 2; display: grid; gap: 6px; pointer-events: none; }
 /* 글자판이 올라오면 이 자리만 글자판 위로 올린다(--kb-lift, MiniGame.tsx). 글자판이 닫히면 0으로 돌아와 제자리 */
-.mg-dock { transform: translateY(calc(-1 * var(--kb-lift, 0px))); transition: transform 0.18s ease; }
+.mg-dock { transform: translateY(calc(-1 * var(--kb-lift, 0px))); }
 .mg-dock > * { pointer-events: auto; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); }
 .mg-answer { display: grid; gap: 8px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
 .mg-mapwrap.has-dock .mg-zoom { top: 12px; bottom: auto; }
