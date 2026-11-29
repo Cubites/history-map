@@ -148,24 +148,35 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
       const typing = el instanceof HTMLInputElement && el.type !== 'range' && !el.disabled && !!el.closest('.mg');
       const shrunk = (!vv || vv.scale < 1.01) && full.height - seen > 120;
       // 글자판의 위 끝(화면 좌표). 한 번이라도 자리를 알려 준 기기는 그 값만 믿는다(닫히면 높이 0)
-      const vkTop = vk && vk.boundingRect.height > 0 ? vk.boundingRect.top : null;
+      // (2026-11-30) 글자판 자리는 '높이'만 믿는다. 처음에는 boundingRect.top을 글자판의 위 끝으로 썼는데 운영자 휴대폰에서 블럭이 화면 밖까지 올라갔다
+      // (그 기기의 top이 화면 좌표의 위 끝이 아닌 것으로 봄). 글자판은 늘 화면 아래 끝에 붙으므로 위 끝 = 화면 높이 − 글자판 높이.
+      // 높이가 화면의 3/4을 넘으면 기기 픽셀로 준 것으로 보고 배율로 나누고, 그래도 넘으면 믿지 않는다
+      const layoutH = document.documentElement.clientHeight || window.innerHeight;
+      let vkH = vk ? vk.boundingRect.height : 0;
+      if (vkH > layoutH * 0.75) vkH /= window.devicePixelRatio || 1;
+      const vkTop = vkH > 60 && vkH <= layoutH * 0.75 ? layoutH - vkH : null;
       if (vkTop !== null) vkWorks = true;
       // 한 번이라도 높이가 줄어든 기기는 높이를 알려 주는 기기다: 뒤로 가기로 글자판만 내렸을 때 아래를 비우면 안 된다
       if (shrunk || vkWorks) [blind, reports] = [false, true];
       else if (!reports && typing && coarse && performance.now() - focusedAt > 450) blind = true;
       const dock = typing ? el.closest<HTMLElement>('.mg-dock') : null;
       // 블럭의 제자리 아래 끝(지도 칸 아래 끝에서 블럭의 bottom 값만큼 위)이 보이는 화면의 아래 끝보다 얼마나 아래인가
-      const seenBottom = vkWorks ? vkTop : shrunk ? top + seen : blind ? full.height * 0.5 : null;
+      // 보이는 높이가 실제로 줄었으면(브라우저가 화면을 줄였으면) 그 값이 가장 확실하다: 글자판 높이까지 또 빼면 두 번 올리게 된다
+      const seenBottom = shrunk ? top + seen : vkWorks ? (vkTop === null ? null : top + vkTop) : blind ? full.height * 0.5 : null;
       const home = dock?.parentElement ? dock.parentElement.getBoundingClientRect().bottom - (parseFloat(getComputedStyle(dock).bottom) || 0) : 0;
-      setLift(dock && seenBottom !== null ? Math.max(0, Math.round(home - seenBottom + 8)) : 0);
+      // 어떤 값이 오든 블럭이 보이는 화면 위로 나가지는 않게 한다(블럭의 위 끝이 화면 위 끝에서 8px 아래까지만)
+      const liftMax = dock ? Math.max(0, home - dock.offsetHeight - (top + 8)) : 0;
+      const liftNow = dock && seenBottom !== null ? Math.round(Math.min(liftMax, Math.max(0, home - seenBottom + 8))) : 0;
+      setLift(liftNow);
       const next = !typing || dock ? null
-        : vkWorks ? (vkTop === null ? null : { height: Math.round(vkTop), top: 0, pad: 0 })
-        : shrunk ? { height: seen, top, pad: 0 } : blind ? { height: full.height, top: 0, pad: Math.round(full.height * 0.5) } : null;
+        : shrunk ? { height: seen, top, pad: 0 }
+        : vkWorks ? (vkTop === null ? null : { height: Math.round(vkTop), top, pad: 0 })
+        : blind ? { height: full.height, top: 0, pad: Math.round(full.height * 0.5) } : null;
       setKb((cur) => {
         if (cur && !next) kbOffAt.current = performance.now();
         return cur && next && cur.height === next.height && cur.top === next.top && cur.pad === next.pad ? cur : next;
       });
-      if (debug) setKbInfo(`vv ${Math.round(seen)}@${Math.round(top)} x${vv ? vv.scale.toFixed(2) : '-'} in ${window.innerHeight} cl ${document.documentElement.clientHeight} full ${Math.round(full.height)} ${typing ? 'typing' : '-'} ${coarse ? 'coarse' : 'fine'} ${vkWorks ? 'vk' : shrunk ? 'shrunk' : blind ? 'blind' : 'none'} vk ${vk ? `${Math.round(vk.boundingRect.top)}+${Math.round(vk.boundingRect.height)}` : 'x'}`);
+      if (debug) setKbInfo(`vv ${Math.round(seen)}@${Math.round(top)} x${vv ? vv.scale.toFixed(2) : '-'} in ${window.innerHeight} cl ${document.documentElement.clientHeight} full ${Math.round(full.height)} ${typing ? 'typing' : '-'} ${coarse ? 'coarse' : 'fine'} ${shrunk ? 'shrunk' : vkWorks ? 'vk' : blind ? 'blind' : 'none'} vk ${vk ? `y${Math.round(vk.boundingRect.y)} h${Math.round(vk.boundingRect.height)}` : 'x'} dpr ${window.devicePixelRatio} sy ${Math.round(window.scrollY)} home ${Math.round(home)} lift ${liftNow}`);
     };
     const focusIn = () => {
       focusedAt = performance.now();
