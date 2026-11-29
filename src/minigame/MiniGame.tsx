@@ -429,7 +429,7 @@ function End({ outcomes, onAgain, onLobby, onView }: { game: Game; outcomes: Out
   const score = outcomes.reduce((sum, o) => sum + o.points, 0);
   return (
     <div className="mg-end">
-      <h2>한 판이 끝났습니다</h2>
+      <h2>최종 결과</h2>
       <div className="mg-score">
         <div className="main"><span>점수</span><b>{score} <small>/ {outcomes.reduce((sum, o) => sum + (o.max ?? POINTS), 0)}</small></b></div>
         <div><span>정답</span><b>{outcomes.filter((o) => o.ok).length} <small>/ {outcomes.length}</small></b></div>
