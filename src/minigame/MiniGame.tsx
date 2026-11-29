@@ -5,7 +5,7 @@
 // 게임 고르기는 게임 블럭을 누르면 그 블럭이 아래로 펼쳐져(0.3초) 난이도·권역·문제 수·시작 단추가 나오고, 다른 블럭은 접힌다.
 // 게임 셋: 나라 이름 맞추기(이 파일), 연도 맞추기(YearGame), 나라 찾기(FindGame). 점수 숫자는 임시값이다(parts.tsx).
 // 난이도는 쉬움·보통·어려움 셋이다(2026-11-23). 게임마다 뜻이 다르다: 아래 GAMES의 rule과 각 게임 파일 머리 참고.
-import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type FormEvent } from 'react';
 import { createPortal } from 'react-dom';
 import { geoArea } from 'd3-geo';
 import { loadEntityGeometry, type StaticData, type TerritoryFeature } from '../data/staticData.ts';
@@ -62,6 +62,9 @@ const GAMES: { id: Game; title: string; about: string; rule: Record<Level, strin
 /** 창이 닫히며 사라지는 시간(ms). styles.css의 mg-out과 같게 */
 const CLOSE_MS = 200;
 
+/** 뒤로 가기 단계: 0 지도, 1 게임 고르기, 2 문제 화면 (history의 state에 적어 둔다) */
+const historyStep = () => (window.history.state as { mg?: number } | null)?.mg ?? 0;
+
 export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => void }) {
   // 고르기 화면에서 펼친 게임(없으면 모두 접힘). 시작하면 이 게임을 한다
   const [game, setGame] = useState<Game | null>(null);
@@ -113,7 +116,11 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
   //    아래 절반을 비운다(guess). 한 번 그렇게 판정된 기기에서는 다음부터 누르자마자 비운다.
   // ② 입력 칸을 줄어든 화면의 맨 아래 끝이 아니라 가운데로 옮긴다(브라우저가 알려 주는 높이가 실제보다 조금 커도 가리지 않게).
   // 주소에 ?kbdebug 를 붙이면 기기가 내놓는 높이 값들을 화면 위에 적어 준다(또 듣지 않을 때 원인을 보려는 것).
+  // (2026-11-29) 지도 위에 겹쳐 놓은 정답 입력 블럭(.mg-dock — 이름 맞추기 어려움, 연도 맞추기)의 입력 칸은 화면을 줄이지 않는다.
+  // 그 블럭만 글자판 바로 위로 올렸다가(lift, styles.css의 --kb-lift) 글자판이 닫히면 제자리로 돌린다. 그 밖의 입력 칸(나라 찾기의 연도 칸)은 전처럼 화면을 줄인다
   const [kb, setKb] = useState<{ height: number; top: number; pad: number } | null>(null);
+  const [lift, setLift] = useState(0);
+  const playingRef = useRef(false);
   const [kbInfo, setKbInfo] = useState('');
   const kbOffAt = useRef(0);
   useEffect(() => {
@@ -137,7 +144,12 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
       // 한 번이라도 높이가 줄어든 기기는 높이를 알려 주는 기기다: 뒤로 가기로 글자판만 내렸을 때 아래를 비우면 안 된다
       if (shrunk) [blind, reports] = [false, true];
       else if (!reports && typing && coarse && performance.now() - focusedAt > 700) blind = true;
-      const next = !typing ? null : shrunk ? { height: seen, top, pad: 0 } : blind ? { height: full.height, top: 0, pad: Math.round(full.height * 0.5) } : null;
+      const dock = typing ? el.closest<HTMLElement>('.mg-dock') : null;
+      // 블럭의 제자리 아래 끝(지도 칸 아래 끝에서 블럭의 bottom 값만큼 위)이 보이는 화면의 아래 끝보다 얼마나 아래인가
+      const seenBottom = shrunk ? top + seen : blind ? full.height * 0.5 : null;
+      const home = dock?.parentElement ? dock.parentElement.getBoundingClientRect().bottom - (parseFloat(getComputedStyle(dock).bottom) || 0) : 0;
+      setLift(dock && seenBottom !== null ? Math.max(0, Math.round(home - seenBottom + 8)) : 0);
+      const next = !typing || dock ? null : shrunk ? { height: seen, top, pad: 0 } : blind ? { height: full.height, top: 0, pad: Math.round(full.height * 0.5) } : null;
       setKb((cur) => {
         if (cur && !next) kbOffAt.current = performance.now();
         return cur && next && cur.height === next.height && cur.top === next.top && cur.pad === next.pad ? cur : next;
@@ -179,14 +191,49 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
     setEmpty(!qs.length);
     setOutcomes([]);
     setQuestions(qs.length ? qs : null);
+    // 뒤로 가기 한 단계(문제 화면)를 쌓는다. 결과 창의 '다시 하기'는 이미 그 단계에 있다
+    if (qs.length && historyStep() !== 2) window.history.pushState({ mg: 2 }, '');
   };
   /** 본 지도를 그 나라·그 해로 옮기고 게임을 닫는다 */
   /** 닫기: PC는 창이 살짝 올라가며 사라진 뒤 닫는다(휴대폰은 화면 전체라 바로) */
-  const close = () => {
+  const closeNow = () => {
     if (closing) return;
     if (!window.matchMedia('(min-width: 861px)').matches) return onClose();
     setClosing(true);
     window.setTimeout(onClose, CLOSE_MS);
+  };
+  // ── 뒤로 가기(2026-11-29): 열 때 한 단계(1: 게임 고르기), 시작할 때 한 단계(2: 문제 화면)를 history에 쌓는다.
+  //    뒤로 가기를 누르면 문제 화면 → 게임 고르기 → 지도 차례로 돌아간다. 화면의 단추(집 모양·지도로)도 같은 길로 되돌아가 단계가 어긋나지 않는다.
+  //    되돌아간 자리의 주소는 열기 전 것이라, 그 사이 바뀐 주소(href)를 다시 적어 준다
+  const closeRef = useRef(closeNow);
+  closeRef.current = closeNow;
+  const hrefRef = useRef(window.location.href);
+  useEffect(() => {
+    hrefRef.current = window.location.href;
+  });
+  useEffect(() => {
+    if (historyStep() !== 1) window.history.pushState({ mg: 1 }, '');
+    const onPop = (e: PopStateEvent) => {
+      const step = (e.state as { mg?: number } | null)?.mg ?? 0;
+      window.history.replaceState(e.state, '', hrefRef.current);
+      // 앞으로 가기로 문제 화면 단계에 왔는데 문제가 없으면(이미 버린 판) 한 단계 되돌린다
+      if (step >= 2) return void (playingRef.current || window.history.back());
+      if (step === 1) {
+        setQuestions(null);
+        setAway(false);
+      } else closeRef.current();
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+  /** 게임 고르기 화면으로 */
+  const toLobby = () => (historyStep() === 2 ? window.history.back() : setQuestions(null));
+  /** 지도로(닫기) */
+  const close = () => {
+    hrefRef.current = window.location.href;
+    const step = historyStep();
+    if (step > 0) window.history.go(-step);
+    else closeNow();
   };
   const viewOnMap = (q: Question) => {
     setYear(q.year);
@@ -205,6 +252,7 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
   const index = outcomes.length;
   const done = questions !== null && index >= questions.length;
   const playing = questions !== null && !done;
+  playingRef.current = questions !== null;
   const playingGame = GAMES.find((g) => g.id === game);
   // 단추는 지도 칸(.app-main) 안에 넣어 지도 영역의 위 가운데에 둔다(화면 전체의 가운데가 아님: PC는 왼쪽에 나라 정보 칸이 있다)
   if (away)
@@ -217,7 +265,7 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
   return (
     // 바깥(.mg)은 뒤 화면을 흐리게 덮는 막: 창 밖을 누르면 닫는다 (결과 창에서는 닫지 않는다: 잘못 눌러 결과를 잃지 않게, 2026-11-23)
     // 문제를 푸는 동안은 .playing: PC에서 창을 화면 전체로 넓힌다(2026-11-23). 결과는 게임 고르기와 같은 가운데 창으로 돌아온다
-    <div className={`mg${questions && !done ? ' playing' : ''}${closing ? ' closing' : ''}${kb ? ' kb' : ''}${kb?.pad ? ' guess' : ''}`} style={kb ? (kb.pad ? { paddingBottom: kb.pad } : { top: kb.top, bottom: 'auto', height: kb.height }) : undefined} onClick={(e) => e.target === e.currentTarget && !done && !kb && performance.now() - kbOffAt.current > 600 && close()}>
+    <div className={`mg${questions && !done ? ' playing' : ''}${closing ? ' closing' : ''}${kb ? ' kb' : ''}${kb?.pad ? ' guess' : ''}`} style={kb ? (kb.pad ? { paddingBottom: kb.pad } : { top: kb.top, bottom: 'auto', height: kb.height }) : lift ? ({ '--kb-lift': `${lift}px` } as CSSProperties) : undefined} onClick={(e) => e.target === e.currentTarget && !done && !kb && !lift && performance.now() - kbOffAt.current > 600 && close()}>
       {kbInfo && <div className="mg-kbinfo">{kbInfo}</div>}
     <div className="mg-win" role="dialog" aria-label="미니게임">
       {/* 문제를 푸는 동안(.in-game)에는 '미니게임' 옆에 게임 이름과 난이도를 적는다(2026-11-29, 전에는 그 아래 상태 줄에 있었다) */}
@@ -230,7 +278,7 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
           </span>
         )}
         {questions && (
-          <button className="mg-ghost mg-home" aria-label="처음으로" title="처음으로" onClick={() => setQuestions(null)}>
+          <button className="mg-ghost mg-home" aria-label="처음으로" title="처음으로" onClick={toLobby}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M3.5 11.5 12 4l8.5 7.5" />
               <path d="M5.5 10v9.5h4.5v-5.5h4v5.5h4.5V10" />
@@ -310,7 +358,7 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
           onNext={(o) => setOutcomes([...outcomes, o])}
         />
       )}
-      {questions && done && game && <End game={game} outcomes={outcomes} onAgain={start} onLobby={() => setQuestions(null)} onView={viewFromResult} />}
+      {questions && done && game && <End game={game} outcomes={outcomes} onAgain={start} onLobby={toLobby} onView={viewFromResult} />}
     </div>
     </div>
   );

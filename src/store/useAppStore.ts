@@ -187,5 +187,6 @@ useAppStore.subscribe((state, prev) => {
   // 펼친(고정한) 사건도 적어 둔다. 나라를 고른 평소 화면에서만(바로 가기 링크와 같은 모양)
   if (state.selectedId && !state.warId && state.pinnedEventId) params.set('event', state.pinnedEventId);
   else params.delete('event');
-  window.history.replaceState(null, '', `${window.location.pathname}?${params}`);
+  // state는 그대로 둔다: 미니게임이 뒤로 가기 단계를 여기에 적어 둔다(minigame/MiniGame.tsx, 2026-11-29)
+  window.history.replaceState(window.history.state, '', `${window.location.pathname}?${params}`);
 });
