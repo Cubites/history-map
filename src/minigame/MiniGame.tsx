@@ -304,6 +304,14 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
 const NEAR_AT = 3;
 
 /** 1번 게임: 나라 이름 맞추기 (쉬움·보통은 4지선다, 어려움은 이름을 적는 주관식) */
+/** 보기 이름: 끝의 괄호 부분을 따로 감싼다(2026-11-29). 평소에는 모양이 그대로이고, 좁은 화면(340px 아래, styles.css)에서만
+ *  괄호를 작고 옅게 쓰고 '(묶음)'은 숨겨, 폭 320 휴대폰(글자 확대를 켠 아이폰 등)에서도 모든 이름이 한 줄에 들어가게 한다 */
+function optionName(name: string) {
+  const m = name.match(/^(.*?)\s*(\([^)]*\))\s*$/);
+  if (!m) return <span>{name}</span>;
+  return <span>{m[1]} <small className={m[2] === '(묶음)' ? 'grp' : undefined}>{m[2]}</small></span>;
+}
+
 function NameGame({ data, q, level, total, outcomes, onNext }: PlayProps) {
   const hard = level === 'hard';
   // 도형 묶음은 '하나 꺼내기'만 쓴다: 본 저장소 최신 코드는 Map 대신 하나씩만 꺼내는 묶음(LazyMap)을 주므로 둘 다에 맞춘다 (2026-11-19)
@@ -406,7 +414,7 @@ function NameGame({ data, q, level, total, outcomes, onNext }: PlayProps) {
                 disabled={picked !== null}
                 onClick={() => picked === null && setPicked(o.id)}
               >
-                <kbd>{i + 1}</kbd>{o.names.ko}
+                <kbd>{i + 1}</kbd>{optionName(o.names.ko)}
               </button>
             ))}
           </div>

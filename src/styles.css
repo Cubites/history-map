@@ -1047,6 +1047,15 @@ button {
 /* 2026-11-27: 보기 블럭 높이를 약 20% 줄임(위아래 11 → 6px) */
 .mg-opts button { text-align: left; border: 1.5px solid var(--border); background: var(--bg); border-radius: 10px; padding: 6px 14px; font-weight: 600; display: flex; gap: 10px; align-items: center; }
 .mg-opts button:not(:disabled):hover { border-color: var(--accent); }
+/* 보기 이름 끝의 괄호 부분(MiniGame.tsx optionName): 평소에는 이름과 같은 글자 */
+.mg-opts small { font: inherit; }
+/* 좁은 화면(폭 320 휴대폰 — 글자 확대를 켠 아이폰 등): 긴 이름도 한 줄에 들어가게 글자·여백을 줄이고 괄호를 작게, '(묶음)'은 숨긴다(2026-11-29).
+   이름 1,319개를 폭 320 칸에 넣어 쟀을 때 두 줄 10개 → 0개 */
+@media (max-width: 340px) {
+  .mg-opts button { padding-left: 10px; padding-right: 10px; gap: 8px; font-size: 14px; }
+  .mg-opts small { font-size: 11.5px; font-weight: 500; color: var(--muted); }
+  .mg-opts small.grp { display: none; }
+}
 .mg-opts button:disabled { cursor: default; }
 .mg-opts kbd { font: inherit; font-size: 12px; color: var(--muted); border: 1px solid var(--border); border-radius: 5px; width: 22px; height: 22px; display: grid; place-items: center; flex: none; }
 .mg-opts .right { border-color: var(--mg-ok); background: color-mix(in srgb, var(--mg-ok) 14%, var(--bg)); }
