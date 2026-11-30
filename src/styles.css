@@ -1119,7 +1119,12 @@ button {
 /* 지도 아래쪽에 겹쳐 놓는 자리(2026-11-29): 결과 상자와 가이드·정답 입력 블럭(.mg-answer). 이 자리가 있는 지도는 확대 단추를 오른쪽 위로 올린다 */
 .mg-dock { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 2; display: grid; gap: 6px; pointer-events: none; }
 /* 글자판이 올라오면 이 자리만 글자판 위로 올린다(--kb-lift, MiniGame.tsx). 글자판이 닫히면 0으로 돌아와 제자리 */
-.mg-dock { transform: translateY(calc(-1 * var(--kb-lift, 0px))); }
+/* 올라가고 내려올 때 부드럽게 미끄러진다(2026-11-30 운영자 요청). 처음(11-29)에는 0.18초였다가 느리다는 지적에 뺐었는데, 그때 느렸던 것은 이 움직임이 아니라
+   글자판을 늦게 알아챈 탓이었다. 글자판이 움직이는 동안 자리 값이 여러 번 바뀌어도 끊기지 않게 끝이 부드러운 곡선을 쓴다 */
+.mg-dock { transform: translateY(calc(-1 * var(--kb-lift, 0px))); transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .mg-dock { transition: none; }
+}
 .mg-dock > * { pointer-events: auto; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); }
 .mg-answer { display: grid; gap: 8px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
 .mg-mapwrap.has-dock .mg-zoom { top: 12px; bottom: auto; }
