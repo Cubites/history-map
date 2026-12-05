@@ -632,10 +632,16 @@ button {
 .map-yearbar-eraline { position: absolute; top: -4px; width: 2px; height: 11px; transform: translateX(-50%); background: color-mix(in srgb, var(--fg) 45%, transparent); pointer-events: none; }
 
 /* 전쟁 보기의 상황 막대(2026-11-23, WarStepBar.tsx): 연도 막대와 같은 자리·모양. 눈금마다 상황 번호를 막대 위에 늘 보인다 */
-/* 번호 칸은 캔버스(WarStepBar.tsx StepNo, 2026-12-05 삼성 브라우저 덧칠 대응)가 바탕과 숫자를 그린다. 여기서는 그릴 색·글꼴만 준다:
-   글자색은 color, 바탕색은 outline-color(선은 없음, 캔버스가 82% 투명도로 칠함). 너비는 캔버스가 숫자 길이로 정한다 */
-.war-step-no { display: block; position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); height: 13px; outline: none; outline-color: var(--control-bg); color: var(--muted); font-size: 12px; font-weight: 400; }
-.war-step-no.on { color: var(--front-line); font-weight: 800; }
+/* 상황 번호 원과 마커(2026-12-05 운영자 지시, WarStepBar.tsx NumberDot): 막대 위 상황 자리마다 번호 원, 마커는 그보다 조금 큰 원에 지금 번호.
+   원과 숫자는 캔버스가 그린다(삼성 브라우저 덧칠 대응). 여기서는 그릴 크기·색만 준다: 지름은 width, 원 안 색은 outline-color,
+   테두리 색은 border-top-color(선은 그리지 않는 운반용), 테두리 두께는 --ring, 숫자는 color·font */
+.war-step-dot, .war-step-thumb, .war-step-halo { display: block; position: absolute; top: 50%; transform: translate(-50%, -50%); border: none; outline: none; pointer-events: none; }
+.war-step-dot { width: 16px; height: 16px; --ring: 1; border-top-color: var(--mode-color); outline-color: var(--surface); color: var(--fg); font-size: 10px; font-weight: 600; }
+.war-step-thumb { z-index: 1; width: 22px; height: 22px; --ring: 2; border-top-color: var(--surface); outline-color: var(--accent); color: var(--surface); font-size: 12px; font-weight: 800; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3)); }
+.app[data-mode='heritage'] .war-step-thumb { outline-color: var(--mode-heritage); }
+/* 마커 둘레 빛무리(시안 D): 마커 색의 반투명 원, 지름 32px(둥근 사각형 36px 안). 숫자 원보다 앞서 그려 아래 층에 둔다 */
+.war-step-halo { width: 32px; height: 32px; --ring: 0; outline-color: var(--accent); opacity: 0.28; }
+.app[data-mode='heritage'] .war-step-halo { outline-color: var(--mode-heritage); }
 /* 전쟁 정보 목록의 상황 번호(WarPanel.tsx)와 지도의 번호 핀(WarDetailLayer.tsx) */
 .war-front-no { flex: none; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 4px; border-radius: 9px; background: var(--front-line); color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center; font-variant-numeric: tabular-nums; }
 /* 전쟁 정보 목록의 머리줄(2026-11-23): 번호·날짜·상황 이름을 모두 첫 줄 위에 맞춘다. 기준선 맞춤이면 이름이 두 줄 넘는 펼친 상황(이름이 복사 단추 안)에서
@@ -1363,3 +1369,10 @@ button {
 .heritage-moves { margin: 0 0 6px; padding-left: 1.2em; font-size: 12.5px; }
 .heritage-links { margin: 0 0 6px; }
 .event-sources a { color: inherit; text-decoration: underline; }
+
+/* 전쟁 상황 막대의 둥근 사각형(2026-12-05): 번호가 막대 위 원 안으로 들어가 막대 위·아래에 글자 자리가 없다.
+   사각형을 막대 칸(24px)에서 위아래 6px씩으로 줄이고(PC·휴대폰 같음), 막대를 사각형 아래 끝이 flat-base에 닿게 6px 올린다.
+   위 줄(권역·연도 칸·축척·확대)은 사각형 위 끝(flat-base + 36px)에서 8px 위 */
+.app .app-main:has(> .map-yearbar.war-steps.flat) .map-yearbar { bottom: calc(var(--flat-base) + 6px); }
+.app .app-main:has(> .map-yearbar.war-steps.flat) .map-yearbar::before { top: -6px; bottom: -6px; }
+.app .app-main:has(> .map-yearbar.war-steps.flat) .map-bottom-left, .app .app-main:has(> .map-yearbar.war-steps.flat) .map-theaters, .app .app-main:has(> .map-yearbar.war-steps.flat) .map-zoom-wrap, .app .app-main:has(> .map-yearbar.war-steps.flat) .map-yearbox { bottom: calc(var(--flat-base) + 44px); }
