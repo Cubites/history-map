@@ -2,6 +2,7 @@ import { useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } fro
 import type { StaticData } from '../data/staticData.ts';
 import { activeWarView, formatFrontDate, snapshotFor } from '../lib/wars.ts';
 import { activeEventId, useAppStore } from '../store/useAppStore.ts';
+import { PaintCanvas } from '../lib/PaintCanvas.tsx';
 
 /**
  * 전쟁 보기의 상황 막대 (2026-11-23, DESIGN.md §4.5). 평소의 연도 막대(MapYearControls) 자리에 같은 모양으로 그린다:
@@ -82,7 +83,8 @@ export function WarStepBar({ data }: { data: StaticData }) {
         }}
       >
         <i className="map-yearbar-rail" />
-        <i className="map-yearbar-fill" style={{ right: `${(1 - frac(index)) * 100}%` }} />
+        {/* 채움 색은 캔버스가 칠한다(2026-12-05, 삼성 브라우저 덧칠 대응 — lib/PaintCanvas, 연도 막대와 같은 규칙) */}
+        <i className="map-yearbar-fill" style={{ right: `${(1 - frac(index)) * 100}%` }}><PaintCanvas /></i>
         {snapshots.map((s, i) => (
           <span key={s.date} className="map-yearbar-mark m500" style={at(i)}>
             <span className={`war-step-no${i === index ? ' on' : ''}`}>{i + 1}</span>

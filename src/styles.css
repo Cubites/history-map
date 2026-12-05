@@ -1247,6 +1247,23 @@ button {
 @media (max-width: 768px) {
   /* 시대 경계선은 휴대폰에서만 절반 높이(14 → 7px). 아래 끝은 그대로 막대 위 끝에 닿는다 */
   .app-main:has(> .map-yearbar.flat) .map-yearbar-eraline { top: 3px; height: 7px; }
+  /* (2026-12-05 운영자 지시) 휴대폰: 끄는 동안의 천 년 숫자(BC 2000·BC 1000·AD 1·1000·2000)를 막대 아래가 아니라 막대 위에 띄운다.
+     - 막대 아래 숫자 자리가 필요 없어 둥근 사각형의 아래 여백을 15 → 4px로 줄이고, 막대를 11px 내린다
+     - 숫자는 시대 세로 줄(.map-yearbar-eraline, 막대 위 끝에서 7px 위까지 — 막대 칸 기준 3~10px)에 가리지 않게 그 위 끝보다 높이 둔다:
+       숫자의 아래 끝 = 막대 칸 2px(세로 줄 위 끝 3px보다 1px 위). 숫자 줄 높이 13px라 숫자는 -11~2px
+     - 끄는 동안(연도 막대만, 전쟁 상황 막대는 아님): 숫자는 서서히 나타나고(사라질 때도 서서히), 시대 이름은 숫자 위 1px로 올라가며(-15 → -25px),
+       사각형 위 끝도 그만큼 늘어난다(-19 → -28px). 셋 다 0.18초
+     - 위 줄(권역·연도 칸·축척)은 늘어난 사각형과 2px 떨어지게 막대 칸 아래 끝에서 54px 위(flat-base + 58px). 평소에는 사각형과 11px 사이 */
+  .app .app-main:has(> .map-yearbar.flat) .map-yearbar { bottom: calc(var(--flat-base) + 4px); }
+  .app .app-main:has(> .map-yearbar.flat) .map-yearbar::before { bottom: -4px; transition: top 0.18s ease; }
+  .app .app-main:has(> .map-yearbar.flat) .map-yearbar.dragging:not(.war-steps)::before { top: -28px; }
+  .app .app-main:has(> .map-yearbar.flat) .map-bottom-left, .app .app-main:has(> .map-yearbar.flat) .map-theaters, .app .app-main:has(> .map-yearbar.flat) .map-zoom-wrap, .app .app-main:has(> .map-yearbar.flat) .map-yearbox { bottom: calc(var(--flat-base) + 58px); }
+  .app .app-main:has(> .map-yearbar.flat) .mg-return { bottom: calc(var(--flat-base) + 96px); }
+  .app-main:has(> .map-yearbar.flat) .map-yearbar-era { transition: opacity 0.12s ease, left 0.12s ease, top 0.18s ease; }
+  .app-main:has(> .map-yearbar.flat) .map-yearbar.dragging .map-yearbar-era { top: -25px; }
+  /* 숫자는 눈금(위 끝 = 막대 칸 9.5px) 안에 놓이므로 눈금 위 끝에서 7.5px 더 위가 아래 끝(막대 칸 2px) */
+  .app-main:has(> .map-yearbar.flat) .map-yearbar-label { display: block; top: auto; bottom: calc(100% + 7.5px); line-height: 13px; opacity: 0; visibility: hidden; transition: opacity 0.18s ease, visibility 0s linear 0.18s; }
+  .app-main:has(> .map-yearbar.flat) .map-yearbar.dragging .map-yearbar-mark.m1000 .map-yearbar-label { opacity: 1; visibility: visible; transition: opacity 0.18s ease, visibility 0s; }
 }
 
 /* ── 단추의 바탕 전용 칸 (2026-11-27) ─────────────────
