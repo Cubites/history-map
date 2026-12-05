@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import type { StaticData } from '../data/staticData.ts';
 import { activeWarView, formatFrontDate, snapshotFor } from '../lib/wars.ts';
 import { activeEventId, useAppStore } from '../store/useAppStore.ts';
@@ -87,11 +87,68 @@ export function WarStepBar({ data }: { data: StaticData }) {
         <i className="map-yearbar-fill" style={{ right: `${(1 - frac(index)) * 100}%` }}><PaintCanvas /></i>
         {snapshots.map((s, i) => (
           <span key={s.date} className="map-yearbar-mark m500" style={at(i)}>
-            <span className={`war-step-no${i === index ? ' on' : ''}`}>{i + 1}</span>
+            <StepNo n={i + 1} on={i === index} />
           </span>
         ))}
         <span className="map-yearbar-thumb" style={at(index)} />
       </div>
     </div>
   );
+}
+
+/**
+ * 상황 번호 칸 (2026-12-05, 삼성 브라우저 덧칠 대응): 바탕과 숫자를 캔버스에 그린다.
+ * HTML 글자·바탕으로 두면 삼성 브라우저(다크 모드)가 바탕을 밝은 회색으로, 글자를 흐린 색으로 덧칠해 숫자가 안 보였다(운영자 사진).
+ * 캔버스 그림은 덧칠하지 않는다(메모 samsung-internet-force-dark). 색·글꼴은 CSS(.war-step-no)에서 읽는다:
+ * 글자색은 color, 바탕색은 outline-color(선은 그리지 않는 운반용), 바탕 투명도는 BG_ALPHA. 번호는 슬라이더의 aria-valuetext가 읽어 준다
+ */
+const BG_ALPHA = 0.82;
+const PAD_X = 2;
+const MIN_W = 14;
+const H = 13;
+const RADIUS = 3;
+
+function StepNo({ n, on }: { n: number; on: boolean }) {
+  const ref = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    const canvas = ref.current;
+    const ctx = canvas?.getContext('2d');
+    if (!canvas || !ctx) return;
+    const draw = () => {
+      const cs = getComputedStyle(canvas);
+      const font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      ctx.font = font;
+      const text = String(n);
+      const w = Math.max(MIN_W, Math.ceil(ctx.measureText(text).width) + PAD_X * 2);
+      const dpr = window.devicePixelRatio || 1;
+      canvas.style.width = `${w}px`;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, H);
+      ctx.globalAlpha = BG_ALPHA;
+      ctx.fillStyle = cs.outlineColor;
+      ctx.beginPath();
+      if (ctx.roundRect) ctx.roundRect(0, 0, w, H, RADIUS);
+      else ctx.rect(0, 0, w, H); // 둥근 사각을 못 그리는 옛 브라우저는 네모로
+      ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.font = font; // 캔버스 크기를 바꾸면 글꼴 설정이 처음으로 돌아간다
+      ctx.fillStyle = cs.color;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(text, w / 2, H / 2 + 0.5);
+    };
+    draw();
+    // 밝은·어두운 화면이 바뀌거나 글꼴이 늦게 내려받아지면 다시 그린다
+    const scheme = window.matchMedia('(prefers-color-scheme: dark)');
+    scheme.addEventListener('change', draw);
+    let alive = true;
+    document.fonts?.ready.then(() => alive && draw());
+    return () => {
+      alive = false;
+      scheme.removeEventListener('change', draw);
+    };
+  }, [n, on]);
+  return <canvas ref={ref} className={`war-step-no${on ? ' on' : ''}`} aria-hidden="true" />;
 }

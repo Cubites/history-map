@@ -98,15 +98,17 @@ export function EventPanel({ data }: { data: StaticData }) {
   }, [selectedId, inWar, select, exitWar]);
 
   // 휴대폰에서 아래 패널은 끌어 올리는 판(useBottomSheet). 전쟁 보기의 전쟁 정보도 같은 판에 담는다(2026-11-21: 높이·둥근 모서리·뒤에 비치는 지도가 나라를 골랐을 때와 같음).
-  // 휴대폰에서 '국가 상세정보'(EntityTabs)나 사건을 펼치면 판을 화면 절반까지 올리고, 모두 닫으면 기본 높이로 돌린다(2026-11-11). 전쟁 보기는 지도를 넓게 보도록 올리지 않는다
+  // 휴대폰에서 '국가 상세정보'(EntityTabs)나 사건을 펼치면 판을 화면 절반까지 올리고, 모두 닫으면 기본 높이로 돌린다(2026-11-11).
+  // 전쟁 보기는 지도를 넓게 보도록 날짜만 옮겨서는 올리지 않고, 목록에서 날짜를 눌러 펼쳤을 때만 같은 높이로 올린다(2026-12-05, WarPanel onRaise)
   const mobile = useMediaQuery('(max-width: 768px)');
   const [detailOpen, setDetailOpen] = useState(false);
+  const [warRaise, setWarRaise] = useState(false);
   // 국가유산 모드에서 나라를 고르지 않고 유산을 펼치면(목록이나 지도 자리 표시를 눌러, 2026-12-04) 사건을 펼칠 때처럼 절반으로 올린다
   const heritageOpen = useAppStore((s) => s.mapMode === 'heritage' && !s.selectedId && !!s.heritageId);
   const sheet = useBottomSheet(
     true,
     warView ? `war:${warView.war.id}/${warView.theater.id}` : selectedId,
-    mobile && !inWar && (selectedId ? detailOpen || !!pinned : heritageOpen),
+    mobile && (inWar ? warRaise : selectedId ? detailOpen || !!pinned : heritageOpen),
   );
   const what = inWar ? '전쟁 정보' : '나라 정보';
   // 단추를 바깥 칸으로 감싼다(2026-11-27): 판 위 끝에 붙는 자리와 바탕색은 바깥 칸이 갖는다(styles.css .sheet-handle-bar)
@@ -123,7 +125,7 @@ export function EventPanel({ data }: { data: StaticData }) {
     return (
       <aside ref={sheet.ref} className="panel sheet panel-war">
         {sheetHandle}
-        <WarPanel key={`${warView.war.id}/${warView.theater.id}`} data={data} warView={warView} />
+        <WarPanel key={`${warView.war.id}/${warView.theater.id}`} data={data} warView={warView} onRaise={setWarRaise} />
       </aside>
     );
   }
