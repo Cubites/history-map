@@ -2,6 +2,7 @@ import type { GeoProjection } from 'd3-geo';
 import { dateKey, factionColor, factionStroke, formatFrontDate, formatShortFrontDate, snapshotSpot, yearOfFrontDate } from '../lib/wars.ts';
 import type { FrontSnapshotOut, TheaterOut, WarIndexEntry } from '../schema/index.ts';
 import { pullBack } from './FrontArrowLayer.tsx';
+import { useApart } from '../lib/apartColor.ts';
 
 /** 진군로 화살촉 크기(px, 2026-11-23: 10 → 14)와 선이 끝나는 자리. 화살촉 끝은 가장 최근에 닿은 지점의 점(반지름 3.2px)에서 ROUTE_GAP만큼 앞에 멈춘다 */
 const ROUTE_HEAD = 14;
@@ -30,6 +31,8 @@ interface Props {
  * - 거점: 그 날짜의 도시·요새 소속을 진영 색 점으로
  */
 export function WarDetailLayer({ war, theater, snapshot, projection, entityColor }: Props) {
+  // 진군로·거점·전투 색은 지도의 진영 칠하기와 같게 띄운다(lib/apartColor). 첫째·둘째 진영 전용 색(var(--front-…))은 그대로 둔다
+  const apart = useApart();
   const now = dateKey(snapshot.date);
   const nowYear = yearOfFrontDate(snapshot.date);
   const index = theater.snapshots.indexOf(snapshot);
@@ -75,7 +78,7 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
     const hidden =
       (reached < 0 && !!firstDated && yearOfFrontDate(firstDated) > nowYear) ||
       (finished && !!lastDated && yearOfFrontDate(lastDated) < nowYear - STALE_YEARS);
-    return { ri, route, reached, screen, labeled, finished, hidden, stroke: factionStroke(war, route.faction, entityColor) };
+    return { ri, route, reached, screen, labeled, finished, hidden, stroke: apart(factionStroke(war, route.faction, entityColor)) };
   }).filter((r) => !r.hidden);
 
   const battles = theater.battles
@@ -135,7 +138,7 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
         if (!p) return null;
         return (
           <g key={`h${i}`} className="war-hold" aria-hidden>
-            <circle cx={p[0]} cy={p[1]} r={5} style={{ fill: factionColor(war, h.faction, entityColor) }} />
+            <circle cx={p[0]} cy={p[1]} r={5} style={{ fill: apart(factionColor(war, h.faction, entityColor)) }} />
             <text className="war-hold-label" data-label-priority={4} x={p[0] + 7} y={p[1] + 4}>
               {h.name}
             </text>
@@ -144,7 +147,7 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
       })}
 
       {battles.map(({ b, i, p, fresh }) => {
-        const color = b.winner ? factionStroke(war, b.winner, entityColor) : 'var(--muted)';
+        const color = b.winner ? apart(factionStroke(war, b.winner, entityColor)) : 'var(--muted)';
         const winner = b.winner && war.factions.find((f) => f.id === b.winner)?.name;
         return (
           <g

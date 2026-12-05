@@ -21,6 +21,9 @@ export function FindGame({ data, q, level, total, outcomes, onView, onNext }: Pl
   const [picked, setPicked] = useState<string | null>(null);
   /** 누른 나라(아직 답이 아님). '예'를 누르면 답이 되고 '아니오'를 누르면 풀린다 */
   const [pending, setPending] = useState<string | null>(null);
+  // 문제 새로고침(2026-12-06 운영자 지시): 지도를 새로 띄워 육지·나라 도형을 다시 받는다(받기에 실패한 파일은 캐시에 없어 새로 받고, 받아 둔 것은 바로 나온다).
+  // 시점도 문제 처음으로 돌아간다. 점수·연 힌트는 그대로
+  const [reload, setReload] = useState(0);
   const [opened, setOpened] = useState(0);
   /** 어려움의 연도 입력 칸에 적는 중인 글 (null이면 지도의 해를 그대로 보인다). Enter를 누르거나 칸을 벗어나면 그 해로 옮긴다 */
   const [typed, setTyped] = useState<string | null>(null);
@@ -143,7 +146,23 @@ export function FindGame({ data, q, level, total, outcomes, onView, onNext }: Pl
     <div className="mg-game">
       <Status total={total} outcomes={outcomes} question={question} />
       <div className="mg-mapwrap">
-        <FindMap items={items} start={start} area={area} focus={focus} mainId={target?.id} labels={labels} highlightId={borderShown} pendingId={picked === null ? pending : null} centerOn={centerOn} onPick={picked === null ? setPending : undefined} />
+        <FindMap key={reload} items={items} start={start} area={area} focus={focus} mainId={target?.id} labels={labels} highlightId={borderShown} pendingId={picked === null ? pending : null} centerOn={centerOn} onPick={picked === null ? setPending : undefined} />
+        {!(picked === null && pendingItem) && (
+          <button
+            type="button"
+            className="mg-reload"
+            onClick={() => {
+              setPending(null);
+              setReload((n) => n + 1);
+            }}
+          >
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="M13.5 8a5.5 5.5 0 1 1-1.61-3.89" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              <path d="M13.8 2.2v3.3h-3.3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            문제 새로고침
+          </button>
+        )}
         {picked === null && pendingItem && (
           <div className="mg-confirm" role="dialog" aria-label="나라 선택 확인">
             <p>이 국가를 선택하시겠습니까?</p>

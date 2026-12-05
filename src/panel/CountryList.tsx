@@ -3,6 +3,7 @@ import { activeTerritories, type StaticData } from '../data/staticData.ts';
 import { formatYear } from '../lib/year.ts';
 import { REGION_FILTER_INFO, inRegionFilter } from '../schema/regions.ts';
 import { useAppStore } from '../store/useAppStore.ts';
+import { useApart } from '../lib/apartColor.ts';
 
 /**
  * 나라를 고르지 않았을 때 패널에 보이는 나라 목록 (2026-10-28, DESIGN.md §6.4).
@@ -11,6 +12,7 @@ import { useAppStore } from '../store/useAppStore.ts';
  * 마우스를 올리면 지도에 그 나라 영토의 hover 테두리가 나온다(store.listHoverId, 2026-10-28)
  */
 export function CountryList({ data }: { data: StaticData }) {
+  const apart = useApart(); // 색 네모는 지도와 같은 색으로(lib/apartColor)
   const year = useAppStore((s) => s.year);
   const regionFilter = useAppStore((s) => s.regionFilter);
   // 누르면 그 나라를 고르고 지도도 그 나라로 옮긴다 (2026-11-11. PC는 배율을 그대로 두고 가운데로만 옮김, WorldMap)
@@ -40,7 +42,7 @@ export function CountryList({ data }: { data: StaticData }) {
           {countries.map((e) => (
             <li key={e!.id}>
               <button type="button" onClick={() => select(e!.id)} onMouseEnter={() => hoverCountry(e!.id)} onMouseLeave={() => hoverCountry(null)}>
-                <i className="country-list-swatch" style={{ background: e!.color }} aria-hidden />
+                <i className="country-list-swatch" style={{ background: apart(e!.color) }} aria-hidden />
                 <span className="country-list-name">{e!.names.ko}</span>
                 {(e!.names.hanja ?? e!.names.native) && <span className="country-list-native">{e!.names.hanja ?? e!.names.native}</span>}
               </button>

@@ -1,5 +1,6 @@
 import type { GeoProjection } from 'd3-geo';
 import { factionColor, factionIndex } from '../lib/wars.ts';
+import { useApart } from '../lib/apartColor.ts';
 import type { FrontSnapshotOut, WarIndexEntry } from '../schema/index.ts';
 
 /** 화살촉 크기(px, 2026-11-23: 11 → 16). 선은 화살촉의 REF 자리에서 끝나고 화살촉 끝은 그 앞으로 TIP만큼 나간다 */
@@ -33,12 +34,14 @@ export function FrontArrowLayer({
   projection: GeoProjection;
   entityColor: (id: string) => string | undefined;
 }) {
+  // 진영 색은 지도의 진영 칠하기와 같게 띄운다(바탕과 비슷한 색은 밝기만, lib/apartColor)
+  const apart = useApart();
   const arrows = snapshot.arrows.flatMap((a, i) => {
     const points = a.path.map((p) => projection(p)).filter((p): p is [number, number] => !!p);
     if (points.length < 2) return [];
     const index = Math.min(factionIndex(war, a.faction), 2);
     // 셋째 진영부터는 진영 색을 쓴다 (첫째·둘째는 지도 위에서 잘 보이는 전용 색)
-    const color = index >= 2 ? factionColor(war, a.faction, entityColor) : undefined;
+    const color = index >= 2 ? apart(factionColor(war, a.faction, entityColor)) : undefined;
     // 선은 목표 지점에 닿기 전에 끝낸다(화살촉 끝이 목표에서 TARGET_GAP만큼 떨어지게). 이름은 원래 끝 지점 옆 그대로
     return [{ key: i, index, color, d: `M${pullBack(points, TARGET_GAP + TIP).join('L')}`, end: points[points.length - 1], label: a.label }];
   });

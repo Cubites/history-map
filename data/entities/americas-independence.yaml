@@ -103,7 +103,7 @@
 # 글은 BNA-W-M2 칸이 채움 — 위키 ko 표제('북서 준주'가 넘겨줌 — 조사 가칭 '북서 지역'을 고침, 지금 '노스웨스트 준주'와 다름). 1821 독점 허가(Q1 A)
 - id: north-western-territory
   level: polity
-  names: { ko: 북서부 영토, en: North-Western Territory, native: North-Western Territory }
+  names: { ko: 영국령 북서부 영토, en: North-Western Territory, native: North-Western Territory }
   from: 1821
   to: 1870
   color: "#65d27b"
@@ -642,7 +642,7 @@
 # 글은 CAR-M2 칸이 채움 — 가칭(위키 ko 표제 없음 — 1811 앙리 크리스토프 즉위, 1807 북부 국가). 1820 남부 공화국에 합쳐짐
 - id: kingdom-of-haiti
   level: polity
-  names: { ko: 아이티 북부 왕국, en: Kingdom of Haiti, native: "Royaume d'Haïti / Wayòm an Ayiti" }
+  names: { ko: 아이티 왕국, en: Kingdom of Haiti, native: "Royaume d'Haïti / Wayòm an Ayiti" }
   from: 1807
   to: 1820
   color: "#3f73a6"

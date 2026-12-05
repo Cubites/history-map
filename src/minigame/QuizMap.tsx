@@ -4,6 +4,7 @@ import { geoAzimuthalEqualArea, geoCentroid, geoContains, geoPath, type GeoPermi
 import { loadLand, type LandPiece, type TerritoryFeature } from '../data/staticData.ts';
 import { useElementSize } from '../map/useElementSize.ts';
 import type { LonLat } from '../schema/index.ts';
+import { apartFrom } from '../lib/apartColor.ts';
 
 export interface MapShape {
   feature: TerritoryFeature;
@@ -95,7 +96,7 @@ export function QuizMap({ fit, main, others = NONE, zoomOut = 0.55, onPick, bare
       ctx.beginPath();
       path(s.feature);
       ctx.globalAlpha = 0.8;
-      ctx.fillStyle = s.color;
+      ctx.fillStyle = apartFrom(s.color, v('--land-unassigned')); // 바탕과 비슷한 색은 밝기만 띄움(lib/apartColor)
       ctx.fill();
       ctx.globalAlpha = 1;
       ctx.strokeStyle = v('--territory-border');
@@ -105,7 +106,7 @@ export function QuizMap({ fit, main, others = NONE, zoomOut = 0.55, onPick, bare
     if (main) {
       ctx.beginPath();
       path(main.feature);
-      ctx.fillStyle = main.color;
+      ctx.fillStyle = apartFrom(main.color, v('--land-unassigned'));
       ctx.fill();
       ctx.strokeStyle = v('--fg');
       ctx.lineWidth = 1.6;

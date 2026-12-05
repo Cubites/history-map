@@ -28,6 +28,7 @@ import {
 import { focusTarget, isRelic, placeActive } from '../lib/events.ts';
 import { inRegion, moveYearOf, onMapAt, shownAt, useHeritage, type Heritage } from '../heritage/heritage.ts';
 import { useWarShapes } from '../data/warShapes.ts';
+import { apartFrom } from '../lib/apartColor.ts';
 import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
 import { REGION_BUTTONS, REGION_FILTER_INFO, regionFocusBounds } from '../schema/regions.ts';
@@ -577,6 +578,9 @@ export default function WorldMap({ data }: { data: StaticData }) {
     const visiblePieces = (pieces: Piece[]) => pieces.filter((p) => seen(p.bbox));
 
     paletteRef.current ??= readPalette(canvas);
+    // 땅 바탕과 너무 비슷한 나라 색은 밝기만 띄워 칠한다(2026-12-06, 다크 모드의 아바스 칼리프국 등 다섯 나라 — lib/apartColor)
+    const landBase = paletteRef.current.land;
+    const paint = (c: string) => apartFrom(c, landBase);
     const territories: DrawTerritory[] = [];
     const drawn: typeof drawnRef.current = [];
     const { selected, hovered: hoveredId } = highlightRef.current;
@@ -584,7 +588,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (frontShapes) {
       const width = (id: string) => (id === selected ? SELECTED_WIDTH : id === hoveredId ? HOVER_WIDTH : undefined);
       front = {
-        areas: frontShapes.areas.map((a) => ({ shapes: [a.shape], color: a.color, highlight: width(a.entity), rest: a.rest })),
+        areas: frontShapes.areas.map((a) => ({ shapes: [a.shape], color: paint(a.color), highlight: width(a.entity), rest: a.rest })),
         lines: frontShapes.lines,
         borders: [],
       };
@@ -607,16 +611,19 @@ export default function WorldMap({ data }: { data: StaticData }) {
         if (frontShapes?.replaces.has(entry.entityId)) continue;
       }
       const occupier = occupierAt(data.relations, entry.entityId, year);
-      const hatch = occupier && data.entities.get(occupier.object)?.color;
+      const hatchColor = occupier && data.entities.get(occupier.object)?.color;
+      const hatch = hatchColor && paint(hatchColor);
       const overlord = overlordAt(data.relations, entry.entityId, year);
-      const border = overlord && data.entities.get(overlord.object)?.color;
+      const borderColor = overlord && data.entities.get(overlord.object)?.color;
+      // 속국 테두리·점령 빗금도 종주국·점령국을 칠한 색과 같게 띄운다(다르면 어느 나라 색인지 읽히지 않음)
+      const border = borderColor && paint(borderColor);
       // 귀속 논쟁 지역: 후보 나라 색을 번갈아 빗금으로. 후보가 하나면 그 나라 색과 주인 없는 땅 색을 번갈아
       const claimants = claimantsAt(data.relations, entry.entityId, year);
       // 후보 나라를 고르면 선택 테두리에 논쟁 지역도 포함한다
       const isSelected = entry.entityId === selected || (!!selected && claimants.includes(selected));
       // 나라마다 고유색 그대로 칠한다(2026-11-26: 진하게·연하게·속국만 고르기를 없애고 진하게로 고정)
-      const color = data.entities.get(entry.entityId)?.color ?? '#999999';
-      const claimantColors = claimants.map((id) => data.entities.get(id)?.color ?? '#999999');
+      const color = paint(data.entities.get(entry.entityId)?.color ?? '#999999');
+      const claimantColors = claimants.map((id) => paint(data.entities.get(id)?.color ?? '#999999'));
       const stripes = claimants.length ? (claimantColors.length > 1 ? claimantColors : [claimantColors[0], paletteRef.current?.land ?? '#d9d5cd']) : undefined;
       const isHovered = entry.entityId === hoveredId || (!!hoveredId && claimants.includes(hoveredId));
       const highlight = isSelected ? SELECTED_WIDTH : isHovered ? HOVER_WIDTH : undefined;

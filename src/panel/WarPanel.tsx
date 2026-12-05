@@ -5,6 +5,7 @@ import { formatYear } from '../lib/year.ts';
 import { activeEventId, useAppStore, warShareUrl } from '../store/useAppStore.ts';
 import { ABOUT_LIST_MIN, Sentences, splitSentences } from './aboutText.tsx';
 import { CopyLink } from './CopyLink.tsx';
+import { useApart } from '../lib/apartColor.ts';
 import { scrollUnderHeader } from './scrollUnderHeader.ts';
 
 /**
@@ -15,6 +16,7 @@ import { scrollUnderHeader } from './scrollUnderHeader.ts';
  * 전에는 화면 아래 날짜 줄(FrontTimeline)과 지도 아래 가운데 '닫기' 띠가 이 일을 했다
  */
 export function WarPanel({ data, warView, onRaise }: { data: StaticData; warView: WarTheater; onRaise?: (raise: boolean) => void }) {
+  const apart = useApart(); // 진영 색 네모는 지도의 진영 칠하기와 같은 색으로(lib/apartColor)
   const year = useAppStore((s) => s.year);
   const frontDate = useAppStore((s) => s.frontDate);
   const hoveredEventId = useAppStore(activeEventId);
@@ -59,7 +61,7 @@ export function WarPanel({ data, warView, onRaise }: { data: StaticData; warView
           <div className="war-legend">
             {war.factions.map((f) => (
               <span key={f.id} className="war-legend-item">
-                <i className="war-legend-swatch" style={{ background: factionColor(war, f.id, entityColor) }} />
+                <i className="war-legend-swatch" style={{ background: apart(factionColor(war, f.id, entityColor)) }} />
                 {f.name}
               </span>
             ))}

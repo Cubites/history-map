@@ -1069,7 +1069,7 @@
 
 - id: spanish-morocco
   level: polity
-  names: { ko: 모로코 북부 (스페인 보호령), en: Spanish protectorate in Morocco, native: الحماية الإسبانية في المغرب }
+  names: { ko: 모로코 (스페인 보호령), en: Spanish protectorate in Morocco, native: الحماية الإسبانية في المغرب }
   from: 1912
   to: 1956
   color: "#d9702e"

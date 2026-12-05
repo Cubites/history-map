@@ -7,6 +7,7 @@ import { loadEntityGeometry, loadLand, type LandPiece, type TerritoryFeature } f
 import { useElementSize } from '../map/useElementSize.ts';
 import { DEFAULT_LON, MAX_ZOOM, MIN_ZOOM, baseScale, constrain, createProjection, fitBounds, fitFocus, invertPoint, recenter, toGeoView, toView, zoomAround, type Size, type View } from '../map/view.ts';
 import type { LonLat } from '../schema/index.ts';
+import { apartFrom } from '../lib/apartColor.ts';
 
 export interface MapItem {
   /** 나라 id (누르면 이 값을 알려 준다) */
@@ -148,14 +149,46 @@ export function FindMap({ items, start, focus, area, padBottom = 0, mainId, labe
     };
   }, [lod]);
 
-  // 나라 도형 받기. 새로 다 받을 때까지는 앞의 도형을 그대로 보여 깜박이지 않게 한다
+  // 나라 도형 받기 (2026-12-06 고침). 나라마다 따로 받아, 받는 대로 조금씩 모아 그린다.
+  // 전에는 그 해 나라 전부(58~179개 파일)를 한꺼번에 기다려(Promise.all), 하나만 받기에 실패해도 실패를 삼켜 나라가 하나도 그려지지 않았다
+  // (휴대폰에서 '육지만 있고 나라가 없는 지도', 운영자 사진. 사본에서 파일 몇 개를 일부러 실패시켜 같은 화면을 재현함).
+  // 이제 실패한 나라는 잠시 뒤 두 번 더 받아 보고, 그래도 안 되면 그 나라만 빠진다(지도 아래 '문제 새로고침'으로 다시 받을 수 있다).
+  // 거친 ↔ 중간 도형으로 바뀔 때는 새 도형이 올 때까지 같은 나라의 앞 도형을 그대로 둬 깜박이지 않게 한다
   useEffect(() => {
     let on = true;
-    Promise.all(items.map(async (it) => [it.key, (await loadEntityGeometry(lod, it.id)).get(it.key)] as const))
-      .then((got) => on && setShapes(new Map(got.filter((g): g is [string, TerritoryFeature] => g[1] !== undefined))))
-      .catch(() => {});
+    const got = new Map<string, TerritoryFeature>();
+    let timer = 0;
+    const flush = () => {
+      timer = 0;
+      if (!on) return;
+      setShapes((prev) => {
+        const next = new Map<string, TerritoryFeature>();
+        for (const it of items) {
+          const f = got.get(it.key) ?? prev.get(it.key);
+          if (f) next.set(it.key, f);
+        }
+        return next;
+      });
+    };
+    const later = () => {
+      if (!timer) timer = window.setTimeout(flush, 120);
+    };
+    const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+    const loadOne = async (it: MapItem) => {
+      for (let tries = 0; tries < 3 && on; tries++) {
+        try {
+          const f = (await loadEntityGeometry(lod, it.id)).get(it.key);
+          if (f) got.set(it.key, f);
+          return later();
+        } catch {
+          await wait(800 * (tries + 1)); // 받기에 실패한 파일은 캐시에서 지워져 다시 받는다(staticData cached)
+        }
+      }
+    };
+    void Promise.all(items.map(loadOne)).then(flush);
     return () => {
       on = false;
+      clearTimeout(timer);
     };
   }, [items, lod]);
 
@@ -215,7 +248,7 @@ export function FindMap({ items, start, focus, area, padBottom = 0, mainId, labe
       ctx.beginPath();
       path(shapes.get(it.key)!);
       ctx.globalAlpha = 0.8;
-      ctx.fillStyle = it.color;
+      ctx.fillStyle = apartFrom(it.color, v('--land-unassigned')); // 바탕과 비슷한 색은 밝기만 띄움(lib/apartColor)
       ctx.fill();
       ctx.globalAlpha = 1;
       ctx.strokeStyle = v('--territory-border');
@@ -243,7 +276,7 @@ export function FindMap({ items, start, focus, area, padBottom = 0, mainId, labe
       if (it.id !== mainId) continue;
       ctx.beginPath();
       path(shapes.get(it.key)!);
-      ctx.fillStyle = it.color;
+      ctx.fillStyle = apartFrom(it.color, v('--land-unassigned')); // 바탕과 비슷한 색은 밝기만 띄움(lib/apartColor)
       ctx.fill();
       ctx.strokeStyle = v('--fg');
       ctx.lineWidth = 2;

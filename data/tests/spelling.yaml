@@ -8255,9 +8255,9 @@
   note: "Captaincy General of Santo Domingo(santo-domingo-captaincy, 1776~1821 칠함). 위키 ko 표제 없음 — 공용 표기표 가칭(m2/impl-car-m2/kot-out.txt)"
   scope: 아메리카·카리브
 
-- use: 아이티 북부 왕국
-  avoid: [아이티 왕국]
-  note: "Kingdom of Haiti(1807 북부 아이티국·1811 왕국 — kingdom-of-haiti). 위키 ko 표제 없음 — 공용 표기표 가칭(m2/impl-car-m2/kot-out.txt)"
+- use: 아이티 왕국
+  avoid: [아이티 북부 왕국]
+  note: "Kingdom of Haiti(1807 북부 아이티국·1811 왕국 — kingdom-of-haiti). 공식 이름 Royaume d'Haïti대로(2026-12-06 운영자 결정: 방향을 붙인 이름 대신 나라 이름. 전에는 공용 표기표 가칭 '아이티 북부 왕국'을 쓰고 이 표기를 피했음)"
   scope: 아메리카·카리브
 
 - use: 알렉상드르 페티옹
@@ -8272,7 +8272,7 @@
 
 - use: 상수시궁
   avoid: [상수시 궁전]
-  note: "Sans-Souci Palace(아이티 북부 왕국 궁전 — 포츠담 상수시 궁전과 구별하지 않고 표제 꼴로). 위키 ko 표제('상수시 궁전'이 넘겨줌 — m2/impl-car-m2/kot-out.txt)"
+  note: "Sans-Souci Palace(아이티 왕국 궁전 — 포츠담 상수시 궁전과 구별하지 않고 표제 꼴로). 위키 ko 표제('상수시 궁전'이 넘겨줌 — m2/impl-car-m2/kot-out.txt)"
   scope: 아메리카·카리브
 
 # ── 아메리카 M2 NW-M2 (알래스카·추코트카·그린란드·브리티시컬럼비아, 2026-11-16) ──

@@ -383,7 +383,7 @@
 
 - id: east-rajputana-states
   level: polity
-  names: { ko: 동부 라지푸타나 토후국들, en: Eastern Rajputana States, native: पूर्वी राजपूताना रियासतें }
+  names: { ko: 알와르·바라트푸르·카라울리·돌푸르 토후국들, en: Eastern Rajputana States, native: पूर्वी राजपूताना रियासतें }
   from: 1757
   to: 1946
   color: "#4fb0b8"
@@ -402,7 +402,7 @@
 
 - id: south-rajputana-states
   level: polity
-  names: { ko: 남부 라지푸타나 토후국들, en: Southern Rajputana States, native: दक्षिणी राजपूताना रियासतें }
+  names: { ko: 둥가르푸르·반스와라·프라타프가르 토후국들, en: Southern Rajputana States, native: दक्षिणी राजपूताना रियासतें }
   from: 1527
   to: 1946
   color: "#8fd0d8"

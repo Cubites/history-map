@@ -1079,6 +1079,9 @@ button {
 .mg-loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); }
 /* 나라 찾기: 나라를 누르면 지도 영역 아래 가운데에 뜨는 확인 블럭(2026-11-27, FindGame.tsx) */
 /* 확인 창(2026-11-29): 글 옆에 '예'·'아니오' 단추를 한 줄로, 단추는 작게 */
+/* 나라 찾기의 '문제 새로고침'(2026-12-06): 지도 아래 가운데. 나라 선택 확인 창(.mg-confirm)과 같은 자리라 확인 창이 뜨면 숨긴다(FindGame.tsx) */
+.mg-reload { position: absolute; left: 50%; bottom: 12px; z-index: 2; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 12px; border: 1px solid var(--border); border-radius: 15px; background: var(--control-bg); color: var(--fg); font-size: 12px; font-weight: 600; white-space: nowrap; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12); }
+@media (hover: hover) { .mg-reload:hover { border-color: var(--accent); } }
 .mg-confirm { position: absolute; left: 50%; bottom: 12px; z-index: 2; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; max-width: calc(100% - 16px); padding: 7px 8px 7px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2); white-space: nowrap; }
 .mg-confirm p { font-size: 14px; font-weight: 700; white-space: nowrap; margin-right: 2px; }
 .mg-confirm button { flex: none; padding: 4px 10px; border-radius: 7px; font-size: 13px; white-space: nowrap; }

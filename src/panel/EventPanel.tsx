@@ -13,6 +13,7 @@ import { CountryList } from './CountryList.tsx';
 import { CountryHeritage, HeritageBrowser } from '../heritage/HeritagePanel.tsx';
 import { EntityTabs } from './EntityTabs.tsx';
 import { PaintCanvas } from '../lib/PaintCanvas.tsx';
+import { useApart } from '../lib/apartColor.ts';
 import { scrollUnderHeader } from './scrollUnderHeader.ts';
 import { useBottomSheet } from './useBottomSheet.ts';
 import { WarPanel } from './WarPanel.tsx';
@@ -21,6 +22,8 @@ import { WarPanel } from './WarPanel.tsx';
 const CLICK_DISTANCE = 4;
 
 export function EventPanel({ data }: { data: StaticData }) {
+  // 색 네모는 지도와 같은 색으로(바탕과 비슷한 색은 밝기만 띄움, lib/apartColor)
+  const apart = useApart();
   const year = useAppStore((s) => s.year);
   // 사건 목록은 목록 기준 연도로 고른다. 사건을 눌러 지도를 옮겨도 목록이 바뀌지 않게 (listYear)
   const listYear = useAppStore((s) => s.listYear ?? s.year);
@@ -189,11 +192,11 @@ export function EventPanel({ data }: { data: StaticData }) {
           className="panel-swatch"
           style={{
             background: claimants.length
-              ? stripeBackground(claimants.length > 1 ? claimants.map((c) => c.color) : [claimants[0].color, 'var(--land-unassigned)'])
+              ? stripeBackground(claimants.length > 1 ? claimants.map((c) => apart(c.color)) : [apart(claimants[0].color), 'var(--land-unassigned)'])
               : occupier
-                ? `repeating-linear-gradient(135deg, ${occupier.color} 0 2px, transparent 2px 5px), ${entity.color}`
-                : entity.color,
-            boxShadow: overlord ? `0 0 0 2px ${overlord.color}` : undefined,
+                ? `repeating-linear-gradient(135deg, ${apart(occupier.color)} 0 2px, transparent 2px 5px), ${apart(entity.color)}`
+                : apart(entity.color),
+            boxShadow: overlord ? `0 0 0 2px ${apart(overlord.color)}` : undefined,
           }}
         />
         <div>
