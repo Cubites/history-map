@@ -1260,14 +1260,18 @@ button {
      - 숫자는 시대 세로 줄(.map-yearbar-eraline, 막대 위 끝에서 7px 위까지 — 막대 칸 기준 3~10px)에 가리지 않게 그 위 끝보다 높이 둔다:
        숫자의 아래 끝 = 막대 칸 2px(세로 줄 위 끝 3px보다 1px 위). 숫자 줄 높이 13px라 숫자는 -11~2px
      - 끄는 동안(연도 막대만, 전쟁 상황 막대는 아님): 숫자는 서서히 나타나고(사라질 때도 서서히), 시대 이름은 숫자 위 1px로 올라가며(-15 → -25px),
-       사각형 위 끝도 그만큼 늘어난다(-19 → -28px). 셋 다 0.18초
-     - 위 줄(권역·연도 칸·축척)은 늘어난 사각형과 2px 떨어지게 막대 칸 아래 끝에서 54px 위(flat-base + 58px). 평소에는 사각형과 11px 사이 */
+       사각형 위 끝도 그만큼 늘어난다(-19 → -28px). 숫자는 0.18초, 시대 이름·사각형은 0.22초(위 줄 단추가 판을 따라 움직이는 빠르기와 같게)
+     - 위 줄(권역·연도 칸·축척·확대)은 사각형 위 끝과 4px 떨어지게 붙인다(2026-12-06 운영자 지시, 전에는 평소 11px):
+       평소 flat-base + 51px(사각형 위 끝 47px), 끄는 동안 사각형이 늘어나면 함께 올라가 flat-base + 60px(56px), 놓으면 함께 내려온다.
+       미니게임 '돌아가기' 단추도 위 줄과 같은 사이를 두고 따라 움직인다 */
   .app .app-main:has(> .map-yearbar.flat) .map-yearbar { bottom: calc(var(--flat-base) + 4px); }
-  .app .app-main:has(> .map-yearbar.flat) .map-yearbar::before { bottom: -4px; transition: top 0.18s ease; }
+  .app .app-main:has(> .map-yearbar.flat) .map-yearbar::before { bottom: -4px; transition: top 0.22s ease; }
   .app .app-main:has(> .map-yearbar.flat) .map-yearbar.dragging:not(.war-steps)::before { top: -28px; }
-  .app .app-main:has(> .map-yearbar.flat) .map-bottom-left, .app .app-main:has(> .map-yearbar.flat) .map-theaters, .app .app-main:has(> .map-yearbar.flat) .map-zoom-wrap, .app .app-main:has(> .map-yearbar.flat) .map-yearbox { bottom: calc(var(--flat-base) + 58px); }
-  .app .app-main:has(> .map-yearbar.flat) .mg-return { bottom: calc(var(--flat-base) + 96px); }
-  .app-main:has(> .map-yearbar.flat) .map-yearbar-era { transition: opacity 0.12s ease, left 0.12s ease, top 0.18s ease; }
+  .app .app-main:has(> .map-yearbar.flat) .map-bottom-left, .app .app-main:has(> .map-yearbar.flat) .map-theaters, .app .app-main:has(> .map-yearbar.flat) .map-zoom-wrap, .app .app-main:has(> .map-yearbar.flat) .map-yearbox { bottom: calc(var(--flat-base) + 51px); }
+  .app .app-main:has(> .map-yearbar.flat.dragging:not(.war-steps)) .map-bottom-left, .app .app-main:has(> .map-yearbar.flat.dragging:not(.war-steps)) .map-zoom-wrap, .app .app-main:has(> .map-yearbar.flat.dragging:not(.war-steps)) .map-yearbox { bottom: calc(var(--flat-base) + 60px); }
+  .app .app-main:has(> .map-yearbar.flat) .mg-return { bottom: calc(var(--flat-base) + 89px); }
+  .app .app-main:has(> .map-yearbar.flat.dragging:not(.war-steps)) .mg-return { bottom: calc(var(--flat-base) + 98px); }
+  .app-main:has(> .map-yearbar.flat) .map-yearbar-era { transition: opacity 0.12s ease, left 0.12s ease, top 0.22s ease; }
   .app-main:has(> .map-yearbar.flat) .map-yearbar.dragging .map-yearbar-era { top: -25px; }
   /* 숫자는 눈금(위 끝 = 막대 칸 9.5px) 안에 놓이므로 눈금 위 끝에서 7.5px 더 위가 아래 끝(막대 칸 2px) */
   .app-main:has(> .map-yearbar.flat) .map-yearbar-label { display: block; top: auto; bottom: calc(100% + 7.5px); line-height: 13px; opacity: 0; visibility: hidden; transition: opacity 0.18s ease, visibility 0s linear 0.18s; }
