@@ -12,6 +12,7 @@ import { ABOUT_LIST_MIN, Sentences, splitSentences } from './aboutText.tsx';
 import { CountryList } from './CountryList.tsx';
 import { CountryHeritage, HeritageBrowser } from '../heritage/HeritagePanel.tsx';
 import { EntityTabs } from './EntityTabs.tsx';
+import { PaintCanvas } from '../lib/PaintCanvas.tsx';
 import { scrollUnderHeader } from './scrollUnderHeader.ts';
 import { useBottomSheet } from './useBottomSheet.ts';
 import { WarPanel } from './WarPanel.tsx';
@@ -111,7 +112,10 @@ export function EventPanel({ data }: { data: StaticData }) {
   // 단추를 바깥 칸으로 감싼다(2026-11-27): 판 위 끝에 붙는 자리와 바탕색은 바깥 칸이 갖는다(styles.css .sheet-handle-bar)
   const sheetHandle = (
     <div className="sheet-handle-bar">
-      <button type="button" className="sheet-handle" aria-label={sheet.state === 'open' ? `${what} 내리기` : sheet.state === 'min' ? `${what} 올리기` : `${what} 펼치기`} aria-expanded={sheet.state !== 'min'} {...sheet.handleProps} />
+      <button type="button" className="sheet-handle" aria-label={sheet.state === 'open' ? `${what} 내리기` : sheet.state === 'min' ? `${what} 올리기` : `${what} 펼치기`} aria-expanded={sheet.state !== 'min'} {...sheet.handleProps}>
+        {/* 손잡이 막대: 모드 색을 캔버스에 칠한다(삼성 브라우저 덧칠 대응, 2026-12-05 — lib/PaintCanvas) */}
+        <PaintCanvas className="sheet-handle-paint" />
+      </button>
     </div>
   );
 

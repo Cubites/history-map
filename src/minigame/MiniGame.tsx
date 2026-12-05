@@ -62,7 +62,7 @@ const GAMES: { id: Game; title: string; about: string; rule: Record<Level, strin
 /** 창이 닫히며 사라지는 시간(ms). styles.css의 mg-out과 같게 */
 const CLOSE_MS = 200;
 
-/** 뒤로 가기 단계: 0 지도, 1 게임 고르기, 2 문제 화면 (history의 state에 적어 둔다) */
+/** 뒤로 가기 단계: 0 지도, 1 게임 고르기, 2 문제 화면(결과 창 포함), 3 결과 창에서 '지도'로 본 지도 (history의 state에 적어 둔다) */
 const historyStep = () => (window.history.state as { mg?: number } | null)?.mg ?? 0;
 
 export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => void }) {
@@ -100,11 +100,14 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
     return () => cancelAnimationFrame(frame);
   }, [game, level, inLobby]);
   // 결과 창에서 '지도'를 눌러 본 지도를 보는 중(2026-11-23). 미니게임을 닫지 않고 숨겨 두고 '결과 창으로 돌아가기' 단추만 띄운다.
-  // 그 단추를 누르거나 본 지도에서 나라 고름을 풀면(×, Esc, 바다 누르기) 결과 창으로 돌아온다
+  // 그 단추를 누르거나 본 지도에서 나라 고름을 풀면(×, Esc, 바다 누르기) 결과 창으로 돌아온다.
+  // (2026-12-05) 지도를 볼 때 뒤로 가기 한 단계(3)를 쌓아, 뒤로 가기를 누르면 게임 고르기가 아니라 결과 창으로 돌아온다(아래 onPop).
+  // 단추·나라 고름 풀기로 돌아올 때도 그 단계를 되돌려 단계가 어긋나지 않게 한다
   const [away, setAway] = useState(false);
+  const backFromMap = () => (historyStep() === 3 ? window.history.back() : setAway(false));
   const selectedId = useAppStore((s) => s.selectedId);
   useEffect(() => {
-    if (away && selectedId === null) setAway(false);
+    if (away && selectedId === null) backFromMap();
   }, [away, selectedId]);
   const [outcomes, setOutcomes] = useState<Outcome[]>([]);
   // 휴대폰 글자판이 올라오면(보이는 화면이 줄면) 미니게임 화면을 보이는 높이에 맞춰 줄이고 지도 칸을 낮춰, 입력 칸이 글자판 위에 보이게 한다(2026-11-28).
@@ -241,8 +244,14 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
     const onPop = (e: PopStateEvent) => {
       const step = (e.state as { mg?: number } | null)?.mg ?? 0;
       window.history.replaceState(e.state, '', hrefRef.current);
-      // 앞으로 가기로 문제 화면 단계에 왔는데 문제가 없으면(이미 버린 판) 한 단계 되돌린다
-      if (step >= 2) return void (playingRef.current || window.history.back());
+      // 앞으로 가기로 문제 화면 단계에 왔는데 문제가 없으면(이미 버린 판) 한 단계 되돌린다.
+      // 앞으로 가기로 결과 창의 지도 단계(3)에 오면 그 지도는 이미 닫았으므로 결과 창 단계로 되돌린다
+      if (step >= 3) return void window.history.back();
+      if (step === 2) {
+        if (!playingRef.current) window.history.back();
+        else setAway(false);
+        return;
+      }
       if (step === 1) {
         setQuestions(null);
         setAway(false);
@@ -270,6 +279,7 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
   const viewFromResult = (q: Question) => {
     setYear(q.year);
     selectFocus(q.entity.id);
+    if (historyStep() === 2) window.history.pushState({ mg: 3 }, '');
     setAway(true);
   };
 
@@ -282,7 +292,7 @@ export function MiniGame({ data, onClose }: { data: StaticData; onClose: () => v
   // 단추는 지도 칸(.app-main) 안에 넣어 지도 영역의 위 가운데에 둔다(화면 전체의 가운데가 아님: PC는 왼쪽에 나라 정보 칸이 있다)
   if (away)
     return createPortal(
-      <button className="mg-return" onClick={() => setAway(false)}>
+      <button className="mg-return" onClick={backFromMap}>
         결과 창으로 돌아가기
       </button>,
       document.querySelector('.app-main') ?? document.body,

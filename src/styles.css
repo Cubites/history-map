@@ -584,7 +584,9 @@ button {
 .map-yearbar-track:focus-visible { outline: none; }
 .map-yearbar-track:focus-visible .map-yearbar-rail { border-color: var(--front-line); }
 .map-yearbar-rail { position: absolute; top: 50%; left: -5px; right: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--mode-color); border-radius: 5px; background: var(--control-bg); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.12); }
-.map-yearbar-fill { position: absolute; top: 50%; left: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--mode-color); border-right: none; border-radius: 5px 0 0 5px; background: var(--accent); opacity: 0.85; }
+.map-yearbar-fill { position: absolute; top: 50%; left: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--mode-color); border-right: none; border-radius: 5px 0 0 5px; overflow: hidden; opacity: 0.85; }
+/* 채움 색은 안의 캔버스가 칠한다(2026-12-05, 삼성 브라우저 덧칠 대응 — lib/PaintCanvas) */
+.map-yearbar-fill > .paint { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--accent); transition: color 0.4s ease; }
 .map-yearbar-mark { position: absolute; top: 50%; width: 1px; height: 10px; transition: height 0.12s ease, top 0.12s ease; transform: translate(-50%, -50%); background: color-mix(in srgb, var(--fg) 55%, transparent); pointer-events: none; }
 .map-yearbar-mark:not(.m500) { display: none; } /* 눈금은 500년마다만(2026-10-28, 전에는 PC에서 100년마다) */
 .map-yearbar-mark.ad1 { width: 3px; background: color-mix(in srgb, var(--fg) 85%, transparent); }
@@ -689,7 +691,8 @@ button {
   .panel.sheet .sheet-handle-bar { display: block; position: sticky; top: 0; z-index: 4; width: calc(100% + 24px); height: 22px; margin: 0 -12px; border-radius: 14px 14px 0 0; background: inherit; }
   .panel.sheet .sheet-handle { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; margin: 0; padding: 0; border: none; border-radius: inherit; background: transparent; cursor: grab; touch-action: none; }
   /* 손잡이 막대 색은 지금 모드의 토글 색(--mode-color, 2026-12-04 운영자 지시). 모드를 바꾸면 토글처럼 서서히 바뀐다 */
-  .panel.sheet .sheet-handle::before { content: ''; width: 40px; height: 5px; border-radius: 3px; background: var(--mode-color); opacity: 0.85; transition: background-color 0.4s ease; }
+  /* 2026-12-05: 막대는 캔버스(.sheet-handle-paint)에 칠한다 — CSS 바탕은 삼성 브라우저가 어둡게 덧칠함(lib/PaintCanvas) */
+  .panel.sheet .sheet-handle-paint { display: block; width: 40px; height: 5px; border-radius: 3px; color: var(--mode-color); opacity: 0.85; transition: color 0.4s ease; }
   .panel.sheet .sheet-handle:focus-visible { outline: 2px solid var(--mode-color); outline-offset: -2px; }
   .panel.sheet .panel-header-sticky { top: 22px; margin-top: 0; padding-top: 2px; }
   .app-footer { display: none; }
@@ -1269,22 +1272,25 @@ button {
 }
 .mode-toggle { position: absolute; top: 12px; left: 50%; z-index: 5; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; box-sizing: border-box; border: 0; border-radius: 16px; --ui-r: 16px; --ui-bw: 0px; --mode-side: var(--mode-events); --ui-bg: var(--mode-side); isolation: isolate; background: transparent; color: rgba(255, 255, 255, 0.62); font: inherit; font-size: 14px; font-weight: 700; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
 .mode-toggle[aria-checked='true'] { --mode-side: var(--mode-heritage); }
-.mode-toggle > .ui-bg { transition: background-color 0.4s ease; }
+/* 바탕은 캔버스(.mode-toggle-paint)가 칠한다(2026-12-05, 삼성 브라우저 덧칠 대응 — lib/PaintCanvas). 올림·누름은 밝기로(color-mix는 캔버스가 못 읽을 수 있음) */
+.mode-toggle { --ui-bg: transparent; }
+.mode-toggle-paint { width: 100%; height: 100%; color: var(--mode-side); transition: color 0.4s ease, filter 0.15s ease; }
 /* 모드 색 통일(2026-12-04 운영자 지시): 사건 모드는 토글의 사건 색, 유산 모드는 토글의 유산 색.
    사건 모드 — '주요 전쟁' 단추의 글자·테두리(위 .major-events-toggle 규칙이 --mode-events를 씀), 연도 막대 테두리.
    유산 모드 — 고른 권역 단추의 글자·테두리, 연도 막대 테두리, 막대 채움과 손잡이. .app의 data-mode는 App.tsx가 단다 */
 .app { --mode-color: var(--mode-events-ink); }
 .app[data-mode='heritage'] { --mode-color: var(--mode-heritage-ink); }
 .app[data-mode='heritage'] .map-regions button[aria-pressed='true'] { border-color: var(--mode-heritage-ink); color: var(--mode-heritage-ink); }
-.app[data-mode='heritage'] .map-yearbar-fill, .app[data-mode='heritage'] .map-yearbar-thumb { background: var(--mode-heritage); }
+.app[data-mode='heritage'] .map-yearbar-thumb { background: var(--mode-heritage); }
+.app[data-mode='heritage'] .map-yearbar-fill > .paint { color: var(--mode-heritage); }
 .mode-toggle-name { transition: color 0.18s ease; }
 .mode-toggle-name[data-on] { color: #fff; }
 /* 손잡이가 오가는 길: 흰 테두리만 그린다(바탕을 두지 않아 덧칠 브라우저에서도 단추 바탕과 한 색) */
 .mode-toggle-track { position: relative; flex-shrink: 0; width: 34px; height: 20px; box-sizing: border-box; border: 1.5px solid rgba(255, 255, 255, 0.85); border-radius: 10px; }
 .mode-toggle-knob { position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); transition: transform 0.18s ease; }
 .mode-toggle[aria-checked='true'] .mode-toggle-knob { transform: translateX(14px); }
-.mode-toggle:active { --ui-bg: color-mix(in srgb, var(--mode-side) 85%, #fff); }
-@media (hover: hover) { .mode-toggle:hover { --ui-bg: color-mix(in srgb, var(--mode-side) 85%, #fff); } }
+.mode-toggle:active .mode-toggle-paint { filter: brightness(1.18); }
+@media (hover: hover) { .mode-toggle:hover .mode-toggle-paint { filter: brightness(1.18); } }
 .mode-toggle:focus-visible { outline: 2px solid var(--mode-side); outline-offset: 2px; }
 /* 움직임 줄이기 설정(윈도 '애니메이션 효과' 끔 등)에서는 손잡이 이동만 끈다. 색이 서서히 바뀌는 것은 움직임이 아니라 그대로 둔다 */
 @media (prefers-reduced-motion: reduce) { .mode-toggle-knob { transition: none; } }

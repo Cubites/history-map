@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useMediaQuery } from '../lib/useMediaQuery.ts';
 import { formatYear } from '../lib/year.ts';
+import { useAppStore } from '../store/useAppStore.ts';
 import type { Entity, HistoryEvent } from '../schema/index.ts';
 import { ABOUT_LIST_MIN, Sentences, splitSentences, withYears } from './aboutText.tsx';
 
@@ -81,6 +82,14 @@ export function EntityTabs({
   // 휴대폰: 개요 한 문장만 머리 아래에 보이고, 나머지는 '국가 상세정보' 단추로 펼친다(테스트 중). 나라를 바꾸면 접힘으로 시작(key={entity.id})
   const mobile = useMediaQuery('(max-width: 768px)');
   const [open, setOpen] = useState(false);
+  // (2026-12-05) 상세정보를 펼친 채 사건 블럭을 눌러 펼치면 상세정보를 접는다. 효과(useEffect)가 아니라 그리는 중에 접어,
+  // 사건을 머리 아래로 올리는 스크롤(EventPanel의 scrollUnderHeader)이 접힌 뒤의 자리로 계산되게 한다
+  const pinnedEventId = useAppStore((s) => s.pinnedEventId);
+  const [seenPin, setSeenPin] = useState(pinnedEventId);
+  if (pinnedEventId !== seenPin) {
+    setSeenPin(pinnedEventId);
+    if (pinnedEventId) setOpen(false);
+  }
   const detailOpen = mobile && open;
   useEffect(() => onDetailOpen?.(detailOpen), [detailOpen, onDetailOpen]);
   useEffect(() => () => onDetailOpen?.(false), [onDetailOpen]);

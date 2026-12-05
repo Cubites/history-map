@@ -4,6 +4,7 @@ import { PREHISTORY, clampYear, decadeOf, erasFor, formatYear, parseYearInput, p
 import { activeWarView } from '../lib/wars.ts';
 import { useAppStore } from '../store/useAppStore.ts';
 import { useFlatBar } from './useFlatBar.ts';
+import { PaintCanvas } from '../lib/PaintCanvas.tsx';
 
 /** 연도 칸 글자(styles.css의 .map-yearbox input과 같게: 16px, 800) */
 const YEAR_FONT = { size: 16, weight: 800 };
@@ -295,7 +296,7 @@ export function MapYearControls({ data }: { data: StaticData }) {
         >
           {/* 두꺼운 막대와, 막대 아래 끝부터 손잡이까지 채운 부분(2026-10-28) */}
           <i className="map-yearbar-rail" />
-          {!prehistoric && <i className="map-yearbar-fill" style={fillTo(Math.max(min, decadeOf(year)))} />}
+          {!prehistoric && <i className="map-yearbar-fill" style={fillTo(Math.max(min, decadeOf(year)))}><PaintCanvas /></i>}
           {marks.map((m) => (
             <span key={m.year} className={['map-yearbar-mark', m.major && 'major', m.m500 && 'm500', m.m1000 && 'm1000', m.year === 1 && 'ad1'].filter(Boolean).join(' ')} style={at(m.year)}>
               {m.label && <span className="map-yearbar-label">{m.label}</span>}
@@ -314,7 +315,7 @@ export function MapYearControls({ data }: { data: StaticData }) {
                 </span>
               ))}
               <i className="map-yearbar-eraline" style={{ left: `${pre}px` }} aria-hidden />
-              {stage && <i className="map-yearbar-fill" style={{ right: `calc(100% - ${PRE_SLOTS[PREHISTORY.findIndex((s) => s.year === stage.year)]}px)` }} />}
+              {stage && <i className="map-yearbar-fill" style={{ right: `calc(100% - ${PRE_SLOTS[PREHISTORY.findIndex((s) => s.year === stage.year)]}px)` }}><PaintCanvas /></i>}
               {stage && <span className="map-yearbar-thumb" style={{ left: `${PRE_SLOTS[PREHISTORY.findIndex((s) => s.year === stage.year)]}px` }} />}
             </>
           )}
