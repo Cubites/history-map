@@ -1286,8 +1286,11 @@ button {
 .mode-toggle-name { transition: color 0.18s ease; }
 .mode-toggle-name[data-on] { color: #fff; }
 /* 손잡이가 오가는 길: 흰 테두리만 그린다(바탕을 두지 않아 덧칠 브라우저에서도 단추 바탕과 한 색) */
-.mode-toggle-track { position: relative; flex-shrink: 0; width: 34px; height: 20px; box-sizing: border-box; border: 1.5px solid rgba(255, 255, 255, 0.85); border-radius: 10px; }
-.mode-toggle-knob { position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); transition: transform 0.18s ease; }
+/* 슬롯의 흰 테두리는 캔버스(.mode-toggle-ring, ModeToggle.tsx TrackRing)가 그린다(2026-12-05, 삼성 브라우저가 CSS 테두리를 어둡게 덧칠함).
+   테두리가 빠져 안쪽 기준이 1.5px 넓어진 만큼 원의 자리(top·left)를 2px → 3.5px로 옮겨 전과 같은 곳에 둔다 */
+.mode-toggle-track { position: relative; flex-shrink: 0; width: 34px; height: 20px; box-sizing: border-box; border-radius: 10px; }
+.mode-toggle-ring { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mode-toggle-knob { position: absolute; top: 3.5px; left: 3.5px; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); transition: transform 0.18s ease; }
 .mode-toggle[aria-checked='true'] .mode-toggle-knob { transform: translateX(14px); }
 .mode-toggle:active .mode-toggle-paint { filter: brightness(1.18); }
 @media (hover: hover) { .mode-toggle:hover .mode-toggle-paint { filter: brightness(1.18); } }

@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import { PaintCanvas } from '../lib/PaintCanvas.tsx';
 import { useAppStore } from '../store/useAppStore.ts';
 
@@ -36,9 +37,55 @@ export function ModeToggle({ startYear }: { startYear: number }) {
       <PaintCanvas className="ui-bg mode-toggle-paint" />
       <span className="mode-toggle-name" data-on={!right || undefined}>사건</span>
       <span className="mode-toggle-track" aria-hidden="true">
+        <TrackRing />
         <span className="mode-toggle-knob" />
       </span>
       <span className="mode-toggle-name" data-on={right || undefined}>{HERITAGE_LABEL}</span>
     </button>
   );
+}
+
+/** 슬롯 테두리 색. styles.css .mode-toggle-track의 옛 border 색과 같다 */
+const RING_COLOR = 'rgba(255, 255, 255, 0.85)';
+const RING_WIDTH = 1.5;
+
+/**
+ * 토글 가운데 슬롯의 흰 테두리를 캔버스에 그린다 (2026-12-05). CSS 테두리는 삼성 브라우저(다크 모드)가 어둡게 덧칠해 슬롯이 검게 보였다
+ * (캔버스는 덧칠하지 않음 — lib/PaintCanvas 머리). 크기가 고정이라 처음 한 번, 화면 배율(devicePixelRatio)이 바뀔 때만 다시 그린다
+ */
+function TrackRing() {
+  const ref = useRef<HTMLCanvasElement>(null);
+  useEffect(() => {
+    const canvas = ref.current;
+    const ctx = canvas?.getContext('2d');
+    if (!canvas || !ctx) return;
+    let media: MediaQueryList | null = null;
+    const draw = () => {
+      const dpr = window.devicePixelRatio || 1;
+      const [w, h] = [canvas.clientWidth, canvas.clientHeight];
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+      const half = RING_WIDTH / 2;
+      const r = h / 2 - half;
+      ctx.beginPath();
+      ctx.moveTo(half + r, half);
+      ctx.arcTo(w - half, half, w - half, h - half, r);
+      ctx.arcTo(w - half, h - half, half, h - half, r);
+      ctx.arcTo(half, h - half, half, half, r);
+      ctx.arcTo(half, half, w - half, half, r);
+      ctx.closePath();
+      ctx.lineWidth = RING_WIDTH;
+      ctx.strokeStyle = RING_COLOR;
+      ctx.stroke();
+      // 배율이 바뀌면(화면 확대·다른 모니터로 옮김) 다시 그린다
+      media?.removeEventListener('change', draw);
+      media = window.matchMedia(`(resolution: ${dpr}dppx)`);
+      media.addEventListener('change', draw);
+    };
+    draw();
+    return () => media?.removeEventListener('change', draw);
+  }, []);
+  return <canvas ref={ref} className="mode-toggle-ring" aria-hidden="true" />;
 }
