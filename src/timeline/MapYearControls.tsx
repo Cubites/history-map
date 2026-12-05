@@ -111,7 +111,7 @@ function yearMarks(min: number, max: number) {
  * - 휴대폰은 지도 영역 맨 아래에 띄운 가로 막대(2026-11-25, 사본 시험): 단추 없이 막대 왼쪽 끝에 빙하기·빙하기 후 눈금 두 칸. 연도에서 왼쪽으로 끌면 그대로 선사 눈금으로 넘어간다.
  *   눈금 숫자(BC 2000 등)는 막대를 끄는 동안만 보인다. 처음에는 지도 오른쪽 세로 막대였으나 같은 날 없앴다.
  * - 지도 아래 가운데: ◀ 이전 변화 · 연도 입력 칸 · 다음 변화 ▶ (2026-10-28 −10·+10 단추와 감싼 상자를 없앰).
- *   입력 칸은 평소 "1700년"(기원전은 "기원전 57년", 선사 시대는 "신석기"·"구석기"만)으로 보이고, 누르면 숫자만 입력(음수는 기원전), Enter로 옮긴다.
+ *   입력 칸은 평소 "1700년"(기원전은 "BC 57년", 선사 시대는 "신석기"·"구석기"만)으로 보이고, 누르면 숫자만 입력(음수는 기원전), Enter로 옮긴다.
  */
 export function MapYearControls({ data }: { data: StaticData }) {
   const year = useAppStore((s) => s.year);
@@ -120,11 +120,18 @@ export function MapYearControls({ data }: { data: StaticData }) {
 
   const range = data.timeline.range;
   const [min, max] = [decadeOf(range[0]), decadeOf(range[1])];
-  // 역사 시대 앞으로 가면 선사 단계로 옮긴다 (DESIGN.md §4.4)
-  const go = (y: number) => setYear(y < range[0] ? prehistoryStage(y).year : clampYear(y, range));
-  const prehistoric = year < range[0];
+  // 선사 단계(빙하기·빙하기 후)는 국가유산 모드에만 있다(2026-12-04 운영자 지시, 노션 「전세계 사료 추가」 2.1.1 "선사 시대 자료").
+  // 선사 시대에는 사건이 없으므로 사건 모드의 막대는 기원전 2333년(range[0])부터 시작하고, 그보다 앞이나 막대 끝 뒤의 해를 넣으면 그 방향의 끝 해로 옮긴다
+  const withPre = useAppStore((s) => s.mapMode === 'heritage');
+  // 국가유산 모드에서는 역사 시대 앞으로 가면 선사 단계로 옮긴다 (DESIGN.md §4.4)
+  const go = (y: number) => setYear(withPre && y < range[0] ? prehistoryStage(y).year : clampYear(y, range));
+  const prehistoric = withPre && year < range[0];
   const stage = prehistoric ? prehistoryStage(year) : undefined;
-  const stops = [...PREHISTORY.map((s) => s.year), range[0], ...data.timeline.changeYears.filter((y) => y > range[0])];
+  // 선사 단계의 해에 머문 채 사건 모드로 돌아오거나, 주소에 그 해를 넣고 사건 모드로 열면 막대 왼쪽 끝 해로 옮긴다
+  useEffect(() => {
+    if (!withPre && year < range[0]) setYear(range[0]);
+  }, [withPre, year, range, setYear]);
+  const stops = [...(withPre ? PREHISTORY.map((s) => s.year) : []), range[0], ...data.timeline.changeYears.filter((y) => y > range[0])];
   const prevChange = [...stops].reverse().find((y) => y < year);
   const nextChange = stops.find((y) => y > year && y <= range[1]);
   // 선사 단계에서 +10년은 다음 단계(또는 역사 시대의 시작)로
@@ -136,7 +143,7 @@ export function MapYearControls({ data }: { data: StaticData }) {
   const mobile = useFlatBar();
   // 막대 위 자리: 오른쪽이 최근(max)
   // 선사 단추 대신 막대 왼쪽 끝 pre(px)를 선사 구간으로 쓴다(2026-11-25): 눈금 두 칸(PRE_SLOTS), 그 오른쪽부터 연도
-  const pre = PRE_LEN;
+  const pre = withPre ? PRE_LEN : 0;
   const at = (y: number) => ({ left: `calc(${pre}px + (100% - ${pre}px) * ${(y - min) / (max - min)})` });
   // 채운 부분은 막대의 오래된 끝(왼쪽)부터 손잡이까지
   const fillTo = (y: number) => ({ right: `calc((100% - ${pre}px) * ${1 - (y - min) / (max - min)})` });
@@ -184,7 +191,7 @@ export function MapYearControls({ data }: { data: StaticData }) {
   const flatYearAt = (e: ReactPointerEvent) => {
     const r = trackRef.current!.getBoundingClientRect();
     const x = e.clientX - r.left;
-    if (x < preEdge) return PREHISTORY[x < (PRE_SLOTS[0] + PRE_SLOTS[1]) / 2 ? 0 : 1].year;
+    if (withPre && x < preEdge) return PREHISTORY[x < (PRE_SLOTS[0] + PRE_SLOTS[1]) / 2 ? 0 : 1].year;
     const t = Math.min(1, Math.max(0, (x - pre) / (r.width - pre)));
     return clampYear(min + Math.round((t * (max - min)) / 10) * 10, range);
   };
@@ -217,7 +224,8 @@ export function MapYearControls({ data }: { data: StaticData }) {
     inputRef.current?.select();
   }, [draft]);
   // 연도 입력(Enter로만 옮김): 0은 서기 1년, 음수는 기원전(-57 → 기원전 57년), 올해 뒤는 막대 끝 해(range[1]).
-  // 막대 왼쪽 끝(기원전 2333년)보다 앞이면 go가 선사 단계로 옮긴다: 기원전 9700년 무렵까지는 빙하기 후, 그보다 앞은 빙하기(year.ts의 PREHISTORY.from)
+  // 막대 왼쪽 끝(기원전 2333년)보다 앞이면: 사건 모드는 막대 왼쪽 끝 해로(2026-12-04), 국가유산 모드는 go가 선사 단계로 옮긴다 —
+  // 기원전 9700년 무렵까지는 빙하기 후, 그보다 앞은 빙하기(year.ts의 PREHISTORY.from)
   const submit = (text: string) => {
     const parsed = parseYearInput(text);
     if (parsed === null) {
@@ -230,8 +238,8 @@ export function MapYearControls({ data }: { data: StaticData }) {
     return true;
   };
   const bc = year <= 0;
-  // 평소 보이는 글: 선사 시대는 단계 이름만, 기원전은 "기원전 N년", 서기는 "N년". 고치는 중에는 숫자(기원전은 음수)
-  const label = stage ? stage.short : bc ? `기원전 ${1 - year}년` : `${year}년`;
+  // 평소 보이는 글: 선사 시대는 단계 이름만, 기원전은 "BC N년"(2026-12-04 운영자 지시, 두 모드 모두), 서기는 "N년". 고치는 중에는 숫자(기원전은 음수)
+  const label = stage ? stage.short : bc ? `BC ${1 - year}년` : `${year}년`;
   const shown = draft ?? label;
 
   // 휴대폰 화면 키보드 (2026-10-28 다시 고침: 실제 휴대폰에서 키보드가 뜨면 지도 자리가 옮겨졌음).
@@ -294,8 +302,9 @@ export function MapYearControls({ data }: { data: StaticData }) {
             </span>
           ))}
           {!prehistoric && <span className="map-yearbar-thumb" style={at(Math.max(min, decadeOf(year)))} />}
-          {/* 휴대폰 가로 막대의 선사 구간: 눈금 두 칸과 막대 위 이름(시대 이름과 같은 글자), 연도가 시작하는 자리에 경계선. 선사 단계에서는 손잡이가 그 눈금에 놓인다 */}
-          <>
+          {/* 막대의 선사 구간(국가유산 모드만): 눈금 두 칸과 막대 위 이름(시대 이름과 같은 글자), 연도가 시작하는 자리에 경계선. 선사 단계에서는 손잡이가 그 눈금에 놓인다 */}
+          {withPre && (
+            <>
               {PREHISTORY.map((s, i) => (
                 <span key={s.year} aria-hidden>
                   <span className="map-yearbar-mark m500" style={{ left: `${PRE_SLOTS[i]}px` }} />
@@ -307,7 +316,8 @@ export function MapYearControls({ data }: { data: StaticData }) {
               <i className="map-yearbar-eraline" style={{ left: `${pre}px` }} aria-hidden />
               {stage && <i className="map-yearbar-fill" style={{ right: `calc(100% - ${PRE_SLOTS[PREHISTORY.findIndex((s) => s.year === stage.year)]}px)` }} />}
               {stage && <span className="map-yearbar-thumb" style={{ left: `${PRE_SLOTS[PREHISTORY.findIndex((s) => s.year === stage.year)]}px` }} />}
-          </>
+            </>
+          )}
           {trackLen > 0 &&
             eras.map((e, i) => {
               // 지금 연도의 시대만 보인다(.on). 끄는 동안(.dragging)에는 나머지도 연하게 보이고 지금 시대는 바탕을 불투명하게 해 도드라지게 한다(styles.css)

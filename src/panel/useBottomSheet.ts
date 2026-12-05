@@ -20,7 +20,7 @@ const ORDER: SheetState[] = ['min', 'closed', 'half', 'open'];
  * 휴대폰 아래 나라 정보 패널을 끌어 올리고 내리는 판(바텀 시트)으로 (2026-10-28, DESIGN.md §6.5).
  * 접힌 높이는 화면 높이의 1/3(2026-10-28, 이름란이 그보다 크면 손잡이 + 나라 이름란([data-sheet-head]))이고, 손잡이를 위로 끌면 지도 위 검색창 아래까지 펼쳐진다.
  * 접힌 판을 아래로 더 끌면 손잡이(슬릿 막대)와 나라 이름란만 남고 그 아래는 숨는다(2026-11-05, 같은 날 손잡이만에서 이름란까지로 고침). 그만큼 뒤의 지도가 드러난다.
- * 검색창을 누르면 펼친 판이 접힌다. 손잡이를 짧게 누르면 내림 → 접힘 → 펼침 → 접힘 순으로 바뀐다. 내린 채 다른 나라를 고르면 접힘으로 올라온다.
+ * 검색창을 누르면 펼친 판이 접힌다. 손잡이를 짧게 누르면 내림 → 접힘 → 펼침 → 내림 순으로 돈다(2026-12-04, 전에는 접힘 ↔ 펼침만). 내린 채 다른 나라를 고르면 접힘으로 올라온다.
  * 높이는 CSS 변수(--sheet-peek 접힌 높이, --sheet-min 내린 높이, --sheet-h 지금 높이)로만 넘긴다. 휴대폰 CSS(.panel.sheet)가 높이와 같은 만큼의 음수 위 여백을 줘
  * 흐름 속 크기는 늘 0이다. 지도는 화면 아래 끝까지 깔리고 판은 그 위에 뜬다(2026-11-05: 전에는 흐름 속 크기가 판 높이를 따라 바뀌어 끄는 동안 지도가 매번 크기를 바꿔 다시 그려 버벅였다).
  * 판이 늘 가리는 높이(내림이면 내린 높이, 아니면 접힌 높이)는 앱(.app)의 --sheet-cover로 넘겨 지도 아래쪽 단추와 처음 시점(WorldMap)을 그 위로 맞춘다. 끄는 동안에는 바꾸지 않고 놓을 때만 바꾼다.
@@ -199,12 +199,19 @@ export function useBottomSheet(active: boolean, contentKey: unknown, raise = fal
     if (next !== 'open' && next !== 'half') el.scrollTop = 0;
     setState(next);
   }, []);
+  // 짧게 누르면 아래 → 중간 → 위 → 아래 순으로 돈다(2026-12-04 운영자 지시, 전에는 접힘 ↔ 펼침만 오감): 내림 → 접힘 → 펼침 → 내림.
+  // 절반(펼친 사건·상세정보로 올라온 단계)에서 누르면 펼침으로. 이름란이 커서 내림과 접힘 높이가 같으면 접힘은 건너뛴다(눌러도 그대로 보이지 않게)
   const onClick = useCallback(() => {
     if (suppressClick.current) {
       suppressClick.current = false;
       return;
     }
-    setState((s) => (s === 'closed' ? 'open' : 'closed'));
+    const el = ref.current;
+    setState((s) => {
+      if (s === 'open') return 'min';
+      if (s === 'closed' || s === 'half') return 'open';
+      return el && Math.abs(heightOf(el, 'closed') - heightOf(el, 'min')) < 2 ? 'open' : 'closed';
+    });
   }, []);
 
   return { ref, state, open: state === 'open', handleProps: { onPointerDown, onPointerMove, onPointerUp, onPointerCancel: onPointerUp, onClick } };

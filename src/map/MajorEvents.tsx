@@ -19,22 +19,34 @@ export function MajorEvents({ data }: { data: StaticData }) {
 
   const items = useMemo(() => majorWars(data.wars, regionFilter, selectedId), [data.wars, regionFilter, selectedId]);
 
-  // 목록은 단추 아래에 떠서(absolute) 오른쪽의 화살표 뜻을 밀지 않고 덮는다(2026-10-28). 높이는 지도 아래 끝까지(넘치면 스크롤)
+  // 목록은 단추 아래에 떠서(absolute) 오른쪽의 화살표 뜻을 밀지 않고 덮는다(2026-10-28).
+  // 높이(2026-12-04 운영자 지시): 4.5줄까지만 보이고 넘치면 스크롤한다. 지도를 너무 가리지 않으면서, 다섯째 줄이 반만 보여 "더 있음"이 드러나게.
+  // 이름이 길어 두 줄로 꺾인 줄도 있으므로 실제 줄 높이를 재서 앞 네 줄 + 다섯째 줄의 절반으로 잡는다. 지도 아래 끝을 넘지는 않는다
   const listRef = useRef<HTMLUListElement>(null);
   useLayoutEffect(() => {
     const list = listRef.current;
     const map = list?.closest('.app-main');
     if (!open || !list || !map) return;
     const fit = () => {
+      list.style.maxHeight = '';
       // 휴대폰은 지도가 나라 정보 판 뒤까지 깔리므로 판이 가리는 높이(--sheet-cover, useBottomSheet.ts)만큼 더 띄운다
       const cover = document.querySelector('.panel.sheet') ? parseFloat(getComputedStyle(map).getPropertyValue('--sheet-cover')) || 0 : 0;
       const bottomGap = 12 + cover;
-      list.style.maxHeight = `${Math.max(120, Math.round(map.getBoundingClientRect().bottom - list.getBoundingClientRect().top - bottomGap))}px`;
+      const toMapBottom = Math.max(120, Math.round(map.getBoundingClientRect().bottom - list.getBoundingClientRect().top - bottomGap));
+      const rows = list.querySelectorAll<HTMLElement>(':scope > li');
+      let rowsHeight = Infinity;
+      if (rows.length > 4) {
+        const cs = getComputedStyle(list);
+        rowsHeight = parseFloat(cs.paddingTop) + parseFloat(cs.borderTopWidth);
+        for (let i = 0; i < 4; i++) rowsHeight += rows[i].getBoundingClientRect().height;
+        rowsHeight += rows[4].getBoundingClientRect().height / 2;
+      }
+      list.style.maxHeight = `${Math.round(Math.min(toMapBottom, rowsHeight))}px`;
     };
     fit();
     window.addEventListener('resize', fit);
     return () => window.removeEventListener('resize', fit);
-  }, [open]);
+  }, [open, items]);
 
   // 목록 밖을 누르면 닫는다. 지도 위의 다른 단추·연도 막대는 누름이 밖으로 퍼지지 않게 막으므로(.map-ui의 stopPropagation)
   // 퍼지기 전 단계(capture)에서 듣는다(2026-11-27: 다른 단추를 누르거나 연도 막대를 끌어도 닫히게)

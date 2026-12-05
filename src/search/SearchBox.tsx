@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import type { LoadedEntity, LoadedEvent, StaticData } from '../data/staticData.ts';
 import { useMediaQuery } from '../lib/useMediaQuery.ts';
-import { eventDateText, focusTarget } from '../lib/events.ts';
+import { eventDateText, focusTarget, isRelic } from '../lib/events.ts';
 import { formatRange, isAlive } from '../lib/year.ts';
 import { inRegionFilter } from '../schema/regions.ts';
 import { useAppStore } from '../store/useAppStore.ts';
@@ -42,6 +42,8 @@ export function SearchBox({ data }: { data: StaticData }) {
   const focusMap = useAppStore((s) => s.focusMap);
   const warId = useAppStore((s) => s.warId);
   const regionFilter = useAppStore((s) => s.regionFilter);
+  // 사건 모드에서는 선사 유물·유적(tags의 relic)과 선사 단계에만 있는 항목(연도 막대보다 앞에 끝난 것)을 찾지 않는다(2026-12-04 — 선사 자료는 국가유산 모드로 옮김)
+  const eventsMode = useAppStore((s) => s.mapMode === 'events');
   // 휴대폰에서는 검색창이 좁아 예시를 빼고 짧게 쓴다
   const narrow = useMediaQuery('(max-width: 767px)');
 
@@ -50,7 +52,9 @@ export function SearchBox({ data }: { data: StaticData }) {
     if (!q) return [];
     const entities: Result[] = [];
     const events: Result[] = [];
+    const start = data.timeline.range[0];
     for (const entity of scope === 'event' ? [] : data.entities.values()) {
+      if (eventsMode && entity.to !== null && entity.to < start) continue;
       const name = normalize(entity.names.ko);
       const other = [entity.names.hanja, entity.names.native].some((n) => n && n.toLowerCase().includes(query.trim().toLowerCase()));
       if (name.includes(q) || other) {
@@ -58,6 +62,7 @@ export function SearchBox({ data }: { data: StaticData }) {
       }
     }
     for (const event of scope === 'entity' ? [] : data.events) {
+      if (eventsMode && isRelic(event)) continue;
       const title = normalize(event.title.ko);
       const places = (event.places ?? []).map((p) => normalize(p.name));
       const score = title.includes(q)
@@ -84,7 +89,7 @@ export function SearchBox({ data }: { data: StaticData }) {
     // 나라를 맨 위에, 남은 칸에 사건(2026-11-20). 분야를 하나만 고르면 다른 쪽은 비어 있다
     const top = take(entities, MAX_RESULTS);
     return [...top, ...take(events, MAX_RESULTS - top.length)];
-  }, [data, query, regionFilter, scope]);
+  }, [data, query, regionFilter, scope, eventsMode]);
 
   const scopeInfo = SCOPES.find((s) => s.value === scope) ?? SCOPES[0];
 

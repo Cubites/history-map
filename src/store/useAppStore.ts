@@ -4,6 +4,15 @@ import { parseRegionFilter, type RegionFilter } from '../schema/regions.ts';
 /** 첫 화면 연도: 삼국 항쟁이 한창인 640년대 */
 const DEFAULT_YEAR = 640;
 
+/** 지도 화면: 사건 지도 또는 국가유산 화면 */
+export type MapMode = 'events' | 'heritage';
+/** 국가유산 모드에서 나라를 고르지 않았을 때 정보창의 탭 (노션 2.1.1 "나라를 고르지 않았을 때의 정보창") */
+export type HeritageTab = 'countries' | 'heritage' | 'life';
+/** 국가유산 탭 맨 위의 필터: 전체 / 만든 나라 있음 / 만든 나라 없음(2026-12-04 운영자 결정 — 전에는 '나라 없는 유산' 탭을 따로 두었음) */
+export type HeritageMakerFilter = 'all' | 'made' | 'none';
+/** 국가유산 모드에서 나라를 골랐을 때의 두 목록: 가진 국가유산 / 이 나라의 국가유산 (2.1.1 "나라마다 목록 둘") */
+export type HeritageOwnTab = 'held' | 'own';
+
 interface AppState {
   year: number;
   /**
@@ -48,6 +57,40 @@ interface AppState {
    * 주소에 나라(entity)가 있으면 처음부터 n=1로 두어 첫 화면을 그 나라로 맞춘다(바로 가기 링크)
    */
   mapFocus: { entityId: string; n: number } | null;
+  /**
+   * 지도 화면 (2026-12-03, 사본 시험). 'events'는 지금의 사건 지도, 'heritage'는 국가유산 화면(노션 「전세계 사료 추가」 2.1 "국가유산만 보는 기능").
+   * 지도 위 가운데 토글(map/ModeToggle.tsx)로 오간다. 주소에는 heritage일 때만 mode=heritage로 적는다
+   */
+  mapMode: MapMode;
+  setMapMode: (mode: MapMode) => void;
+  /**
+   * 국가유산 모드로 들어간다. 해와 지도 자리는 사건 모드에서 보던 그대로 둔다
+   * (2026-12-04 운영자 지시 — 처음에는 현대 지도로 옮기고 나올 때 들어가기 전 해로 돌아갔으나 바꿈)
+   */
+  enterHeritage: () => void;
+  /**
+   * 사건 모드로 돌아간다. 해와 지도 자리는 그대로 두되, 선사 단계(사건 모드의 막대 왼쪽 끝 startYear보다 앞)에 있었으면
+   * 사건 모드에서 고를 수 있는 가장 옛 해(startYear, 기원전 2333년)로 옮긴다(2026-12-04 운영자 지시)
+   */
+  exitHeritage: (startYear: number) => void;
+  /** 국가유산 모드 정보창의 탭(나라를 고르지 않았을 때). 처음은 '국가유산' */
+  heritageTab: HeritageTab;
+  setHeritageTab: (tab: HeritageTab) => void;
+  /** 국가유산 탭의 필터. 처음은 '전체' */
+  heritageMaker: HeritageMakerFilter;
+  setHeritageMaker: (filter: HeritageMakerFilter) => void;
+  /** 국가유산 모드에서 고른 나라의 목록 탭 */
+  heritageOwnTab: HeritageOwnTab;
+  setHeritageOwnTab: (tab: HeritageOwnTab) => void;
+  /**
+   * 고른(목록에서 펼친) 국가유산 id (heritage/heritage.ts의 Heritage.id — 선사 자료는 사건 id, 세계유산 시험 자료는 wh-<번호>).
+   * 지도 자리 표시(다음 조각)도 이 값으로 고른 유산을 강조하면 된다. 해를 옮겨도 풀리지 않는다(누르면 그 유산의 해로 옮기므로)
+   */
+  heritageId: string | null;
+  openHeritage: (id: string | null) => void;
+  /** 지도를 이 경위도로 옮겨 달라는 요청(2026-12-04, 국가유산의 원래 자리). n은 요청할 때마다 는다(mapFocus와 같은 방식) */
+  pointFocus: { at: [lon: number, lat: number]; n: number } | null;
+  focusPoint: (at: [lon: number, lat: number]) => void;
   /** 지도를 이 나라의 지금 연도 영토로 옮긴다 (mapFocus) */
   focusMap: (entityId: string) => void;
   setYear: (year: number) => void;
@@ -89,6 +132,7 @@ function readUrl() {
     returnYear: null,
     // 권역 필터도 다른 화면 상태처럼 쿼리 문자열에 둔다 (전체이면 적지 않음)
     regionFilter: parseRegionFilter(params.get('region')),
+    mapMode: (params.get('mode') === 'heritage' ? 'heritage' : 'events') as MapMode,
   };
 }
 
@@ -156,6 +200,45 @@ export const useAppStore = create<AppState>((set) => ({
   holdList: (listYear) => set({ listYear }),
   setShowAllEvents: (showAllEvents) => set({ showAllEvents }),
   setRegionFilter: (regionFilter) => set((s) => ({ regionFilter, regionFocus: s.regionFocus + 1 })),
+  setMapMode: (mapMode) => set({ mapMode }),
+  enterHeritage: () =>
+    set((s) =>
+      s.mapMode === 'heritage'
+        ? {}
+        : {
+            mapMode: 'heritage',
+            listYear: null,
+            hoveredEventId: null,
+            pinnedEventId: null,
+            focusedEventId: null,
+            frontDate: null,
+            heritageTab: 'heritage',
+            heritageMaker: 'all',
+            heritageOwnTab: 'held',
+            heritageId: null,
+          },
+    ),
+  exitHeritage: (startYear) =>
+    set((s) => ({
+      mapMode: 'events',
+      year: Math.max(s.year, startYear),
+      listYear: null,
+      hoveredEventId: null,
+      pinnedEventId: null,
+      focusedEventId: null,
+      frontDate: null,
+      heritageId: null,
+    })),
+  heritageTab: 'heritage',
+  setHeritageTab: (heritageTab) => set({ heritageTab }),
+  heritageMaker: 'all',
+  setHeritageMaker: (heritageMaker) => set({ heritageMaker }),
+  heritageOwnTab: 'held',
+  setHeritageOwnTab: (heritageOwnTab) => set({ heritageOwnTab }),
+  heritageId: null,
+  openHeritage: (heritageId) => set({ heritageId }),
+  pointFocus: null,
+  focusPoint: (at) => set((s) => ({ pointFocus: { at, n: (s.pointFocus?.n ?? 0) + 1 } })),
 }));
 
 /** 화살표를 그릴 사건: 마우스를 올린 사건, 없으면 눌러서 고정한 사건 */
@@ -169,7 +252,8 @@ useAppStore.subscribe((state, prev) => {
     state.warId === prev.warId &&
     state.theaterId === prev.theaterId &&
     state.regionFilter === prev.regionFilter &&
-    state.pinnedEventId === prev.pinnedEventId
+    state.pinnedEventId === prev.pinnedEventId &&
+    state.mapMode === prev.mapMode
   )
     return;
   const params = new URLSearchParams(window.location.search);
@@ -184,6 +268,8 @@ useAppStore.subscribe((state, prev) => {
   else params.delete('front');
   if (state.regionFilter !== 'all') params.set('region', state.regionFilter);
   else params.delete('region');
+  if (state.mapMode === 'heritage') params.set('mode', 'heritage');
+  else params.delete('mode');
   // 펼친(고정한) 사건도 적어 둔다. 나라를 고른 평소 화면에서만(바로 가기 링크와 같은 모양)
   if (state.selectedId && !state.warId && state.pinnedEventId) params.set('event', state.pinnedEventId);
   else params.delete('event');

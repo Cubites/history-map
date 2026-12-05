@@ -10,6 +10,7 @@ import { shareUrl, useAppStore } from '../store/useAppStore.ts';
 import { CopyLink } from './CopyLink.tsx';
 import { ABOUT_LIST_MIN, Sentences, splitSentences } from './aboutText.tsx';
 import { CountryList } from './CountryList.tsx';
+import { CountryHeritage, HeritageBrowser } from '../heritage/HeritagePanel.tsx';
 import { EntityTabs } from './EntityTabs.tsx';
 import { scrollUnderHeader } from './scrollUnderHeader.ts';
 import { useBottomSheet } from './useBottomSheet.ts';
@@ -79,6 +80,7 @@ export function EventPanel({ data }: { data: StaticData }) {
   const theaterId = useAppStore((s) => s.theaterId);
   const warView = useMemo(() => activeWarView(data.wars, warId, theaterId, year), [data.wars, warId, theaterId, year]);
   const inWar = !!warView;
+  const heritageMode = useAppStore((s) => s.mapMode === 'heritage');
 
   // Esc(2026-10-28, 이름 줄의 × 단추와 같음): 전쟁 보기 중이면 전쟁 보기를 닫고(2026-11-21), 아니면 나라 선택을 푼다. 글을 쓰는 칸(검색창·연도 칸)에서는 그 칸이 Esc를 쓴다
   useEffect(() => {
@@ -98,12 +100,18 @@ export function EventPanel({ data }: { data: StaticData }) {
   // 휴대폰에서 '국가 상세정보'(EntityTabs)나 사건을 펼치면 판을 화면 절반까지 올리고, 모두 닫으면 기본 높이로 돌린다(2026-11-11). 전쟁 보기는 지도를 넓게 보도록 올리지 않는다
   const mobile = useMediaQuery('(max-width: 768px)');
   const [detailOpen, setDetailOpen] = useState(false);
-  const sheet = useBottomSheet(true, warView ? `war:${warView.war.id}/${warView.theater.id}` : selectedId, mobile && !inWar && !!selectedId && (detailOpen || !!pinned));
+  // 국가유산 모드에서 나라를 고르지 않고 유산을 펼치면(목록이나 지도 자리 표시를 눌러, 2026-12-04) 사건을 펼칠 때처럼 절반으로 올린다
+  const heritageOpen = useAppStore((s) => s.mapMode === 'heritage' && !s.selectedId && !!s.heritageId);
+  const sheet = useBottomSheet(
+    true,
+    warView ? `war:${warView.war.id}/${warView.theater.id}` : selectedId,
+    mobile && !inWar && (selectedId ? detailOpen || !!pinned : heritageOpen),
+  );
   const what = inWar ? '전쟁 정보' : '나라 정보';
   // 단추를 바깥 칸으로 감싼다(2026-11-27): 판 위 끝에 붙는 자리와 바탕색은 바깥 칸이 갖는다(styles.css .sheet-handle-bar)
   const sheetHandle = (
     <div className="sheet-handle-bar">
-      <button type="button" className="sheet-handle" aria-label={sheet.state === 'open' || sheet.state === 'half' ? `${what} 접기` : sheet.state === 'min' ? `${what} 올리기` : `${what} 펼치기`} aria-expanded={sheet.state !== 'min'} {...sheet.handleProps} />
+      <button type="button" className="sheet-handle" aria-label={sheet.state === 'open' ? `${what} 내리기` : sheet.state === 'min' ? `${what} 올리기` : `${what} 펼치기`} aria-expanded={sheet.state !== 'min'} {...sheet.handleProps} />
     </div>
   );
 
@@ -123,10 +131,16 @@ export function EventPanel({ data }: { data: StaticData }) {
         {sheetHandle}
         {/* 구석기·신석기 단계에서는 지도 위 안내 창 대신 여기에 그 안내를 보인다(2026-11-25, 사본 시험) */}
         <p className={year < data.timeline.range[0] ? 'panel-guide prehistory' : 'panel-guide'} data-sheet-head>
-          {year < data.timeline.range[0] ? '나라가 생기기 전입니다. 유적(●)을 누르면 그 시대의 생활을 볼 수 있습니다.' : '아래 목록 혹은 지도에서 나라를 누르면 상세 정보가 표시됩니다.'}
+          {/* 국가유산 모드의 안내(2026-12-04 운영자 지시). 선사 단계 글: 유적 점을 누르면 그 유산 줄이 펼쳐지므로(map/HeritageLayer.tsx) "그 유적의 정보"로 바꿈(같은 날 운영자 지시) */}
+          {year < data.timeline.range[0]
+            ? '나라가 생기기 전입니다. 유적(●)을 누르면 그 유적의 정보를 볼 수 있습니다.'
+            : heritageMode
+              ? '지도나 하단 목록의 항목을 선택하여 상세내용을 확인할 수 있습니다.'
+              : '아래 목록 혹은 지도에서 나라를 누르면 상세 정보가 표시됩니다.'}
         </p>
-        {/* 2026-10-28: 자료 범위 안내 글을 없애고 그 자리에 지금 권역의 나라 목록 */}
-        <CountryList data={data} />
+        {/* 2026-10-28: 자료 범위 안내 글을 없애고 그 자리에 지금 권역의 나라 목록.
+            국가유산 모드(2026-12-04)는 그 자리에 탭 셋(나라·국가유산·생활상, 국가유산 탭 맨 위에 만든 나라 필터) */}
+        {heritageMode ? <HeritageBrowser data={data} /> : <CountryList data={data} />}
       </aside>
     );
   }
@@ -266,6 +280,11 @@ export function EventPanel({ data }: { data: StaticData }) {
       )}
 
       {/* 2026-10-28: '이 시기의 전쟁'(고른 나라가 참전한 전쟁 목록)은 지도 왼쪽 위 "주요 전쟁" 목록과 겹쳐 없앰 */}
+      {/* 국가유산 모드(2026-12-04): 사건 목록 대신 그 나라의 "가진 국가유산"·"이 나라의 국가유산". 선사 시대 항목은 지금처럼 유물·유적 목록 */}
+      {heritageMode && !relicMode ? (
+        <CountryHeritage key={`heritage:${entity.id}`} data={data} entity={entity} />
+      ) : (
+      <>
       <div className="panel-section-title">
         {relicMode ? (
           <h3>
@@ -304,6 +323,8 @@ export function EventPanel({ data }: { data: StaticData }) {
             <EventItem key={event.id} event={event} data={data} selectedId={entity.id} highlight={showAll && inDecade(event, listYear)} />
           ))}
         </ol>
+      )}
+      </>
       )}
     </aside>
   );

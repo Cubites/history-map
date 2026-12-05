@@ -1,0 +1,378 @@
+import { useEffect, useMemo, useRef, type ReactNode } from 'react';
+import type { LoadedEntity, StaticData } from '../data/staticData.ts';
+import { focusTarget, isEraText } from '../lib/events.ts';
+import { prehistoryStage } from '../lib/year.ts';
+import { REGION_FILTER_INFO } from '../schema/regions.ts';
+import { useAppStore, type HeritageMakerFilter, type HeritageOwnTab, type HeritageTab } from '../store/useAppStore.ts';
+import { CountryList } from '../panel/CountryList.tsx';
+import { Sentences, splitSentences } from '../panel/aboutText.tsx';
+import { scrollToPanelTop } from '../panel/scrollUnderHeader.ts';
+import {
+  ATTRIBUTION_LABEL,
+  KIND_LABEL,
+  formatCenturyBlock,
+  inMaking,
+  inRegion,
+  moveYearOf,
+  shownAt,
+  useHeritage,
+  type Heritage,
+  type HeritagePlace,
+} from './heritage.ts';
+
+// 국가유산 모드의 정보창 (2026-12-04, 사본 시험 — 노션 「전세계 사료 추가」 2.1.1 "나라를 고르지 않았을 때의 정보창"·"목록"·"나라마다 목록 둘").
+// 목록 줄은 사건 목록의 블럭 모양(styles.css .event*)을 다시 쓰고, 국가유산에만 있는 것은 .heritage*에 둔다
+
+const TABS: [HeritageTab, string][] = [
+  ['countries', '나라'],
+  ['heritage', '국가유산'],
+  ['life', '생활상'],
+];
+
+/**
+ * 국가유산 탭의 필터(2026-12-04 운영자 결정): 탭 셋(나라·국가유산·생활상)으로 줄이고, 전에 따로 두었던 '나라 없는 유산'은 이 필터로 가른다.
+ * 이름은 펼친 줄의 '만든 나라' 칸과 같은 말을 쓴다(확실·불분명처럼 판단이 든 말은 귀속 분쟁 표시와 헷갈려서 쓰지 않음)
+ */
+const MAKER_FILTERS: [HeritageMakerFilter, string][] = [
+  ['all', '전체'],
+  ['made', '만든 나라 있음'],
+  ['none', '만든 나라 없음'],
+];
+/** 빈 목록 안내 글의 끝: 필터를 걸었으면 "국가유산 가운데 '만든 나라 없음'에 드는 것이 없습니다" */
+const MAKER_EMPTY: Record<HeritageMakerFilter, string> = { all: '국가유산이', made: "국가유산 가운데 '만든 나라 있음'에 드는 것이", none: "국가유산 가운데 '만든 나라 없음'에 드는 것이" };
+
+const OWN_TABS: [HeritageOwnTab, string][] = [
+  ['held', '가진 국가유산'],
+  ['own', '이 나라의 국가유산'],
+];
+
+/** 목록 제목의 시간 글: 선사 단계면 단계 이름, 아니면 100년 구간(예: 1500–1599년) */
+function spanLabel(year: number, start: number) {
+  return year < start ? prehistoryStage(year).name : formatCenturyBlock(year);
+}
+
+/**
+ * 나라를 고르지 않았을 때(국가유산 모드): 나라 목록 자리에 탭 셋 — 나라 / 국가유산(처음, 맨 위에 만든 나라 필터) / 생활상.
+ * 권역은 지도의 권역 고르기를 따르고 '전체'면 세계 전체
+ */
+export function HeritageBrowser({ data }: { data: StaticData }) {
+  const tab = useAppStore((s) => s.heritageTab);
+  const setTab = useAppStore((s) => s.setHeritageTab);
+  const year = useAppStore((s) => s.year);
+  const regionFilter = useAppStore((s) => s.regionFilter);
+  const maker = useAppStore((s) => s.heritageMaker);
+  const setMaker = useAppStore((s) => s.setHeritageMaker);
+  const all = useHeritage(data);
+  const start = data.timeline.range[0];
+  const shown = useMemo(() => all.filter((h) => inRegion(h, regionFilter) && shownAt(h, year, start)), [all, regionFilter, year, start]);
+  const where = regionFilter === 'all' ? '세계' : REGION_FILTER_INFO[regionFilter].short;
+  const span = spanLabel(year, start);
+  return (
+    <section className="heritage-browser">
+      <div className="tab-row heritage-tabs" role="tablist">
+        {TABS.map(([key, label]) => (
+          <button key={key} type="button" role="tab" aria-selected={tab === key} className={tab === key ? 'tab on' : 'tab'} onClick={() => setTab(key)}>
+            {label}
+          </button>
+        ))}
+      </div>
+      {tab === 'countries' && <CountryList data={data} />}
+      {tab === 'heritage' && (
+        <HeritageList
+          data={data}
+          items={maker === 'all' ? shown : shown.filter((h) => (maker === 'none') === h.stateless)}
+          title={`${span} ${where}의 국가유산`}
+          filter={
+            <div className="heritage-filter" role="radiogroup" aria-label="만든 나라로 거르기">
+              {MAKER_FILTERS.map(([key, label]) => (
+                <button key={key} type="button" role="radio" aria-checked={maker === key} className="heritage-filter-chip" onClick={() => setMaker(key)}>
+                  <span className="ui-bg" aria-hidden="true" />
+                  {label}
+                </button>
+              ))}
+            </div>
+          }
+          empty={`${regionFilter === 'all' ? '' : `${REGION_FILTER_INFO[regionFilter].label} 권역에는 `}이 ${year < start ? '단계' : '구간'}에 제작이 시작된 ${MAKER_EMPTY[maker]} 없습니다.`}
+        />
+      )}
+      {tab === 'life' && <LifeText data={data} />}
+    </section>
+  );
+}
+
+/**
+ * 나라를 골랐을 때(국가유산 모드): 그 나라의 "가진 국가유산"(지금 가진 것)과 "이 나라의 국가유산"(귀속되는 것·만든 것)을 탭으로 따로 본다.
+ * 둘 다 보는 해의 100년 구간(선사는 단계)에 제작이 시작된 것만. 고른 나라의 목록이라 권역 고르기는 걸지 않는다(사건 목록과 같음)
+ */
+export function CountryHeritage({ data, entity }: { data: StaticData; entity: LoadedEntity }) {
+  const tab = useAppStore((s) => s.heritageOwnTab);
+  const setTab = useAppStore((s) => s.setHeritageOwnTab);
+  const year = useAppStore((s) => s.year);
+  const all = useHeritage(data);
+  const start = data.timeline.range[0];
+  const items = useMemo(
+    () =>
+      all.filter(
+        (h) =>
+          shownAt(h, year, start) &&
+          (tab === 'held'
+            ? h.presentCountries.includes(entity.id)
+            : h.madeBy === entity.id || (h.attribution !== 'unknown' && h.attributedTo.includes(entity.id))),
+      ),
+    [all, year, start, tab, entity.id],
+  );
+  const span = spanLabel(year, start);
+  return (
+    <section className="heritage-browser heritage-country">
+      <div className="tab-row heritage-tabs" role="tablist">
+        {OWN_TABS.map(([key, label]) => (
+          <button key={key} type="button" role="tab" aria-selected={tab === key} className={tab === key ? 'tab on' : 'tab'} onClick={() => setTab(key)}>
+            {label}
+          </button>
+        ))}
+      </div>
+      <HeritageList
+        data={data}
+        items={items}
+        title={`${span} ${tab === 'held' ? '가진 국가유산' : '이 나라의 국가유산'}`}
+        empty={
+          tab === 'held'
+            ? `이 ${year < start ? '단계' : '구간'}에 제작이 시작된 국가유산 가운데 ${entity.names.ko}에 있는 것이 없습니다.`
+            : `이 ${year < start ? '단계' : '구간'}에 제작이 시작된 ${entity.names.ko}의 국가유산이 없습니다.`
+        }
+      />
+    </section>
+  );
+}
+
+function HeritageList({ data, items, title, empty, filter }: { data: StaticData; items: Heritage[]; title: string; empty: string; filter?: ReactNode }) {
+  return (
+    <div className="heritage-list">
+      <h3>
+        {title} <span className="country-list-count">{items.length}</span>
+      </h3>
+      {filter}
+      {items.length === 0 ? (
+        <p className="panel-note">{empty}</p>
+      ) : (
+        <ol className="event-list">
+          {items.map((h) => (
+            <HeritageItem key={h.id} heritage={h} data={data} />
+          ))}
+        </ol>
+      )}
+    </div>
+  );
+}
+
+/**
+ * 국가유산 한 줄. 접혀 있을 때는 시기(표기 글, 사건의 연도 자리)와 이름, 만든 나라가 있으면 그 나라.
+ * 누르면 펼치고(store.heritageId) 그 유산을 만든 시대(이동할 해)와 원래 자리로 지도를 옮긴다. 펼친 줄을 다시 누르면 접는다.
+ * 귀속 구분은 블럭 왼쪽 띠의 색·모양으로 가른다(.heritage-attr-*)
+ */
+function HeritageItem({ heritage: h, data }: { heritage: Heritage; data: StaticData }) {
+  const expanded = useAppStore((s) => s.heritageId === h.id);
+  const current = useAppStore((s) => inMaking(h, s.year));
+  const openHeritage = useAppStore((s) => s.openHeritage);
+  const setYear = useAppStore((s) => s.setYear);
+  const focusPoint = useAppStore((s) => s.focusPoint);
+  const focusMap = useAppStore((s) => s.focusMap);
+  const itemRef = useRef<HTMLLIElement>(null);
+  // 목록에서 누르거나 지도의 자리 표시를 눌러 펼치면, 사건 줄처럼(panel/EventPanel.tsx EventItem) 이 줄의 윗변을 패널 위로 올린다(2026-12-04 운영자 지시).
+  // 아래에 줄이 적어 그만큼 내릴 수 없으면 맨 아래까지만 내려 아래에 빈 공간을 만들지 않는다(scrollToPanelTop)
+  useEffect(() => {
+    const item = itemRef.current;
+    if (expanded && item) scrollToPanelTop(item);
+  }, [expanded]);
+  // 펼친 줄을 접으면(다시 눌러서) 그 줄을 위에 둔다. 휴대폰은 판이 절반에서 접힘으로 내려온 뒤의 높이로 맞아야 하므로
+  // 바로 한 번 맞추고 판의 높이 움직임이 끝나면(transitionend) 한 번 더 맞춘다(사건 줄과 같음). 다른 줄을 눌러 옮겨 간 것이면 하지 않는다
+  const wasExpanded = useRef(expanded);
+  useEffect(() => {
+    const folded = wasExpanded.current && !expanded;
+    wasExpanded.current = expanded;
+    const panel = itemRef.current?.closest<HTMLElement>('.panel');
+    if (!folded || !panel) return;
+    const place = () => {
+      const item = itemRef.current;
+      if (item?.isConnected && !useAppStore.getState().heritageId) scrollToPanelTop(item);
+    };
+    const onEnd = (e: TransitionEvent) => {
+      if (e.target === panel && e.propertyName === 'height') place();
+    };
+    const first = setTimeout(place, 60);
+    panel.addEventListener('transitionend', onEnd);
+    const stop = setTimeout(() => panel.removeEventListener('transitionend', onEnd), 3000);
+    return () => {
+      clearTimeout(first);
+      clearTimeout(stop);
+      panel.removeEventListener('transitionend', onEnd);
+    };
+  }, [expanded]);
+  const maker = h.madeBy ? data.entities.get(h.madeBy) : undefined;
+  const activate = () => {
+    if (useAppStore.getState().heritageId === h.id) {
+      openHeritage(null);
+      return;
+    }
+    openHeritage(h.id);
+    const y = moveYearOf(h, data.timeline.range[0]);
+    if (y !== null && y !== useAppStore.getState().year) setYear(y);
+    if (h.origin?.at) focusPoint(h.origin.at);
+    else if (h.madeBy) focusMap(h.madeBy);
+  };
+  return (
+    <li
+      ref={itemRef}
+      aria-expanded={expanded}
+      className={['event', 'heritage', expanded && 'event-pinned', current && 'event-current', h.attribution && `heritage-attr-${h.attribution}`].filter(Boolean).join(' ')}
+      onClick={activate}
+      onKeyDown={(e) => {
+        if (e.target !== e.currentTarget || (e.key !== 'Enter' && e.key !== ' ')) return;
+        e.preventDefault();
+        activate();
+      }}
+      tabIndex={0}
+    >
+      <div className="event-head">
+        {(h.periodTag || h.period?.label) && (
+          <span className="event-year heritage-year">
+            {h.periodTag && <span className="event-period">{h.periodTag}</span>}
+            {h.period?.label}
+          </span>
+        )}
+        <span className="event-title">
+          {h.name}
+          {maker && <span className="heritage-maker">{maker.names.ko}</span>}
+        </span>
+        <span className="event-toggle" aria-hidden="true">{expanded ? '▴' : '▾'}</span>
+      </div>
+      {expanded && <HeritageDetails heritage={h} data={data} />}
+    </li>
+  );
+}
+
+const placeText = (p: HeritagePlace) => (p.at ? p.name : `${p.name} (좌표 없음)`);
+const samePlace = (a: HeritagePlace, b: HeritagePlace) => a === b || (a.name === b.name && a.at?.[0] === b.at?.[0] && a.at?.[1] === b.at?.[1]);
+
+/** 펼친 줄의 나머지 정보. 자료에 없는 칸은 줄을 그리지 않는다 */
+function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: StaticData }) {
+  const selectFocus = useAppStore((s) => s.selectFocus);
+  const select = useAppStore((s) => s.select);
+  const setTab = useAppStore((s) => s.setHeritageTab);
+  const name = (id: string) => data.entities.get(id)?.names.ko ?? id;
+  const sentences = h.summary ? splitSentences(h.summary) : [];
+  const related = h.relatedEvents.flatMap((id) => data.events.find((e) => e.id === id) ?? []);
+  // 관련 사건은 사건 지도에서 보인다: 사건 모드로 돌아가 그 사건의 나라·해로 옮기고 사건을 펼친다
+  const openEvent = (eventId: string) => {
+    const event = data.events.find((e) => e.id === eventId);
+    const target = event && focusTarget(event, (id) => data.entities.get(id), event.year);
+    if (!event || !target) return;
+    const s = useAppStore.getState();
+    s.exitHeritage(data.timeline.range[0]);
+    s.setYear(target.year);
+    s.focusEvent(target.subject, event.id);
+    s.focusMap(target.subject);
+  };
+  const facts: [string, ReactNode][] = [];
+  if (h.kind) facts.push(['종류', KIND_LABEL[h.kind]]);
+  if (h.madeBy)
+    facts.push([
+      '만든 나라',
+      <button type="button" className="link-button" onClick={() => selectFocus(h.madeBy!)}>
+        {name(h.madeBy)}
+      </button>,
+    ]);
+  else if (h.stateless) facts.push(['만든 나라', '없음']);
+  if (h.attribution) facts.push(['귀속', `${ATTRIBUTION_LABEL[h.attribution]}${h.attributedTo.length ? ` · ${h.attributedTo.map(name).join(', ')}` : ''}`]);
+  if (h.presentCountryNames.length) facts.push(['지금 있는 나라', h.presentCountryNames.join(', ')]);
+  if (h.origin && h.current && samePlace(h.origin, h.current)) facts.push(['자리', placeText(h.origin)]);
+  else {
+    if (h.origin) facts.push(['원래 자리', placeText(h.origin)]);
+    if (h.current) facts.push(['지금 있는 곳', placeText(h.current)]);
+  }
+  return (
+    // 펼친 내용 안의 링크·단추를 눌러도 줄이 접히지 않게 누름을 줄까지 올리지 않는다
+    <div className="heritage-details" onClick={(e) => e.stopPropagation()}>
+      {sentences.length > 0 && <Sentences sentences={sentences} className="event-summary" list={false} />}
+      {facts.length > 0 && (
+        <dl className="heritage-facts">
+          {facts.map(([label, value]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {h.moves.length > 0 && (
+        <ol className="heritage-moves">
+          {h.moves.map((m, i) => (
+            <li key={i}>
+              {m.label}: {m.from ? `${m.from.name} → ` : ''}
+              {m.to.name}
+            </li>
+          ))}
+        </ol>
+      )}
+      {(related.length > 0 || h.lifeTextId) && (
+        <ul className="tab-events heritage-links">
+          {related.map((e) => (
+            <li key={e.id}>
+              <button type="button" className="link-button" onClick={() => openEvent(e.id)}>
+                관련 사건: {e.title.ko} →
+              </button>
+            </li>
+          ))}
+          {h.lifeTextId && (
+            <li>
+              <button
+                type="button"
+                className="link-button"
+                onClick={() => {
+                  select(null);
+                  setTab('life');
+                }}
+              >
+                이 무렵의 생활 →
+              </button>
+            </li>
+          )}
+        </ul>
+      )}
+      {h.sources.length > 0 && (
+        <div className="event-sources">
+          {h.sources.map((s, i) => (
+            <span key={i}>
+              {i > 0 && ' · '}
+              {s.url ? (
+                <a href={s.url} target="_blank" rel="noopener noreferrer">
+                  {s.label}
+                </a>
+              ) : (
+                s.label
+              )}
+            </span>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/**
+ * 생활상 탭: 보고 있는 시대의 생활 글(사건 자료의 tags era — 지금은 선사 두 단계의 「구석기 시대의 생활」·「신석기 시대의 생활」뿐).
+ * 글이 없는 시대면 빈 안내
+ */
+function LifeText({ data }: { data: StaticData }) {
+  const year = useAppStore((s) => s.year);
+  const start = data.timeline.range[0];
+  const text = year < start ? data.events.find((e) => isEraText(e) && e.year === prehistoryStage(year).year) : undefined;
+  if (!text) return <p className="panel-note heritage-life-empty">이 시대의 생활상 글은 아직 없습니다.</p>;
+  return (
+    <div className="heritage-life">
+      <h3>{text.title.ko}</h3>
+      <Sentences sentences={splitSentences(text.summary.ko)} className="tab-list" list />
+      {text.sources.length > 0 && <p className="tab-refs">근거 자료: {text.sources.join(' · ')}</p>}
+    </div>
+  );
+}

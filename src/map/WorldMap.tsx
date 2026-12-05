@@ -25,7 +25,8 @@ import {
   type StaticData,
   type TerritoryFeature,
 } from '../data/staticData.ts';
-import { focusTarget, placeActive } from '../lib/events.ts';
+import { focusTarget, isRelic, placeActive } from '../lib/events.ts';
+import { inRegion, moveYearOf, onMapAt, shownAt, useHeritage, type Heritage } from '../heritage/heritage.ts';
 import { useWarShapes } from '../data/warShapes.ts';
 import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
@@ -38,6 +39,7 @@ import { FrontArrowLayer } from './FrontArrowLayer.tsx';
 import { MajorEvents } from './MajorEvents.tsx';
 import { WarMarkerLayer } from './WarMarkerLayer.tsx';
 import { BattlePinLayer, type BattlePin } from './BattlePinLayer.tsx';
+import { HIT_MOUSE, HIT_TOUCH, HeritageLayer, type HeritageHit } from './HeritageLayer.tsx';
 import { WarDetailLayer } from './WarDetailLayer.tsx';
 import {
   drawMap,
@@ -91,6 +93,8 @@ const RETRY_MS = 5000;
  */
 const PRUNE_IDLE_MS = 60_000;
 const PRUNE_EVERY_MS = 20_000;
+/** 국가유산의 자리로 옮길 때 화면에 들어오게 할 둘레의 경도 폭(°). 나라 하나 정도가 보이는 넓이(2026-12-04) */
+const POINT_FOCUS_SPAN = 18;
 /** 지도 위에 띄운 단추·블럭(.map-ui) 위의 포인터인가. 그 위에서는 지도가 강조·툴팁·끌기·휠·클릭에 반응하지 않는다(2026-10-27) */
 const onMapUi = (target: EventTarget | null) => target instanceof Element && !!target.closest('.map-ui');
 
@@ -217,6 +221,9 @@ export default function WorldMap({ data }: { data: StaticData }) {
   const hoveredEventId = useAppStore(activeEventId);
   const frontDate = useAppStore((s) => s.frontDate);
   const warId = useAppStore((s) => s.warId);
+  /** 국가유산 모드(2026-12-04): "주요 전쟁" 단추·사건 화살표와 그 뜻 칸·전투 표시·전쟁 아이콘을 숨기고 국가유산 자리 표시(HeritageLayer)를 둔다 */
+  const heritageMode = useAppStore((s) => s.mapMode === 'heritage');
+  const heritageId = useAppStore((s) => s.heritageId);
   const theaterId = useAppStore((s) => s.theaterId);
   const enterWar = useAppStore((s) => s.enterWar);
   const selectEntity = useAppStore((s) => s.select);
@@ -328,23 +335,24 @@ export default function WorldMap({ data }: { data: StaticData }) {
   // 전쟁 보기 범위 밖이거나 전투로 넣지 않은 곳이 어디에도 보이지 않던 문제)
   const battlePins = useMemo<BattlePin[]>(
     () =>
-      warId
+      warId || heritageMode
         ? []
         : data.events
-            .filter((e) => e.year <= year && year <= (e.endYear ?? e.year))
+            // 선사 유물·유적(relic)은 국가유산 모드의 자리 표시로 옮겼다(2026-12-04). 사건 지도에는 두지 않는다
+            .filter((e) => e.year <= year && year <= (e.endYear ?? e.year) && !isRelic(e))
             .flatMap((event) => {
               const covered = event.front ? frontBattleSpots(data.wars, event.front) : [];
               return (event.places ?? [])
                 .filter((p) => placeActive(event, p, year) && !covered.some((b) => nearBy(b, p.at)))
                 .map((p) => ({ event, name: p.name, at: p.at }));
             }),
-    [data.events, data.wars, warId, year],
+    [data.events, data.wars, warId, heritageMode, year],
   );
   // "주요 전쟁" 목록에 있는 전쟁 가운데 그 해에 진행 중인 것은 주 전장(전역의 marker)에 전쟁 아이콘을 둔다(2026-11-22, 누르면 전쟁 보기).
   // 2026-10-27에 없앤 전쟁 표시 ⚔를 목록과 같은 규칙(권역·고른 나라)으로 되살린 것
   const warMarkers = useMemo(
-    () => (warId ? [] : majorWars(data.wars, regionFilter, selectedId).filter(({ theater: t }) => t.from <= year && year <= t.to)),
-    [data.wars, warId, regionFilter, selectedId, year],
+    () => (warId || heritageMode ? [] : majorWars(data.wars, regionFilter, selectedId).filter(({ theater: t }) => t.from <= year && year <= t.to)),
+    [data.wars, warId, heritageMode, regionFilter, selectedId, year],
   );
   const openBattlePin = (pin: BattlePin) => {
     // 그 해에 있던 나라 가운데 사건의 첫 주체를 골라 패널에 사건을 띄운다.
@@ -353,6 +361,39 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (!target) return;
     if (target.year !== year) setYear(target.year);
     focusEvent(target.subject, pin.event.id);
+  };
+  // ── 국가유산 자리 표시 (2026-12-04, 사본 시험 — HeritageLayer.tsx) ──
+  const heritageAll = useHeritage(data, heritageMode);
+  // 지도가 멈출 때 권역을 고르는 followRegion에서 읽는다(의존 목록에 넣으면 자료가 바뀔 때마다 권역을 다시 고르게 됨)
+  const heritageAllRef = useRef(heritageAll);
+  heritageAllRef.current = heritageAll;
+  const heritageSpots = useMemo(
+    () => (heritageMode && !warId ? heritageAll.filter((h) => onMapAt(h, year, data.timeline.range[0], data.entities)) : []),
+    [heritageMode, warId, heritageAll, year, data.timeline.range, data.entities],
+  );
+  const heritagePicked = heritageMode && heritageId ? heritageAll.find((h) => h.id === heritageId) : undefined;
+  /** 지도의 한 점에서 가장 가까운 자리 표시(HeritageLayer가 그릴 때마다 바꿔 단다) */
+  const heritageHit = useRef<HeritageHit>(() => null);
+  const [heritageHover, setHeritageHover] = useState<{ h: Heritage; x: number; y: number } | null>(null);
+  // 누름이 손가락이었는지(손가락은 고르는 거리를 넓게). 터치 누름은 늦춰 다시 보내므로(아래 두 번 터치 처리) 누를 때의 종류를 적어 둔다
+  const lastPointer = useRef('mouse');
+  /**
+   * 자리 표시를 눌렀을 때(이미 고른 유산의 점이면 아래 onClick에서 고름을 푼다): 나라를 골랐으면 풀고, "국가유산" 탭에서 그 유산을 펼친다.
+   * 걸려 있는 필터(만든 나라 있음·없음)가 그 유산을 숨기면 필터를 '전체'로 돌린다(2026-12-04, 전에는 나라 없는 유산이면 따로 둔 탭을 열었음).
+   * 펼친 줄이 목록에 있게: 고른 권역에 들지 않는 유산이면 그 유산의 권역으로 바꾸고(지도는 옮기지 않음), 목록 구간에 들지 않는 해면 그 유산의 해로 옮긴다
+   */
+  const openHeritageSpot = (h: Heritage) => {
+    const s = useAppStore.getState();
+    const start = data.timeline.range[0];
+    if (s.selectedId) s.select(null);
+    s.setHeritageTab('heritage');
+    if ((s.heritageMaker === 'made' && h.stateless) || (s.heritageMaker === 'none' && !h.stateless)) s.setHeritageMaker('all');
+    if (s.regionFilter !== 'all' && !inRegion(h, s.regionFilter) && h.units.length) useAppStore.setState({ regionFilter: h.units[0] });
+    if (!shownAt(h, s.year, start)) {
+      const y = moveYearOf(h, start);
+      if (y !== null) s.setYear(y);
+    }
+    s.openHeritage(h.id);
   };
   const frontShapes = useMemo(() => {
     if (!war || !theater || !snapshot || !warShapes) return undefined;
@@ -678,6 +719,14 @@ export default function WorldMap({ data }: { data: StaticData }) {
     useAppStore.setState({ theaterId: next.id, year: snap.year, frontDate: snap.date, listYear: null, hoveredEventId: null, pinnedEventId: null });
   }, [size, s0, data.wars, data.events]);
 
+  // 국가유산 줄을 눌러 지도를 그 유산(자리나 만든 나라)으로 옮겼을 때, 그 유산의 id(2026-12-04).
+  // 화면 가운데로 고르는 권역과 목록이 거르는 유산의 권역(units, 나라 기준)이 다를 수 있다
+  // (예: 라포르탈레사는 미국 영토라 북아메리카인데 자리는 카리브해라 화면으로는 라틴아메리카) → 펼친 줄이 목록에서 빠지는 권역으로 바꾸지 않는다(아래 followRegion)
+  const keepHeritage = useRef<string | null>(null);
+  const markHeritageFocus = () => {
+    const s = useAppStore.getState();
+    keepHeritage.current = s.mapMode === 'heritage' ? s.heritageId : null;
+  };
   // 지도가 멈추면 보는 곳에 맞춰 권역 단추를 고른다(2026-10-27). 지도 이동(regionFocus)은 일으키지 않는다.
   // 전쟁 보기 중에는 권역 단추가 없고 시점이 전쟁 지역에 묶이므로 고르지 않는다
   const followRegion = useCallback(() => {
@@ -687,7 +736,24 @@ export default function WorldMap({ data }: { data: StaticData }) {
       followTheater();
       return;
     }
-    const next = regionOfView(size, s0, viewRef.current);
+    let next = regionOfView(size, s0, viewRef.current);
+    const s = useAppStore.getState();
+    const open = s.mapMode === 'heritage' ? s.heritageId : null;
+    if (open) {
+      // 유산으로 옮겨 가는 중이면 고르지 않는다(도착해 멈춘 뒤 고름)
+      if (keepHeritage.current && flying.current) return;
+      const justFocused = keepHeritage.current === open;
+      keepHeritage.current = null;
+      const h = heritageAllRef.current.find((x) => x.id === open);
+      // 펼친 유산이 그 권역 목록에서 빠지게 되면: 막 그 유산으로 옮겼거나(자리 없이 만든 나라로 옮긴 때 포함) 그 자리가 아직 화면 안이면
+      // 지금 권역에 그 유산이 있으면 그대로, 없으면 그 유산의 권역으로. 손으로 끌어 그 자리가 화면 밖으로 나가면 전처럼 화면을 따른다
+      if (h && !inRegion(h, next)) {
+        const at = h.current?.at ?? h.origin?.at;
+        const p = at ? createProjection(size, s0, viewRef.current)(at) : null;
+        const onScreen = !!p && p[0] >= 0 && p[0] <= size.width && p[1] >= 0 && p[1] <= size.height;
+        if (justFocused || onScreen) next = inRegion(h, current) ? current : (h.units[0] ?? next);
+      }
+    } else keepHeritage.current = null;
     if (next !== current) useAppStore.setState({ regionFilter: next });
   }, [size, s0, followTheater]);
   // 처음 화면(동아시아)과 창 크기가 바뀐 뒤에도 맞춘다
@@ -1023,6 +1089,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (warId) return;
     const found = focusBox(data.territories, mapFocus.entityId, year);
     if (!found) return;
+    markHeritageFocus();
     const shown = visibleSize(size);
     animateTo(
       isMobile()
@@ -1030,6 +1097,21 @@ export default function WorldMap({ data }: { data: StaticData }) {
         : toView(shown, s0, { lon: found.main.anchor[0], lat: found.main.anchor[1], k: viewRef.current.k }),
     );
   }, [mapFocus, year, warId, data.territories, size, s0, animateTo]);
+  // 국가유산 목록에서 유산을 고르면 그 원래 자리를 화면 가운데로 옮긴다(2026-12-04, store.pointFocus).
+  // 둘레 POINT_FOCUS_SPAN도 범위가 보이는 배율까지 확대하되, 이미 그보다 크게 확대해 보고 있으면 배율은 그대로 둔다
+  const pointFocus = useAppStore((s) => s.pointFocus);
+  const shownPointFocus = useRef(pointFocus?.n ?? 0);
+  useEffect(() => {
+    if (!size || !pointFocus || pointFocus.n === shownPointFocus.current) return;
+    shownPointFocus.current = pointFocus.n;
+    if (warId) return;
+    const [lon, lat] = pointFocus.at;
+    const shown = visibleSize(size);
+    const half = POINT_FOCUS_SPAN / 2;
+    markHeritageFocus();
+    const fit = fitFocus(shown, s0, [lon - half, lat - half * 0.6, lon + half, lat + half * 0.6]);
+    animateTo(fit.k > viewRef.current.k ? fit : toView(shown, s0, { lon, lat, k: viewRef.current.k }));
+  }, [pointFocus, warId, size, s0, animateTo]);
   // 전쟁 보기에서 확대해 보고 있을 때 다른 상황을 고르면(목록·상황 막대) 그 상황의 자리(지도 번호 핀, snapshotSpot)를 화면 가운데로 옮긴다(2026-11-23).
   // 배율은 그대로 둔다. 전역 전체가 보이는 배율(전쟁 보기를 열었을 때의 배율의 1.15배까지)에서는 옮기지 않는다.
   // 전쟁 보기를 열 때·전역이 바뀔 때(지도를 옮겨 전역이 따라 바뀐 경우 포함)는 상황이 바뀌어도 옮기지 않는다
@@ -1111,21 +1193,48 @@ export default function WorldMap({ data }: { data: StaticData }) {
   return (
     <div
       ref={containerRef}
-      className="world-map"
+      className={heritageHover ? 'world-map on-heritage' : 'world-map'}
+      onPointerDown={(e) => {
+        lastPointer.current = e.pointerType;
+      }}
       onPointerMove={(e) => {
-        if (e.pointerType !== 'mouse' || e.buttons) return;
+        if (e.pointerType !== 'mouse' || e.buttons) {
+          if (heritageHover) setHeritageHover(null);
+          return;
+        }
         if (onMapUi(e.target)) {
           setHovered((h) => (h ? null : h));
+          setHeritageHover((h) => (h ? null : h));
           return;
         }
         const [x, y] = localPoint(e);
+        // 국가유산 자리 표시 위면 나라 대신 그 유산의 이름을 보인다
+        const spot = heritageMode ? heritageHit.current(x, y, HIT_MOUSE) : null;
+        setHeritageHover(spot ? { h: spot, x, y } : null);
+        if (spot) {
+          setHovered(null);
+          return;
+        }
         const id = labelEntity(e.target) ?? hitTest(x, y);
         setHovered(id ? { id, x, y } : null);
       }}
-      onPointerLeave={() => setHovered(null)}
+      onPointerLeave={() => {
+        setHovered(null);
+        setHeritageHover(null);
+      }}
       onClick={(e) => {
         if (onMapUi(e.target)) return;
         const [x, y] = localPoint(e);
+        // 국가유산 자리 표시를 누르면 정보창에서 그 유산을 펼친다(나라 고르기보다 먼저).
+        // 고른 유산은 그 점을 다시 누르거나 지도의 다른 곳(나라·바다·빈 땅)을 누르면 풀린다(2026-12-04 운영자 지시)
+        const spot = heritageMode ? heritageHit.current(x, y, lastPointer.current === 'mouse' ? HIT_MOUSE : HIT_TOUCH) : null;
+        if (spot) {
+          setHeritageHover(null);
+          if (useAppStore.getState().heritageId === spot.id) useAppStore.getState().openHeritage(null);
+          else openHeritageSpot(spot);
+          return;
+        }
+        if (heritageMode && useAppStore.getState().heritageId) useAppStore.getState().openHeritage(null);
         // 나라를 누르면 고르고 그 나라로 옮긴다(2026-11-11, selectFocus). 바다·빈 땅을 누르면 고름만 푼다.
         // 나라 이름을 눌러도 그 나라를 고른다(2026-11-12, 작은 나라를 고르기 쉽게. 이름이 이웃 나라 땅 위에 있어도 이름의 나라)
         const id = labelEntity(e.target) ?? hitTest(x, y);
@@ -1147,14 +1256,34 @@ export default function WorldMap({ data }: { data: StaticData }) {
           {warMarkers.length > 0 && (
             <WarMarkerLayer items={warMarkers} projection={projection} onOpen={({ war: w, theater: t }) => enterWar(w.id, t.id, year, null)} />
           )}
-          {hoveredEvent && selectedId && (
+          {hoveredEvent && selectedId && !heritageMode && (
             <ArrowLayer data={data} event={hoveredEvent} selectedId={selectedId} projection={projection} />
           )}
           <LabelLayer territories={labelTerritories} entities={data.entities} selectedId={selectedId} projection={projection} view={view} size={size} />
+          {/* 국가유산 자리 표시(2026-12-04): 나라 이름표 위(전투 표시가 이름표 위에 보이는 것과 같게) */}
+          {heritageMode && !war && (
+            <HeritageLayer
+              items={heritageSpots}
+              picked={heritagePicked}
+              hoverIds={[heritageHover?.h.id ?? null, hoveredEventId]}
+              projection={projection}
+              k={view.k}
+              size={size}
+              hitRef={heritageHit}
+            />
+          )}
           {/* 위 층들의 SVG 글자(전쟁·전투·거점·진군로 이름, 화살표 설명)와 전쟁·전투 아이콘을 캔버스에 따라 그린다(2026-11-27, TextCanvasLayer.tsx).
               나라 이름표보다 위: 전쟁·전투 아이콘과 글자가 나라 이름에 가리지 않는다 */}
           <TextCanvasLayer size={size} />
         </svg>
+      )}
+      {heritageHover && (
+        <div className="map-tooltip" style={{ left: heritageHover.x + 14, top: heritageHover.y + 14 }}>
+          <strong>{heritageHover.h.name}</strong>
+          {(heritageHover.h.periodTag || heritageHover.h.period?.label) && (
+            <div>{[heritageHover.h.periodTag, heritageHover.h.period?.label].filter(Boolean).join(' ')}</div>
+          )}
+        </div>
       )}
       {hovered && hoveredEntity && (
         <div className="map-tooltip" style={{ left: hovered.x + 14, top: hovered.y + 14 }}>
@@ -1169,12 +1298,12 @@ export default function WorldMap({ data }: { data: StaticData }) {
       {/* 전쟁 보기의 이름·닫기(×, Esc)는 나라 정보 패널 자리의 전쟁 정보 패널에 있다(2026-11-21, panel/WarPanel.tsx). 전에는 지도 아래 가운데 '닫기' 띠 */}
       {/* 권역 단추(2026-10-18: 머리글 권역 필터를 없애고 이리로 옮김)(권역 고르기·자료 없는 해면 옮기기·그 권역으로 지도 이동).
           세계는 '전체'를 고르고 세계로 축소한다. 전쟁 보기 중에는 전역 단추가 그 자리에 오므로 숨긴다(2026-10-26) */}
-      {/* 지도 왼쪽 위 "주요 전쟁" 단추와 목록(2026-10-27, 지도의 전쟁 표시 ⚔ 대신). 전쟁 보기 중에는 숨긴다 */}
+      {/* 지도 왼쪽 위 "주요 전쟁" 단추와 목록(2026-10-27, 지도의 전쟁 표시 ⚔ 대신). 전쟁 보기 중과 국가유산 모드(2026-12-04)에는 숨긴다 */}
       {!war && (
         <div className="map-top-left">
-          <MajorEvents data={data} />
-          {/* 사건 화살표 뜻(2026-10-28: 권역 단추 오른쪽에서 "주요 전쟁" 단추 오른쪽으로). 나라를 골랐을 때만 */}
-          {selectedEntity && (
+          {!heritageMode && <MajorEvents data={data} />}
+          {/* 사건 화살표 뜻(2026-10-28: 권역 단추 오른쪽에서 "주요 전쟁" 단추 오른쪽으로). 나라를 골랐을 때만. 국가유산 모드에는 사건 화살표가 없어 숨긴다 */}
+          {selectedEntity && !heritageMode && (
             <div className="map-legend map-ui">
               <span><i className="legend-in" />영향을 받은 경우</span>
               <span><i className="legend-out" />영향을 준 경우</span>

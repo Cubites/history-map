@@ -10175,3 +10175,20 @@
   avoid: [우아미 호슈]
   note: "雨森芳洲(쓰시마 번의 유학자, 조선 외교 담당). 『신편 한국사』 32(우리역사넷 nh_032_0060_0020_0030_0010)의 표기. 저장소 grep 우아미 0"
   scope: 한국사·조선 후기·일본 교섭
+
+# ── 선사 시대 세계유산 이름 (M7 차례로 확정) ──
+
+- use: 슈베비셰 알프
+  avoid: [슈바벤 유라]
+  note: "세계유산 1527 Caves and Ice Age Art in the Swabian Jura(독일어 Schwäbische Alb). 유네스코한국위원회 옛 누리집(heritage.unesco.or.kr, 웨이백머신 2021-06 보관본)의 이름 「슈베비셰 알프의 동굴과 빙하기 예술」. 지역 이름 '슈바벤'(유럽 국경 문서)은 이 항목과 무관"
+  scope: 선사 시대 유물·유적(00-prehistory-sites)
+
+- use: 스피엔
+  avoid: [스피엔느]
+  note: "세계유산 1006 Neolithic Flint Mines at Spiennes (Mons), 프랑스어 Spiennes. 외래어 표기법 프랑스어 규정(어말 -nne는 ㄴ, 예: Vienne 비엔). 위원회 이름은 못 찾음"
+  scope: 선사 시대 유물·유적(00-prehistory-sites)
+
+- use: 로페 오칸다
+  avoid: [로페-오칸다]
+  note: "세계유산 1147 Ecosystem and Relict Cultural Landscape of Lopé-Okanda. 유네스코한국위원회 옛 누리집(웨이백머신 2021-09 보관본)의 이름 「로페 오칸다 생태계 및 잔존 문화 경관」"
+  scope: 선사 시대 유물·유적(00-prehistory-sites)

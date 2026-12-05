@@ -1,8 +1,8 @@
 # 선사 시대 유물·유적 (2026-11-25, 사본 시험): 연도 막대 왼쪽의 "빙하기"·"빙하기 후" 단계에서 유물·유적 목록과 지도의 점(●)으로 보인다.
-# 수록 기준·개수·좌표 대조 결과는 노션 「전세계 사료 추가」 2.3. 이 64건을 끝으로 선사 시대 자료는 더 넣지 않는다.
+# 수록 기준·개수·좌표 대조 결과는 노션 「전세계 사료 추가」 2.4. 이 64건을 끝으로 선사 시대 자료는 더 넣지 않는다.
 #   한국 26건: 국가유산청 목록 창구의 시대 코드 선사(01)·석기(03) 가운데 시대 칸이나 설명 글이 구석기·신석기를 적은 지정 국가유산
 #   세계유산 38건: 유네스코 요약 설명이 구석기·신석기 유적을 중심 내용으로 적은 39건에서, 한국 묶음과 같은 자리인 「반구천의 암각화」를 뺀 것
-# 운영자 검수 필요: 설명 글은 국가유산청·유네스코 글을 옮기지 않고 거기서 확인한 사실로 새로 썼다. 세계유산의 한국어 이름 18건은 뜻만 옮긴 임시 이름이다.
+# 운영자 검수 필요: 설명 글은 국가유산청·유네스코 글을 옮기지 않고 거기서 확인한 사실로 새로 썼다. 세계유산 가운데 위키데이터에 한국어 이름이 없던 것은 M7 차례로 이름을 정했다(유네스코한국위원회 이름 3건, 나머지는 외래어 표기법).
 # 칸:
 #   year / endYear: 단계의 해(빙하기 -699999, 빙하기 후 -7999)에 맞춘다(실제 연대가 아니다 — src/lib/year.ts의 PREHISTORY). 두 단계에 걸친 것은 year -699999, endYear -7999
 #   dateLabel: 화면에 보이는 연대 글(출처 기관의 표기). 없으면 연대를 보이지 않는다
@@ -510,13 +510,13 @@
 - id: pre-wh-1527
   year: -699999
   title:
-    ko: "슈바벤 유라의 동굴과 빙하기 예술 (독일)"
+    ko: "슈베비셰 알프의 동굴과 빙하기 예술 (독일)"
   summary:
     ko: "동굴 여섯 곳에서 4만 3천~3만 3천 년 전의 유물이 나왔다. 동굴사자·매머드·말을 새긴 작은 조각상과 악기, 치레걸이가 있다."
   subjects: [prehistory]
   tags: [relic]
   sources: ["유네스코 세계유산 목록 1527 「Caves and Ice Age Art in the Swabian Jura」", "위키데이터(좌표)"]
-  places: [{ name: "슈바벤 유라의 동굴과 빙하기 예술", at: [9.7656, 48.3878] }]
+  places: [{ name: "슈베비셰 알프의 동굴과 빙하기 예술", at: [9.7656, 48.3878] }]
   dateLabel: "4만 3천~3만 3천 년 전"
   sortYear: -42999
   regionUnits: [europe]
@@ -703,13 +703,13 @@
 - id: pre-wh-1730
   year: -7999
   title:
-    ko: "사르데냐의 도무스 데 야나스 (이탈리아)"
+    ko: "사르데냐 선사 시대의 장례 전통, 도무스 데 야나스 (이탈리아)"
   summary:
     ko: "사르데냐섬에서 기원전 5천년기~3천년기에 바위를 파서 만든 무덤들이다. 「요정의 집」이라 불린다."
   subjects: [prehistory]
   tags: [relic]
   sources: ["유네스코 세계유산 목록 1730 「Funerary Tradition in the Prehistory of Sardinia – The domus de janas」", "위키데이터(좌표)"]
-  places: [{ name: "사르데냐의 도무스 데 야나스", at: [8.9510, 40.0850] }]
+  places: [{ name: "사르데냐 선사 시대의 장례 전통, 도무스 데 야나스", at: [8.9510, 40.0850] }]
   dateLabel: "기원전 5천년기~3천년기"
   sortYear: -4997
   regionUnits: [europe]
@@ -731,13 +731,13 @@
 - id: pre-wh-1599
   year: -7999
   title:
-    ko: "크셰미온키 선사 줄무늬 플린트 광산 (폴란드)"
+    ko: "크셰미온키, 선사시대의 줄무늬 플린트 광산 지역 (폴란드)"
   summary:
     ko: "기원전 3900~1600년 무렵, 신석기에서 청동기에 걸쳐 줄무늬 플린트(부싯돌)를 캐던 광산 네 곳이다. 갱과 구덩이 4,000여 개가 남아 있고, 플린트는 주로 도끼를 만드는 데 썼다."
   subjects: [prehistory]
   tags: [relic]
   sources: ["유네스코 세계유산 목록 1599 「Krzemionki Prehistoric Striped Flint Mining Region」", "위키데이터(좌표)"]
-  places: [{ name: "크셰미온키 선사 줄무늬 플린트 광산", at: [21.5023, 50.9680] }]
+  places: [{ name: "크셰미온키, 선사시대의 줄무늬 플린트 광산 지역", at: [21.5023, 50.9680] }]
   dateLabel: "기원전 3900~1600년 무렵"
   sortYear: -3899
   regionUnits: [europe]
@@ -811,13 +811,13 @@
 - id: pre-wh-1006
   year: -7999
   title:
-    ko: "스피엔느 신석기 플린트 광산 (벨기에)"
+    ko: "스피엔 신석기 플린트 광산 (벨기에)"
   summary:
     ko: "넓이 100ha가 넘는 신석기 플린트(부싯돌) 광산으로, 유럽에서 가장 크고 이른 옛 광산이다. 같은 시기의 마을과 이어져 있다."
   subjects: [prehistory]
   tags: [relic]
   sources: ["유네스코 세계유산 목록 1006 「Neolithic Flint Mines at Spiennes (Mons)」", "위키데이터(좌표)"]
-  places: [{ name: "스피엔느 신석기 플린트 광산", at: [3.9826, 50.4200] }]
+  places: [{ name: "스피엔 신석기 플린트 광산", at: [3.9826, 50.4200] }]
   dateLabel: "신석기"
   regionUnits: [europe]
 
@@ -837,13 +837,13 @@
 - id: pre-wh-1687
   year: -7999
   title:
-    ko: "고대 예리코 텔 에스술탄 (팔레스타인)"
+    ko: "고대 예리코/텔 에스술탄 (팔레스타인)"
   summary:
     ko: "성벽과 도랑, 탑을 갖춘 큰 정착 마을이 신석기 시대에 이미 있던 유적이다. 사람들이 한곳에 모여 살며 생업과 믿음이 바뀌어 간 모습을 보여 준다."
   subjects: [prehistory]
   tags: [relic]
   sources: ["유네스코 세계유산 목록 1687 「Ancient Jericho/Tell es-Sultan」", "위키데이터(좌표)"]
-  places: [{ name: "고대 예리코 텔 에스술탄", at: [35.4446, 31.8717] }]
+  places: [{ name: "고대 예리코/텔 에스술탄", at: [35.4446, 31.8717] }]
   dateLabel: "신석기"
   regionUnits: [middle-east]
 
@@ -863,12 +863,12 @@
 - id: pre-wh-1147
   year: -7999
   title:
-    ko: "로페-오칸다 생태계와 문화 경관 (가봉)"
+    ko: "로페 오칸다 생태계 및 잔존 문화 경관 (가봉)"
   summary:
     ko: "열대 우림과 사바나가 맞닿은 곳이다. 신석기와 철기 시대 유적, 암각화 1,800여 점이 남아 여러 민족이 오고우에강 골짜기를 따라 옮겨 간 길을 보여 준다."
   subjects: [prehistory]
   tags: [relic]
   sources: ["유네스코 세계유산 목록 1147 「Ecosystem and Relict Cultural Landscape of Lopé-Okanda」", "위키데이터(좌표)"]
-  places: [{ name: "로페-오칸다 생태계와 문화 경관", at: [11.5000, -0.5000] }]
+  places: [{ name: "로페 오칸다 생태계 및 잔존 문화 경관", at: [11.5000, -0.5000] }]
   dateLabel: "신석기·철기"
   regionUnits: [sub-saharan-africa]

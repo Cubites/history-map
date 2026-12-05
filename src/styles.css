@@ -128,6 +128,10 @@ button {
 .map-overlay .war-step-pin text { fill-opacity: 1; }
 .text-canvas, .text-canvas-canvas { pointer-events: none; }
 .text-canvas-canvas { display: block; }
+/* 국가유산 자리 표시(2026-12-04, 사본 시험 — HeritageLayer.tsx): 캔버스는 누름을 받지 않고 지도(WorldMap)가 판정한다. 자리 표시 위에서는 누를 수 있는 손 모양 */
+.heritage-spots, .heritage-spots-canvas { pointer-events: none; }
+.heritage-spots-canvas { display: block; }
+.world-map.on-heritage { cursor: pointer; }
 /* 이름표 누름 칸(2026-11-12): 글 밑에 깐 투명한 칸. 지도 위 다른 단추(전투 표시 등)보다 아래에 있다 */
 .label-hit { fill: transparent; pointer-events: all; cursor: pointer; }
 
@@ -252,10 +256,10 @@ button {
 .major-events { position: relative; flex-shrink: 0; }
 /* 단추는 아래 목록과 같은 바탕(--control-bg)에 붉은 테두리·글자(--front-line). 둘 다 어두운 화면에서 바뀐다(2026-10-28).
    올리면·목록이 열리면 바탕에 붉은색을 조금 섞는다 */
-.major-events-toggle { height: 32px; padding: 0 12px; border: 1.5px solid var(--front-line); border-radius: 6px; --ui-bg: var(--control-bg); color: var(--front-line); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
-@media (hover: hover) { .major-events-toggle:hover { --ui-bg: color-mix(in srgb, var(--front-line) 10%, var(--control-bg)); } }
-.major-events-toggle[aria-expanded='true'] { --ui-bg: color-mix(in srgb, var(--front-line) 18%, var(--control-bg)); }
-.major-events-toggle:focus-visible { outline: 2px solid var(--front-line); outline-offset: 2px; }
+.major-events-toggle { height: 32px; padding: 0 12px; border: 1.5px solid var(--mode-events-ink); border-radius: 6px; --ui-bg: var(--control-bg); color: var(--mode-events-ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
+@media (hover: hover) { .major-events-toggle:hover { --ui-bg: color-mix(in srgb, var(--mode-events) 10%, var(--control-bg)); } }
+.major-events-toggle[aria-expanded='true'] { --ui-bg: color-mix(in srgb, var(--mode-events) 18%, var(--control-bg)); }
+.major-events-toggle:focus-visible { outline: 2px solid var(--mode-events-ink); outline-offset: 2px; }
 /* 목록은 단추 아래에 떠서(absolute) 오른쪽 화살표 뜻을 밀지 않고 그 위를 덮는다(2026-10-28). 비치지 않게 불투명 바탕. 최대 높이는 MajorEvents.tsx가 지도 아래 끝까지로 맞춤 */
 .major-events-list { position: absolute; top: calc(100% + 6px); left: 0; z-index: 2; width: max-content; max-width: min(360px, calc(100vw - 32px)); max-height: 60vh; list-style: none; overflow-y: auto; margin: 0; padding: 4px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18); }
 .major-events-list button { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; width: 100%; padding: 6px 8px; border: none; border-radius: 4px; background: transparent; color: var(--fg); font: inherit; font-size: 14px; text-align: left; cursor: pointer; }
@@ -579,8 +583,8 @@ button {
    눈금은 막대 위에 그리고 평소에는 막대 두께 안(10px), 끄는 동안만 아래로 4px 튀어나온다(위 끝은 그대로, 14px). 두께는 모두 1px, AD 1만 3px. 누르는 영역(.map-yearbar-track)은 24px로 넓게 둔다 */
 .map-yearbar-track:focus-visible { outline: none; }
 .map-yearbar-track:focus-visible .map-yearbar-rail { border-color: var(--front-line); }
-.map-yearbar-rail { position: absolute; top: 50%; left: -5px; right: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--muted); border-radius: 5px; background: var(--control-bg); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.12); }
-.map-yearbar-fill { position: absolute; top: 50%; left: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--muted); border-right: none; border-radius: 5px 0 0 5px; background: var(--accent); opacity: 0.85; }
+.map-yearbar-rail { position: absolute; top: 50%; left: -5px; right: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--mode-color); border-radius: 5px; background: var(--control-bg); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15), 0 1px 3px rgba(0, 0, 0, 0.12); }
+.map-yearbar-fill { position: absolute; top: 50%; left: -5px; height: 10px; box-sizing: border-box; transform: translateY(-50%); border: 1px solid var(--mode-color); border-right: none; border-radius: 5px 0 0 5px; background: var(--accent); opacity: 0.85; }
 .map-yearbar-mark { position: absolute; top: 50%; width: 1px; height: 10px; transition: height 0.12s ease, top 0.12s ease; transform: translate(-50%, -50%); background: color-mix(in srgb, var(--fg) 55%, transparent); pointer-events: none; }
 .map-yearbar-mark:not(.m500) { display: none; } /* 눈금은 500년마다만(2026-10-28, 전에는 PC에서 100년마다) */
 .map-yearbar-mark.ad1 { width: 3px; background: color-mix(in srgb, var(--fg) 85%, transparent); }
@@ -684,8 +688,9 @@ button {
      단추가 판과 같은 바탕색을 따로 가지면, 밝은 사이트를 스스로 어둡게 덧칠하는 브라우저(삼성 브라우저)가 단추만 다른 색으로 바꿔 손잡이 부분과 판의 색이 갈렸다 */
   .panel.sheet .sheet-handle-bar { display: block; position: sticky; top: 0; z-index: 4; width: calc(100% + 24px); height: 22px; margin: 0 -12px; border-radius: 14px 14px 0 0; background: inherit; }
   .panel.sheet .sheet-handle { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; margin: 0; padding: 0; border: none; border-radius: inherit; background: transparent; cursor: grab; touch-action: none; }
-  .panel.sheet .sheet-handle::before { content: ''; width: 40px; height: 5px; border-radius: 3px; background: var(--muted); opacity: 0.55; }
-  .panel.sheet .sheet-handle:focus-visible { outline: 2px solid var(--front-line); outline-offset: -2px; }
+  /* 손잡이 막대 색은 지금 모드의 토글 색(--mode-color, 2026-12-04 운영자 지시). 모드를 바꾸면 토글처럼 서서히 바뀐다 */
+  .panel.sheet .sheet-handle::before { content: ''; width: 40px; height: 5px; border-radius: 3px; background: var(--mode-color); opacity: 0.85; transition: background-color 0.4s ease; }
+  .panel.sheet .sheet-handle:focus-visible { outline: 2px solid var(--mode-color); outline-offset: -2px; }
   .panel.sheet .panel-header-sticky { top: 22px; margin-top: 0; padding-top: 2px; }
   .app-footer { display: none; }
 
@@ -891,9 +896,9 @@ button {
   :root { --control-solid: #23272a; }
 }
 .major-events-toggle { --ui-bg: var(--control-bg); }
-.major-events-toggle:active { --ui-bg: color-mix(in srgb, var(--front-line) 10%, var(--control-bg)); }
-@media (hover: hover) { .major-events-toggle:hover { --ui-bg: color-mix(in srgb, var(--front-line) 10%, var(--control-bg)); } }
-.major-events-toggle[aria-expanded='true'] { --ui-bg: color-mix(in srgb, var(--front-line) 18%, var(--control-solid)); }
+.major-events-toggle:active { --ui-bg: color-mix(in srgb, var(--mode-events) 10%, var(--control-bg)); }
+@media (hover: hover) { .major-events-toggle:hover { --ui-bg: color-mix(in srgb, var(--mode-events) 10%, var(--control-bg)); } }
+.major-events-toggle[aria-expanded='true'] { --ui-bg: color-mix(in srgb, var(--mode-events) 18%, var(--control-solid)); }
 .map-regions button { --ui-bg: var(--control-bg); }
 .map-regions[data-open] button { --ui-bg: var(--control-solid); }
 
@@ -1250,3 +1255,83 @@ button {
 .ui-bg { position: absolute; inset: 0; z-index: -1; border-radius: calc(var(--ui-r, 6px) - var(--ui-bw, 1px)); background: var(--ui-bg); pointer-events: none; }
 .major-events-toggle { --ui-bw: 1.5px; }
 .mg-launch { --ui-r: 5px; --ui-bw: 1.5px; }
+
+/* ── 사건 ↔ 국가유산 화면 토글 (2026-12-03, 사본 시험, map/ModeToggle.tsx) ─────────────────
+   지도 위 가운데 알약 모양 단추 하나: [사건 (●━) 유산]. 동그란 손잡이가 왼쪽이면 사건 지도, 오른쪽이면 국가유산 화면.
+   높이는 '주요 전쟁' 단추와 같은 32px. 바탕은 다른 지도 단추처럼 안쪽 칸(.ui-bg)이 갖는다(삼성 브라우저 덧칠 대응).
+   2026-12-03 운영자 지시: 토글을 감싸는 영역을 고른 쪽 색으로 꽉 채운다(손잡이 왼쪽 = 사건 남색, 오른쪽 = 유산 자주).
+   색은 0.4초에 걸쳐 서서히 바뀐다. 글자·길 테두리·손잡이는 흰색(고른 쪽 이름은 진하게, 다른 쪽은 흐리게).
+   PC는 지도 맨 위, 휴대폰은 검색창 아래('주요 전쟁'과 같은 줄) */
+:root { --mode-events: #3b5b8a; --mode-heritage: #7b4f8e; --mode-events-ink: var(--mode-events); --mode-heritage-ink: var(--mode-heritage); }
+@media (prefers-color-scheme: dark) {
+  /* 어두운 화면의 글자·테두리(-ink)는 같은 계열의 밝은 색: 토글 색을 그대로 쓰면 어두운 바탕과 대비가 2.8:1뿐이라(2026-12-04 운영자 지시) */
+  :root { --mode-events: #4a6b9c; --mode-heritage: #85599b; --mode-events-ink: #8fa9d4; --mode-heritage-ink: #b48cc8; }
+}
+.mode-toggle { position: absolute; top: 12px; left: 50%; z-index: 5; transform: translateX(-50%); display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; box-sizing: border-box; border: 0; border-radius: 16px; --ui-r: 16px; --ui-bw: 0px; --mode-side: var(--mode-events); --ui-bg: var(--mode-side); isolation: isolate; background: transparent; color: rgba(255, 255, 255, 0.62); font: inherit; font-size: 14px; font-weight: 700; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
+.mode-toggle[aria-checked='true'] { --mode-side: var(--mode-heritage); }
+.mode-toggle > .ui-bg { transition: background-color 0.4s ease; }
+/* 모드 색 통일(2026-12-04 운영자 지시): 사건 모드는 토글의 사건 색, 유산 모드는 토글의 유산 색.
+   사건 모드 — '주요 전쟁' 단추의 글자·테두리(위 .major-events-toggle 규칙이 --mode-events를 씀), 연도 막대 테두리.
+   유산 모드 — 고른 권역 단추의 글자·테두리, 연도 막대 테두리, 막대 채움과 손잡이. .app의 data-mode는 App.tsx가 단다 */
+.app { --mode-color: var(--mode-events-ink); }
+.app[data-mode='heritage'] { --mode-color: var(--mode-heritage-ink); }
+.app[data-mode='heritage'] .map-regions button[aria-pressed='true'] { border-color: var(--mode-heritage-ink); color: var(--mode-heritage-ink); }
+.app[data-mode='heritage'] .map-yearbar-fill, .app[data-mode='heritage'] .map-yearbar-thumb { background: var(--mode-heritage); }
+.mode-toggle-name { transition: color 0.18s ease; }
+.mode-toggle-name[data-on] { color: #fff; }
+/* 손잡이가 오가는 길: 흰 테두리만 그린다(바탕을 두지 않아 덧칠 브라우저에서도 단추 바탕과 한 색) */
+.mode-toggle-track { position: relative; flex-shrink: 0; width: 34px; height: 20px; box-sizing: border-box; border: 1.5px solid rgba(255, 255, 255, 0.85); border-radius: 10px; }
+.mode-toggle-knob { position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); transition: transform 0.18s ease; }
+.mode-toggle[aria-checked='true'] .mode-toggle-knob { transform: translateX(14px); }
+.mode-toggle:active { --ui-bg: color-mix(in srgb, var(--mode-side) 85%, #fff); }
+@media (hover: hover) { .mode-toggle:hover { --ui-bg: color-mix(in srgb, var(--mode-side) 85%, #fff); } }
+.mode-toggle:focus-visible { outline: 2px solid var(--mode-side); outline-offset: 2px; }
+/* 움직임 줄이기 설정(윈도 '애니메이션 효과' 끔 등)에서는 손잡이 이동만 끈다. 색이 서서히 바뀌는 것은 움직임이 아니라 그대로 둔다 */
+@media (prefers-reduced-motion: reduce) { .mode-toggle-knob { transition: none; } }
+@media (max-width: 768px) {
+  .mode-toggle { top: 59px; }
+}
+/* 왼쪽 위 묶음('주요 전쟁' + 나라를 골랐을 때의 사건 화살표 뜻)은 토글 왼쪽까지만 쓴다(토글 반폭 66px + 사이 20px).
+   자리가 모자라면(휴대폰, 지도가 좁은 PC) 화살표 뜻이 '주요 전쟁' 단추 아래 줄로 내려간다 */
+.map-top-left { flex-wrap: wrap; max-width: calc(50% - 86px); }
+.map-top-left > .map-legend { flex-shrink: 0; } /* 아래 줄에서는 묶음 폭보다 넓어도 글을 꺾지 않는다(토글 아래로 지나감) */
+/* 좁은 휴대폰(폭 320px 등): 안쪽 여백·간격을 줄여 왼쪽 '주요 전쟁' 단추와 닿지 않게 */
+@media (max-width: 359px) {
+  .mode-toggle { gap: 6px; padding: 0 9px; }
+}
+
+/* 국가유산 모드의 정보창(2026-12-04, 사본 시험 — heritage/HeritagePanel.tsx).
+   나라를 고르지 않았을 때 나라 목록 자리의 탭 셋(나라·국가유산·생활상, 국가유산 탭 맨 위에 만든 나라 필터), 나라를 골랐을 때 사건 목록 자리의 탭 둘(가진 국가유산·이 나라의 국가유산).
+   탭은 나라 상세정보 탭(.tab-row)과 같은 모양, 목록 줄은 사건 블럭(.event*)을 다시 쓴다 */
+:root { --heritage-disputed: #c9792b; }
+.heritage-browser { margin-top: 4px; }
+.heritage-country { margin-top: 18px; }
+/* 휴대폰 폭에서 탭 이름(가진 국가유산 등)이 넘치면 낱말 단위로 두 줄 */
+.heritage-tabs .tab { padding: 6px 2px; word-break: keep-all; line-height: 1.35; }
+.heritage-list h3 { margin: 12px 0 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
+/* 만든 나라 필터(2026-12-04): 목록 제목 아래 한 줄에 슬롯(알약) 모양 셋. 고른 것은 유산 색으로 채운다.
+   바탕은 단추가 아닌 안쪽 칸(.ui-bg)이 갖는다(삼성 브라우저 덧칠 대응, 아래 '지도 단추의 바탕'과 같은 방식) */
+.heritage-filter { display: flex; flex-wrap: nowrap; gap: 6px; margin: 0 0 8px; }
+.heritage-filter-chip { position: relative; isolation: isolate; flex: 0 0 auto; height: 26px; padding: 0 11px; border: 1px solid var(--mode-heritage-ink); border-radius: 13px; --ui-r: 13px; --ui-bw: 1px; --ui-bg: transparent; background: transparent; color: var(--mode-heritage-ink); font: inherit; font-size: 12.5px; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.heritage-filter-chip[aria-checked='true'] { border-color: var(--mode-heritage); --ui-bg: var(--mode-heritage); color: #fff; }
+@media (hover: hover) { .heritage-filter-chip:not([aria-checked='true']):hover { --ui-bg: color-mix(in srgb, var(--mode-heritage) 12%, transparent); } }
+.heritage-filter-chip:focus-visible { outline: 2px solid var(--mode-heritage-ink); outline-offset: 2px; }
+.heritage-life h3 { margin: 12px 0 6px; font-size: 14px; }
+.heritage-life-empty { margin-top: 12px; }
+/* 시기 표기 글은 길 수 있어(예: "1534년 에스파냐인이 건설, 16~18세기 식민 시기 건축") 연도 자리에서 줄을 바꾼다 */
+.heritage .event-year { white-space: normal; max-width: 42%; font-weight: 600; font-size: 13px; }
+.heritage-maker { margin-left: 6px; font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+@media (hover: hover) { .heritage:hover { border-color: var(--accent); } }
+.heritage:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+/* 귀속 구분(노션 2.1.1): 블럭 왼쪽 띠 — 분명은 유산 모드 자주, 분쟁 중은 주황, 불명은 회색 점선. 조사하지 않은 것은 띠 없음 */
+.heritage-attr-clear { border-left: 3px solid var(--mode-heritage); }
+.heritage-attr-disputed { border-left: 3px solid var(--heritage-disputed); }
+.heritage-attr-unknown { border-left: 3px dashed var(--muted); }
+.heritage-details { margin-top: 6px; cursor: auto; }
+.heritage-facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; margin: 0 0 6px; font-size: 12.5px; }
+.heritage-facts > div { display: contents; }
+.heritage-facts dt { color: var(--muted); white-space: nowrap; }
+.heritage-facts dd { margin: 0; overflow-wrap: anywhere; }
+.heritage-moves { margin: 0 0 6px; padding-left: 1.2em; font-size: 12.5px; }
+.heritage-links { margin: 0 0 6px; }
+.event-sources a { color: inherit; text-decoration: underline; }
