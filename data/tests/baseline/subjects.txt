@@ -616,7 +616,6 @@ subjects national-representatives-1923 occupied-korea
 subjects national-representatives-1923 roc
 subjects navarre-castile-barcelona-824 cordoba-caliphate
 subjects neo-confucianism-1290 goryeo
-subjects neolithic prehistory
 subjects netherlands-gelderland-1536 holy-roman-empire
 subjects nevsky-1240 golden-horde
 subjects nevsky-1240 rus-principalities
@@ -665,7 +664,6 @@ subjects ostpolitik-1969 rok
 subjects otto-ii-iii-973 papal-states
 subjects ottoman-rumelia-1354 brankovic-lands
 subjects ottoman-rumelia-1354 eretnids
-subjects paleolithic prehistory
 subjects palman-daejanggyeong-1236 goryeo
 subjects pan-jin-chu-613bc eastern-zhou
 subjects panmunjom-2018 dprk

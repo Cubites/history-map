@@ -1357,7 +1357,18 @@ button {
 .heritage-filter-chip[aria-checked='true'] { border-color: var(--mode-heritage); --ui-bg: var(--mode-heritage); color: #fff; }
 @media (hover: hover) { .heritage-filter-chip:not([aria-checked='true']):hover { --ui-bg: color-mix(in srgb, var(--mode-heritage) 12%, transparent); } }
 .heritage-filter-chip:focus-visible { outline: 2px solid var(--mode-heritage-ink); outline-offset: 2px; }
-.heritage-life h3 { margin: 12px 0 6px; font-size: 14px; }
+/* 생활상 블럭(2026-12-06, 노션 2.1.1 "생활상 탭에 보이는 블럭"): 국가유산 줄 모양에 단위·갈래 꼬리표 한 줄.
+   '전체' 권역이면 권역마다 작은 제목. "이 무렵의 생활" 링크로 연 블럭(그 유산에 맞는 것)은 왼쪽 띠와 바탕으로 강조 */
+.life-region { margin: 10px 0 4px; font-size: 12.5px; font-weight: 700; color: var(--mode-heritage-ink); }
+.life-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; cursor: auto; }
+.life-tag { display: inline-block; padding: 0 6px; border: 1px solid var(--border); border-radius: 9px; background: transparent; color: var(--muted); font: inherit; font-size: 11.5px; line-height: 1.6; white-space: nowrap; }
+.life-unit { border-color: var(--mode-heritage-ink); color: var(--mode-heritage-ink); font-weight: 600; }
+button.life-tag { cursor: pointer; }
+@media (hover: hover) { button.life-tag:hover { background: color-mix(in srgb, var(--mode-heritage) 12%, transparent); } }
+.life-lit { border-left: 3px solid var(--mode-heritage); background: var(--highlight); }
+.era-block + .era-block { margin-top: 8px; }
+.era-block-title { margin: 6px 0 2px; font-size: 13px; font-weight: 600; }
+.era-block-title .life-tag { margin-left: 4px; font-weight: 500; vertical-align: 1px; }
 .heritage-life-empty { margin-top: 12px; }
 /* 시기 표기 글은 길 수 있어(예: "1534년 에스파냐인이 건설, 16~18세기 식민 시기 건축") 연도 자리에서 줄을 바꾼다 */
 .heritage .event-year { white-space: normal; max-width: 42%; font-weight: 600; font-size: 13px; }

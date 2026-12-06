@@ -1,0 +1,1589 @@
+# 생활상 블럭 — 사하라 이남 아프리카 권역 (노션 「전세계 사료 추가」 2.1.2 "시대 생활상 글", 자료 형식과 검사는 scripts/make-life.mjs)
+# 선사 블럭 1개: 「구석기 시대의 생활」의 세계 대목을 원문 그대로 옮김(셋째 문장은 원문의 한 문장을 마침표에서 나눈 앞 절)
+
+- id: ssa-paleolithic-first-people
+  unit: region
+  era: 구석기 시대
+  from: -3999999
+  to: -9700
+  topic: 생업·경제
+  title: 가장 오래된 사람의 흔적
+  text: "가장 오래된 사람의 흔적은 아프리카에서 나온다. 에티오피아 아와시강 하류에서는 약 400만 년 전까지 올라가는 인류 화석이, 탄자니아 응고롱고로에서는 약 360만 년 전의 발자국이 나왔다. 사람들은 돌을 깨뜨려 만든 도구로 사냥과 채집을 하며 옮겨 다녔다."
+  heritage: [pre-wh-10, pre-wh-39]
+  sources: ["유네스코 세계유산 목록"]
+# ── 본 조사 af-19c (2026-12-06) ──
+- id: af-19c-legitimate-commerce-cash-crops
+  unit: region
+  era: 아프리카 근대 전기(식민 분할 이전)
+  from: 1800
+  to: 1884
+  topic: 생업·경제
+  title: 노예 대신 야자유와 땅콩
+  text: "대서양 노예무역이 점차 막히던 19세기에 서아프리카에서는 수출용 농산물이 늘었다. 세네감비아 해안과 서수단에서는 땅콩이, 기니 해안의 숲 지대에서는 야자유가 주요 수출품이었고, 1880년대 이후에는 야생 고무 붐이 일었다. 이를 흔히 '합법 교역'이라 부르지만, 이 작물을 기르고 나르는 일에는 노예와 저당 잡힌 사람(전당 노동)의 노동이 널리 쓰였다."
+  heritage: []
+  sources: ["Cambridge Core, Journal of African History 논문, 서아프리카 수출 농업과 노예제·채무 노동의 쇠퇴(https://cambridge.org/core/product/BA61BCCB2402EFD99C2F6C0A935477DB/core-reader)", "Paul E. Lovejoy, 'Plantations in the Economy of the Sokoto Caliphate', Journal of African History 19-3(1978) (https://cambridge.org/core/journals/journal-of-african-history/article/plantations-in-the-economy-of-the-sokoto-caliphate/9722C361E92B3B5671C2B96D79B2590A)"]
+
+- id: af-19c-slavery-within-africa
+  unit: region
+  era: 아프리카 근대 전기(식민 분할 이전)
+  from: 1800
+  to: 1884
+  topic: 신분·가족
+  title: 해외 수출이 줄자 아프리카 안에서 늘어난 노예제
+  text: "해외로 팔려 나가는 노예가 줄어든 자리를 아프리카 안의 노예 노동이 메웠다. 소코토 칼리프국에서는 정복 무렵(1897~1903) 인구의 4분의 1에서 절반이 노예였다고 추산되고, 프랑스령 서아프리카는 1900년 무렵 30퍼센트가 넘었다는 추정이 있다. 동아프리카 해안에서는 노예 값이 내려 곡물과 코코넛 농사가 넓어졌고, 내륙에서 해안으로 사람을 옮기는 역내 거래가 커진 반면 해외 수출은 눈에 띄게 줄었다. 노예가 된 사람들의 처지는 지역과 일에 따라 크게 달랐다."
+  heritage: []
+  sources: ["Cambridge Core, Journal of African History 논문, 서아프리카 수출 농업과 노예제·채무 노동의 쇠퇴(https://cambridge.org/core/product/BA61BCCB2402EFD99C2F6C0A935477DB/core-reader)", "College Board AP Central, East Africa and the Indian Ocean Basin World Economy, 1760-1880, ch.2 'Zanzibar's Commercial Empire, 1800-1880'(https://apcentral.collegeboard.org/series/east-africa-indian-ocean-basin-world-economy-1760-1880/2-zanzibars-commercial-empire-1800-1880)"]
+
+- id: af-19c-sokoto-emirates-confederation
+  unit: country
+  entity: sokoto-caliphate
+  modern: [나이지리아]
+  era: 소코토 칼리프국
+  from: 1804
+  to: 1903
+  topic: 신분·가족
+  title: 술탄 아래 서른 개 에미르국
+  text: "우스만 단 포디오가 1804년 고비르에서 일으킨 지하드로 하우사 왕국들이 1808년까지 무너졌고, 1809년 수도 소코토가 세워졌다. 칼리프국은 술탄(신도의 지휘관)의 권위를 인정하는 에미르국들의 느슨한 연합이었으며, 19세기 중반에는 서른 개 에미르국이 있었다. 카노는 가장 부유하고 인구가 많았고 아다마와는 땅이 가장 넓었다. 1817년에는 오요 기병의 중심이던 북쪽 출신 무슬림 노예들이 반란을 일으켜 칼리프국에 충성을 맹세했다."
+  heritage: []
+  sources: ["Library of Congress, Nigeria: A Country Study, 'The Sokoto Caliphate'(https://countrystudies.us/nigeria/9.htm)", "Paul E. Lovejoy, 'Plantations in the Economy of the Sokoto Caliphate', Journal of African History 19-3(1978) (https://cambridge.org/core/journals/journal-of-african-history/article/plantations-in-the-economy-of-the-sokoto-caliphate/9722C361E92B3B5671C2B96D79B2590A)"]
+
+- id: af-19c-sokoto-plantations-textiles
+  unit: country
+  entity: sokoto-caliphate
+  modern: [나이지리아]
+  era: 소코토 칼리프국
+  from: 1817
+  to: 1903
+  topic: 생업·경제
+  title: 도시 곁의 노예 농장과 직물 지대
+  text: "소코토·카노·자리아 같은 큰 도시 둘레에는 전쟁에서 잡아 온 포로들이 일하는 농장(린지)이 세워졌고, 이는 초대 칼리프 무함마드 벨로의 시기에 자리 잡기 시작했다. 한 가지 수출 작물이 지배한 것은 아니었고, 사막 가장자리 곡물 시장에 낼 곡식이 중요했다. 남부 카노와 북부 자리아의 직물 지대도 이 시기에 넓어졌다. 시장 원리는 다른 지역 농장 경제보다 약했고, 땅은 잘게 쪼개지는 경향이 있었다."
+  heritage: []
+  sources: ["Paul E. Lovejoy, 'Plantations in the Economy of the Sokoto Caliphate', Journal of African History 19-3(1978) (https://cambridge.org/core/journals/journal-of-african-history/article/plantations-in-the-economy-of-the-sokoto-caliphate/9722C361E92B3B5671C2B96D79B2590A)", "Library of Congress, Nigeria: A Country Study, 'The Sokoto Caliphate'(https://countrystudies.us/nigeria/9.htm)"]
+
+- id: af-19c-zulu-amabutho-regiments
+  unit: country
+  entity: zulu
+  modern: [남아프리카 공화국]
+  era: 줄루 왕국
+  from: 1816
+  to: 1840
+  topic: 신분·가족
+  title: 연령 연대(아마부투)로 짜인 왕국
+  text: "샤카는 1816년 무렵 권력을 잡은 뒤 응구니계 여러 족장국을 정복과 협상으로 합쳤다. 짧은 찌르기 창(이클와)을 쓰고, 나이로 묶은 연령 연대(아마부투)를 상비군처럼 다시 편성한 것이 그의 군사 혁신으로 꼽힌다. 줄루 왕국은 무트와 연맹(딩기스와요 지배)이 무너진 자리에서 쿠아줄루나탈 해안에서 일어났으며, 패한 은드완드웨 사람들은 흩어져 다른 지역 혼란의 한 원인이 되었다."
+  heritage: []
+  sources: ["South African History Online, 'The Mfecane: understanding a period of transformation in Southern Africa'(https://www.sahistory.org.za/article/mfecane-understanding-period-transformation-southern-africa)", "South African History Online, 'The Great Trek 1835-1846'(https://sahistory.org.za/article/great-trek-1835-1846)"]
+
+- id: af-19c-mfecane-drought-trade
+  unit: area
+  area: "나탈·고원(Highveld) 일대(남아프리카 동부)"
+  modern: [남아프리카 공화국]
+  era: 음페카네 시기
+  from: 1815
+  to: 1840
+  topic: 생업·경제
+  title: 가뭄·상아 교역·음페카네 논쟁
+  text: "1800~1820년 무렵의 가뭄(1809~1823년이 특히 심했다)과 1815년 탐보라 화산 폭발의 영향, 물을 더 필요로 하는 옥수수 농사의 확대가 공동체를 취약하게 했다고 설명된다. 델라고아만 상아 교역과 목초지를 둘러싼 족장국 경쟁, 포르투갈 노예 교역·케이프 변경의 약탈이 겹쳐 사람들이 큰 지도자에게 의탁하거나 흩어졌다. 이 격변을 '음페카네'라 부르는 데 대해 1988년 줄리언 코빙은 유럽의 책임을 가린 개념이라고 비판했고, 다수 역사가는 샤카 한 사람 탓으로 보는 옛 설명도 코빙의 극단적 주장도 받아들이지 않는다. 이 시기 사망자 수와 인구 감소 추정은 학설이 갈리며, '빈 땅' 이론은 신화로 평가된다."
+  heritage: []
+  sources: ["South African History Online, 'The Mfecane: understanding a period of transformation in Southern Africa'(https://www.sahistory.org.za/article/mfecane-understanding-period-transformation-southern-africa)", "South African History Online, 'The Great Trek 1835-1846'(https://sahistory.org.za/article/great-trek-1835-1846)"]
+
+- id: af-19c-trekker-ox-wagons-homes
+  unit: area
+  area: "트란스오렌지·나탈(남아프리카 내륙)"
+  modern: [남아프리카 공화국]
+  era: 보어인 이주(대이주)
+  from: 1835
+  to: 1854
+  topic: 의식주
+  title: 소달구지와 두꺼운 벽의 집
+  text: "이주에 나선 보어인 대부분은 소 떼를 몰고 이동하던 반유목 목축 농가여서 세간을 달구지에 싣고 떠나기 쉬웠다. 가볍지만 짐을 많이 싣는 '카케베인 달구지'는 드라켄스버그 산을 내려갈 때 뒷바퀴를 빼고 나뭇가지를 묶어 제동했다. 정착지의 집은 벽이 두꺼운 네모꼴로 요새처럼 지었고, 습격을 받으면 남자들이 쏘는 동안 아내와 아이들이 여러 정을 장전했다. 이주의 바탕에는 '끝없이 더 많은 땅을 찾는' 농가의 생활 방식이 있었다."
+  heritage: []
+  sources: ["South African History Online, 'The Great Trek 1835-1846'(https://sahistory.org.za/article/great-trek-1835-1846)", "EBSCO Research Starters, 'South Africa's Great Trek Begins'(https://ebsco.com/research-starters/history/south-africas-great-trek-begins)"]
+
+- id: af-19c-trekker-labour-coercion
+  unit: area
+  area: "트란스오렌지·나탈(남아프리카 내륙)"
+  modern: [남아프리카 공화국]
+  era: 보어인 이주(대이주)
+  from: 1835
+  to: 1854
+  topic: 생업·경제
+  title: 이주 농가의 노동력 — 강제 노동과 인복셀링
+  text: "1828년 50호 조례로 코이코이인 등 비백인에게 법적 평등과 이동의 자유가 주어지고 1834년 노예제가 폐지되자, 강제 노동에 기대던 변경 농가는 일손 부족을 호소했다. 이주 뒤에는 현지 아프리카인이 값싼 노동력이 되었다. 일부 이주 농가는 페디인의 노동을 쓰고, 습격 때 붙잡은 수천 명의 아이를 '인복셀링'이라 부르는 도제로 부렸는데, 이는 아동 노예제와 비슷하다는 평가를 받는다. 땅은 족장이 내용을 다 이해하지 못한 조약이나 아주 적은 대가를 치른 거래로 얻은 경우도 있었다."
+  heritage: []
+  sources: ["South African History Online, 'The Great Trek 1835-1846'(https://sahistory.org.za/article/great-trek-1835-1846)", "EBSCO Research Starters, 'South Africa's Great Trek Begins'(https://ebsco.com/research-starters/history/south-africas-great-trek-begins)"]
+
+- id: af-19c-trekker-reformed-faith
+  unit: area
+  area: "트란스오렌지·나탈(남아프리카 내륙)"
+  modern: [남아프리카 공화국]
+  era: 보어인 이주(대이주)
+  from: 1835
+  to: 1854
+  topic: 신앙·풍습
+  title: 목사 없는 칼뱅파 신앙생활
+  text: "보어인의 정체성은 네덜란드계 방언과 네덜란드 개혁교회 신앙에 기대 있었다. 이주 행렬에는 동행하려는 개혁교회 목사가 없었는데도 칼뱅파 신앙은 일상에 깊게 남았다. 1838년 12월 9일 블러드강 전투를 앞두고 이주민들은 예배를 올려 승리를 빌었고, 훗날 아프리카너 민족주의자들은 이 일을 '서약의 날'로 기념했다. 이 기억이 이주를 개척 신화로 높이는 한편 아프리카인에게는 토지 수탈과 노동 강제의 시기였다는 평가도 병존한다."
+  heritage: []
+  sources: ["South African History Online, 'The Great Trek 1835-1846'(https://sahistory.org.za/article/great-trek-1835-1846)", "EBSCO Research Starters, 'South Africa's Great Trek Begins'(https://ebsco.com/research-starters/history/south-africas-great-trek-begins)"]
+
+- id: af-19c-ethiopia-neftegna-gebbar
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 에티오피아 제국(테워드로스~메넬리크)
+  from: 1855
+  to: 1914
+  topic: 신분·가족
+  title: 교회 땅 세금에서 남부의 병사 정착민과 가바르까지
+  text: "테워드로스 2세(재위 1855~1868)는 총독과 재판관을 봉급받는 임명직으로 바꾸고 상비군을 만들려 했으나, 교회 땅에 세금을 매기고 몰수해 교회와 등을 졌다. 1878년 셰와의 메넬리크는 티그라이의 요하네스 4세에게 공물을 바치는 대신 셰와 남쪽에서 자유로운 활동을 인정받았고, 1880년대부터 서남쪽으로 정복을 넓혔고, 정복지에는 병사 정착민(네프테냐)이 봉급 대신 배정받은 공물 바치는 농민(가바르)을 부렸다. 현지 오로모 유력자(발라바트)는 아랫자리로 밀려났다."
+  heritage: []
+  sources: ["Library of Congress, Ethiopia: A Country Study, 'Ethiopia 1855-1889'(https://countrystudies.us/ethiopia/14.htm)", "Etana H. Dinka, \"'Eating A Country': The Dynamics of State-Society Encounters in Qellem, Western Ethiopia, 1908-33\", Journal of African History 63-2(2022), pp.159-177 (https://www.cambridge.org/core/product/B1AF600E7CFD387A621DD72AE4B49536/core-reader)"]
+
+- id: af-19c-zanzibar-clove-plantations
+  unit: country
+  entity: sultanate-of-zanzibar
+  modern: [탄자니아]
+  era: 오만·잔지바르 술탄 시기
+  from: 1810
+  to: 1873
+  topic: 생업·경제
+  title: 정향 농장과 본토에서 온 노예
+  text: "정향은 1810년대 도입됐다는 설과 1830년대라는 설이 있으나, 잔지바르와 펨바에서 대농장이 퍼진 것은 1822년 모레즈비 조약 이후 노예가 싸지면서다. 1835~1845년이 정점이었고, 지나친 재배로 1840년대 말 값이 무너졌다. 농장 일은 본토에서 들여온 노예가 맡았고, 수확철에 일손이 많이 필요해 농장주들은 땅과 노예를 함께 쌓아 갔다. 캐러밴 교역으로 번 돈을 정향 농장에 넣는 아랍 상인도 있었다."
+  heritage: []
+  sources: ["College Board AP Central, East Africa and the Indian Ocean Basin World Economy, 1760-1880, ch.2 'Zanzibar's Commercial Empire, 1800-1880'(https://apcentral.collegeboard.org/series/east-africa-indian-ocean-basin-world-economy-1760-1880/2-zanzibars-commercial-empire-1800-1880)", "EBSCO Research Starters, 'Zanzibar Outlaws Slavery'(https://www.ebsco.com/research-starters/law/zanzibar-outlaws-slavery)"]
+
+- id: af-19c-east-africa-caravan-ivory
+  unit: area
+  area: "동아프리카 해안과 내륙(탄자니아)"
+  modern: [탄자니아]
+  era: 스와힐리 해안과 대상 교역
+  from: 1800
+  to: 1880
+  topic: 생업·경제
+  title: 상아를 나르던 대상로와 인도 상인의 돈
+  text: "잔지바르의 무역은 19세기 전반 거의 다섯 배로 늘었고, 그 주역은 상아였다. 사이이드 사이드(재위 1806~1856)는 1822년까지 스와힐리 도시 대부분을 복속시켰고, 인도 상인이 빌려 주는 신용이 아랍 상인의 선박과 대상 운영을 뒷받침했다. 1850년대 무렵 해마다 1만 명이 넘는 노예가 바가모요를 거쳐 잔지바르 시장으로 들어왔고, 일부는 탕가니카 호수 가까운 내륙에서 왔다. 술탄의 힘은 해안에 그쳐, 1870년대 바르가시가 니암웨지 족장 미람보를 친 원정은 실패했다."
+  heritage: []
+  sources: ["College Board AP Central, East Africa and the Indian Ocean Basin World Economy, 1760-1880, ch.2 'Zanzibar's Commercial Empire, 1800-1880'(https://apcentral.collegeboard.org/series/east-africa-indian-ocean-basin-world-economy-1760-1880/2-zanzibars-commercial-empire-1800-1880)", "EBSCO Research Starters, 'Zanzibar Outlaws Slavery'(https://www.ebsco.com/research-starters/law/zanzibar-outlaws-slavery)"]
+
+- id: af-19c-zanzibar-enslaved-majority
+  unit: country
+  entity: sultanate-of-zanzibar
+  modern: [탄자니아]
+  era: 오만·잔지바르 술탄 시기
+  from: 1830
+  to: 1897
+  topic: 신분·가족
+  title: 주민 대부분이 노예였던 섬
+  text: "1830~1873년 잔지바르 시장에서 팔린 사람은 60만 명가량으로 추정된다. 1873년 바르가시가 노예 수출을 금지했지만 이미 섬에 있는 사람과 그 자녀는 계속 노예로 남았고, 단속은 느슨해 노예 수는 오히려 늘었다. 1895년 영국 추산으로는 섬 주민 약 20만 명 가운데 4분의 3 정도가 노예였다. 1897년 4월 6일 법령이 노예제를 폐지하고 소유주에게 보상했지만, 자유를 얻으려면 주거와 생계 증명 등 신청 절차가 필요했고 첫 1년에 절차를 마친 사람은 약 10퍼센트였다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Zanzibar Outlaws Slavery'(https://www.ebsco.com/research-starters/law/zanzibar-outlaws-slavery)", "College Board AP Central, East Africa and the Indian Ocean Basin World Economy, 1760-1880, ch.2 'Zanzibar's Commercial Empire, 1800-1880'(https://apcentral.collegeboard.org/series/east-africa-indian-ocean-basin-world-economy-1760-1880/2-zanzibars-commercial-empire-1800-1880)"]
+
+- id: af-19c-freetown-recaptives-krio
+  unit: country
+  entity: british-sierra-leone
+  modern: [시에라리온]
+  era: 시에라리온 식민지
+  from: 1808
+  to: 1896
+  topic: 신분·가족
+  title: 프리타운의 재포획 아프리카인과 크리오
+  text: "1807년 영국이 노예무역을 금지한 뒤 프리타운은 노예선 단속 기지가 되어, 1808년부터 해마다 수백에서 수천 명이 풀려났고 대부분 그곳에 머물렀다. 이들은 아프리카 각지에서 왔고 고향과 끊긴 채 영국식 생활을 일부 받아들이며 연안 교역을 키웠다. 1787년의 첫 정착, 1792년 노바스코샤에서 온 약 1,200명, 1800년대 자메이카에서 온 마룬들이 먼저 있었고, 이들과 섞여 크리오 언어와 정체성이 자랐다. 영어가 공용어가 되었고, 1827년 교회선교회가 세운 푸라베이 칼리지는 서아프리카 서구식 고등 교육의 중심이 되었다."
+  heritage: []
+  sources: ["Encyclopedia.com, 'Sierra Leone'(https://www.encyclopedia.com/places/africa/sierra-leone-political-geography/sierra-leone)", "South African History Online, 'Sierra Leone'(https://sahistory.org.za/place/sierra-leone)"]
+
+- id: af-19c-liberia-settler-hardship
+  unit: country
+  entity: liberia
+  modern: [라이베리아]
+  era: 라이베리아 정착 시기
+  from: 1820
+  to: 1847
+  topic: 의식주
+  title: 열병과 식량난 속의 정착
+  text: "1820년 해방 흑인 88명가량이 시에라리온 가까운 셰르브로섬에 먼저 정착했으나 늪지의 말라리아로 많이 죽어 케이프 메수라도(훗날 몬로비아)로 옮겼다. 식민협회가 약속한 6개월 지원은 늘 지켜지지 않아 이주민은 질병과 식량·땅 부족에 시달렸고, 1823~24년에는 땅과 배급을 두고 지도자 애시먼에게 반발했다. 1833년에 건너간 찰스턴의 목수 토머스 브라운은 가족을 잃고 14개월 안에 돌아왔다. 그래도 1838년에는 여러 정착지가 합쳐 최대 약 2만 명이 되었고 1847년 독립을 선포했다."
+  heritage: []
+  sources: ["Office of the Historian, U.S. Department of State, 'Founding of Liberia, 1816-1862'(https://history.state.gov/milestones/1830-1860/liberia)", "Encyclopedia.com, 'American Colonization Society'(https://www.encyclopedia.com/history/united-states-and-canada/us-history/american-colonization-society)"]
+
+- id: af-19c-liberia-land-and-neighbours
+  unit: country
+  entity: liberia
+  modern: [라이베리아]
+  era: 라이베리아 정착 시기
+  from: 1821
+  to: 1847
+  topic: 신분·가족
+  title: 원주민에게서 얻은 땅과 이주민 사회
+  text: "식민협회 대리인들은 현지 족장에게 땅을 팔라고 압박했고, 1821년 스톡턴은 위협 아래 300달러 못 되는 물품으로 케이프 메수라도의 땅을 얻었다고 전한다. 바사인에게서도 설득과 위협으로 땅을 얻었다. 1822년 11월에는 이주민과 현지인이 무력 충돌했고, 뒤의 평화 조약으로 안정이 왔지만 반감과 충돌은 이어졌다. 이주민은 대부분 자유 흑인이었고 일부는 불법 노예선에서 구출된 아프리카인이었다."
+  heritage: []
+  sources: ["Office of the Historian, U.S. Department of State, 'Founding of Liberia, 1816-1862'(https://history.state.gov/milestones/1830-1860/liberia)", "Encyclopedia.com, 'American Colonization Society'(https://www.encyclopedia.com/history/united-states-and-canada/us-history/american-colonization-society)"]
+# ── 본 조사 af-aksum-ghana (2026-12-06) ──
+- id: af-aksum-coinage-gold-silver-bronze
+  unit: country
+  entity: aksum
+  modern: [에티오피아, 에리트레아]
+  era: 악숨 왕국
+  from: 300
+  to: 600
+  topic: 생업·경제
+  title: 왕의 이름을 새긴 악숨의 주화
+  text: "악숨은 약 300년 동안 자기 주화를 찍었는데, 고대 사하라 이남 아프리카에서 이런 나라는 악숨뿐이라고 설명된다. 청동이나 은 바탕에 금을 입힌 것이 많고, 왕의 얼굴과 함께 그리스어와 게즈어 문구가 새겨졌다. 주화 덕분에 왕들의 순서를 따라갈 수 있고, 값을 매겨 사고파는 교역이 홍해 항구와 고원 도시에서 일상이었음을 짐작하게 한다. 수출은 금·상아·코뿔소 뿔·향료·흑요석, 수입은 직물·유리·철·올리브유·포도주였다."
+  heritage: [wh-15]
+  sources: ["Library of Congress, Ethiopia: A Country Study, 'The Aksumite State' (https://countrystudies.us/ethiopia/5.htm)", "Kingdom of Aksum, EBSCO Research Starters (https://ebsco.com/research-starters/history/kingdom-aksum)"]
+
+- id: af-aksum-stelae-royal-memorials
+  unit: country
+  entity: aksum
+  modern: [에티오피아, 에리트레아]
+  era: 악숨 왕국
+  from: 200
+  to: 400
+  topic: 신앙·풍습
+  title: 죽은 왕을 기리는 돌기둥
+  text: "악숨의 왕들은 죽으면 통돌 하나를 깎아 세운 석비로 기려졌고, 석비는 여러 층의 건물을 본뜬 모양이다. 가장 큰 것은 약 33미터였으나 지금은 쓰러져 부서졌고, 무게가 500톤을 넘는 돌도 있었다. 지금 서 있는 것은 악숨에 하나, 20세기 전반 이탈리아의 에티오피아 침공 때 로마로 옮겨진 하나 가운데 둘뿐이다. 석비 둘레에는 석조 궁전과 공공건물이 있어, 도시가 석재 건축을 오래 다듬어 온 곳임을 보여 준다."
+  heritage: [wh-15]
+  sources: ["Kingdom of Aksum, EBSCO Research Starters (https://ebsco.com/research-starters/history/kingdom-aksum)", "Library of Congress, Ethiopia: A Country Study, 'The Aksumite State' (https://countrystudies.us/ethiopia/5.htm)"]
+
+- id: af-aksum-plough-negusa-nagast
+  unit: country
+  entity: aksum
+  modern: [에티오피아, 에리트레아]
+  era: 악숨 왕국
+  from: 300
+  to: 600
+  topic: 신분·가족
+  title: 쟁기 농사 위의 왕 중의 왕
+  text: "악숨은 쟁기 농사가 일찍 자리 잡은 북에티오피아 고원에서 자랐다. 왕은 '왕 중의 왕'(느구사 나가스트)이라 불렸는데, 이는 조공을 바치는 여러 작은 나라의 통치자를 거느린다는 뜻이다. 정복한 곳의 토착 지배자를 그대로 두고 공물을 받는 방식이었다고 하며, 이 칭호는 20세기 중반까지 에티오피아 통치자들이 이어 썼다. 곡물 종류나 농민의 처지를 자세히 알려 주는 개설 자료는 적다."
+  heritage: [wh-15]
+  sources: ["Library of Congress, Ethiopia: A Country Study, 'The Aksumite State' (https://countrystudies.us/ethiopia/5.htm)", "Kingdom of Aksum, EBSCO Research Starters (https://ebsco.com/research-starters/history/kingdom-aksum)"]
+
+- id: af-aksum-red-sea-loss-highland-retreat
+  unit: country
+  entity: aksum
+  modern: [에티오피아, 에리트레아]
+  era: 악숨 왕국
+  from: 570
+  to: 960
+  topic: 생업·경제
+  title: 바닷길을 잃고 고원으로 물러선 악숨
+  text: "6~7세기에 악숨은 남서 아라비아와 홍해 연안 대부분을 잃었고, 6세기 후반 사산 페르시아가 예멘을 차지하면서 이 지역 통제는 사실상 끝났다. 페르시아가 비잔티움령 이집트를 공격해 홍해 교역망도 더 어지러워졌다. 해외 항구와 끊긴 악숨은 내륙 고원으로 물러나며 8~12세기에 걸쳐 길게 쇠퇴했고, 사람들의 중심지는 점차 남쪽으로 옮겨 갔다."
+  heritage: [wh-15]
+  sources: ["Library of Congress, Ethiopia: A Country Study, 'The Aksumite State' (https://countrystudies.us/ethiopia/5.htm)", "Kingdom of Aksum, EBSCO Research Starters (https://ebsco.com/research-starters/history/kingdom-aksum)"]
+
+- id: af-nobatia-conversion-faras
+  unit: country
+  entity: nobatia
+  modern: [수단, 이집트]
+  era: 노바티아
+  from: 540
+  to: 625
+  topic: 신앙·풍습
+  title: 노바티아의 개종과 콥트 교회
+  text: "메로에 왕국 뒤에 나일강 북부에 생긴 노바티아는 파라스를 도읍으로 삼았고, 전사 귀족이 옛 메로에 주민을 다스렸다. 궁정 관리들은 비잔티움 궁정을 본떠 그리스식 직함을 썼다. 전승은 540년 무렵 비잔티움 황후 테오도라가 보낸 선교사가 복음을 전했다고 하지만, 그전에 이집트 콥트 선교사들이 활동했을 수도 있다. 누비아 교회는 이집트의 단성론 기독교를 받아들여 알렉산드리아 콥트 총대주교의 권위 아래 놓였고, 이집트에서 서품한 주교들이 상당한 세속 권력도 행사했다."
+  heritage: []
+  sources: ["Library of Congress, Sudan: A Country Study, 'Christian Nubia' (https://countrystudies.us/sudan/5.htm)", "Christian Nubia and Muslim Egypt Sign Treaty, EBSCO Research Starters (https://www.ebsco.com/research-starters/history/christian-nubia-and-muslim-egypt-sign-treaty)"]
+
+- id: af-alodia-soba-meroitic-heirs
+  unit: country
+  entity: alodia
+  modern: [수단]
+  era: 알로디아
+  from: 580
+  to: 1000
+  topic: 신분·가족
+  title: 소바의 전사 귀족과 메로에 주민
+  text: "알로디아는 옛 메로에 중심지에 자리한 남쪽 왕국으로 도읍은 소바였다. 이곳에서도 전사 귀족이 메로에 시대부터 살아온 주민을 다스렸고, 궁정 관리는 그리스식 직함을 썼다. 알로디아는 노바티아와 마쿠리아보다 늦게 580년 무렵 기독교로 개종했다고 전해진다. 개종은 세 왕국이 543~580년경에 차례로 이루어졌다는 설명이 일반적이다."
+  heritage: []
+  sources: ["Library of Congress, Sudan: A Country Study, 'Christian Nubia' (https://countrystudies.us/sudan/5.htm)", "Christian Nubia and Muslim Egypt Sign Treaty, EBSCO Research Starters (https://www.ebsco.com/research-starters/history/christian-nubia-and-muslim-egypt-sign-treaty)"]
+
+- id: af-makuria-matrilineal-succession
+  unit: country
+  entity: makuria
+  modern: [수단, 이집트]
+  era: 마쿠리아
+  from: 700
+  to: 1200
+  topic: 신분·가족
+  title: 여성이 왕위 계승권을 전한 누비아
+  text: "기독교 누비아 왕국들에서는 상속이 어머니 쪽 혈통을 따랐다. 왕위 계승권은 여성을 통해 전해졌으므로, 왕족이 아닌 유능한 전사도 계승권을 가진 여성과 혼인하면 왕으로 지명될 수 있었다. 이는 메로에의 모계 전통과 이어지는 풍습으로 설명된다. 교회는 왕권에 신성한 정당성을 주었고 왕은 교회의 이익을 지켰으며, 마쿠리아에서는 주교 임명에 왕의 승인이 필요했다."
+  heritage: []
+  sources: ["Library of Congress, Sudan: A Country Study, 'Christian Nubia' (https://countrystudies.us/sudan/5.htm)", "Christian Nubia and Muslim Egypt Sign Treaty, EBSCO Research Starters (https://www.ebsco.com/research-starters/history/christian-nubia-and-muslim-egypt-sign-treaty)"]
+
+- id: af-makuria-schools-languages
+  unit: country
+  entity: makuria
+  modern: [수단, 이집트]
+  era: 마쿠리아
+  from: 700
+  to: 1200
+  topic: 신앙·풍습
+  title: 수도원 학교와 누비아 글자
+  text: "이집트에서 교육받은 성직자들이 문해 교육을 맡았고, 수도원과 대성당에는 학교가 있었다. 전례에 쓰이던 그리스어는 차츰 누비아어로 바뀌었는데, 누비아어는 메로에 문자와 콥트 문자의 요소를 합친 고유 글자로 적었다. 콥트어도 교회와 세속 사회에서 널리 쓰였고 12세기까지 말로 쓰이는 그리스어 지식의 흔적이 남아 있다. 7세기 이후에는 특히 장사에서 아랍어의 비중이 커졌고, 성경과 행정 문서에도 고대 누비아어가 쓰였다."
+  heritage: []
+  sources: ["Library of Congress, Sudan: A Country Study, 'Christian Nubia' (https://countrystudies.us/sudan/5.htm)", "Christian Nubia and Muslim Egypt Sign Treaty, EBSCO Research Starters (https://www.ebsco.com/research-starters/history/christian-nubia-and-muslim-egypt-sign-treaty)"]
+
+- id: af-makuria-baqt-slaves-grain
+  unit: country
+  entity: makuria
+  modern: [수단, 이집트]
+  era: 마쿠리아
+  from: 652
+  to: 1276
+  topic: 생업·경제
+  title: 바크트 조약 아래의 누비아 교역
+  text: "640년 아랍의 이집트 정복 뒤 충돌이 이어지다 652년 무렵 마쿠리아 왕 칼리두루트가 이집트 총독과 화평을 맺었고, 이 약정이 바크트이다. 개설 자료에 따르면 누비아는 해마다 남자 노예 400명을 보내고 이집트는 말과 포도주, 곡물·렌틸콩·직물을 내놓았으며, 교환은 필라에 남쪽 국경 도시 알카스르에서 이루어졌다. 노예와 가축이 누비아의 주된 수출품이었고 누비아 군인은 이집트 군대에 용병으로 나갔다. 바크트는 여러 번 어겨졌으면서도 1275년까지 상당한 평화를 유지한 것으로 평가된다."
+  heritage: []
+  sources: ["Christian Nubia and Muslim Egypt Sign Treaty, EBSCO Research Starters (https://www.ebsco.com/research-starters/history/christian-nubia-and-muslim-egypt-sign-treaty)", "Library of Congress, Sudan: A Country Study, 'Christian Nubia' (https://countrystudies.us/sudan/5.htm)"]
+
+- id: af-ghana-gold-salt-tax
+  unit: country
+  entity: ghana-empire
+  modern: [모리타니, 말리, 세네갈]
+  era: 가나 제국
+  from: 830
+  to: 1076
+  topic: 생업·경제
+  title: 금과 소금을 거쳐 가는 길목의 세금
+  text: "3세기에 낙타가 서사하라에 들어오며 사하라 횡단 교역이 정기적으로 이루어졌고, 금·소금·상아가 오갔다. 가나는 서아프리카 금산지 북쪽에서 이 길을 쥐고 부를 쌓았다. 11세기 아랍 지리학자 알바크리는 소금 수입에 금 1디나르, 수출에 2디나르의 세금이 매겨졌다고 전한다. 북쪽에서는 말·직물·칼 같은 물건이 들어왔다."
+  heritage: []
+  sources: ["The Ghana Empire, Lumen Learning, Western Civilization / World Civilization (https://courses.lumenlearning.com/suny-hccc-worldcivilization/chapter/the-ghana-empire/)", "7a. Kingdom of Ghana, Lumen Learning, World History (https://courses.lumenlearning.com/worldhistory/chapter/7a-kingdom-of-ghana/)"]
+
+- id: af-ghana-twin-towns-sacred-grove
+  unit: country
+  entity: ghana-empire
+  modern: [모리타니, 말리]
+  era: 가나 제국
+  from: 830
+  to: 1076
+  topic: 의식주
+  title: 왕의 구역과 상인의 구역
+  text: "수도는 사하라 가장자리의 쿰비 살레로 추정되며, 알바크리(1067~1068년)는 두 도시가 이어진 모습을 적었다. 한쪽은 석벽으로 둘러싸인 왕의 구역으로 궁전과 신성한 숲이 있었고, 소닌케 종교 의식을 맡은 사제들이 살았으며 찾아온 무슬림 관리를 위한 모스크가 하나 있었다. 다른 쪽은 우물과 채소밭이 있는 상업 구역으로 모스크가 열두 개였고 학자·서기·법학자와 무슬림 상인이 모여 살았다. 두 구역 사이에는 집들이 이어져 있었다고 전한다."
+  heritage: []
+  sources: ["The Ghana Empire, Lumen Learning, Western Civilization / World Civilization (https://courses.lumenlearning.com/suny-hccc-worldcivilization/chapter/the-ghana-empire/)"]
+
+- id: af-ghana-king-court-muslim-officials
+  unit: country
+  entity: ghana-empire
+  modern: [모리타니, 말리, 세네갈]
+  era: 가나 제국
+  from: 830
+  to: 1076
+  topic: 신분·가족
+  title: 왕의 법정과 이슬람 관리
+  text: "왕은 전쟁 지도자이자 교역을 감독하는 최고 권력자로, 매일 법정을 열어 백성의 민원을 들었다고 한다. 정복한 곳은 복종과 납세 여부에 따라 자치를 허용하거나 총독을 보내 지켜보았고, 9세기 말 알야쿠비는 여러 '왕'이 왕의 권위 아래 있다고 적었다. 알바크리의 시대에는 재무관과 통역관을 비롯한 많은 관리가 무슬림이었다. 이들의 기록은 외부 관찰자의 것이라 왕의 공정함을 칭송하는 투가 강하다."
+  heritage: []
+  sources: ["The Ghana Empire, Lumen Learning, Western Civilization / World Civilization (https://courses.lumenlearning.com/suny-hccc-worldcivilization/chapter/the-ghana-empire/)", "7a. Kingdom of Ghana, Lumen Learning, World History (https://courses.lumenlearning.com/worldhistory/chapter/7a-kingdom-of-ghana/)"]
+
+- id: af-jenne-jeno-tell-walled-cluster
+  unit: area
+  area: "중부 니제르 내륙 삼각주(말리)"
+  modern: [말리]
+  era: 악숨·가나 시대
+  from: 400
+  to: 900
+  topic: 의식주
+  title: 흙 언덕 위의 젠네-제노 집들
+  text: "중부 니제르의 범람원에서는 사람들이 흙벽돌 집의 잔해와 생활 쓰레기가 쌓인 인공 언덕(텔) 위에 마을을 세워 침수를 피했다. 젠네-제노는 12개 유적이 모인 군집으로 합친 넓이가 51.2헥타르였고, 기원후 400년경부터 군집이 뚜렷해졌다. 600~800년경에는 약 33헥타르에 이르러 둘레 2킬로미터, 너비 3.3미터의 흙벽돌 성벽에 둘러싸였다. 각 유적이 기능이 달랐고 서로 다른 전문 집단이 독립성을 지니고 함께 살았을 것으로 해석된다."
+  heritage: [wh-116]
+  sources: ["Roderick J. McIntosh·Susan Keech McIntosh, 'Forgotten Tells of Mali', Expedition 25권 2호 (1983), Penn Museum (https://www.penn.museum/sites/expedition/forgotten-tells-of-mali/)"]
+
+- id: af-jenne-jeno-rice-fish-cattle
+  unit: area
+  area: "중부 니제르 내륙 삼각주(말리)"
+  modern: [말리]
+  era: 악숨·가나 시대
+  from: 400
+  to: 900
+  topic: 생업·경제
+  title: 쌀·물고기·소와 사하라의 구리
+  text: "범람원은 야생 아프리카 쌀이 자라기에 알맞았고, 오늘날 이곳에서는 보조 어민이 물고기를 잡고 풀라니 목축민이 건기에 소와 양을 몰고 오는데, 연구자들은 옛 생업도 비슷했으리라고 본다. 기원전 200년경부터 철을 제련했고, 광석은 델타 밖에서 들여왔다. 기원후 400년경에는 1,000킬로미터 넘게 떨어진 사하라의 구리가, 600~800년경에는 남쪽 광산의 금 장신구가 들어왔다. 내보낸 물건은 식량과 수공품으로 추정되나 직접 증거는 아직 없다."
+  heritage: [wh-116]
+  sources: ["Roderick J. McIntosh·Susan Keech McIntosh, 'Forgotten Tells of Mali', Expedition 25권 2호 (1983), Penn Museum (https://www.penn.museum/sites/expedition/forgotten-tells-of-mali/)"]
+
+- id: af-middle-niger-craft-guilds
+  unit: area
+  area: "중부 니제르 내륙 삼각주(말리)"
+  modern: [말리]
+  era: 악숨·가나 시대
+  from: 400
+  to: 1000
+  topic: 신분·가족
+  title: 장인 집단의 서열과 따로 사는 대장장이
+  text: "오늘날 말리 중부에는 석공, 대장장이와 도공, 직공, 가죽 장인, 구전 역사를 전하는 그리오 같은 장인 집단이 서열을 이루어 산다. 대장장이는 남성, 도공은 여성이며 두 집단은 서로 다른 조합에 속하고, 마술적 능력이 있다고 여겨져 마을의 따로 떨어진 구역에서 살며 사회적으로 거리를 두게 된다. 조사자들은 이런 조합이 옛 도시들의 분업이 이어진 것일 수 있다고 가설을 세웠으며, 이는 현재의 관찰에서 거슬러 올라간 추정이다."
+  heritage: []
+  sources: ["Roderick J. McIntosh·Susan Keech McIntosh, 'Forgotten Tells of Mali', Expedition 25권 2호 (1983), Penn Museum (https://www.penn.museum/sites/expedition/forgotten-tells-of-mali/)"]
+
+- id: af-swahili-shanga-first-mosques
+  unit: area
+  area: "동아프리카 해안 북부 샹가(케냐)"
+  modern: [케냐]
+  era: 악숨·가나 시대
+  from: 780
+  to: 1000
+  topic: 신앙·풍습
+  title: 흙벽 모스크에서 산호 모스크로
+  text: "샹가의 금요 모스크 아래에서는 780~1000년 사이 아홉 번의 재건 흔적이 나왔다. 처음에는 촘촘히 박은 기둥에 진흙 벽을 바른 작은 모스크였고, 850년경에는 작은 미흐랍이 있었으며, 920년 무렵 암초에서 캔 산호로 다시 지었다. 이는 해안에 무슬림 공동체가 8세기 중엽부터 있었음을 보여 주는 증거로 꼽힌다. 마을의 집도 오래도록 가는 나무와 진흙으로 지었고, 석재 집은 1250년 이후에야 늘었다."
+  heritage: []
+  sources: ["Stephanie Wynne-Jones·Jeffrey Fleisher, 'The Eastern African Coast', The Oxford Handbook of Islamic Archaeology (2021), 377~394쪽 (https://eprints.whiterose.ac.uk/id/eprint/167641/1/OHIA_4.1.pdf)"]
+
+- id: af-swahili-tumbe-shell-beads
+  unit: area
+  area: "펨바 섬 툼베(탄자니아)"
+  modern: [탄자니아]
+  era: 악숨·가나 시대
+  from: 600
+  to: 950
+  topic: 생업·경제
+  title: 집안 살림과 먼 교역을 함께한 툼베
+  text: "펨바 섬의 툼베는 7~10세기 무렵의 마을로, 먼 곳의 물건을 다루는 교역에 활발히 관여했다. 조개구슬을 수출용으로 만들었을 가능성이 있고, 그 일은 마을 집안 단위의 살림 경제 안에서 이루어진 것으로 보인다. 뚜렷한 사회 계층 분화는 나타나지 않았고 도시로 이어지지도 않았으며, 살림 경제와 장거리 교역이 몇 세기 동안 안정되게 균형을 이루었다고 해석된다. 후대 스와힐리 교역 도시의 전신이라기보다 독자적인 마을로 평가해야 한다는 주장이다."
+  heritage: []
+  sources: ["Jeffrey Fleisher·Adria LaViolette, 'The early Swahili trade village of Tumbe, Pemba Island, Tanzania, AD 600-950', Antiquity 87권 338호 (2013), 1151~1168쪽 (https://www.cambridge.org/core/journals/antiquity/article/early-swahili-trade-village-of-tumbe-pemba-island-tanzania-ad-600950/96E5356A34B749A056921E27371A05A0)", "Stephanie Wynne-Jones·Jeffrey Fleisher, 'The Eastern African Coast', The Oxford Handbook of Islamic Archaeology (2021) (https://eprints.whiterose.ac.uk/id/eprint/167641/1/OHIA_4.1.pdf)"]
+
+- id: af-limpopo-schroda-herds-ivory
+  unit: area
+  area: "림포포 중류 계곡(남아프리카 공화국)"
+  modern: [남아프리카 공화국]
+  era: 악숨·가나 시대
+  from: 900
+  to: 1100
+  topic: 생업·경제
+  title: 슈로다의 가축·사냥·상아
+  text: "샤셰와 림포포 강이 만나는 곳의 슈로다 마을(900~1100년경)은 가축 우리와 살림터, 깊은 쓰레기터와 제의·공예 구역을 갖추고 있었다. 소·양·염소가 고기와 젖, 가죽을 꾸준히 대 주었고 야생 포유류와 새, 파충류, 물고기도 사냥하거나 잡았다. 비가 불규칙한 땅이라 이렇게 여러 방식을 섞는 것이 위험을 나누는 길이었다고 해석된다. 상아·가죽을 내고 유리구슬·조개를 받는 인도양 교역이 이 마을을 거쳤고 상아 팔찌도 만들었다."
+  heritage: [wh-1099]
+  sources: ["Annie R. Antonites, 'Animal diversity and procurement strategies at Schroda, Limpopo Valley, South Africa', Koedoe 66권 2호 (2024) (https://scielo.org.za/pdf/koedoe/v66n2/08.pdf)"]
+
+- id: af-limpopo-zhizo-k2-identity
+  unit: area
+  area: "림포포 중류 계곡(남아프리카 공화국)"
+  modern: [남아프리카 공화국]
+  era: 악숨·가나 시대
+  from: 900
+  to: 1300
+  topic: 신분·가족
+  title: 지조 사람들과 K2 사람들
+  text: "9세기 말~10세기에 지조 토기를 쓰는 마을들이 림포포 남쪽에 생겼고, 코끼리 상아와 해안 교역의 기회가 큰 이유였다고 본다. 11세기 무렵 K2 토기를 쓰는 새 주민이 와서 K2에 도읍을 세우고 교역망과 정치를 대략 200~250년간 쥐었다. 1000년 이후 지조 사람 상당수는 서쪽 보츠와나로 옮겼으나 일부는 남아 K2 양식을 토기에 받아들이면서도 두 세기 동안 따로 정체성을 지켰고, 이후 K2·마푼구브웨 사회에 섞였다. 마푼구브웨 도읍은 1270~1320년경이다."
+  heritage: [wh-1099]
+  sources: ["Annie R. Antonites, 'Animal diversity and procurement strategies at Schroda, Limpopo Valley, South Africa', Koedoe 66권 2호 (2024) (https://scielo.org.za/pdf/koedoe/v66n2/08.pdf)"]
+# ── 본 조사 af-colonial (2026-12-06) ──
+- id: af-gold-coast-cocoa-farmers
+  unit: country
+  entity: british-gold-coast
+  modern: [가나]
+  era: 식민 시대
+  from: 1914
+  to: 1957
+  topic: 생업·경제
+  title: 카카오 농민과 코코아 수출
+  text: "황금해안에서는 1878년 카카오 묘목이 들어온 뒤 카카오가 내륙 농민이 처음 맛본 환금 작물이 되었고, 1920년대 브라질 카카오가 병으로 줄자 이 식민지 경제의 기둥이 되었다. 재배는 대체로 아프리카인 농민의 손에 있었고, 농민들은 친족 관계망을 회사처럼 써서 남부 가나 넓은 땅으로 카카오 밭을 넓혔다. 1920년대에 세계 생산량의 절반 넘게를 내놓았고, 1947년에는 농민을 돕고 판매를 안정시킨다는 취지로 코코아 마케팅 위원회가 세워졌다. 다만 수입 소비재가 들어와 토착 수공업을 밀어내고, 농민이 식량 작물보다 수출 작물에 쏠리는 일도 함께 있었다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Ghana: A Country Study, 'Economic and Social Development'·'Colonial' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/gh/ghanacountrystud00berr_0/ghanacountrystud00berr_0_djvu.txt)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-west-africa-tax-cash-crop-railway
+  unit: area
+  area: "영국·프랑스령 서아프리카(나이지리아·가나·세네갈 등)"
+  modern: [나이지리아, 가나, 세네갈]
+  era: 식민 시대
+  from: 1914
+  to: 1945
+  topic: 생업·경제
+  title: 세금을 내려고 작물을 팔고 철도를 놓던 서아프리카
+  text: "서아프리카 식민 정부는 팜유·땅콩·면화·코코아 같은 수출 작물을 늘리고 본국의 공산품을 사게 하는 구조를 만들었다. 토지·농산물·집(hut)에 세금을 매기고 새 화폐로 내게 해서, 농민이 식량 작물을 시장에 내다 팔거나 임금 일에 나서게 했다. 해안과 생산지를 잇는 철도는 수천 명의 강제 동원으로 놓였고 그 과정에서 많은 사람이 죽었다고 개설 교재는 전한다. 1929년 영국이 이그보 사회에 직접세를 매기려 하자 이그보 여성들이 영국이 세운 워런트 추장들을 겨냥해 '여성 전쟁'으로 맞섰다."
+  heritage: []
+  sources: ["Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)", "Library of Congress Federal Research Division, Ghana: A Country Study, 'Economic and Social Development' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/gh/ghanacountrystud00berr_0/ghanacountrystud00berr_0_djvu.txt)"]
+- id: af-french-west-africa-indigenat-citizens
+  unit: area
+  area: "프랑스령 서아프리카(세네갈·코트디부아르 등)"
+  modern: [세네갈, 코트디부아르]
+  era: 식민 시대
+  from: 1914
+  to: 1945
+  topic: 신분·가족
+  title: 신민과 시민 사이 — 원주민 법제와 제1차 세계대전 징집
+  text: "프랑스령 서아프리카에서는 다카르에 총독부를 둔 연방 아래 대부분의 주민이 프랑스의 '신민'으로 분류되어, 행정관이 재판 없이 최대 2년의 강제 노동을 선고할 수 있는 원주민 법제(앵디제나)를 받았다. 프랑스 시민이 되려면 세네갈의 네 자치시(생루이·고레·뤼피스크·다카르) 출생 같은 까다로운 조건이 따랐고, 1937년 무렵 1,500만 명 가운데 시민은 8만 명뿐이었으며 7만 8천 명이 그 네 도시 출생자였다. 제1차 세계대전 때는 약 21만 1천 명이 모집되어 16만여 명이 유럽에서 싸웠고, 공식 전사자 2만 4천여 명은 실제보다 적게 잡힌 수치로 여겨진다. 징집된 남성의 가족을 위한 대책은 충분하지 않아 1915년부터 곳곳에서 저항이 일었다."
+  heritage: []
+  sources: ["Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-west-africa-wartime-city-growth
+  unit: area
+  area: "영국령 서아프리카 항구 도시(라고스·아크라 등)"
+  modern: [나이지리아, 가나]
+  era: 식민 시대
+  from: 1939
+  to: 1950
+  topic: 의식주
+  title: 두 배로 커진 라고스와 아크라
+  text: "제2차 세계대전 동안 서아프리카 항구 도시에는 일자리를 찾는 사람이 몰려 많은 도시의 인구가 두 배 넘게 늘었다. 라고스는 1939년 약 10만 명에서 1950년 약 23만 명으로, 아크라는 1941년 약 7만 명에서 1948년 약 16만 6천 명으로 커졌다고 개설 교재는 적는다. 아프리카인은 과밀한 빈민 주거지에 살았고 유럽인은 포장도로와 정원이 있는 넓은 구역에 따로 살았다. 학교를 마치고도 일자리를 얻지 못한 젊은이가 처음으로 도시의 한 계층을 이루었고, 물가가 오르자 노동조합이 나이지리아에서 5개에서 70개로 늘었다."
+  heritage: []
+  sources: ["Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-independent-churches-prophets
+  unit: region
+  era: 식민 시대
+  from: 1914
+  to: 1960
+  topic: 신앙·풍습
+  title: 선교 교회를 떠난 아프리카 독립 교회와 예언자들
+  text: "식민 시대 서아프리카와 중부 아프리카에서는 선교 교회가 아프리카인 지도자를 밀어내자 아프리카인이 직접 이끄는 교회가 갈라져 나왔다. 서아프리카에서는 1920년까지 아프리카인이 통제하는 교회가 열네 곳 넘게 생겼고, 아프리카 이름으로 세례를 주고 성경을 현지어로 옮겼다. 윌리엄 웨이드 해리스는 1912년부터 코트디부아르·라이베리아·황금해안에서 설교했고, 서부 나이지리아의 알라두라(기도하는 사람들) 운동은 1918~19년 독감 유행 속에서 시작되었다. 콩고에서는 1921년 시몽 킴방구가 세운 교회가 수많은 추종자를 모아 벨기에 당국이 위협으로 여겼다."
+  heritage: []
+  sources: ["Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)", "Library of Congress Federal Research Division, Zaire: A Country Study, 'Nationalist Awakenings' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/za/zairecountrystud00medi_0/zairecountrystud00medi_0_djvu.txt)", "Library of Congress Federal Research Division, Ghana: A Country Study, 'Syncretic Religions' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/gh/ghanacountrystud00berr_0/ghanacountrystud00berr_0_djvu.txt)"]
+- id: af-mission-schools-limits
+  unit: region
+  era: 식민 시대
+  from: 1914
+  to: 1960
+  topic: 신앙·풍습
+  title: 선교 학교가 맡은 교육과 그 한계
+  text: "식민 시대 아프리카의 학교는 대부분 선교 단체가 세웠고 정부는 보조금으로 지원했다. 벨기에령 콩고는 1906년 교황청과의 협정으로 가톨릭 선교회에 초등·직업 교육을 맡겼고, 독립 무렵 초등 학령 아동의 약 70퍼센트가 학교에 다녔지만 학교 대부분은 2학년 과정뿐이었으며 중등 학생은 초등의 2퍼센트에 그쳤다. 북로디지아에서는 광산도 철도도 사회 서비스를 충분히 대지 않아 소수 선교 학교의 초등 과정이 교육의 전부였고, 프랑스령 서아프리카에서 중등학교가 있는 곳은 세네갈뿐이었다. 케냐에서는 선교 학교를 나온 루오·루히아 지식인이 단체를 만들어 세금과 처우 문제를 다루었다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Zaire: A Country Study, 'The Apparatus of Control' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/za/zairecountrystud00medi_0/zairecountrystud00medi_0_djvu.txt)", "Library of Congress Federal Research Division, Zambia: A Country Study, 'Historical Setting' (archive.org, DTIC ADA080107, https://archive.org/details/DTIC_ADA080107)", "Library of Congress Federal Research Division, Kenya: A Country Study, 'Historical Setting' (archive.org, DTIC ADA147503, https://archive.org/details/DTIC_ADA147503)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-congo-free-state-rubber-quotas
+  unit: country
+  entity: congo-free-state
+  modern: [콩고 민주 공화국]
+  era: 콩고 자유국
+  from: 1885
+  to: 1908
+  topic: 신분·가족
+  title: 고무·상아 할당과 콩고 자유국의 강제 노동
+  text: "레오폴 2세의 개인 영지였던 콩고 자유국은 철도 건설과 고무·상아 채집, 군대 모집 모두에 강제 노동을 썼다. 국가 관리와 현지인 앞잡이(카피타)는 할당량을 채우려고 필요한 만큼 힘을 쓸 권한이 있었고 수입이 거둔 양에 비례했기 때문에, 폭력이 제도로 굳어졌다. 저항하는 추장은 쫓겨나고 국가가 세운 '허수아비 추장'으로 바뀌었으며 곳곳에서 반란이 일었다. 개신교 선교사들이 학대를 알리고 1904년 콩고 개혁 협회가 생기면서 비난이 커져, 1908년 벨기에가 이 땅을 넘겨받아 벨기에령 콩고로 만들었다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Zaire: A Country Study, 'The Leopoldian Legacy' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/za/zairecountrystud00medi_0/zairecountrystud00medi_0_djvu.txt)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-belgian-congo-compelled-crops
+  unit: country
+  entity: belgian-congo
+  modern: [콩고 민주 공화국]
+  era: 식민 시대
+  from: 1908
+  to: 1960
+  topic: 생업·경제
+  title: 강제 작물과 모집 노동, 농민 정착촌
+  text: "벨기에령 콩고의 식민 헌장은 강제 노동을 금지했고 고무 등의 강제 납품은 1912년까지 멈췄지만, 1930년대 대공황 전까지 광산과 농장은 강제와 다름없는 방식으로 노동자를 모집했다. 1917년부터 행정부는 농민에게 면화처럼 수출하거나 광산·도시에 댈 작물을 지정해 재배하게 했다. 1930년대에는 개량 농법을 보급하는 국립 기관이 생겼고, 농민을 정착촌(파이사나)으로 옮겨 환금 작물을 늘리게 했다. 정착촌은 비교적 성공했으나 독립 뒤 대부분 무너졌다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Zaire: A Country Study, 'Belgian Paternalism' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/za/zairecountrystud00medi_0/zairecountrystud00medi_0_djvu.txt)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-belgian-congo-labor-camps-welfare
+  unit: country
+  entity: belgian-congo
+  modern: [콩고 민주 공화국]
+  era: 식민 시대
+  from: 1908
+  to: 1960
+  topic: 의식주
+  title: 노동 캠프의 먹거리와 복지, 그리고 통행 금지
+  text: "벨기에령 콩고에서는 광산·농장 회사가 아프리카 노동자를 모집하고 노동 캠프에서 먹을 식량 생산과 사회 서비스를 직접 맡는 폭넓은 재량을 가졌다. 반관반민 기구가 의료·주택·가족 수당을 대고 여성을 위한 사회관(푸아예 소시오)을 운영해 '요람에서 무덤까지' 돌본다는 온정주의 정책이 펼쳐졌다. 그 뒷면은 일상의 통제여서, 도시에는 경찰 감시와 통행 금지가 있었고 아프리카인의 술 구입은 1955년까지 금지되었다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Zaire: A Country Study, 'Belgian Paternalism'·'The Apparatus of Control' 절 (https://tile.loc.gov/storage-services/master/frd/frdcstdy/za/zairecountrystud00medi_0/zairecountrystud00medi_0_djvu.txt)"]
+- id: af-kenya-white-highlands-land
+  unit: country
+  entity: british-kenya
+  modern: [케냐]
+  era: 식민 시대
+  from: 1902
+  to: 1950
+  topic: 생업·경제
+  title: 백인 고원과 줄어든 아프리카인의 땅
+  text: "케냐에서는 1902년 법령으로 유럽인에게 긴 임대 토지를 내주고, 아프리카인에게는 1년짜리 임시 점유권만 허용했다. 임대 기간은 1915년 999년으로 늘어 사실상 영구 소유가 되었고, 그때까지 가장 좋은 농지는 대부분 유럽인 손에 넘어갔다. 마사이 보호구는 조약으로 영구 보장되었다고 했지만 1913년 북쪽 집단이 라이키피아 고원에서 옮겨졌고, 난디 보호구에서는 1919년 가장 좋은 땅 약 44제곱킬로미터가 영국 참전 군인의 정착지로 쓰였다. 1930년대 말 입법으로 약 4만 3천 제곱킬로미터의 '백인 고원' 경계가 정해졌고 그 안의 아프리카인 토지 권리는 보상 여부와 관계없이 소멸했다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Kenya: A Country Study, 'Historical Setting' (archive.org, DTIC ADA147503, https://archive.org/details/DTIC_ADA147503)"]
+- id: af-kenya-hut-tax-kipande-carrier-corps
+  unit: country
+  entity: british-kenya
+  modern: [케냐]
+  era: 식민 시대
+  from: 1914
+  to: 1950
+  topic: 신분·가족
+  title: 인두세·키판데·짐꾼 부대
+  text: "케냐의 오두막세와 인두세는 세수뿐 아니라 아프리카인이 정착민 농장에서 일하도록 만들려는 목적이 있었지만, 자급 농사가 가능한 사람들은 세금 낼 돈을 벌 한두 달만 일하고 돌아갔다. 1915년 법으로 정하고 1920년 시행된 키판데는 모든 성인 남성이 지니는 등록증으로 일한 기간·임금·고용주 평가를 적었고, 잃어버리면 무거운 처벌을 받았다. 제1차 세계대전 때는 약 15만 명이 짐꾼 부대로 모집·징집되어 4만 명 넘게 숨졌고 1918년에는 기근도 겹쳤다. 정착민 농장에서 살던 키쿠유 소작·거주 노동자 약 16만 명은 1949년 퇴거 압박에 한마음으로 맞섰다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Kenya: A Country Study, 'Historical Setting' (archive.org, DTIC ADA147503, https://archive.org/details/DTIC_ADA147503)"]
+- id: af-south-africa-land-acts-tenants
+  unit: country
+  entity: south-africa
+  modern: [남아프리카 공화국]
+  era: 연방 시기
+  from: 1913
+  to: 1960
+  topic: 생업·경제
+  title: 1913년 토지법과 소작인의 퇴거
+  text: "1913년 원주민 토지법은 국토의 약 7~7.5퍼센트만을 아프리카인 보호구로 정하고 그 밖에서는 아프리카인이 땅을 살 수 없게 했다. 백인 농장에서 지대를 내고 농사짓거나 분익 소작을 하던 아프리카인은 노동 소작이나 임금 노동으로 바뀌거나 보호구로 옮겨야 했고, 솔 플라체는 연 100파운드를 벌던 소작인이 월 30실링에 아내와 소까지 부려지는 조건을 받고 거절하자 하루 만에 쫓겨난 사례를 기록했다. 1936년 법으로 보호구는 국토의 약 10~13퍼센트(문서마다 다름)로 늘었지만, 좁은 구획은 가족이 먹기엔 모자라 도시·광산 노동에 나서게 하는 인력 저수지 구실을 했다."
+  heritage: []
+  sources: ["South African History Online, 'Control: 1910-1948' (https://sahistory.org.za/article/control-1910-1948)", "South African History Online, 'Land, Labour and Apartheid' (https://sahistory.org.za/article/land-labour-and-apartheid)"]
+- id: af-south-africa-migrant-labour-families
+  unit: country
+  entity: south-africa
+  modern: [남아프리카 공화국, 모잠비크, 잠비아]
+  era: 연방 시기
+  from: 1910
+  to: 1960
+  topic: 신분·가족
+  title: 광산으로 떠난 남자들과 보호구에 남은 여성들
+  text: "아프리카인에게 세금을 현금으로 내게 하자, 젊은 남성은 가족을 두고 광산·농장·도시로 잠시 일하러 나갔다가 돌아오는 이주 노동이 굳어졌다. 광산 노동자는 남아프리카뿐 아니라 모잠비크·짐바브웨·잠비아에서도 왔고, 보호구의 농사는 아내와 아이들에게 맡겨졌다. 보호구의 땅은 가족을 먹이기에는 모자라되 남성을 광산에서 떼어 놓지 못할 만큼만 주도록 설계되었다는 평가가 있다. 남아 있던 여성들은 감리교 여성 모임에서 기도회로 빈곤을 이야기하다가 조직을 키워, 여성에게까지 통행증을 확대하려는 시도에 맞선 거리 시위에 나섰다."
+  heritage: []
+  sources: ["South African History Online, 'Land, Labour and Apartheid' (https://sahistory.org.za/article/land-labour-and-apartheid)", "South African History Online, 'Control: 1910-1948' (https://sahistory.org.za/article/control-1910-1948)", "Library of Congress Federal Research Division, Zambia: A Country Study, 'Historical Setting' (archive.org, DTIC ADA080107, https://archive.org/details/DTIC_ADA080107)"]
+- id: af-german-sw-africa-herero-nama-camps
+  unit: country
+  entity: german-south-west-africa
+  modern: [나미비아]
+  era: 독일령 시기
+  from: 1904
+  to: 1915
+  topic: 신분·가족
+  title: 헤레로·나마 학살과 수용소 강제 노동
+  text: "독일령 남서아프리카의 식민 행정은 백인 정착 식민지를 세우고 땅을 잃은 원주민을 권리 없는 노동력으로 쓰려는 구상이었다. 1904년 1월 헤레로가 봉기하자 로타르 폰 트로타 사령관이 10월 2일 헤레로를 쏘아 내쫓겠다는 이른바 절멸 명령을 내렸고, 이어 나마도 9월에 봉기했다. 1904~1908년에 헤레로의 약 80퍼센트, 나마의 절반 넘게가 목숨을 잃어 20세기 첫 집단 학살로 꼽힌다. 살아남은 이들은 수용소에 갇혀 항만·철도 노동에 동원되었고, 1905년 6월 스와코프문트 수용소 사망률은 20퍼센트에 이르렀으며 샤크 섬 수용소에서는 수감자의 70퍼센트 넘게 숨졌다."
+  heritage: []
+  sources: ["Kronos 34호(2008), 'Streams of blood and streams of money': new perspectives on the annihilation of the Herero and Nama peoples of Namibia, 1904-1908 (SciELO South Africa, https://www.scielo.org.za/scielo.php?pid=S0259-01902008000100014&script=sci_arttext)", "Montreal Holocaust Museum, Genocide of the Herero and Nama in Namibia (https://www.education-genocide.ca/en/genocides/genocide-of-the-herero-and-nama-in-namibia/)"]
+- id: af-nyasaland-chilwa-cotton-fish
+  unit: country
+  entity: nyasaland
+  modern: [말라위]
+  era: 식민 시대
+  from: 1923
+  to: 1935
+  topic: 생업·경제
+  title: 칠와 호수의 어민과 면화에 맞선 섬 사람들
+  text: "니아살랜드 식민 정부는 1923년 호수 지역 보고서에서 쌀·면화·고무를 농민이 세금을 낼 환금 작물로 꼽았고, 대공황 속에서는 말라붙은 칠와 호수 바닥에 면화를 심게 해 식민지 경제를 살리려 했다. 그러나 치시 섬 사람들은 면화 재배를 성공적으로 거부했고, 신선한 생선과 말린 생선을 파는 어업으로 살아가며 이주민을 끌어들였다. 대공황으로 로디지아 농장이나 남아프리카 광산에 일하러 가는 길도 좁아졌다. 호수가 줄고 이주민이 몰리자 지방 당국은 물고기가 산란하러 거슬러 오르도록 하천 막기를 감시하게 했다."
+  heritage: []
+  sources: ["Nagoli, J. et al., 'Coping with the Double Crisis: Lake Chilwa Recession and the Great Depression on Chisi Island in Colonial Malawi, 1930-1935', Human Ecology 45(1) (2017) (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5323478/)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-northern-rhodesia-copperbelt-towns
+  unit: country
+  entity: northern-rhodesia
+  modern: [잠비아]
+  era: 식민 시대
+  from: 1924
+  to: 1960
+  topic: 의식주
+  title: 구리 광산 도시의 분리된 주거
+  text: "북로디지아에서는 1920년대 후반부터 구리가 식민지 경제를 이끌었고, 1930년경 광산에서 일하는 아프리카인 약 2만 2천 명이 임금 노동자의 3분의 1을 차지했다. 새 광산 도시로 몰린 아프리카인의 주택은 수요를 따라가지 못했고, 분리되어 시골 집보다도 열악한 경우가 많았다. 1930년대 중반에는 능력 있는 남성의 절반 넘게가 고향 밖에서 일했는데, 남로디지아 농장과 탕가니카 금광, 남아프리카 광산으로 간 사람도 많았다. 광산 도시가 커지며 철도 연선과 구리 지대가 나머지 지방과 크게 벌어지는 이중 경제가 생겼다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Zambia: A Country Study, 'Historical Setting' (archive.org, DTIC ADA080107, https://archive.org/details/DTIC_ADA080107)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-portuguese-angola-indigenas-forced-labor
+  unit: country
+  entity: portuguese-angola
+  modern: [앙골라]
+  era: 식민 시대
+  from: 1926
+  to: 1960
+  topic: 신분·가족
+  title: 원주민(인디헤나)과 동화인, 반년 무임금 노동
+  text: "1926~1933년 포르투갈 법은 아프리카인을 '원주민(인디헤나)'으로 따로 규정하고, 포르투갈어를 하고 상공업에 종사하며 포르투갈 시민처럼 사는 사람만 '동화인(아시밀라두)'으로 인정했다. 인디헤나 남성은 인두세를 내야 했고 낼 돈이 없으면 해마다 반년을 정부를 위해 임금 없이 일해야 했으며 신분증을 지녀야 했다. 1950년 앙골라의 아프리카인 약 400만 명 가운데 동화인은 3만 1천 명도 안 되었고, 초등 교육조차 거의 방치되어 동화인이 되기가 더욱 어려웠다. 강제 노동은 1950년대 말까지도 이어졌고, 이를 폭로한 군인 엔히크 갈방은 반역죄로 체포되었다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Angola: A Country Study, 'Historical Setting' (archive.org, DTIC ADA234415, https://archive.org/details/DTIC_ADA234415)", "Nwando Achebe, 'Colonial Rule in West Africa', WASSCE History Textbook 8장 (https://wasscehistorytextbook.com/wp-content/uploads/2023/11/08-colonial-rule.pdf)"]
+- id: af-liberia-firestone-rubber-wages
+  unit: country
+  entity: liberia
+  modern: [라이베리아]
+  era: 라이베리아 공화국
+  from: 1926
+  to: 1960
+  topic: 생업·경제
+  title: 파이어스톤 고무 농장과 첫 임금 노동
+  text: "라이베리아는 1926년 미국 파이어스톤사에 100만 에이커를 99년간 빌려 주고 에이커당 연 6센트와 총수입 1퍼센트의 세금을 받기로 했고, 이 계약으로 파이어스톤은 세계 최대 고무 농장을 갖게 되었다. 이 회사는 약 2만 명의 라이베리아인을 고용했고, 오랫동안 크루·바이·바사 사람들이 임금 시장 경제에 가장 먼저 들어온 집단이었다. 농장에서 일한 수만 명이 처음 임금 노동을 경험했고 회사가 열대 의학 연구도 후원했다. 국제연맹 조사단은 이 농장 밖에서는 현대 보건 시설이 거의 없다고 지적했다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Liberia: A Country Study (archive.org, DTIC ADA159331, https://archive.org/details/DTIC_ADA159331)", "Fred van der Kraaij, Liberia: From the Love of Liberty to Paradise Lost, ASC Occasional Publication 21 (Leiden: African Studies Centre, https://archive.org/details/liberia-book)"]
+- id: af-liberia-fernando-po-contract-labor
+  unit: country
+  entity: liberia
+  modern: [라이베리아]
+  era: 라이베리아 공화국
+  from: 1905
+  to: 1936
+  topic: 신분·가족
+  title: 페르난도 포 계약 노동과 담보 노동
+  text: "라이베리아는 1905년부터 스페인령 페르난도 포 섬 카카오 농장에 노동자를 계약으로 보냈고, 1914년 스페인과 조약으로 이를 공식화했다. 대부분 크루 사람으로 추장이 머릿수 대가를 받고 넘겼으며, 2년 계약의 임금은 몬로비아에 모았다가 돌아온 뒤 지급되었다. 1920년대 수요가 늘자 정부 고위층이 낀 조직이 생겼고, 1930년 국제연맹 크리스티 조사단 보고서는 이를 강제 징발에 가담한 행위이자 담보 노동(포니지)이 노예제의 한 형태라고 비판했다. 킹 대통령과 얀시 부통령이 사임했고 강제 노동은 금지되었으며 담보 노동은 서서히 없어졌다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Liberia: A Country Study, 'Liberia and the League of Nations' 절 (archive.org, DTIC ADA159331, https://archive.org/details/DTIC_ADA159331)", "Fred van der Kraaij, Liberia: From the Love of Liberty to Paradise Lost, ASC Occasional Publication 21 (Leiden: African Studies Centre, https://archive.org/details/liberia-book)"]
+- id: af-ethiopia-landlords-tenants-tax
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 에티오피아 제국
+  from: 1914
+  to: 1955
+  topic: 생업·경제
+  title: 북부의 리스트·굴트와 남부의 소작인, 농민이 진 세금
+  text: "에티오피아 북부·중부 고원의 농민은 대대로 상속하는 땅 권리(리스트)를 갖되 귀족과 교회가 수확의 일부와 노역을 받을 권리(굴트)를 쥐고 있었다. 메넬리크 2세가 정복한 남부에서는 땅이 이론상 황제 것이어서 아므하라 관리와 병사가 땅을 나눠 갖고 현지 농민은 권리가 훨씬 적은 소작인으로 밀려났다. 하일레 셀라시에는 1942년 땅을 비옥함에 따라 세 등급으로 나눠 가샤(약 40헥타르)당 세금을 매기려 했으나 고자·티그라이·베게므데르 귀족이 거부했고, 결국 교회 땅을 뺀 전체에 일률 10퍼센트 십일조를 걷되 부담은 소작인에게 넘어갔다. 1951년 지주 세금이 더 줄면서 세금은 농민이 짊어졌다."
+  heritage: []
+  sources: ["Library of Congress Federal Research Division, Ethiopia: A Country Study, 'Historical Setting' (archive.org, DTIC ADA272932, https://archive.org/details/DTIC_ADA272932)"]
+# ── 본 조사 af-contemporary (2026-12-06) ──
+- id: af-nigeria-urban-growth
+  unit: country
+  entity: nigeria
+  modern: [나이지리아]
+  era: 현대
+  from: 1960
+  to: 1990
+  topic: 생업·경제
+  title: 석유 호황 속 도시로 간 사람들
+  text: "독립 뒤 나이지리아에서는 1970년대 석유 호황과 도로 확충으로 도시 인구가 빠르게 늘어, 도시 인구 비율이 1970년 약 16퍼센트에서 1980년 20퍼센트를 넘었다. 이주자는 대개 일하는 나이의 남성이어서 농촌에는 여성·아이·노인이 더 많이 남았고, 북부 사람들이 파종기에 남쪽 카카오 지대로 일하러 오는 계절 이주도 있었다. 라고스에서는 교통 체증 속 차들 사이를 오가며 물건을 파는 길거리 장사 같은 비공식 경제가 두드러졌고, 요루바 도시의 집은 방과 층을 덧대어 한 대가족 터에 수백 명이 사는 곳도 있었다. 도시의 수요는 농촌 생산도 바꿔, 여성들이 가내 수공업처럼 만드는 저장 가능한 카사바 가루(가리)가 도시 식탁의 주식이 되었다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Nigeria: A Country Study(Helen Chapin Metz 편, 1991), 'Urbanization' 절(http://countrystudies.us/nigeria/48.htm)"]
+- id: af-nigeria-women-north-south
+  unit: country
+  entity: nigeria
+  modern: [나이지리아]
+  era: 현대
+  from: 1960
+  to: 1990
+  topic: 신분·가족
+  title: 북부와 남부 여성의 서로 다른 일상
+  text: "1980년대 북부 이슬람 사회에서는 여자아이가 학교를 덜 다니고 10대 초중반에 혼인하는 일이 농촌에서 흔했으며, 여성은 일부다처 가구의 살림에 머물며 외출은 가족이나 남편의 허락을 받아 했다. 도시 여성은 어린 딸을 보내거나 작은 가판을 차려 조리 음식을 팔기도 했는데, 이것이 딸의 학교 교육에 반대하는 이유로 꼽혔다. 남부 여성은 지역 간 교역과 시장, 농사일에서 큰 몫을 했고 요루바 여성은 19세기부터 서양식 교육을 받아 전문직과 정치에도 일부 진출했다. 1980년대에 여성은 대학 정원의 약 5분의 1을 차지했고 1982년 첫 전국 여성 운동 대회가 열렸지만, 시장 상인들은 일부다처가 자신이 장사하는 동안 다른 이가 살림을 맡게 해 준다며 반대 운동을 비판하기도 했다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Nigeria: A Country Study(Helen Chapin Metz 편, 1991), 'Women' 절(http://countrystudies.us/nigeria/43.htm)"]
+- id: af-nigeria-churches-aladura
+  unit: country
+  entity: nigeria
+  modern: [나이지리아]
+  era: 현대
+  from: 1960
+  to: 1990
+  topic: 신앙·풍습
+  title: 병 고침을 앞세운 아프리카인 교회
+  text: "나이지리아의 기독교인은 주로 남부에 모여 살았고 요루바 지역은 성공회, 이그보 지역은 가톨릭의 중심지였다. 19세기 말 요루바 지역에서 갈라져 나온 아프리카인 교회, 그중에서도 알라두라 운동은 아프리카 음악과 춤을 예배에 들이고 병 고침과 가족의 삶의 문제 해결을 앞세워 독립 뒤에도 요루바 지역과 중부 벨트로 빠르게 퍼졌다. 오순절 계통 교회는 독립 뒤 현지인 전도자들을 통해 퍼져 1990년 무렵 중부 벨트에서 빠르게 늘었다. 기독교와 이슬람 경계 지대인 카두나 남부 카파찬 같은 곳에서는 1980년대에 종교가 얽힌 충돌도 일어났다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Nigeria: A Country Study(Helen Chapin Metz 편, 1991), 'Christianity' 절(http://countrystudies.us/nigeria/47.htm)"]
+- id: af-ghana-urban-associations
+  unit: country
+  entity: ghana
+  modern: [가나]
+  era: 현대
+  from: 1960
+  to: 1994
+  topic: 신분·가족
+  title: 도시 이주민을 받아 준 고향 모임
+  text: "가나의 도시 인구 비율은 1960년 23퍼센트에서 1984년 32퍼센트로 늘었지만 대다수는 여전히 농촌에 살았고, 이주자는 대도시에 많이 몰려 도시는 여러 종족이 섞인 곳이 되었다. 같은 마을·지역·종족 출신끼리 만든 모임은 확대 가족처럼 새 이주민의 정착을 돕고 신용 조합을 운영하며 혼례와 장례를 거들었으며, 콰후 고원 모임은 고향의 학교와 전기 시설을 대기도 했다. 부유한 도시 가정은 부모가 함께 결정하고 아이들의 가치관이 친족보다 학교와 또래에서 오는 쪽으로 서구식에 가까워졌고, 친족이 멀어진 이들은 적십자나 여성 클럽 같은 자발적 모임에 가입했다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Ghana: A Country Study(La Verle Berry 편, 1994), 'Urban Society' 절(http://countrystudies.us/ghana/48.htm)"]
+- id: af-ghana-spiritual-churches
+  unit: country
+  entity: ghana
+  modern: [가나]
+  era: 현대
+  from: 1960
+  to: 1992
+  topic: 신앙·풍습
+  title: 새로 생겨난 영적 교회와 오순절 교회
+  text: "가나에서는 사도파·오순절계 교회가 사회 변화 속에 널리 퍼졌고, 전통의 주술·점술 믿음에 기독교 요소를 섞어 질병 치유, 액막이 성수, 찬송 같은 것을 내세웠다. 이런 교회는 젊은이와 여성이 많이 모이는 북 모임·합창단 같은 사교 활동도 맡았다. 아프리카 독립 교회와 오순절 교회의 신자 비율은 1960년 각각 1퍼센트와 2퍼센트에서 1985년 추정으로 14퍼센트와 8퍼센트로 늘었다. 1989년 정부가 모든 기독교 단체에 등록을 의무화하고 재정 감사를 허용하는 종교 단체 등록법을 만들어 교회협의회가 반발했고 이 법은 1992년 말 폐지되었다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Ghana: A Country Study(La Verle Berry 편, 1994), 'Syncretic Religion' 절(http://countrystudies.us/ghana/53.htm)"]
+- id: af-ghana-aids-spread
+  unit: country
+  entity: ghana
+  modern: [가나]
+  era: 현대
+  from: 1986
+  to: 1994
+  topic: 의식주
+  title: 에이즈가 번진 1980~90년대 가나
+  text: "가나는 1986년 3월 첫 에이즈 환자를 보고했고, 1990년 4월 말에는 감염자가 2744명, 그중 발병자가 1226명으로 늘었다. 1994년 말 보고된 에이즈 환자는 약 1만 2500명이었고 보건 당국은 감염자를 30만 명 안팎으로 추정했다. 환자 가운데 일하는 나이의 성인이 가장 많았고 감염자의 약 70퍼센트가 여성이어서 엄마에게서 아이로 옮는 감염이 걱정거리였다. 정부는 1989년 말 전국 에이즈 자문 위원회를 두고 라디오·텔레비전·광고판 홍보를 폈지만 훈련된 인력과 정보 체계가 모자랐다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Ghana: A Country Study(La Verle Berry 편, 1994), 'AIDS' 절(http://countrystudies.us/ghana/56.htm)", "미 의회도서관(Library of Congress) 연방조사국, Ghana: A Country Study(La Verle Berry 편, 1994), 'Health Care' 절(http://countrystudies.us/ghana/55.htm)"]
+- id: af-ghana-health-water
+  unit: country
+  entity: ghana
+  modern: [가나]
+  era: 현대
+  from: 1965
+  to: 1993
+  topic: 의식주
+  title: 물과 보건소로 달라진 마을 생활
+  text: "1970~90년대 가나에서는 말라리아와 홍역이 이른 죽음의 주된 원인이었고 5세 미만 어린이 사망의 약 70퍼센트가 영양 부족이 겹친 감염병 탓이었다. 안전한 물을 쓰는 인구 비율은 1980년 49퍼센트에서 1987년 57퍼센트로, 위생 시설은 26퍼센트에서 30퍼센트로 늘었으나 개선은 도시에 치우쳤고 1989년 이전 농촌 주민의 절반 넘게는 기본 진료를 받지 못했다. 1986년 이후 마을 보건 요원과 전통 산파를 훈련하고 기니충 퇴치를 벌여 1993년 초 환자가 크게 줄었다. 영아 사망률은 1965~1989년에 출생 1000명당 120명에서 86명으로, 기대 수명은 1970년 44세에서 1993년 56세로 올랐다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Ghana: A Country Study(La Verle Berry 편, 1994), 'Health Care' 절(http://countrystudies.us/ghana/55.htm)"]
+- id: af-ethiopia-resettlement-villagization
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 현대
+  from: 1984
+  to: 1990
+  topic: 생업·경제
+  title: 가뭄과 강제 이주, 마을 모으기
+  text: "에티오피아에서는 1984~1986년 가뭄과 기근으로 최대 100만 명이 숨졌을 것으로 추정되고, 군사 정부는 북부 가뭄 지대의 농민 약 150만 명을 남서부로 옮기려 했다. 이주민은 집·물·씨앗·농기구가 모자란 채 도착했고 가족이 흩어졌으며 말라리아와 수면병 사망도 있었다. 1985년부터는 흩어져 살던 농가를 40~300가구의 큰 마을로 모으는 마을 모으기가 시작되어 1988년 말까지 열두 개 주에서 1200만 명 넘게 옮겨졌다. 약속한 학교·진료소·물은 대부분 제공되지 않았고 밭과 목초지가 멀어져 농민이 불만을 키웠으며, 1990년 3월 협동조합 가입·탈퇴와 생산물 자유 판매를 허용하면서 사실상 끝났다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Ethiopia: A Country Study(Thomas P. Ofcansky·LaVerle Berry 편, 1991), 'Resettlement and Villagization' 절(http://countrystudies.us/ethiopia/45.htm)"]
+- id: af-ethiopia-women-work
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 현대
+  from: 1974
+  to: 1991
+  topic: 신분·가족
+  title: 농촌과 도시의 에티오피아 여성
+  text: "에티오피아 여성의 85퍼센트 이상이 농촌에 살며 장거리 짐 나르기, 손으로 곡식 빻기, 요리·육아 같은 고된 일을 맡았고, 재산과 상속 권리는 종족마다 달라 토지 개혁도 농촌 여성의 낮은 지위를 바꾸지 못했다. 여학생 등록률은 초·중등에서 1974~75년 약 32퍼센트에서 1985~86년 39퍼센트로 늘었으나 도시와 농촌 격차가 컸다. 1976년 일하는 도시 여성의 약 40퍼센트는 호텔·식당 같은 서비스업에 있었고, 아디스아바바 공장 여성은 1975년 동일 임금법에도 같은 일에 남성 임금의 4분의 1 정도를 받았다. 혁명 뒤 에티오피아 혁명 여성 협회가 교육과 조직을 이끌었지만 전국 지도부의 여성 비율은 낮았다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, Ethiopia: A Country Study(Thomas P. Ofcansky·LaVerle Berry 편, 1991), 'The Role of Women' 절(http://countrystudies.us/ethiopia/59.htm)"]
+- id: af-tanzania-ujamaa-villages
+  unit: country
+  entity: tanzania
+  modern: [탄자니아]
+  era: 현대
+  from: 1970
+  to: 1981
+  topic: 생업·경제
+  title: 우자마아 마을로 옮겨 간 농민들
+  text: "탄자니아에서는 1970~1981년 우자마아 정책 아래 흩어져 살던 농촌 인구를 계획 마을에 모으는 마을화가 추진되어, 몇 해 안에 농촌 인구의 80퍼센트 넘게가 등록된 마을에 살게 되었다. 이 과정에서 전통 권위자 대신 국가 관료와 선출된 마을 정부가 자리 잡았고, 개인 토지 소유가 없어지고 농업이 집단화되었으며 마을의 학교도 국가가 맡아 교과 과정에 국민 정체성 교육을 담았다. 마을화의 강도는 지방 관리의 집행 의지에 따라 지역마다 달랐다. 그 시기에 학교를 다닌 세대는 훗날 조사에서 종족보다 국민으로서의 정체성을 더 크게 느끼고 다른 종족과 혼인하는 경향이 높았다."
+  heritage: []
+  sources: ["Ruth Carlitz·Ameet Morjaria·Joris M. Mueller·Philip Osafo-Kwaako, State-Building in a Diverse Society, NBER Working Paper 30731(2022, 2024 개정)(https://www.nber.org/papers/w30731)"]
+- id: af-south-africa-homelands-removals
+  unit: country
+  entity: south-africa
+  modern: [남아프리카 공화국]
+  era: 현대
+  from: 1963
+  to: 1985
+  topic: 의식주
+  title: 홈랜드와 강제 이주 속의 거주
+  text: "아파르트헤이트 정부는 집단 지역법으로 지역마다 한 인종만 살게 했고, 실제로는 흑인들이 백인 지역에서 쫓겨났다. 1963~1985년 약 350만 명이 백인 지정 지역에서 이미 과밀한 홈랜드로 옮겨져 홈랜드 인구는 1970~1980년에 69퍼센트 늘었다. 홈랜드 가운데 보포타츠와나는 수백 킬로미터 떨어진 열아홉 조각, 쿠와줄루는 백인 농장 사이에 흩어진 열한 조각 이상으로 이루어졌고 트란스케이는 1976년 자국만 인정한 '독립'을 선포했다. 그래도 자연 증가와 이동 통제 회피로 도시 흑인 인구는 늘어 1980년 도시의 흑인은 백인의 두 배가 되었다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, South Africa: A Country Study(Rita M. Byrnes 편, 1996), 'Consolidating Apartheid' 절(http://countrystudies.us/south-africa/28.htm)"]
+- id: af-south-africa-zcc
+  unit: country
+  entity: south-africa
+  modern: [남아프리카 공화국]
+  era: 현대
+  from: 1960
+  to: 1996
+  topic: 신앙·풍습
+  title: 시온 그리스도 교회와 부활절 모임
+  text: "시온 그리스도 교회(ZCC)는 1990년대 남아프리카에서 가장 큰 아프리카 독립 교회로 신자가 200만~600만 명이었고, 신자들은 도시 타운십과 농촌에 흩어져 살았다. 믿음에 의한 치유를 강조하고 조상이 산 사람을 대신해 빌어 준다는 전통 믿음을 존중했으며, 술·담배·돼지고기를 금하고 폭력과 문란한 성생활을 비난했다. 해마다 부활절에는 북부 지방 시온 시에 100만 명 넘는 신자가 모였다. 신자들은 대체로 반아파르트헤이트 시위에 나서지 않아 일부는 운동가에게 따돌림이나 공격을 당했다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, South Africa: A Country Study(Rita M. Byrnes 편, 1996), 'Zion Christian Church' 절(http://countrystudies.us/south-africa/54.htm)"]
+- id: af-south-africa-health-tb-hiv
+  unit: country
+  entity: south-africa
+  modern: [남아프리카 공화국]
+  era: 현대
+  from: 1985
+  to: 1996
+  topic: 의식주
+  title: 결핵과 에이즈, 갈라진 의료
+  text: "1990년대 남아프리카에서 가장 흔한 보고 질병은 결핵으로 1970년 이후 보고 환자의 약 90퍼센트가 흑인이었고, 보고 환자는 1985년 약 8만 8000명에서 1990년 12만 4000명 넘게로 늘었다. 병원은 1990년까지 인종별로 갈렸고 의사 1인당 환자 수는 부유한 백인 지역 약 1200명, 가장 가난한 홈랜드 약 1만 3000명이었다. 에이즈는 1982년 첫 사망이 기록된 뒤 1990년대 중반 감염자가 80만~100만 명으로 추정되었고 주로 15~40세 도시 주민에게 퍼졌다. 광산 노동자 검사에서 감염률은 1986년 0.05퍼센트에서 1992년 6퍼센트로 올랐고, 1994년 정부는 여섯 살 미만 어린이 무상 진료를 시작했다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress) 연방조사국, South Africa: A Country Study(Rita M. Byrnes 편, 1996), 'Health and Welfare' 절(http://countrystudies.us/south-africa/57.htm)"]
+- id: af-kenya-mpesa-transfers
+  unit: country
+  entity: kenya
+  modern: [케냐]
+  era: 현대
+  from: 2007
+  to: 2014
+  topic: 생업·경제
+  title: 휴대전화로 돈을 보내는 케냐 가정
+  text: "케냐에서는 2007년 문자 메시지로 돈을 보내는 모바일 송금 서비스 엠페사가 시작되어, 은행을 이용하는 사람이 4분의 1 정도였던 나라에서 2010년대 초 연구 대상 가정의 약 70퍼센트가 쓰게 되었다. 농촌끼리 오가는 송금도 많았고, 이용 가정은 가까운 이웃이 가뭄 같은 같은 충격을 겪어 도움이 되기 어려운 때에도 멀리 있는 친지에게서 돈을 받을 수 있었다. 3000가구를 두 해 추적한 연구에서 소득 충격을 맞은 비이용 가정은 이용 가정보다 소비를 약 7퍼센트 더 줄였다."
+  heritage: []
+  sources: ["MIT News, Mobile money helps Kenyans weather financial storms(2014-01-22)(https://news.mit.edu/2014/mobile-money-helps-kenyans-weather-financial-storms-0122)"]
+- id: af-rwanda-gacaca-villages
+  unit: country
+  entity: rwanda
+  modern: [르완다]
+  era: 현대
+  from: 2002
+  to: 2010
+  topic: 신분·가족
+  title: 풀밭 위의 가차차 재판
+  text: "1994년 4~7월 약 13주 동안 투치 50만 명 이상과 이를 막으려던 후투가 숨진 뒤, 르완다 감옥은 1998년 약 13만 명이 갇힐 만큼 넘쳐 났고 정부는 마을 단위 재판인 가차차를 도입했다. 2002년 시범 지역에서 시작해 2006년 전국으로 넓어진 가차차는 12000곳 넘는 관할에서 대개 지방 행정 사무소 앞 풀밭에서 열렸고, 법률 교육을 받지 않은 마을 주민이 뽑혀 5~7명의 재판관을 맡았다. 18세 이상 주민이 모인 총회에서 1994년의 거주자와 피해자, 가담자를 밝혔으며 80만 명 넘는 사람이 고발되고 약 124만 건이 처리되어 2010년 종료가 선언되었다. 많은 주민이 불공정을 보고도 보복이나 따돌림이 두려워 말하지 않았다는 비판도 있다."
+  heritage: []
+  sources: ["Human Rights Watch, Justice Compromised: The Legacy of Rwanda's Community-Based Gacaca Courts(2011)(https://www.hrw.org/report/2011/05/31/justice-compromised/legacy-rwandas-community-based-gacaca-courts)"]
+# ── 본 조사 af-early (2026-12-06) ──
+- id: af-sahara-green-herders
+  unit: area
+  area: "사하라와 사헬 남쪽 가장자리(차드·수단·말리·니제르·모리타니)"
+  modern: [차드, 수단, 말리, 니제르, 모리타니]
+  era: 초기
+  from: -5000
+  to: -3500
+  topic: 생업·경제
+  title: 초록 사하라의 소 치는 사람들
+  text: "아프리카 습윤기에 사하라는 풀밭과 호수가 넓게 펼쳐져 수렵·채집·어로 집단이 살았고, 지금으로부터 7000년 무렵부터 소·양·염소가 북아프리카 일대로 퍼져 두 번째 인구 증가가 일었다. 목축민은 가축 떼를 몰고 풀밭을 옮겨 다녔고, 중부 사하라에는 젖 이용, 소를 묻은 무덤 둔덕, 계절 이동 방목의 이른 증거가 있다. 습윤기가 5500년 전 무렵 끝나 가자 동부 사하라에서는 인구가 줄며 사람들이 나일 강 유역 쪽으로 옮겨 갔다."
+  heritage: []
+  sources: ["아프리카 습윤기 종료와 사하라 목축민의 인구 변화를 다룬 연구, PubMed Central 공개 논문(https://pmc.ncbi.nlm.nih.gov/articles/PMC6167352)", "OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)"]
+- id: af-tichitt-stone-compounds
+  unit: area
+  area: "다르 티시트(모리타니 남동부)"
+  modern: [모리타니]
+  era: 초기
+  from: -2000
+  to: -350
+  topic: 의식주
+  title: 돌담 마당집이 모인 절벽 위 마을
+  text: "다르 티시트 절벽 위에는 마른 돌쌓기 마을이 있었고, 가구마다 여러 채의 살림칸과 저장 공간을 낀 담 두른 마당을 두어 각 칸에 화덕 하나씩을 놓았다. 마당집은 담을 맞대고 무리를 이루었으며, 큰 마을은 둘레에 담을 두르기도 했다. 건기에는 호수가 남은 모래 저지대의 야영지로 내려가 지냈고, 마을 터는 물이 마르는 데 따라 옮겨 갔다."
+  heritage: []
+  sources: ["A. F. C. Holl, Coping with uncertainty: Neolithic life and death in the Dhar Tichitt-Walata, Comptes Rendus Géoscience(2009)(https://comptes-rendus.academie-sciences.fr/geoscience/articles/en/10.1016/j.crte.2009.04.005/)"]
+- id: af-tichitt-millet-households
+  unit: area
+  area: "다르 티시트(모리타니 남동부)"
+  modern: [모리타니]
+  era: 초기
+  from: -2000
+  to: -350
+  topic: 신분·가족
+  title: 기장과 가축, 대가족의 살림
+  text: "다르 티시트 사람들은 소와 양·염소를 기르고 기장(진주조)을 가꾸는 한편 사냥·고기잡이·야생 곡식과 열매 채집도 병행했으며, 유적에서는 물고기·악어·하마·영양 뼈가 나온다. 한 마당집에는 확대가족이나 일부다처 가족이 살았을 것으로 풀이되고, 부와 지위는 거느린 식구 수와 이어졌다고 본다. 기원전 첫 천 년 중엽의 심한 건조기에 이 체제가 무너지자 사람들은 점차 남쪽과 남동쪽으로 옮겨 갔다."
+  heritage: []
+  sources: ["A. F. C. Holl, Coping with uncertainty: Neolithic life and death in the Dhar Tichitt-Walata, Comptes Rendus Géoscience(2009)(https://comptes-rendus.academie-sciences.fr/geoscience/articles/en/10.1016/j.crte.2009.04.005/)", "OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)"]
+- id: af-kerma-city-houses
+  unit: country
+  entity: kerma
+  modern: [수단]
+  era: 초기
+  from: -2500
+  to: -1503
+  topic: 의식주
+  title: 둥근 오두막과 빵집이 있던 케르마 도시
+  text: "나일 강 섬 위에 기원전 2500년 무렵 세워진 케르마는 이집트 밖 아프리카 최초의 도시로 꼽히며, 성채와 여러 층 진흙벽돌 신전(데푸파), 왕의 구역을 갖췄다. 주민은 둥근 오두막과 큰 공동 목조 건물에 살았고, 시간이 지나며 부유한 집과 빵집 같은 작업장이 늘었다. 무덤 가까운 공방에서는 귀족 무덤에서만 나오는 화려한 식기를 빚어 장례 식사에 썼다."
+  heritage: []
+  sources: ["Archaeology(2020년 9·10월호), A Nubian Kingdom Rises(https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/)", "Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)"]
+- id: af-kerma-farming-trade
+  unit: country
+  entity: kerma
+  modern: [수단]
+  era: 초기
+  from: -2500
+  to: -1503
+  topic: 생업·경제
+  title: 케르마의 농사와 이집트 교역
+  text: "케르마의 농민은 소를 기르고 도시 성벽 둘레 관개 도랑에서 콩과 곡식을 길렀는데, 나무 쟁기날과 소 발자국이 그 증거로 남았다. 이집트 도장·파양스와 남쪽의 상아·장신구가 나와 이집트와 남쪽 지방 양쪽과 교역한 것을 알 수 있다. 이집트 고왕국과는 금·상아·흑단·향·타조 깃털을 거래했다고 전하고, 두 세력은 교역과 함께 나일 강 유역을 두고 자주 충돌했다."
+  heritage: []
+  sources: ["Archaeology(2020년 9·10월호), A Nubian Kingdom Rises(https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/)", "Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)"]
+- id: af-kerma-cattle-burials
+  unit: country
+  entity: kerma
+  modern: [수단]
+  era: 초기
+  from: -2000
+  to: -1503
+  topic: 신앙·풍습
+  title: 소 두개골로 둘러싼 왕의 무덤
+  text: "케르마의 공동묘지는 고대 세계에서 손꼽히는 규모로 무덤이 3만 기 안팎이다. 초기 무덤은 작은 구덩이였으나 기원전 2000년 무렵부터 왕의 무덤은 수백, 수천 개의 소 두개골로 둘러싸였고, 뒤의 왕릉에는 한 기마다 100명이 넘는 순장자가 묻혔다. 서(西) 데푸파는 조상 숭배 의례와 이어졌을 것으로 보지만 확정되지 않았다."
+  heritage: []
+  sources: ["Archaeology(2020년 9·10월호), A Nubian Kingdom Rises(https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/)", "Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)"]
+- id: af-napata-amun-temples
+  unit: country
+  entity: kush-napata
+  modern: [수단]
+  era: 초기
+  from: -784
+  to: -656
+  topic: 신앙·풍습
+  title: 이집트 신을 모신 나파타의 신전
+  text: "제4폭포 바로 위 나파타는 여름 열대 비가 내리고 땅이 기름진 곳으로, 이집트가 물러난 제3중간기에 누비아 통치자들이 독립을 되찾았다. 나파타 왕들은 이집트 양식으로 이집트 신들의 신전을 짓고 이집트 방식으로 나라를 다스렸으며, 아문-라 신앙이 두터웠다. 기원전 8세기 중엽 피예 왕이 이집트를 정복하면서 누이를 테베의 아문 대사제로 앉힌 것은 이 신앙이 정치와 얽혀 있었음을 보여 준다."
+  heritage: [wh-1073]
+  sources: ["Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)", "OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)"]
+- id: af-meroe-villages-farmers
+  unit: country
+  entity: kush-napata
+  modern: [수단]
+  era: 초기
+  from: -590
+  to: 350
+  topic: 의식주
+  title: 비 덕에 짓는 농사, 진흙벽돌 마을
+  text: "기원전 656년 뒤 쿠시의 중심이 옮겨 간 메로에는 열대성 비가 내려 나일 강 물에만 기대지 않고도 수수와 기장을 가꿀 수 있었다. 대다수 주민은 씨족 우두머리 아래 진흙벽돌 마을에서 농사와 목축을 하며 살았고, 지배층과 장인은 더 큰 도시에 모여 살았다."
+  heritage: [wh-1336]
+  sources: ["Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)", "OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)"]
+- id: af-meroe-kentake-governance
+  unit: country
+  entity: kush-napata
+  modern: [수단]
+  era: 초기
+  from: -590
+  to: 350
+  topic: 신분·가족
+  title: 켄타케와 왕을 고르는 사람들
+  text: "메로에에서는 켄타케, 곧 왕모(王母)가 왕 아래 최고 관리 위에 서는 공식 권한을 지녔고, 일부 켄타케는 직접 나라를 맡아 군대를 이끌었다. 왕은 부족 우두머리·군 장교·고위 관리가 골랐으며, 관습과 금기, 귀족과 사제가 왕권을 제한해 인기를 잃은 왕은 물러나게 할 수도 있었다. 기원후 1세기 초 나타카마니 왕 때 쿠시는 에티오피아 고원 기슭에서 제1폭포까지 가장 넓어졌다."
+  heritage: [wh-1336]
+  sources: ["Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)"]
+- id: af-meroe-iron-red-sea-trade
+  unit: country
+  entity: kush-napata
+  modern: [수단]
+  era: 초기
+  from: -590
+  to: 350
+  topic: 생업·경제
+  title: 철과 홍해 교역의 메로에
+  text: "메로에는 철광석이 넉넉하고 홍해에 가까워 철·목재·코끼리·상아를 페르시아·이집트·로마까지 내보낸 교역 중심지였고, 장신구도 귀하게 여겨졌다. 그곳 대장장이는 질 좋은 도구로 이름이 높았다고 전한다. 다만 메로에 시 안의 슬래그 더미는 주로 나파타기와 메로에 이후기 것이고 기원전 300년~기원후 300년 사이에는 활동 흔적이 드물어, 이 시기 제철의 규모와 조직은 연구자들이 아직 재검토 중이다."
+  heritage: [wh-1336]
+  sources: ["Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)", "Carey·Stremke·Humphris, The ironworking remains in the royal city of Meroe, Antiquity 93(368)(2019)(https://cambridge.org/core/journals/antiquity/article/ironworking-remains-in-the-royal-city-of-meroe-new-insights-on-the-nile-corridor-and-the-kingdom-of-kush/B44821E549BB735D365EBFFB974F7F58)"]
+- id: af-meroe-apedemak-pyramids
+  unit: country
+  entity: kush-napata
+  modern: [수단]
+  era: 초기
+  from: -590
+  to: 350
+  topic: 신앙·풍습
+  title: 사자 머리 신 아페데마크와 작은 피라미드
+  text: "메로에에서는 이집트 신앙의 영향이 이어지면서도 서서히 달라졌고, 쿠시에서 주로 섬긴 사자 머리 전쟁신 아페데마크가 모셔졌다. 글은 이집트 민중문자에서 나온 알파벳·음절 문자인 메로에 문자가 이집트 상형문자를 차츰 대신했다. 왕·왕비·왕자·관리의 무덤은 가파르고 꼭대기가 뭉툭한 작은 피라미드로 지었으며, 가장 높은 것은 약 30미터이고 다른 묘지 두 곳에도 100기가 넘는 피라미드가 있다."
+  heritage: [wh-1336]
+  sources: ["Benedictine University 공개 교재, World History Volume 1: to 1500, 2.4.4 The Kingdom of Kush(https://human.libretexts.org/Courses/Benedictine_University/World_History_Volume_1%3A_to_1500/02%3A_States_and_Empires_1000_BCE500_CE/2.04%3A_Africa_in_Ancient_Times/2.4.04%3A_The_Kingdom_of_Kush)"]
+- id: af-iron-smelting-origins
+  unit: region
+  modern: []
+  era: 초기
+  from: -1000
+  to: 300
+  topic: 생업·경제
+  title: 철을 언제 어디서 녹이기 시작했나
+  text: "개설서 다수설은 사하라 이남 아프리카가 철 제련을 스스로 발명했고, 가장 이른 증거가 기원전 1000년 무렵 중앙아프리카(차드·중앙아프리카 공화국·남수단)에서 나왔으며 이집트에 정교한 철 기술이 들어오기 몇 세기 전이었다고 본다. 기술은 이어 서쪽 니제르 일대로 퍼졌다. 그러나 철이 북아프리카에서 사하라를 건너왔다고 보는 연구자도 있어 기원과 연대를 두고 논쟁이 이어지며, 일부 연대는 낡은 목재 숯의 영향도 의심받는다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)", "Archaeology, The Nok of Nigeria(https://archaeology.org/issues/online/features/the-nok-of-nigeria/)"]
+- id: af-nok-iron-tools
+  unit: area
+  area: "노크(나이지리아 중부 베누에·니제르 합류부 일대)"
+  modern: [나이지리아]
+  era: 초기
+  from: -900
+  to: 200
+  topic: 생업·경제
+  title: 노크의 철 도구와 화덕
+  text: "노크 사람들은 베누에 강과 니제르 강이 만나는 곳 가까이에 살며 기원전 500년 무렵 철을 쓰기 시작했고, 처음에는 장신구를, 나중에는 농기구와 무기를 만들었다. 단단한 철은 숲을 개간하고 흙을 일구고 도랑 관개를 파는 데 쓸모가 있어 다른 집단도 받아들였다. 타루가 유적에서는 제련로 13기가 확인됐고 가장 이른 숯 연대는 기원전 280년 무렵이지만, 근래 조사는 철 유물이 20점 안팎으로 거친 편이며 석기와 철기가 한동안 함께 쓰였다고 본다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)", "Archaeology, The Nok of Nigeria(https://archaeology.org/issues/online/features/the-nok-of-nigeria/)"]
+- id: af-nok-terracotta
+  unit: area
+  area: "노크(나이지리아 중부)"
+  modern: [나이지리아]
+  era: 초기
+  from: -900
+  to: 200
+  topic: 신앙·풍습
+  title: 큰 머리의 노크 테라코타
+  text: "노크의 테라코타 인물상은 큰 머리, 아몬드형 눈, 벌린 입술, 공들인 머리 장식이 특징이고, 껴안은 부부·포박된 포로·악사 같은 모습이 있으며 머리 장식은 신분을 나타냈을 수 있다. 한 유적에서는 약 450제곱야드에서 1700점이 나왔고, 타루가에서는 제련로 안팎에서 인물상이 나와 제련 의례와 이어졌을 것이라는 추정이 있다. 노크의 연대는 지금 대략 기원전 900년~기원후 200년경으로 보며, 이후 인구가 줄어든 까닭으로 자원 남용과 숯 소비가 거론된다."
+  heritage: []
+  sources: ["Archaeology, The Nok of Nigeria(https://archaeology.org/issues/online/features/the-nok-of-nigeria/)", "OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)"]
+- id: af-bantu-first-foods
+  unit: region
+  modern: []
+  era: 초기
+  from: -2000
+  to: 300
+  topic: 의식주
+  title: 얌과 기름야자, 반투어 사용자의 밥상
+  text: "개설서는 초기 반투어 사용자가 지금의 나이지리아·카메룬 일대에 살며 얌, 기름야자, 염소, 기장을 가꾸고 숲에서 기름을 얻는 신석기 농경민이었다고 설명한다. 바나나가 일찍부터 쓰였다는 설명도 있으며, 얌·기름야자·염소를 가리키는 말이 여러 반투어에서 같아 이 작물과 가축이 일상이 된 뒤에 갈라졌다고 본다. 곡물은 나중에 서남아시아에서 들어온 것으로 보며, 새 작물과 철 도구가 농사 가능한 땅을 넓혔다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)", "UC San Diego 공개 강의 자료, The Bantu Expansion(https://pages.ucsd.edu/~dkjordan/resources/clarifications/BantuExpansion.html)"]
+- id: af-bantu-expansion-seepage
+  unit: region
+  modern: []
+  era: 초기
+  from: -1500
+  to: 300
+  topic: 신분·가족
+  title: 정복이 아니라 스며든 이주
+  text: "반투어 사용자의 퍼짐은 예전에는 짧고 폭력적인 정복으로 그려졌으나, 지금은 수천 년에 걸친 점진적 이동으로 본다. 처음에는 소규모 집단이 사람이 드문 곳에 자리 잡아 공존과 혼인이 흔했고, 우림의 트와 같은 집단에게서 숲 적응법을 배웠다고 전한다. 시작 시기는 기원전 3000~2000년(OpenStax)과 기원전 1500년 무렵(UCSD)으로 갈려, 기원후 300년 무렵 반투어 사용자가 사하라 이남 대부분을 차지했다는 점만 두 자료가 일치한다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)", "UC San Diego 공개 강의 자료, The Bantu Expansion(https://pages.ucsd.edu/~dkjordan/resources/clarifications/BantuExpansion.html)"]
+- id: af-bantu-routes-sangha
+  unit: region
+  modern: []
+  era: 초기
+  from: -1500
+  to: 300
+  topic: 생업·경제
+  title: 상가 초원 길과 두 갈래의 농경민
+  text: "기후가 변하며 열대우림이 물러나고 생긴 상가 강 사이의 남북 초원(약 200마일)이 숲에 살던 반투어 사용자가 남쪽으로 내려가는 통로가 됐다. 동쪽 갈래는 콩고 숲 북쪽을 건너 대호수 지방에서 철 제련과 점박이 토기(우레웨 토기)를 남겼고, 서쪽 갈래는 해안과 콩고 강을 따라 천천히 내려갔으며 두 갈래는 잠베지 강 유역에서 만났다. UCSD는 언어 증거상 철 제련 용어가 서로 달라 확산이 철기 보급 앞에 시작됐을 수 있다고 보아 철과 이주의 관계는 합의가 없다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)", "UC San Diego 공개 강의 자료, The Bantu Expansion(https://pages.ucsd.edu/~dkjordan/resources/clarifications/BantuExpansion.html)"]
+- id: af-south-hunter-herders
+  unit: area
+  area: "남부 아프리카(남아프리카 공화국·나미비아·보츠와나)"
+  modern: [남아프리카 공화국, 나미비아, 보츠와나]
+  era: 초기
+  from: 0
+  to: 300
+  topic: 생업·경제
+  title: 사냥꾼 곁에 들어온 양과 소
+  text: "지금으로부터 2000년 무렵 남부 아프리카에 목축과 농경이 거의 같은 때 들어왔으며, 목축민이 동북 아프리카 계통의 유전자를 수렵채집민에게 보탰다. 해안에서는 이 무렵부터 생계와 정착 방식이 바뀌었고 이는 가축 사육이 수렵채집 공동체를 흔든 결과일 수 있다고 풀이된다. 목축이 큰 인구 이동 전에 문화 전파로 먼저 퍼졌다는 견해도 있으며, 오하스트 바위그늘에서는 작은 돌날 전통 위에 토기가 더해졌다."
+  heritage: []
+  sources: ["Oakhurst 바위그늘 고대 게놈 연구, PubMed Central 공개 논문(https://pmc.ncbi.nlm.nih.gov/articles/PMC11541196)", "OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)"]
+- id: af-south-khoisan-bantu-contact
+  unit: area
+  area: "남부 아프리카(남아프리카 공화국·나미비아·보츠와나)"
+  modern: [남아프리카 공화국, 나미비아, 보츠와나]
+  era: 초기
+  from: 100
+  to: 300
+  topic: 신분·가족
+  title: 코이산 사람과 반투 농경민의 만남
+  text: "기원후 초기에 반투어 농경민이 모잠비크·보츠와나·남아프리카 동부로 내려오면서 코이산어를 쓰는 사냥꾼·목축민과 맞닥뜨렸다. 남부 반투어의 소 관련 낱말 다수가 코이산어에서 왔고 일부 언어에는 혀 차는 소리가 있어, 반투 쪽이 소 치는 법을 코이산에게서 얻었을 것으로 본다. 한편 산과 코이코이는 일부 지역에서 밀려났고, 건조한 서부 칼라하리와 나미비아에서는 코이산어 사용자가 오랫동안 중심을 지켰으며, 두 집단 사이에 혼인도 있었다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 9.2 The Emergence of Farming and the Bantu Migrations(https://openstax.org/books/world-history-volume-1/pages/9-2-the-emergence-of-farming-and-the-bantu-migrations)", "UC San Diego 공개 강의 자료, The Bantu Expansion(https://pages.ucsd.edu/~dkjordan/resources/clarifications/BantuExpansion.html)"]
+# ── 본 조사 af-early-modern (2026-12-06) ──
+- id: af-slave-trade-raids-household-fear
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 신분·가족
+  title: 포획의 공포 속에서 바뀐 마을과 가정
+  text: "대서양 노예무역 시기에 서·중부 아프리카에서는 한창 일할 나이의 남녀가 가장 많이 붙잡혔고, 일부 사회는 일부다처를 늘리며 남은 여성이 전통적으로 남성의 몫이던 경제 일을 맡게 되었다. 마을에는 납치의 두려움이 퍼져, 18세기 이보 지방 출신 올라우다 에퀴아노의 회고에는 어른들이 무리 지어 무장하고 밭에 나가고 아이들이 망을 보았다고 나온다. 유럽산 직물이 밀려들며 현지 직조와 금속 공업은 가격 경쟁에서 밀렸다. 이 무역에서 잡혀 간 사람은 대서양 건너로 약 1,200만 명 안팎으로 추정되며, 이 가운데 약 200만 명이 항해 중 숨졌다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 5.4 The Atlantic Slave Trade (https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade)", "OpenStax, World History Volume 2, 3.4 The Trans-Saharan Slave Trade (https://openstax.org/books/world-history-volume-2/pages/3-4-the-trans-saharan-slave-trade)"]
+
+- id: af-early-modern-american-crops-maize-cassava
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 의식주
+  title: 옥수수와 카사바가 들어온 밭과 식탁
+  text: "16세기 무렵 포르투갈 상인 등을 통해 옥수수와 카사바가 들어왔고, 지역에 따라 땅콩과 고구마도 퍼졌다. 옥수수는 수수·기장보다 같은 땅에서 열량이 많고 덜 익어도 먹을 수 있어 받아들여졌으며 17세기에는 콩고 분지와 세네갈 강 유역까지 닿았다. 카사바는 메마르고 척박한 땅과 메뚜기에도 견디고 땅속에 두어 저장할 수 있어, 앙골라에서는 16세기에 재배되었고 17세기에 중서부 아프리카로 번졌으며, 일부 지역에서는 옥수수를 대신하기도 했다. 이 작물들은 노예선에 실을 값싼 식량이기도 했고, 학자들은 인구 부양에 보탬이 되었을 것으로 보지만 기근과 노예 포획의 악순환을 끊지는 못했다고 평가한다."
+  heritage: []
+  sources: ["Encyclopedia.com, 'American Crops, Africa' (https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/american-crops-africa)", "OpenStax, World History Volume 2, 3.1 The Roots of African Trade (https://openstax.org/books/world-history-volume-2/pages/3-1-the-roots-of-african-trade)"]
+
+- id: af-household-slavery-trans-saharan-trade
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 신분·가족
+  title: 집안 노예제와 사하라를 건너는 포로 교역
+  text: "아프리카 사회에는 대서양 무역 이전부터 노예제가 있었고, 주로 가구와 세력의 일손을 늘리기 위해 사람을 노예로 들였다. 이런 노예는 혼인하고 재산을 가지며 자유를 얻는 길이 열려 있는 경우도 있었다. 한편 사하라를 건너는 노예 교역도 17세기에서 18세기 사이 두 배가량 늘어 모두 약 90만 명으로 추정되며, 18세기 마그레브에는 해마다 약 6천 명이 들어왔다. 개설서는 전쟁과 습격으로 사람을 얻는 일이 여러 나라의 경제에 깊이 얽혀 있었다고 설명한다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 5.4 The Atlantic Slave Trade (https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade)", "OpenStax, World History Volume 2, 3.4 The Trans-Saharan Slave Trade (https://openstax.org/books/world-history-volume-2/pages/3-4-the-trans-saharan-slave-trade)"]
+
+- id: af-kongo-christianity-court-church
+  unit: country
+  entity: kongo-kingdom
+  modern: [콩고 민주 공화국, 앙골라]
+  era: 콩고 왕국
+  from: 1483
+  to: 1665
+  topic: 신앙·풍습
+  title: 만사 콩고의 궁정과 가톨릭 교회
+  text: "콩고 왕국은 14세기 말 무렵 세워졌다고 전해지며 수도 음반자 콩고를 중심으로 세습 지방 수령들이 왕에게 공물을 바쳤다. 1483년 포르투갈인이 닿았을 때 이미 중앙 집권 국가였고, 1491년 왕 응진가 아 응쿠우가 가톨릭으로 개종해 주앙 1세라 불렸다. 뒤를 이은 아폰수 1세는 젊은이들을 유럽에 보내 공부시켰고 아들 엔히크가 1518년 주교가 되었으나, 1534년 콩고 교회가 상투메 교구에 매이면서 포르투갈의 정치적 영향이 커졌다. 수도는 기독교를 받아들인 뒤 상살바도르라 불렸다."
+  heritage: []
+  sources: ["Royal Museum for Central Africa, 'The Kongo kingdom' (https://www.africamuseum.be/en/discover/history_articles/kongo-kingdom)", "EBSCO Research Starters, 'Kongo (historical kingdom)' (https://www.ebsco.com/research-starters/history/kongo-historical-kingdom)"]
+
+- id: af-kongo-captives-economy
+  unit: country
+  entity: kongo-kingdom
+  modern: [콩고 민주 공화국, 앙골라]
+  era: 콩고 왕국
+  from: 1500
+  to: 1665
+  topic: 생업·경제
+  title: 상아와 구리에서 포로 교역으로
+  text: "콩고에서는 전쟁 포로를 왕과 귀족이 부리는 일이 오래전부터 있었고, 포르투갈과 교역이 시작될 무렵 수출품은 주로 상아였다. 16세기에 대서양 노예무역에 깊이 들어가 1510년대 초에는 해마다 수천 명이 주로 상투메 설탕 농장으로 팔려 갔고, 시간이 흐르며 이 무역이 왕국 경제를 떠받치는 힘이 되었다. 아폰수 1세는 이 교역을 직접 통제하려 했고, 포르투갈 왕에게 자유로운 콩고인이 끼어 팔려 가지 않도록 관리들 앞에서 포로를 확인하게 해 달라고 요청했다. 1665년 므뷜라 전투에서 포르투갈에 패하며 왕이 죽자 왕위 다툼이 길게 이어졌다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Kongo (historical kingdom)' (https://www.ebsco.com/research-starters/history/kongo-historical-kingdom)", "Royal Museum for Central Africa, 'The Kongo kingdom' (https://www.africamuseum.be/en/discover/history_articles/kongo-kingdom)", "OpenStax, World History Volume 2, 5.4 The Atlantic Slave Trade (https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade)"]
+
+- id: af-songhai-niger-farmers-salt-cowrie
+  unit: country
+  entity: songhai-empire
+  modern: [말리, 니제르]
+  era: 송가이 제국
+  from: 1464
+  to: 1591
+  topic: 생업·경제
+  title: 니제르 범람원의 농사와 소금·조가비 시장
+  text: "송가이 주민 대부분은 농촌에 살았고, 농사는 니제르 강 범람원을 중심으로 이루어졌다. 교역품은 금·소금·콜라 열매·상아·가죽·노예이고 직물·말·사치품이 들어왔으며, 젊은 노예는 가오와 팀북투 시장에서 팔렸다. 먼 곳과의 거래에서는 소금이 화폐처럼 쓰였고, 나라 안에서는 들여온 별보배조개 껍데기가 돈 구실을 했다. 사하라 건너 교역은 이슬람 법과 아랍 문자, 계약법이 신용을 받쳐 주었다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 3.2 The Songhai Empire (https://openstax.org/books/world-history-volume-2/pages/3-2-the-songhai-empire)", "OpenStax, World History Volume 2, 3.1 The Roots of African Trade (https://openstax.org/books/world-history-volume-2/pages/3-1-the-roots-of-african-trade)"]
+
+- id: af-dahomey-whydah-guns-captives
+  unit: country
+  entity: dahomey
+  modern: [베냉]
+  era: 다호메이 왕국
+  from: 1700
+  to: 1800
+  topic: 생업·경제
+  title: 총과 맞바꾼 포로, 와이다 항과 다호메이
+  text: "기니 만 해안의 항구 와이다에서는 1700년부터 1725년까지 약 37만 8천 명이 배에 실렸고, 국가는 관세를 거두는 한편 현지 사람들은 짐 나르기와 식량 공급으로 돈을 벌었다. 다호메이의 아가자 왕은 1727년 와이다를 정복해 1737년에는 노예 해안 전체를 지배했다. 처음에는 포로 판매를 주저했으나 18세기 중엽부터 총기를 받고 수출했으며, 세기 말에는 서아프리카에서 가장 무장이 잘되고 군사화된 나라가 되었다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 3.4 The Trans-Saharan Slave Trade (https://openstax.org/books/world-history-volume-2/pages/3-4-the-trans-saharan-slave-trade)", "OpenStax, World History Volume 2, 5.4 The Atlantic Slave Trade (https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade)"]
+
+- id: af-oyo-wars-captives-trade-routes
+  unit: country
+  entity: oyo-empire
+  modern: [나이지리아, 베냉]
+  era: 오요 제국
+  from: 1650
+  to: 1800
+  topic: 생업·경제
+  title: 요루바 왕국 오요의 전쟁과 포로 교역
+  text: "요루바 왕국 오요는 대외 교역을 포로 판매에 크게 기댔다. 누페와 보르구를 상대로 전쟁을 거듭했고, 오요와 이어진 내륙 교역로로 포로가 와이다 항까지 흘러들었다. 18세기 중엽에는 다호메이와의 끊이지 않는 전쟁이 내륙 교역을 어지럽혀 두 나라 경제에 모두 타격을 주었다. 이런 전쟁 속에서 마을과 시장은 무기와 포로가 오가는 교역망에 얽혀 있었다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 3.4 The Trans-Saharan Slave Trade (https://openstax.org/books/world-history-volume-2/pages/3-4-the-trans-saharan-slave-trade)", "OpenStax, World History Volume 2, 5.4 The Atlantic Slave Trade (https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade)"]
+
+- id: af-asante-gold-guns-captives
+  unit: country
+  entity: asante
+  modern: [가나]
+  era: 아샨티 제국
+  from: 1701
+  to: 1800
+  topic: 생업·경제
+  title: 금광과 길목을 쥔 아샨티
+  text: "아샨티는 17세기 말까지 숲 지대 금광 대부분을 쥐었고, 아샨티헤네는 세금과 교역으로 금에서 수입을 최대한 얻었다. 마을과 금 채굴에서 거둔 공물을 수령들이 바치고 상비군에 병사를 내놓았다. 내륙과 해안을 잇는 길목을 지배한 아샨티는 북쪽 무슬림 상인과 해안의 유럽인 양쪽에 포로를 공급하며 총기를 얻어 군사력을 키웠고, 오포쿠 와레 1세는 1744년 아크라에 들어갔다. 개설서는 아샨티의 전쟁에 속국 통제와 공물 확보, 교역로 확보라는 목적도 있었다고 본다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Rise of the Asante Empire' (https://ebsco.com/research-starters/history/rise-asante-empire)", "Library of Congress, Ghana: A Country Study (https://countrystudies.us/ghana/6.htm)"]
+
+- id: af-asante-stool-matrilineal-clans
+  unit: country
+  entity: asante
+  modern: [가나]
+  era: 아샨티 제국
+  from: 1701
+  to: 1800
+  topic: 신분·가족
+  title: 황금 의자와 어머니 쪽으로 이어지는 씨족
+  text: "아샨티 이전의 아칸 사람들은 혈연으로 묶인 작은 정치체에서 살았고, 어머니 쪽으로 계보를 잇는 모계 씨족이 사회의 바탕이었다. 오세이 투투는 쿠마시 일대의 여러 아칸 모계 씨족을 이끌었고, 쿠마시를 수도로 삼아 작은 나라들을 합쳤다. 사제 오콤포 아노키예는 법과 군제, 공동의 정체성을 다듬는 데 한몫했으며 황금 의자는 일시적 동맹을 오래가는 결합으로 바꾸는 상징이 되었다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Rise of the Asante Empire' (https://ebsco.com/research-starters/history/rise-asante-empire)", "Library of Congress, Ghana: A Country Study (https://countrystudies.us/ghana/6.htm)"]
+
+- id: af-ethiopia-gondar-orthodox-restoration
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 곤다르 시대
+  from: 1622
+  to: 1700
+  topic: 신앙·풍습
+  title: 가톨릭 시도와 정교회 복원, 새 수도 곤다르
+  text: "수세니오스 황제는 1622년 예수회의 영향으로 가톨릭으로 개종하고 에티오피아 교회를 가톨릭 교리에 맞추려 했다. 성직자와 신도의 반발로 약 10년 동안 봉기가 이어졌다. 뒤를 이은 파실리데스는 정교회를 되살리고 가톨릭을 금지하며 예수회를 내쫓아 유럽과의 접촉을 끊었고, 새 수도 곤다르를 세웠다. 곤다르는 궁전과 교회의 도시로 자라 교역이 되살아났으며, 17세기 말에는 그리스도의 본성을 둘러싼 교회 안 분쟁이 사회를 갈라놓았다."
+  heritage: [wh-19]
+  sources: ["EBSCO Research Starters, 'Decline of the Solomonid Dynasty' (https://www.ebsco.com/research-starters/history/decline-solomonid-dynasty)"]
+
+- id: af-ethiopia-oromo-spread-highlands
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 곤다르 시대
+  from: 1500
+  to: 1750
+  topic: 신분·가족
+  title: 고원으로 퍼진 오로모 목축민
+  text: "남동부 발레 지방의 목축 공동체이던 오로모 사람들은 남·중부 고원으로, 북쪽 고원과 동쪽 하라르 쪽으로 퍼졌다. 이 과정에서 다른 쿠시계 언어 집단을 흡수해 수가 크게 늘었지만 하나의 정치체를 이루지는 않았고, 여러 갈래가 문화와 정치의 큰 힘이 되었다. 변경 지방을 잃은 솔로몬 왕조 중앙은 수입이 줄어 지방 귀족과 한정된 북부 자원을 두고 다투게 되었다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Decline of the Solomonid Dynasty' (https://www.ebsco.com/research-starters/history/decline-solomonid-dynasty)"]
+
+- id: af-swahili-coast-houses-imports-women
+  unit: area
+  area: "스와힐리 해안(소말리아 남부·케냐·탄자니아·모잠비크 북부)"
+  modern: [소말리아, 케냐, 탄자니아, 모잠비크]
+  era: 근세
+  from: 1500
+  to: 1700
+  topic: 의식주
+  title: 중국 자기를 벽에 박은 스와힐리 도시의 집
+  text: "스와힐리 해안의 도시국가들은 모가디슈·몸바사·잔지바르·킬와 같은 항구 도시를 중심으로 금·상아·철·구리·소금·거북 등딱지 같은 물자를 내보냈다. 반대로 인도의 유리구슬, 중국 비단과 자기를 들여왔고, 일부 상인은 자기를 집 벽에 박아 꾸몄다. 스와힐리어는 반투어 문법에 아랍어 어휘가 섞였고, 이슬람은 조상 숭배와 영혼을 쫓는 주술을 간직한 채 퍼졌다. 개설서는 이곳 여성의 지위가 페르시아 같은 다른 무슬림 사회보다 높았다고 설명한다."
+  heritage: [wh-144]
+  sources: ["OpenStax, World History Volume 2, 3.3 The Swahili Coast (https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast)", "OpenStax, World History Volume 2, 3.1 The Roots of African Trade (https://openstax.org/books/world-history-volume-2/pages/3-1-the-roots-of-african-trade)"]
+
+- id: af-swahili-coast-portugal-oman-slaves
+  unit: area
+  area: "스와힐리 해안(소말리아 남부·케냐·탄자니아·모잠비크 북부)"
+  modern: [소말리아, 케냐, 탄자니아, 모잠비크]
+  era: 근세
+  from: 1500
+  to: 1750
+  topic: 신분·가족
+  title: 포르투갈과 오만 사이의 항구, 내륙에서 끌려온 사람들
+  text: "1505년 포르투갈이 킬와에 병사를 상륙시킨 뒤 이들은 무슬림 상선을 약탈하거나 침몰시켰고, 많은 상인이 북쪽으로 옮겨 가 교역이 기울었다. 1698년 오만 군이 몸바사의 포르투갈 요새 예수 요새를 차지하며 모잠비크 외의 거점을 잃게 했다. 요, 마라바, 마쿠아 같은 내륙 집단 출신 사람들이 노예로 붙잡혀 팔렸고, 팔리기 전 이동과 굶주림, 병으로 거의 4분의 3이 숨졌다고 한다. 17세기 오만 상인과의 교역으로 연간 판매는 약 1,000명에서 4,000명으로 늘었고, 포르투갈은 모잠비크 섬에서 16세기부터 사들였다."
+  heritage: [wh-599]
+  sources: ["OpenStax, World History Volume 2, 3.3 The Swahili Coast (https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast)"]
+
+- id: af-cape-khoikhoi-cattle-land-loss
+  unit: country
+  entity: cape-colony
+  modern: [남아프리카 공화국]
+  era: 케이프 식민지
+  from: 1652
+  to: 1750
+  topic: 생업·경제
+  title: 소와 풀밭을 잃어 간 코이코이
+  text: "1652년 네덜란드 동인도 회사가 케이프에 보급 기지를 세운 뒤 코이코이 목축민은 처음에는 소와 먹거리를 철기와 물건으로 바꾸었고 아우츠후마오 같은 이는 통역·중개를 맡았다. 코이코이는 풀밭을 공동체 땅으로 여겼지만 네덜란드인은 사유지로 쳐서 울타리를 쳤고, 1659~1660년과 1673~1677년 전쟁에서 코이코이가 졌다. 많은 이들이 농장에서 일하며 노예와 나란히 부려졌다. 1713년 천연두가 퍼져 씨족 조직이 무너졌고 유럽인은 이들을 한데 묶어 '호텐토트'라 불렀다."
+  heritage: []
+  sources: ["South African History Online, 'The establishment of the Cape and its impact on the Khoikhoi and the Dutch' (https://sahistory.org.za/article/establishment-cape-and-its-impact-khoikhoi-and-dutch)", "EBSCO Research Starters, 'Dutch Colonization of Southern Africa' (https://www.ebsco.com/research-starters/history/dutch-colonization-southern-africa)"]
+
+- id: af-cape-burghers-slaves-farms
+  unit: country
+  entity: cape-colony
+  modern: [남아프리카 공화국]
+  era: 케이프 식민지
+  from: 1652
+  to: 1750
+  topic: 신분·가족
+  title: 자유 시민 농장과 여러 곳에서 온 노예들
+  text: "케이프는 처음에 스스로 먹거리를 대지 못해 1653년 쌀과 밀을 들여와야 했다. 1657년 계약이 끝난 회사 직원 아홉 명이 약 28.5에이커씩 땅을 받아 자유 시민이 되었고, 1662년에는 약 40명이 농사를 지었다. 1658년부터 들어온 노예는 서아프리카·마다가스카르·동인도·동남아시아 출신이었는데 모두 '말레이'라고 뭉뚱그려 불렸다. 1685년 이후 위그노 피난민 150여 명이 들어왔고, 1700년대 초 이 식민지의 인구는 노예와 회사 직원을 합쳐 3천 명 가까이 되었다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Dutch Colonization of Southern Africa' (https://www.ebsco.com/research-starters/history/dutch-colonization-southern-africa)", "South African History Online, 'The establishment of the Cape and its impact on the Khoikhoi and the Dutch' (https://sahistory.org.za/article/establishment-cape-and-its-impact-khoikhoi-and-dutch)"]
+# ── 본 조사 af-medieval-empires (2026-12-06) ──
+- id: af-mali-savanna-farming
+  unit: country
+  entity: mali-empire
+  modern: [말리]
+  era: 중세 제국
+  from: 1235
+  to: 1450
+  topic: 의식주
+  title: 말리 제국의 수수·기장과 니제르 강변의 쌀
+  text: "말리 제국의 남쪽 사바나는 가나 시대 땅보다 비가 믿을 만해서 농민이 인구를 먹여 살릴 수 있었다. 사바나에서는 수수와 기장을 길렀고, 감비아 계곡과 니제르강 상류 범람원에서는 쌀을 길렀다. 건조한 사헬 북부에서는 낙타·양·염소를 쳤다. 제국의 부를 말할 때 금과 소금이 앞서지만, 사람들의 일상 먹거리는 이런 곡물 농사에 기댔다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)"]
+- id: af-mali-gold-vassal-miners
+  unit: country
+  entity: mali-empire
+  modern: [말리]
+  era: 중세 제국
+  from: 1235
+  to: 1400
+  topic: 생업·경제
+  title: 금 캐는 사람들과 말리의 느슨한 지배
+  text: "말리 제국의 주된 금 산지는 12세기에 밤북에서 부레로 옮겨 갔고, 수도 니아니는 부레 금광 가까이에 있었다. 제국은 금이 나는 지역을 반독립 속국으로 두었는데, 이슬람 개종을 강요하면 광부들이 일손을 놓았기 때문이라고 개설서는 설명한다. 14세기 카이로의 학자 알우마리는 이슬람이 퍼진 곳에서 금 생산이 줄었다고 적었다. 금 생산을 맡은 이들은 개종하지 않은 채 일을 이어 간 경우가 많았다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)"]
+- id: af-mali-salt-and-state-farms
+  unit: country
+  entity: mali-empire
+  modern: [말리]
+  era: 중세 제국
+  from: 1235
+  to: 1450
+  topic: 생업·경제
+  title: 소금 교역과 노예 노동 국영 농장
+  text: "말리는 오알라타·가오·팀북투·젠네 같은 사하라 종단 교역 도시를 쥐고 금과 소금 교역에 세를 매겼다. 사하라 소금광 타가자의 집과 모스크는 소금 덩어리와 낙타 가죽으로 지어졌고, 이븐 바투타(14세기 중엽 방문)는 마사파 출신 노예들이 소금을 캐고 낙타 한 마리가 두 덩어리를 싣는다고 적었다. 제국은 국영 농장에서도 노예 노동을 썼다고 한다. 소금 광부와 농장 노예 같은 낮은 신분의 노동이 제국 교역과 식량 생산을 받쳤다."
+  heritage: [wh-119, wh-116]
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)", "Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"]
+- id: af-mali-islam-and-pilgrimage
+  unit: country
+  entity: mali-empire
+  modern: [말리]
+  era: 중세 제국
+  from: 1235
+  to: 1450
+  topic: 신앙·풍습
+  title: 이슬람과 토착 신앙이 섞인 말리의 신앙
+  text: "말리 제국에서 이슬람은 퍼졌지만, 지배자들은 이슬람과 토착 신앙을 함께 이어 갔다. 팀북투·젠네·가오는 교역과 이슬람 학문의 중심이 되었다. 보기로 만사 무사는 1324~1325년 메카 순례에 많은 금을 쓰고 가서 카이로 금값이 오래 내려갔다고 전하며, 1375년 카탈루냐 지도에는 금덩이를 든 모습으로 그려졌다. 이븐 바투타는 말리에서 불의가 드물고 여행자가 도둑을 두려워하지 않는다고 칭찬했다."
+  heritage: [wh-119, wh-116]
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)", "Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"]
+- id: af-songhai-trade-and-schools
+  unit: country
+  entity: songhai-empire
+  modern: [말리]
+  era: 중세 제국
+  from: 1464
+  to: 1591
+  topic: 생업·경제
+  title: 송가이 제국의 교역품과 이슬람 학교
+  text: "송가이 제국은 금, 필사본, 콜라 열매, 말, 전쟁 포로로 팔린 노예를 거래했고 조가비(카우리)를 화폐로 썼다. 하우사 지방의 카치나·고비르 같은 도시는 송가이에 조공했고 송가이 상인이 하우사 교역을 쥐고 있었다. 아스키아 무함마드(재위 1493~1528)는 1496~1497년 순례를 다녀와 '수단의 칼리프' 칭호를 받았고, 아스키아 다우드(재위 1549~1582) 때 팀북투에 이슬람 학교가 약 150곳 있었다고 전한다."
+  heritage: [wh-119]
+  sources: ["Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)", "Library of Congress Country Studies, Nigeria: The Savanna States 1500-1800 (http://countrystudies.us/nigeria/6.htm)"]
+- id: af-great-zimbabwe-stone-town
+  unit: area
+  area: "그레이트 짐바브웨(짐바브웨)"
+  modern: [짐바브웨]
+  era: 중세 제국
+  from: 1100
+  to: 1450
+  topic: 의식주
+  title: 그레이트 짐바브웨의 돌담 도시와 초가 마을
+  text: "그레이트 짐바브웨에서는 11세기부터 약 300년 동안 모르타르 없이 쌓는 마른 돌 쌓기가 이어졌고, 13~14세기 대원형 담은 높이 약 10미터에 이르렀다. 대원형 담의 쓰임은 확실하지 않아 왕의 거처였다거나 원뿔 탑이 곡물 창고였다는 설이 있다. 1300년 무렵 골짜기에는 지붕을 이엉으로 인 작은 원형 집에 1만 5천 명이 넘는 사람이 살았고 최대 3만 명까지 추정하는 학자도 있다. 돌담 안의 엘리트와 달리 대부분의 주민은 진흙과 이엉으로 지은 집에서 살았다."
+  heritage: [wh-364]
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)", "Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"]
+- id: af-great-zimbabwe-cattle-labor
+  unit: area
+  area: "짐바브웨 고원(짐바브웨)"
+  modern: [짐바브웨]
+  era: 중세 제국
+  from: 1100
+  to: 1450
+  topic: 신분·가족
+  title: 소 떼와 여성의 농사일
+  text: "개설서는 짐바브웨 고원 사회에서 남성이 소 떼 규모로 영향력을 겨뤘고, 소가 많을수록 아내와 노동력도 많았다고 설명한다. 여성은 곡식을 가꾸고 거두며 음식을 만들고 물을 길었고, 남성은 사냥과 목축을 맡았다. 재산이 없는 남자는 부유한 남자에게 기대 살았다. 수장은 세습직이었으나 군대는 없고 남성 공동체 지도자들과 합의로 다스렸다고 보지만, 이는 학자들의 추정이다."
+  heritage: [wh-364]
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)"]
+- id: af-zimbabwe-plateau-gold-ivory
+  unit: area
+  area: "짐바브웨 고원과 림포포 강 유역(짐바브웨·남아프리카 공화국)"
+  modern: [짐바브웨, 남아프리카 공화국]
+  era: 중세 제국
+  from: 1000
+  to: 1450
+  topic: 생업·경제
+  title: 고원의 금·상아와 인도양 수입품
+  text: "림포포 강변의 마푼구베(11~13세기)와 뒤이은 그레이트 짐바브웨는 금광을 캐고 소를 치고 면직물을 짜며, 금·상아·구리를 소팔라와 킬와 같은 해안 도시로 보냈다. 마푼구베 광부는 불과 물로 바위를 깨며 약 27미터 깊이 갱도를 팠고 강제 노동이 있었을 것이라 한다. 그 대가로 인도 유리구슬·직물, 중국 도자기, 페르시아 채색 도기가 고원까지 들어왔다. 그레이트 짐바브웨는 약 300개 정착지에서 상아·금·소·곡식을 조공으로 받았다고 한다."
+  heritage: [wh-364, wh-144]
+  sources: ["OpenStax, World History Volume 1, 15.2 Medieval Sub-Saharan Africa (https://openstax.org/books/world-history-volume-1/pages/15-2-medieval-sub-saharan-africa)", "Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"]
+- id: af-swahili-stone-houses
+  unit: area
+  area: "스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)"
+  modern: [소말리아, 케냐, 탄자니아, 모잠비크]
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 의식주
+  title: 스와힐리 도시의 석조 주택과 수입 자기
+  text: "스와힐리 해안 도시에서는 소수 가문이 지배층을 이루어 돌집에 살며 수입 비단·면직물·자기를 과시했다. 일부 상인은 중국 자기 조각을 집 벽에 박아 장식하기도 했다. 주민 대부분은 장인·서기·선원이었고, 도시 장인은 토기와 직물을 만들어 팔았다."
+  heritage: [wh-144]
+  sources: ["Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)", "OpenStax, World History Volume 2, 3.3 The Swahili Coast (https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast)"]
+- id: af-swahili-monsoon-trade
+  unit: area
+  area: "스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)"
+  modern: [소말리아, 케냐, 탄자니아, 모잠비크]
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 생업·경제
+  title: 계절풍과 다우선, 금을 쥔 킬와
+  text: "스와힐리 도시들은 몬순에 맞춰 코코넛 섬유로 널빤지를 엮은 삼각돛 다우선으로 인도양을 오갔다. 내륙의 금·상아·철·구리·목재를 팔고 인도 유리구슬, 중국 비단·도자기, 면직물을 들여왔으며 중간 상인으로 이익을 남겼다. 킬와는 1180년대에 소팔라를 장악해 짐바브웨 고원 금을 차지하면서 다른 해안 도시들을 앞서는 도시가 되었다."
+  heritage: [wh-144]
+  sources: ["OpenStax, World History Volume 2, 3.3 The Swahili Coast (https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast)", "Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"]
+- id: af-swahili-marriage-faith
+  unit: area
+  area: "스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)"
+  modern: [소말리아, 케냐, 탄자니아, 모잠비크]
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 신분·가족
+  title: 혼인으로 이어진 상인 사회와 섞인 신앙
+  text: "개설서는 아랍 무슬림 상인이 8세기부터 해안에 정착해 반투계 여성과 혼인하며 그 가문의 연줄로 교역을 넓혔다고 설명한다. 스와힐리어는 반투어 문법에 아랍어 어휘가 섞여 생겼다. 엘리트는 페르시아(시라즈) 혈통과 일찍 이슬람을 받아들였다는 내력을 내세웠으나, 과장되었을 수 있다고 한다. 해안 이슬람은 조상 숭배와 병을 일으키는 영을 쫓는 의례를 함께 이어 갔고, 여성의 지위가 다른 이슬람 사회보다 높았다고 서술하는 교재도 있다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 3.3 The Swahili Coast (https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast)", "Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"]
+- id: af-swahili-enslaved-labor
+  unit: area
+  area: "스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)"
+  modern: [소말리아, 케냐, 탄자니아, 모잠비크]
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 신분·가족
+  title: 해안 도시의 노예들
+  text: "스와힐리 도시에서는 비무슬림 내륙 공동체에서 끌려온 포로가 노예가 되어 선원, 노동자, 진주 채취꾼, 가사 노동자, 첩, 악사로 일했다. 이슬람 법이 같은 무슬림을 노예로 삼는 것을 금했기 때문에 사는 쪽 상인은 주로 아랍 무슬림이었고, 인도양 교역에서는 여성 노예가 더 많이 찾았다. 이들은 중동과 북아프리카로 팔려 나갔다."
+  heritage: []
+  sources: ["Lumen Learning, World History to 1700, Chapter 9: African History to 1500 (https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)", "OpenStax, World History Volume 2, 3.3 The Swahili Coast (https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast)"]
+- id: af-kanem-bornu-court-islam
+  unit: country
+  entity: kanem-bornu
+  modern: [차드, 나이지리아, 니제르]
+  era: 중세 제국
+  from: 1085
+  to: 1500
+  topic: 신앙·풍습
+  title: 사이푸와 왕조의 이슬람과 옛 풍습
+  text: "1085년 무렵 사이푸와(세푸와) 왕조가 서면서 카넴 궁정과 국가 정책이 이슬람화했지만, 많은 사람은 토착 신앙을 이어 갔고 궁정도 옛 관습을 남겼다. 마이 두나마 다발레미(13세기 중엽)는 지하드를 선포해 국가 제의인 무네 신앙을 부수고 카이로에 순례자 숙소를 마련했다. 왕은 귀족 회의와 노예 출신 기병 호위대에 의지했고, 여성이 정치에 상당한 영향력을 행사했다고 한다."
+  heritage: []
+  sources: ["Lumen Learning, Bornu Empire (https://courses.lumenlearning.com/suny-hccc-worldcivilization/chapter/bornu-empire/)", "Library of Congress Country Studies, Nigeria: Early States Before 1500 (http://countrystudies.us/nigeria/5.htm)"]
+- id: af-kanem-bornu-captives-trade
+  unit: country
+  entity: kanem-bornu
+  modern: [차드, 나이지리아, 니제르]
+  era: 중세 제국
+  from: 1200
+  to: 1500
+  topic: 생업·경제
+  title: 기병, 포로 습격, 사하라 교역
+  text: "카넴-보르누는 금이 없었지만 차드 호수에서 페잔을 거쳐 북아프리카로 이어지는 사하라 교역로에 걸쳐 있었다. 상아·타조 깃털·탄산소다 등을 수출하고 소금·말·비단·구리를 들여왔다. 무슬림을 노예로 삼는 것이 금지되어 습격은 이웃 비무슬림 주민을 겨눴고, 15세기 말에는 해마다 약 5천 명의 포로를 거래했다고 한다. 14세기 말 불랄라의 압박으로 카넴 사람들이 보르누로 옮겨 가 혼인하며 카누리 사람이 되었다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 3.4 The Trans-Saharan Slave Trade (https://openstax.org/books/world-history-volume-2/pages/3-4-the-trans-saharan-slave-trade)", "Lumen Learning, Bornu Empire (https://courses.lumenlearning.com/suny-hccc-worldcivilization/chapter/bornu-empire/)"]
+- id: af-hausa-walled-towns-guilds
+  unit: area
+  area: "하우사 도시국가들(나이지리아 북부·니제르 남부)"
+  modern: [나이지리아, 니제르]
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 생업·경제
+  title: 하우사 성곽 도시의 직물·가죽과 길드
+  text: "개설서는 카노·카치나·고비르 같은 하우사 도시가 일찍부터 성벽을 두른 교역·상업 도시로서 직물과 가죽 제품을 만들었다고 서술한다. 도시 주변에서는 기장·수수·사탕수수·면화를 길렀고 소를 쳤다. 상업은 평민이 스스로 규율하는 길드가 맡아, 왕(사르키)에게 세를 내고 교역을 보호받았다. 이슬람은 대상 교역로를 따라 들어와 도시에서 서서히 퍼졌고 농촌에서는 민간 신앙이 강했으며, 13세기부터 풀베 목축민이 들어왔다."
+  heritage: []
+  sources: ["Library of Congress Country Studies, Nigeria: Early States Before 1500 (http://countrystudies.us/nigeria/5.htm)", "Library of Congress Country Studies, Nigeria: The Savanna States 1500-1800 (http://countrystudies.us/nigeria/6.htm)"]
+- id: af-ife-cults-and-bronze
+  unit: area
+  area: "이페와 요루바 도시국가들(나이지리아 남서부)"
+  modern: [나이지리아]
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 신앙·풍습
+  title: 이페의 신앙 숭배와 청동 주조
+  text: "11세기 무렵부터 요루바 마을들이 합쳐져 왕조 우두머리가 다스리는 도시국가가 되었다. 이페의 왕 오니는 왕조 여러 갈래에서 번갈아 뽑혀 궁에서 은거했고, 오두두와를 요루바 왕들의 조상으로 여겼다. 이페에는 신앙 집단이 400개에 이르렀고 왕은 이들의 전승을 정치에 이용했다. 장인들은 흙으로 빚은 테라코타와 상아 조각, 황동·청동 주조로 이름났다."
+  heritage: []
+  sources: ["Library of Congress Country Studies, Nigeria: Early States Before 1500 (http://countrystudies.us/nigeria/5.htm)", "Library of Congress Country Studies, Nigeria: The Savanna States 1500-1800 (http://countrystudies.us/nigeria/6.htm)"]
+- id: af-benin-guild-quarters
+  unit: country
+  entity: benin-kingdom
+  modern: [나이지리아]
+  era: 중세 제국
+  from: 1180
+  to: 1500
+  topic: 생업·경제
+  title: 베닌의 길드 구역과 오바의 궁정 공방
+  text: "베닌 왕국에서는 오바(왕)가 정치와 종교 권위를 함께 쥐었고 여섯 세습 대신으로 이루어진 회의의 조언을 받았다. 교역은 60개의 길드가 맡았는데 각 길드마다 도시의 구역이 따로 있었고 구성원은 오바에게 직접 충성을 맹세했다. 궁정은 황동·청동·상아 작품으로 풍요로웠으며, 한창때 3겹 토성 안에 10만 명이 살았을 것이라는 추정이 있다."
+  heritage: []
+  sources: ["Library of Congress Country Studies, Nigeria: Early States Before 1500 (http://countrystudies.us/nigeria/5.htm)"]
+- id: af-ethiopia-rock-churches-monks
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 중세 제국
+  from: 1137
+  to: 1500
+  topic: 신앙·풍습
+  title: 랄리벨라의 바위 교회와 수도사의 포교
+  text: "1137년 무렵 라스타의 자그웨 왕조는 교회와 수도원을 짓는 데 힘썼고, 수도 아데파(후일 랄리벨라)에 바위를 깎은 교회들을 남겼다. 에티오피아 교회는 이집트 콥트 교회가 보낸 아분(대주교)을 받았고 구약과 유대 뿌리를 강조해 유럽 기독교와 달랐다. 처음에는 이미 기독교인인 지역을 돌보았고, 14~15세기 부활한 수도원 운동을 통해 적극적인 포교가 시작되었으며, 자라 야코브(재위 1434~1468)는 교회를 정비하고 관습을 통일하려 했다."
+  heritage: [wh-18]
+  sources: ["Library of Congress Country Studies, Ethiopia: The Zagwe Dynasty (https://countrystudies.us/ethiopia/7.htm)", "Library of Congress Country Studies, Ethiopia: The Amhara Ascendancy (https://countrystudies.us/ethiopia/9.htm)", "EBSCO Research Starters, Ethiopia's Early Solomonic Period (https://www.ebsco.com/research-starters/history/ethiopias-early-solomonic-period)"]
+- id: af-ethiopia-itinerant-court-tribute
+  unit: country
+  entity: ethiopia
+  modern: [에티오피아]
+  era: 중세 제국
+  from: 1270
+  to: 1500
+  topic: 신분·가족
+  title: 떠도는 궁정과 조공, 산꼭대기 왕족 감옥
+  text: "솔로몬 왕조의 왕(네구사 나가스트)은 이론상 무제한 권력을 가졌으나 실제로는 지방 총독에 의지했고, 총독은 조공과 출정 병력으로 충성을 표했다. 왕은 늘 나라 안을 옮겨 다니며 권위를 세우고 현물로 세를 거뒀다. 세력가 가문은 각 지역에서 세습 권력을 유지했다. 왕위 다툼을 막으려 1300년 무렵부터 왕의 남자 친척들을 산꼭대기 감옥에 가두는 관습이 있었고, 15세기 중엽에는 콥트 법전 『페타 나가스트』가 들어와 재판의 기준이 되었다."
+  heritage: []
+  sources: ["Library of Congress Country Studies, Ethiopia: The Amhara Ascendancy (https://countrystudies.us/ethiopia/9.htm)", "Library of Congress Country Studies, Ethiopia: The Restoration of the Solomonic Line (https://countrystudies.us/ethiopia/8.htm)", "EBSCO Research Starters, Ethiopia's Early Solomonic Period (https://www.ebsco.com/research-starters/history/ethiopias-early-solomonic-period)"]
+- id: af-kongo-villages-office-income
+  unit: country
+  entity: kongo-kingdom
+  modern: [콩고 민주 공화국, 앙골라, 콩고 공화국]
+  era: 중세 제국
+  from: 1390
+  to: 1500
+  topic: 신분·가족
+  title: 마을과 관직 수입으로 이어진 콩고 왕국
+  text: "존 손턴의 연구는 콩고를 마을(마바타)이 도시(음반자) 아래에 묶이고 그 위에 지방이 놓이는 구조로 설명한다. 왕은 하위 지방 관리까지 임명하고 파면할 수 있었다. 귀족의 수입은 사유지가 아니라 관직에 딸린 몫(렌다)에서 나왔고, 왕이 취소할 수 있었다. 땅에 권리를 갖는 씨족(칸다)은 콩고 이전에는 없었고 18~19세기 내전기에 생겨났다는 것이 그의 주장이다."
+  heritage: []
+  sources: ["John Thornton, 'The Emergence of Social and Political Complexity in West Central Africa', The Journal of African History 66 (2025) (https://www.cambridge.org/core/product/14513EEB16AF860BED4159D78223E2B8/core-reader)"]
+# ── 본 조사 me-late-antiquity (2026-12-06) ──
+- id: me-aksum-adulis-trade
+  unit: country
+  entity: aksum
+  modern: [에티오피아, 에리트레아]
+  era: 악숨 왕국
+  from: 100
+  to: 650
+  topic: 생업·경제
+  title: 홍해 항구 아둘리스의 교역
+  text: "악숨은 홍해에서 아둘리스 한 항구를 쥐고 이집트·로마·비잔티움·인도·남아라비아·누비아의 물자를 들이고 내보냈다. 아둘리스는 1세기 문헌 『에리트레아 해 안내서』에도 나오는 오랜 항구로, 지중해산 대리석과 시리아산 항아리, 인도산 조각상, 중국산 도자기가 출토되었다. 내륙 유적 베타 사마티에서도 요르단산 항아리와 동지중해산 유리구슬이 나와 교역망이 고원까지 닿았음을 보여 준다."
+  heritage: [wh-15]
+  sources: ["Jason Urbanus, 'Africa's Merchant Kings', Archaeology 2023년 7·8월호 (https://www.archaeology.org/issues/515-2307/features/11500-aksum-ethiopia-eritrea-kingdom)"]
+
+- id: me-aksum-beta-samati-craft-household
+  unit: country
+  entity: aksum
+  modern: [에티오피아]
+  era: 악숨 왕국
+  from: 100
+  to: 650
+  topic: 의식주
+  title: 베타 사마티 언덕 위의 살림
+  text: "에티오피아 북부 베타 사마티는 기원전 8세기부터 기원후 7세기까지 사람이 산 언덕 마을이다. 정상부에는 한꺼번에 계획해 지은 듯한 벽과 방들이 있어 주거와 장사가 함께 이루어졌음을 보여 주고, 그릇·저장 용기·맷돌이 살림의 흔적으로 나온다. 밀과 보리 씨앗이 나왔으며, 금속과 유리를 만든 흔적도 있어 유리가 모두 수입품이라는 옛 견해가 수정되었다."
+  heritage: [wh-15]
+  sources: ["Jason Urbanus, 'Africa's Merchant Kings', Archaeology 2023년 7·8월호 (https://www.archaeology.org/issues/515-2307/features/11500-aksum-ethiopia-eritrea-kingdom)"]
+
+- id: me-aksum-ezana-christian-trilingual
+  unit: country
+  entity: aksum
+  modern: [에티오피아, 에리트레아]
+  era: 악숨 왕국
+  from: 325
+  to: 650
+  topic: 신앙·풍습
+  title: 십자가를 받아들인 악숨
+  text: "전승은 에자나 왕(재위 약 325~360년)이 4세기 중반 기독교를 받아들였다고 전하고, 그의 주화에서 초승달과 원반 같은 옛 상징이 십자가로 바뀌는 것이 이를 뒷받침한다. 에자나의 석비는 그리스어·게즈어·사바어 세 언어로 새겨져 다언어 사회였음을 보여 준다. 6~7세기에는 아둘리스에 세 갈래 신랑과 반원형 앱스를 갖춘 대성당이 서 있었고, 학자는 이 도시를 교회와 주교, 수도사로 가득했다고 묘사한다."
+  heritage: [wh-15]
+  sources: ["Jason Urbanus, 'Africa's Merchant Kings', Archaeology 2023년 7·8월호 (https://www.archaeology.org/issues/515-2307/features/11500-aksum-ethiopia-eritrea-kingdom)"]

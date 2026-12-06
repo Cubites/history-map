@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import type { LoadedEntity, StaticData } from '../data/staticData.ts';
-import { focusTarget, isEraText } from '../lib/events.ts';
+import { focusTarget } from '../lib/events.ts';
 import { barEndYear, prehistoryStage } from '../lib/year.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
 import { useAppStore, type HeritageMakerFilter, type HeritageTab } from '../store/useAppStore.ts';
@@ -19,6 +19,7 @@ import {
   type Heritage,
   type HeritagePlace,
 } from './heritage.ts';
+import { LifeTab } from './LifePanel.tsx';
 
 // 국가유산 모드의 정보창 (2026-12-04, 사본 시험 — 노션 「전세계 사료 추가」 2.1.1 "나라를 고르지 않았을 때의 정보창"·"목록"·"나라마다 목록 둘").
 // 목록 줄은 사건 목록의 블럭 모양(styles.css .event*)을 다시 쓰고, 국가유산에만 있는 것은 .heritage*에 둔다
@@ -101,7 +102,7 @@ export function HeritageBrowser({ data }: { data: StaticData }) {
           }
         />
       )}
-      {tab === 'life' && <LifeText data={data} />}
+      {tab === 'life' && <LifeTab data={data} />}
     </section>
   );
 }
@@ -359,24 +360,6 @@ function HeritageDetails({ heritage: h, data, whole }: { heritage: Heritage; dat
           ))}
         </div>
       )}
-    </div>
-  );
-}
-
-/**
- * 생활상 탭: 보고 있는 시대의 생활 글(사건 자료의 tags era — 지금은 선사 두 단계의 「구석기 시대의 생활」·「신석기 시대의 생활」뿐).
- * 글이 없는 시대면 빈 안내
- */
-function LifeText({ data }: { data: StaticData }) {
-  const year = useAppStore((s) => s.year);
-  const start = data.timeline.range[0];
-  const text = year < start ? data.events.find((e) => isEraText(e) && e.year === prehistoryStage(year).year) : undefined;
-  if (!text) return <p className="panel-note heritage-life-empty">이 시대의 생활상 글은 아직 없습니다.</p>;
-  return (
-    <div className="heritage-life">
-      <h3>{text.title.ko}</h3>
-      <Sentences sentences={splitSentences(text.summary.ko)} className="tab-list" list />
-      {text.sources.length > 0 && <p className="tab-refs">근거 자료: {text.sources.join(' · ')}</p>}
     </div>
   );
 }
