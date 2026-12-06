@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { claimantsAt, claimedRegionsAt, occupierAt, overlordAt, type StaticData } from '../data/staticData.ts';
-import { eventYearFor, formatEventYears, inDecade, isEraText, isRelic, linkDirection, sortRelics } from '../lib/events.ts';
+import { eventYearFor, formatEventYears, inDecade, isRelic, linkDirection, sortRelics } from '../lib/events.ts';
 import { activeWarView, formatFrontDate, yearOfFrontDate } from '../lib/wars.ts';
 import { useMediaQuery } from '../lib/useMediaQuery.ts';
 import { formatDecade, formatRange, formatYear, isAlive, prehistoryStage } from '../lib/year.ts';
@@ -11,6 +11,7 @@ import { CopyLink } from './CopyLink.tsx';
 import { ABOUT_LIST_MIN, Sentences, splitSentences } from './aboutText.tsx';
 import { CountryList } from './CountryList.tsx';
 import { CountryHeritage, HeritageBrowser } from '../heritage/HeritagePanel.tsx';
+import { byLifeOrder, lifeShownAt, useLife } from '../heritage/life.ts';
 import { EntityTabs } from './EntityTabs.tsx';
 import { PaintCanvas } from '../lib/PaintCanvas.tsx';
 import { scrollUnderHeader } from './scrollUnderHeader.ts';
@@ -22,6 +23,8 @@ const CLICK_DISTANCE = 4;
 
 export function EventPanel({ data }: { data: StaticData }) {
   const year = useAppStore((s) => s.year);
+  // 선사 단계의 '시대 특징'은 생활상 블럭(heritage/life.ts)을 쓴다 — 선사 단계에 있을 때만 불러온다
+  const life = useLife(year < data.timeline.range[0]);
   // 사건 목록은 목록 기준 연도로 고른다. 사건을 눌러 지도를 옮겨도 목록이 바뀌지 않게 (listYear)
   const listYear = useAppStore((s) => s.listYear ?? s.year);
   const selectedId = useAppStore((s) => s.selectedId);
@@ -151,11 +154,12 @@ export function EventPanel({ data }: { data: StaticData }) {
     );
   }
 
-  // 선사 시대 항목(2026-11-25 사본 시험): 사건 목록 자리에 유물·유적을 시간 순으로 늘어놓고, 그 단계의 생활 글(tags의 era)은 목록에서 빼 '시대 특징'으로 보인다
+  // 선사 시대 항목(2026-11-25 사본 시험): 사건 목록 자리에 유물·유적을 시간 순으로 늘어놓고, 그 단계의 생활상 블럭(모든 권역)을 '시대 특징'으로 보인다
+  // (전에는 사건 자료의 tags era 글 2건 — 생활상 블럭으로 나눠 옮김, 노션 2.1.2 "글의 갈래")
   // 유물·유적 목록은 고른 권역에 있는 것만 보인다(권역이 '전체'면 모두). 권역은 빌드가 붙인 units(없으면 파일의 기본 권역) — 지도의 점은 권역과 상관없이 모두 보인다
   const entityEvents = data.events.filter((e) => e.subjects.includes(entity.id));
   const relicMode = entityEvents.some(isRelic);
-  const eraText = relicMode ? entityEvents.find((e) => isEraText(e) && inDecade(e, year)) : undefined;
+  const eraBlocks = relicMode ? life.filter((b) => lifeShownAt(b, year, data.timeline.range[0])).sort(byLifeOrder) : [];
   const all: HistoryEvent[] = relicMode ? sortRelics(entityEvents.filter((e) => isRelic(e) && inRegionFilter(regionFilter, e.region, e.units))) : entityEvents;
   const where = regionFilter === 'all' ? '' : `${REGION_FILTER_INFO[regionFilter].short} `;
   const current = all.filter((e) => inDecade(e, listYear));
@@ -253,7 +257,7 @@ export function EventPanel({ data }: { data: StaticData }) {
           key={entity.id}
           entity={entity}
           events={all}
-          era={relicMode ? { text: eraText } : undefined}
+          era={relicMode ? { blocks: eraBlocks } : undefined}
           successors={successors.map(({ relation, entity: next }) => ({ id: next!.id, name: next!.names.ko, from: relation.from }))}
           onEvent={(e) => {
             jumpTo(e);

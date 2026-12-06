@@ -75,7 +75,12 @@ interface AppState {
   exitHeritage: (startYear: number) => void;
   /** 국가유산 모드 정보창의 탭(나라를 고르지 않았을 때). 처음은 '국가유산' */
   heritageTab: HeritageTab;
+  /** 탭을 바꾸면 생활상 강조(lifeHighlight)는 풀린다 */
   setHeritageTab: (tab: HeritageTab) => void;
+  /** 생활상 탭에서 위에 두고 강조할 블럭 id("이 무렵의 생활" 링크로 열 때 — 그 유산에 맞는 국가·지역 블럭, 노션 2.1.1) */
+  lifeHighlight: string[];
+  /** 생활상 탭을 열고 이 블럭들을 강조한다 */
+  openLife: (ids: string[]) => void;
   /** 국가유산 탭의 필터. 처음은 '전체' */
   heritageMaker: HeritageMakerFilter;
   setHeritageMaker: (filter: HeritageMakerFilter) => void;
@@ -213,6 +218,7 @@ export const useAppStore = create<AppState>((set) => ({
             focusedEventId: null,
             frontDate: null,
             heritageTab: 'heritage',
+            lifeHighlight: [],
             heritageMaker: 'all',
             heritageOwnTab: 'held',
             heritageId: null,
@@ -230,7 +236,9 @@ export const useAppStore = create<AppState>((set) => ({
       heritageId: null,
     })),
   heritageTab: 'heritage',
-  setHeritageTab: (heritageTab) => set({ heritageTab }),
+  setHeritageTab: (heritageTab) => set({ heritageTab, lifeHighlight: [] }),
+  lifeHighlight: [],
+  openLife: (lifeHighlight) => set({ heritageTab: 'life', lifeHighlight }),
   heritageMaker: 'all',
   setHeritageMaker: (heritageMaker) => set({ heritageMaker }),
   heritageOwnTab: 'held',

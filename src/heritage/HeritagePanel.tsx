@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import type { LoadedEntity, StaticData } from '../data/staticData.ts';
-import { focusTarget, isEraText } from '../lib/events.ts';
+import { focusTarget } from '../lib/events.ts';
 import { prehistoryStage } from '../lib/year.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
 import { useAppStore, type HeritageMakerFilter, type HeritageOwnTab, type HeritageTab } from '../store/useAppStore.ts';
@@ -19,6 +19,8 @@ import {
   type Heritage,
   type HeritagePlace,
 } from './heritage.ts';
+import { LifeTab } from './LifePanel.tsx';
+import { lifeLinkOf, useLife } from './life.ts';
 
 // 국가유산 모드의 정보창 (2026-12-04, 사본 시험 — 노션 「전세계 사료 추가」 2.1.1 "나라를 고르지 않았을 때의 정보창"·"목록"·"나라마다 목록 둘").
 // 목록 줄은 사건 목록의 블럭 모양(styles.css .event*)을 다시 쓰고, 국가유산에만 있는 것은 .heritage*에 둔다
@@ -95,7 +97,7 @@ export function HeritageBrowser({ data }: { data: StaticData }) {
           empty={`${regionFilter === 'all' ? '' : `${REGION_FILTER_INFO[regionFilter].label} 권역에는 `}이 ${year < start ? '단계' : '구간'}에 제작이 시작된 ${MAKER_EMPTY[maker]} 없습니다.`}
         />
       )}
-      {tab === 'life' && <LifeText data={data} />}
+      {tab === 'life' && <LifeTab data={data} />}
     </section>
   );
 }
@@ -258,7 +260,12 @@ const samePlace = (a: HeritagePlace, b: HeritagePlace) => a === b || (a.name ===
 function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: StaticData }) {
   const selectFocus = useAppStore((s) => s.selectFocus);
   const select = useAppStore((s) => s.select);
-  const setTab = useAppStore((s) => s.setHeritageTab);
+  const setRegionFilter = useAppStore((s) => s.setRegionFilter);
+  const openLife = useAppStore((s) => s.openLife);
+  const year = useAppStore((s) => s.year);
+  const life = useLife();
+  // "이 무렵의 생활"(노션 2.1.1): 그 유산의 권역과 보는 해에 보일 생활상 블럭이 있을 때만
+  const lifeLink = useMemo(() => lifeLinkOf(life, h, year, data.timeline.range[0]), [life, h, year, data.timeline.range]);
   const name = (id: string) => data.entities.get(id)?.names.ko ?? id;
   const sentences = h.summary ? splitSentences(h.summary) : [];
   const related = h.relatedEvents.flatMap((id) => data.events.find((e) => e.id === id) ?? []);
@@ -314,7 +321,7 @@ function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: Stat
           ))}
         </ol>
       )}
-      {(related.length > 0 || h.lifeTextId) && (
+      {(related.length > 0 || lifeLink) && (
         <ul className="tab-events heritage-links">
           {related.map((e) => (
             <li key={e.id}>
@@ -323,14 +330,16 @@ function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: Stat
               </button>
             </li>
           ))}
-          {h.lifeTextId && (
+          {lifeLink && (
             <li>
               <button
                 type="button"
                 className="link-button"
                 onClick={() => {
+                  // 권역 고르기를 그 유산의 권역으로 바꾸고 생활상 탭을 열어, 그 유산에 맞는 블럭을 위에 두고 강조한다
                   select(null);
-                  setTab('life');
+                  if (useAppStore.getState().regionFilter !== lifeLink.region) setRegionFilter(lifeLink.region);
+                  openLife(lifeLink.ids);
                 }}
               >
                 이 무렵의 생활 →
@@ -355,24 +364,6 @@ function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: Stat
           ))}
         </div>
       )}
-    </div>
-  );
-}
-
-/**
- * 생활상 탭: 보고 있는 시대의 생활 글(사건 자료의 tags era — 지금은 선사 두 단계의 「구석기 시대의 생활」·「신석기 시대의 생활」뿐).
- * 글이 없는 시대면 빈 안내
- */
-function LifeText({ data }: { data: StaticData }) {
-  const year = useAppStore((s) => s.year);
-  const start = data.timeline.range[0];
-  const text = year < start ? data.events.find((e) => isEraText(e) && e.year === prehistoryStage(year).year) : undefined;
-  if (!text) return <p className="panel-note heritage-life-empty">이 시대의 생활상 글은 아직 없습니다.</p>;
-  return (
-    <div className="heritage-life">
-      <h3>{text.title.ko}</h3>
-      <Sentences sentences={splitSentences(text.summary.ko)} className="tab-list" list />
-      {text.sources.length > 0 && <p className="tab-refs">근거 자료: {text.sources.join(' · ')}</p>}
     </div>
   );
 }

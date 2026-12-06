@@ -1,0 +1,1920 @@
+# ── 본 조사 sa-classical (2026-12-06) ──
+- id: sa-classical-guild-shreni-crafts
+  unit: region
+  era: 고전기
+  from: -185
+  to: 250
+  topic: 생업·경제
+  title: 상인·장인 조합과 이동 상단
+  text: "마우리아 이후 북인도와 데칸에서는 같은 직업이나 같은 상품을 다루는 사람들이 슈레니라는 조합을 이루었고, 우두머리를 뽑아 값과 품질 규칙을 스스로 정했다. 먼 길을 오가는 상인 집단은 사르타라 하여 따로 불렀으며, 조합은 대중의 예금을 받아 이자를 주는 은행 구실도 했다. 불교 문헌 『밀린다 팡하』는 직업을 75가지 꼽는데 그중 60가지가 수공업이고, 우자인은 구슬 제작지, 마투라와 동벵골은 면직·견직물로 이름났다. 장인들이 승원에 기부한 일을 새긴 비문도 여럿 남아 있다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.6절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-indo-roman-sea-trade
+  unit: region
+  era: 고전기
+  from: 1
+  to: 550
+  topic: 생업·경제
+  title: 계절풍을 탄 로마와의 바닷길 교역
+  text: "육로가 페르시아 쪽에 막히자 1세기 무렵부터 인도 서해안 항구에서 홍해로 곧장 배가 오갔다. 1세기에 익명의 저자가 쓴 『에리트라이 해 항해기』가 이 교역을 가장 잘 전하며, 로마가 사 간 것은 후추·향료·보석·상아·모슬린 같은 고운 천이었다. 대금으로 들어온 로마 금화·은화가 인도 곳곳에서 나왔고, 남인도 아리카메두에서는 포도주 항아리 조각이 많이 나왔다. 이 교역은 550년 무렵까지 이어졌으나 6세기 로마가 비단 짜는 법을 익히고 훈족이 북서 교역로를 끊으면서 줄었다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.6절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.10절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-satavahana-grants-monasteries
+  unit: country
+  entity: satavahana-dynasty
+  modern: [인도]
+  era: 사타바하나 시대
+  from: -99
+  to: 220
+  topic: 신분·가족
+  title: 세금 면제 토지와 바위를 파낸 승원
+  text: "데칸의 사타바하나 왕들은 스스로 브라만이라 일컬으며 네 바르나 질서를 지키는 것을 본분으로 삼았고, 공덕을 쌓으려 불교 승원과 브라만에게 세금을 면제한 땅을 내렸다. 인도사에서 이런 면세 토지 시주를 처음 한 왕조로 꼽힌다. 푸네와 나시크 일대에서는 암벽을 파서 만든 불당(차이티야, 안쪽에 작은 탑을 둠)과 승려의 거처(비하라)가 대거 생겼다. 왕국은 아하라라는 구역과 그라마라는 마을로 나뉘었고 세금은 현물과 현금으로 거두었다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.5·6.7절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-kushan-coin-towns
+  unit: country
+  entity: kushan-empire
+  modern: [파키스탄, 인도, 아프가니스탄]
+  era: 쿠샨 시대
+  from: 30
+  to: 230
+  topic: 생업·경제
+  title: 금화·동전과 새 도시, 바지 입은 기병
+  text: "쿠샨 제국이 중앙아시아에서 바라나시 부근까지 걸치자 국내외 교역이 늘고 새 도시가 생겨났으며, 금화와 동전이 많이 주조된 것이 그 경기를 보여 준다. 왕들은 스스로 '신의 아들(데바푸트라)'이라 칭했다. 마투라에서 나온 머리 없는 카니슈카 상은 기병이 말 탈 때 바지를 입었음을 보여 준다. 3세기 초부터 쿠샨의 힘은 차츰 약해졌다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.2절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-kushan-buddha-images
+  unit: country
+  entity: kushan-empire
+  modern: [파키스탄, 인도, 아프가니스탄]
+  era: 쿠샨 시대
+  from: 30
+  to: 230
+  topic: 신앙·풍습
+  title: 사람 모습의 부처상이 새겨지다
+  text: "1세기 무렵 불교가 둘로 갈리고 대승이 부처를 사람 모습의 신으로 받들면서 불상이 여러 곳에서 만들어졌다. 쿠샨 왕조는 간다라와 마투라 두 조각 유파를 후원했는데, 마투라는 붉은 바탕에 검은 점이 있는 현지 돌로 부처와 자이나교 신상, 비슈누·카르티케야·쿠베라 같은 브라만교 신상까지 함께 새겼다. 간다라는 그리스 양식의 영향을 받은 불상으로 알려졌다. 불교만이 아니라 여러 신앙이 한 조각 전통 안에 나란히 있었던 셈이다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.2·6.7절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-gupta-brahmana-land-grants
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 320
+  to: 543
+  topic: 신분·가족
+  title: 땅을 받은 브라만과 새로 편입된 사람들
+  text: "굽타 시대에는 왕과 여러 사람이 브라만에게 땅을 내리면서 행정권과 세금 면제를 함께 주었고, 그 결과 브라만 지주라는 새 계층이 생겼다. 브라만 문화가 먼 지방으로 퍼지면서 부족 사람들이 바르나 질서에 흡수되었는데, 부족과 외래 집단(훈족 포함)의 우두머리는 크샤트리아로, 보통 사람들은 수드라로 자리 잡았다고 한다. 수드라는 서사시와 푸라나를 들을 수 있게 되는 등 처지가 조금 나아졌으며, 7세기 현장은 수드라를 농민으로, 바이샤를 상인으로 적었다. 이 땅 시주는 처음 개간지를 늘렸지만 농민은 오히려 세 부담을 졌다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.9·7.10절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-gupta-chandala-slaves
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 399
+  to: 543
+  topic: 신분·가족
+  title: 마을 밖에 산 찬달라와 노비
+  text: "수드라 아래에는 찬달라라 불린 불가촉 집단이 따로 있어 마을 밖에 살며 청소·도살 같은 '부정하다'고 여긴 일을 맡았다. 5세기 초 인도를 다녀간 법현은 이들이 도시나 시장에 들어올 때 나무토막을 쳐서 알려 사람들이 부딪히지 않게 했다고 적었다. 같은 기록에 따르면 이 지방에서는 찬달라만 어부·사냥꾼이었고 고기를 팔았다. 당시 법전 『나라다 스므리티』는 노비를 15종으로 나누어, 전쟁 포로·빚 때문에 묶인 사람·노비의 자식을 모두 노비로 보았다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.9절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)", "Faxian, 『A Record of Buddhistic Kingdoms』, James Legge 번역(1886), 16장 (https://www.gutenberg.org/files/2124/2124-0.txt)"]
+
+- id: sa-classical-gupta-women-stridhana
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 320
+  to: 543
+  topic: 신분·가족
+  title: 재산 상속에서 밀려난 여성과 스트리다나
+  text: "굽타 시대 법전은 여성이 생계를 남성에게 기대는 것을 이유로 상속권을 인정하지 않았지만, 혼인 때 받은 선물인 스트리다나만은 여성의 몫으로 보았다. 미술에 여성이 자유롭게 그려진 점으로 보아 베일로 가리는 풍습은 없었던 것으로 판단한다. 한편 510년 에란 비문이 과부의 순사(사티)를 알리는 첫 비문 증거이다. 반대로 찬드라굽타 2세의 딸 프라바티굽타는 남편인 바카타카 왕이 죽은 뒤 어린 아들을 대신해 섭정을 맡았다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.1·7.9절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-gupta-village-tax-plough
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 320
+  to: 543
+  topic: 생업·경제
+  title: 수확의 4분의 1~6분의 1과 부역
+  text: "굽타 시대 땅세(발리)는 수확의 4분의 1에서 6분의 1이었고, 우파리카라·우드랑가라는 새 농업세도 비문에 나타난다. 농민은 봉신의 요구를 채우고, 지나가는 군대를 먹이고, 비슈티라는 강제 노역에도 나가야 했다. 한편 철제 쟁기날, 거름, 관개 지식이 퍼지고 땅 시주로 황무지가 개간되어 4~8세기에 농지가 크게 늘었다. 마을은 촌장(그라마디야크샤)이 노인들과 함께 꾸렸고 도시 행정에는 장인과 상인도 참여했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.8·7.10절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-faxian-middle-kingdom
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 375
+  to: 455
+  topic: 의식주
+  title: 법현이 본 중천축의 생활
+  text: "5세기 초 중국 승려 법현은 갠지스 평원 일대의 '중국(中國)'을 사람이 많고 즐겁게 사는 곳으로 적었다. 그에 따르면 호적 등록이나 관리 통제가 없었고 왕의 땅을 부치는 사람만 곡식 일부를 냈으며 형벌은 주로 벌금이었다. 사람들은 산 것을 죽이거나 술을 마시거나 양파·마늘을 먹지 않았고 돼지와 닭을 기르지 않아 시장에 푸줏간도 술집도 없었으며, 물건은 자패(貝)로 사고팔았다. 불교 순례자의 눈에 비친 이상화된 기록이므로 모든 지방에 그대로 맞지는 않는다."
+  heritage: []
+  sources: ["Faxian, 『A Record of Buddhistic Kingdoms』, James Legge 번역(1886), 16장 (https://www.gutenberg.org/files/2124/2124-0.txt)", "국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.8절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-gupta-coin-decline
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 415
+  to: 543
+  topic: 생업·경제
+  title: 금 함량이 줄어든 디나라와 땅으로 주는 급여
+  text: "굽타 왕들은 많은 금화(디나라)를 찍었으나 찬드라굽타 2세 이후 왕마다 금 함량이 줄고 합금이 늘었다. 훈족이 북서 교역로를 막고 6세기에 로마가 비단 기르는 법을 익혀 인도의 비단 수출이 줄면서 금·은 유입도 줄었다고 본다. 굽타 이후에는 발견되는 동전이 크게 줄고, 왕이 관리와 종교인에게 현금 대신 땅을 주는 비문이 많아졌다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.1·7.10절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-gupta-vishnu-temples-puranas
+  unit: country
+  entity: gupta-empire
+  modern: [인도]
+  era: 굽타 시대
+  from: 320
+  to: 543
+  topic: 신앙·풍습
+  title: 비슈누 신전의 시작과 푸라나의 신앙
+  text: "굽타 시대에 북인도에서 처음으로 건물 형태의 힌두 신전이 지어졌고, 칸푸르의 비타르가온 벽돌 신전과 잔시 부근 데오가르 석조 신전이 그 예로 중앙에 비슈누상을 모셨다. 푸라나 문헌이 이 무렵 쓰이기 시작해 단식과 순례로 신을 기쁘게 하는 법을 보통 사람에게 가르쳤다. 박티(헌신)와 불살생을 강조한 바가바타 신앙은 낮은 신분도 받아들였고, 지방 부족 신앙을 흡수한 탄트라는 여성 신을 숭배하며 여성과 수드라도 받아 주었다. 왕들은 이 신앙을 후원했으나 불교도 번성했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 7과 「The Guptas and Their Successors」 7.11~7.13절, 101~116쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+
+- id: sa-classical-sangam-tinai-livelihood
+  unit: area
+  area: "타밀라캄(타밀나두·케랄라 일대)"
+  modern: [인도]
+  era: 상감 시대
+  from: -299
+  to: 300
+  topic: 생업·경제
+  title: 다섯 풍토마다 다른 먹고사는 법
+  text: "상감 시가는 타밀 땅을 다섯 티나이(풍토)로 나눈다. 산지(쿠린지)는 사냥과 채집, 건조지(팔라이)는 약탈, 목초지(물라이)는 목축, 논(마루담)은 쟁기 농사, 해안(네이탈)은 고기잡이와 소금 만들기가 생업이었다. 이 구분이 지도처럼 뚜렷하지는 않았고 지역마다 섞여 있었다. 큰 강이 없는 곳이 많아 군주가 되도록 저수지와 둑을 만들어 농사를 북돋웠으며, 전승은 촐라의 카리칼라가 카베리강에 둑을 쌓았다고 전한다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.8절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-sangam-house-diet-cloth
+  unit: area
+  area: "타밀라캄(타밀나두·케랄라 일대)"
+  modern: [인도]
+  era: 상감 시대
+  from: -299
+  to: 300
+  topic: 의식주
+  title: 벽돌집과 흙집, 쌀과 면·비단
+  text: "상감 시대 타밀 사회에서 쌀은 주식이자 내륙 물물교환의 값 기준이었다. 부유한 사람은 장식한 벽돌집에 살며 값비싼 옷을 입었고, 가난한 사람은 흙집에 살며 입을 것이 모자랐다. 면과 비단의 실을 잣고 짜는 일이 가장 중요한 수공업이었고, 소금 만들기도 큰 생업이었다. 염색 통이 남인도 여러 유적에서 나와 염색업이 성했음을 보여 준다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.6·6.8절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-chera-muziris-pepper
+  unit: country
+  entity: chera-dynasty
+  modern: [인도]
+  era: 상감 시대
+  from: -250
+  to: 300
+  topic: 생업·경제
+  title: 로마 금을 부른 체라의 후추 항구
+  text: "체라 왕조는 서남 해안의 무지리스(크랑가노르)를 으뜸 항구로 삼았고 수도 반지(카루르 부근)는 교역·수공업 중심지였다. 로마의 금을 실은 배가 이곳에 와 후추를 사 갔다고 하며, 후추는 로마인이 좋아해 '야바나프리야(그리스인이 좋아하는 것)'라고도 불렸다. 남인도에서 로마 금화가 많이 나온 것이 이 교역의 증거이다. 동해안에서는 판디아의 코르카이가 진주로, 촐라의 카베리파티남(푸하르)이 큰 항구로 이름났다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.6·6.8절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-sangam-society-women
+  unit: area
+  area: "타밀라캄(타밀나두·케랄라 일대)"
+  modern: [인도]
+  era: 상감 시대
+  from: -299
+  to: 300
+  topic: 신분·가족
+  title: 직업으로 불린 사람들, 시를 쓰고 논에 선 여성
+  text: "상감 시가가 그리는 타밀 사회는 바르나 개념은 알았으나 북인도처럼 서열이 뚜렷하지 않았고, 브라만도 제사와 군주 자문을 맡았을 뿐 특권이 없었으며 사람들은 장인·소금 상인·직물 상인처럼 직업으로 불렸다. 여성 시인의 작품이 상감 시가에 여럿 실려 있어 교육받은 여성이 있었음을 알 수 있고, 여성은 모내기·가축 치기·바구니 짜기·실 잣기 같은 일도 했다. 한편 과부의 순사(티파야달)가 있었으나 의무는 아니었고, 살아남은 과부는 몸치장과 오락을 금지당해 처지가 비참했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.8절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-sangam-hero-stones-gods
+  unit: area
+  area: "타밀라캄(타밀나두·케랄라 일대)"
+  modern: [인도]
+  era: 상감 시대
+  from: -299
+  to: 300
+  topic: 신앙·풍습
+  title: 전사의 기념비와 산의 신 무루간
+  text: "상감 시대 타밀 땅에서는 전쟁터에서 죽은 용사를 기려 나두칼(비루쿨)이라는 기념 돌을 세우고 작은 신처럼 모셨다. 산지 사람들은 무루간을 섬겼는데 이 신은 훗날 북인도의 전쟁신 카르티케야와 같은 신으로 여겨졌다. 한편 브라만 사제가 인드라·비슈누·시바 숭배를 퍼뜨렸고, 불교도와 자이나교도도 타밀 지방에 있었다. 이처럼 북쪽 전통과 남쪽 전통이 다투기보다 포개지며 섞였다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 6과 「Post Mauryan Developments」 6.8절, 82~97쪽 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson6.pdf)"]
+
+- id: sa-classical-anuradhapura-tooth-festival
+  unit: country
+  entity: anuradhapura-kingdom
+  modern: [스리랑카]
+  era: 아누라다푸라 시대
+  from: 380
+  to: 450
+  topic: 신앙·풍습
+  title: 승려 수만 명과 부처 이빨 행렬
+  text: "5세기 초 스리랑카를 찾은 법현은 아바야기리 승원에 승려 5천 명이 있고 나라 전체 승려가 약 6만 명이며 이들이 공동 곳간에서 먹는다고 적었다. 왕도 따로 5~6천 명분 음식을 마련해 큰 그릇을 들고 온 사람이 담아 가게 했다. 해마다 석 달째 중순에 부처 이빨 사리를 코끼리에 실어 길 양옆을 보살의 전생 모습으로 장식하고 행차시켜 아바야기리에서 90일간 예배했다. 왕이 승원 보물창고에 들어가지 못하게 하는 규칙을 정했다는 이야기도 전한다."
+  heritage: [wh-200]
+  sources: ["Faxian, 『A Record of Buddhistic Kingdoms』, James Legge 번역(1886), 38장 (https://www.gutenberg.org/files/2124/2124-0.txt)", "Library of Congress Country Studies, Sri Lanka 「The Classical Age」 (https://country-studies.com/sri-lanka/the-classical-age.html)"]
+
+- id: sa-classical-anuradhapura-tanks
+  unit: country
+  entity: anuradhapura-kingdom
+  modern: [스리랑카]
+  era: 아누라다푸라 시대
+  from: -200
+  to: 500
+  topic: 생업·경제
+  title: 건조 지대의 저수지와 마을 물 관리
+  text: "북쪽 건조 지대의 아누라다푸라는 계절풍 비가 불안정해 논농사에 수로, 저수지, 물 조절용 밸브 탑을 썼고, 1세기에는 큰 규모의 관개 시설이 여럿 완성되어 있었다. 큰 시설은 중앙 관료가 맡았지만 작은 마을 저수지는 대부분 마을 사람들이 만들고 관리했으며, 이런 것들은 2천 년 넘게 남았다. 왕은 토지 수입의 6분의 1을 받았고 백성은 신분에 따라 도로·관개 공사에 노역으로 불려 갔다."
+  heritage: [wh-200]
+  sources: ["Library of Congress Country Studies, Sri Lanka 「The Classical Age」 (https://country-studies.com/sri-lanka/the-classical-age.html)", "베를린 자유대학 지리학과, 「Tanks in the Dry Zone of Sri Lanka: Cultural system」 (https://geo.fu-berlin.de/en/v/tanks-in-the-dryzone-of-sri-lanka/exploring-tank-systems/cultural-system/index.html)"]
+
+- id: sa-classical-anuradhapura-caste-govi
+  unit: country
+  entity: anuradhapura-kingdom
+  modern: [스리랑카]
+  era: 아누라다푸라 시대
+  from: -200
+  to: 500
+  topic: 신분·가족
+  title: 인도보다 느슨했던 신분 서열
+  text: "아누라다푸라의 사회에서도 카스트가 사람의 의무와 자리를 정했고 농민 집단인 고비(고이가마)가 가장 높았다. 그러나 브라만을 앞세운 배타적 서열이나 접촉하면 부정해진다는 관념은 발달하지 않았고, 불교와 왕가의 크샤트리아 주장이 그 엄격함을 누그러뜨렸다고 본다. 왕도 법(다르마)을 따라야 하는 존재로 여겨졌다."
+  heritage: []
+  sources: ["Library of Congress Country Studies, Sri Lanka 「The Classical Age」 (https://country-studies.com/sri-lanka/the-classical-age.html)"]
+# ── 본 조사 sa-colonial (2026-12-06) ──
+# 식민 시대(1757~1947) 생활상 블럭 — 남아시아
+- id: sa-company-diwani-nabob
+  unit: country
+  entity: company-india
+  modern: [인도, 방글라데시]
+  era: 식민 시대
+  from: 1757
+  to: 1813
+  topic: 생업·경제
+  title: 디와니를 쥔 회사와 '나보브'의 귀국
+  text: "1765년 회사가 벵골·비하르·오리사의 디와니(토지세 징수권)를 받은 뒤, 투자자에게 배당할 돈을 대는 토지세 거두기가 행정의 첫째 목표가 되었다. 그 세입으로 인도 물산을 사서 영국에 실어 냈는데, 전에는 금은이 들어오던 벵골 수출이 이 무렵부터 그렇지 않게 되었다. 회사 직원들은 무굴 황제가 준 면세 허가증을 사무역에 함부로 써서 벵골 태수의 관세 수입을 깎았고, 그것이 플라시 전투(1757)의 불씨 하나였다. 큰 재산을 쥐고 돌아온 이들은 영국에서 화려한 생활 때문에 '나보브'라 불렸다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)", "국립열린학교(NIOS), 같은 책 15과 「Understanding Eighteenth Century India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson15.pdf)"]
+- id: sa-land-revenue-settlements
+  unit: country
+  entity: company-india
+  modern: [인도, 파키스탄, 방글라데시]
+  era: 식민 시대
+  from: 1793
+  to: 1857
+  topic: 생업·경제
+  title: 자민다르, 라이야트, 마을에 매긴 세금
+  text: "1772년에 세금을 최고 입찰자에게 맡겼다가 농민이 망하자, 1793년 벵골에서는 영구정착으로 자민다르를 땅 주인으로 세우고 세액을 고정했다. 세금을 제때 못 내면 땅이 경매에 넘어가 오랜 자민다르 가문이 많이 무너졌고, 그 아래 중간 지주가 층층이 늘어 소작농의 짐이 무거워졌다. 마드라스·봄베이에서는 농민 개개인에게 세를 매기는 라이야트와리가, 북서부에서는 1822년 무렵부터 마을 공동체 단위의 마할와리가 쓰였다. 어느 쪽이든 세액이 높아 농민은 소작인에 가까워지고 농촌에 고리대금업자가 뿌리내렸으며, 동벵골 일부에서는 점유권을 가진 농민이 마을 지주와 권리 없는 분익 소작인으로 갈라졌다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)", "「Land Tenure from 1800 to 1947」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/land-tenure-1800-1947)"]
+- id: sa-cash-crops-indigo-cotton
+  unit: region
+  era: 식민 시대
+  from: 1813
+  to: 1900
+  topic: 생업·경제
+  title: 수출 작물에 매인 농민
+  text: "1813년 회사의 무역 독점이 끝난 뒤 인도는 영국 공장에 원료와 식량을 대고 영국 제품을 사 주는 곳이 되었다. 19세기 전반에는 인디고·아편·목화·생사가, 뒤에는 황마·곡물·유채·차가 해외로 팔렸다. 농민은 세금·지대·빚을 현금으로 내야 해서 수수·기장·콩 같은 먹거리 대신 수출 작물을 심었고, 값이 폭락하면 빚과 굶주림이 닥쳤다. 수익이 낮은 인디고는 백인 농장주가 강제로 심게 해 1859~60년 인디고 반란을 불렀으며, 수출 이익은 대부분 배·보험·은행을 쥔 영국 상사로 갔다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)", "국립열린학교(NIOS), 같은 책 19과 「Popular Resistance to Company Rule」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson19.pdf)"]
+- id: sa-handloom-weavers-decline
+  unit: country
+  entity: company-india
+  modern: [인도, 방글라데시]
+  era: 식민 시대
+  from: 1813
+  to: 1857
+  topic: 생업·경제
+  title: 기계 직물에 밀린 직조공
+  text: "자유무역 시대에 관세 장벽 없이 들어온 영국 기계 직물이 시장을 채웠고, 인도 수공 직물은 영국에서 높은 관세에 막혔다. 지방 궁정이 사라지며 수공업자를 후원하던 수요도 줄었다. 18세기의 직조공은 중간 세력과 국가의 무리한 요구에 맞설 여지가 있었으나, 이제 많은 이가 일감을 잃고 땅으로 몰려 농지 압박을 키웠다. 일부는 침체한 북부·남동부를 떠나 봄베이 관구의 활발한 중심지로 옮겼고, 작업을 늦추거나 선불금을 받고 달아나는 개별적 저항이 많았다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)", "국립열린학교(NIOS), 같은 책 15과 「Understanding Eighteenth Century India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson15.pdf)", "「Industrial Labor and Wages, 1800–1947」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/industrial-labor-and-wages-1800-1947)"]
+- id: sa-railways-canals-countryside
+  unit: region
+  era: 식민 시대
+  from: 1853
+  to: 1900
+  topic: 생업·경제
+  title: 철도와 운하가 바꾼 시골
+  text: "1853년 달하우지가 철도 건설을 결정했다. 노선은 내륙의 원료·시장을 항구 도시와 잇는 데 맞춰져 내부 시장끼리 잇는 힘은 약했고, 투자한 영국인에게는 5% 이자가 인도 세입에서 보장되었다. 철도는 외국 무역과 변방의 군대 이동에 쓰였고 일부는 '기근선'으로 놓였다. 관개 운하는 세입을 늘릴 수 있는 곳에 놓여, 영구정착 지역인 동부는 빠졌고 펀자브의 운하 식민지처럼 사탕수수·목화·밀이 번성한 곳과 배수가 나빠 늪과 염해가 생긴 곳이 갈렸다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)", "「Famines」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/famines)"]
+- id: sa-famines-and-relief-camps
+  unit: region
+  era: 식민 시대
+  from: 1770
+  to: 1900
+  topic: 의식주
+  title: 큰 기근과 구호 캠프
+  text: "1770년 벵골 대기근에서는 인구의 3분의 1가량이 숨졌다고 전하며, 영국이 세금 걷는 권리를 쥔 지 5년 뒤여서 가혹한 징수가 피해를 키웠다고 본다. 19세기에는 1876~78년, 1896~97년, 1899~1900년 데칸 고원의 흉작이 각각 100만 명 넘는 죽음으로 이어졌는데, 추정 사망자 수는 자료마다 다르다. 자작농은 비축이 있었지만 농촌 노동자와 수공업자는 임금이 물가를 따라가지 못해 더 크게 당했고, 사망은 일을 찾아 떠돈 남자·아이·노인·하층 카스트에 몰렸다. 1880년대에 기근 법전과 구호 캠프가 갖추어져 굶는 이가 철도·운하 공사 일로 곡식을 받았으나, 육체노동을 못 하는 수공업자나 캠프를 꺼린 여성에게는 닿기 어려웠다."
+  heritage: []
+  sources: ["「Famines」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/famines)", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 15과 「Understanding Eighteenth Century India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson15.pdf)"]
+- id: sa-peasant-tribal-uprisings
+  unit: country
+  entity: company-india
+  modern: [인도, 방글라데시]
+  era: 식민 시대
+  from: 1757
+  to: 1857
+  topic: 신분·가족
+  title: 관리·지주·고리대금업자에 맞선 농민과 부족민
+  text: "회사 통치 아래 농민은 관리, 지주, 고리대금업자가 한통속이 되어 짓누르는 처지였다. 1783년 벵골 랑푸르·디나즈푸르 농민은 세금 청부인의 고문에 맞서 관청과 창고를 공격하고 납세를 거부했다. 말라바르의 모플라(소작인·노동자·소상인·어민이 많았다)는 과다한 세액과 퇴거, 땅 소유권 변경에 반발해 일어났다. 숲의 산물에 기대어 살던 산탈은 개간한 땅에서 쫓겨나고 외부 지주·상인·고리대금업자가 들어오자 시두와 카누를 앞세워 자기 정부를 세우려 했으나 진압되었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 19과 「Popular Resistance to Company Rule」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson19.pdf)", "국립열린학교(NIOS), 같은 책 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)"]
+- id: sa-assam-tea-indenture
+  unit: area
+  area: "아삼(인도 북동부)"
+  modern: [인도]
+  era: 식민 시대
+  from: 1860
+  to: 1926
+  topic: 생업·경제
+  title: 아삼 차 농장의 계약 노동자
+  text: "1863년 원주민 노동자 수송법을 시작으로 여러 법이 아삼 차 농장의 인력 모집과 붙잡아 두기를 도왔다. 1870~1900년 70만~75만 명이 중부·동부 인도에서 왔고 그중 약 25만 명이 초타나그푸르 출신이었으며, 남자뿐 아니라 여자와 아이도 있었다. 농장은 남자·여자·소년·소녀 조로 나뉘어 감독을 받았고 줄지은 숙소에서 밤에 잠겼으며, 도망자를 잡으면 현상금이 붙었다. 법에 적힌 최저 임금(남 5, 여 4, 아이 3루피)과 하루 9시간·주 6일, 농장 병원 규정은 종이에만 있었고, 계약 위반 처벌 조항은 1926년에야 없어졌다."
+  heritage: []
+  sources: ["Jayeeta Sharma, 「'Lazy' Natives, Coolie Labour, and the Assam Tea Industry」, Modern Asian Studies 43권 6호(2009), 1287~1324쪽", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)"]
+- id: sa-assam-valley-rice-opium
+  unit: area
+  area: "아삼 브라마푸트라 계곡(인도 북동부)"
+  modern: [인도]
+  era: 식민 시대
+  from: 1835
+  to: 1865
+  topic: 의식주
+  title: 쌀밥과 아편 밭의 아삼 농가
+  text: "브라마푸트라 계곡의 농가는 논에서 쌀을 길러 먹었고, 쌀밥에 생선과 들나물을 곁들이고 쌀로 빚은 술(라오파니)을 마셨을 뿐 아직 차는 마시지 않았다. 땅은 넉넉하고 일손이 귀해, 노예 노역을 금지한 1843년 법 뒤 큰 영지는 소작인·분익 농민에게 맡겨졌다. 세금과 소금값을 낼 현금은 겨자, 이어 아편 재배로 마련했는데, 마르와리 상인이 아편을 심는 조건으로 선불금을 주었다. 차 농장은 현금 일자리를 주었지만 농민은 논을 비울 수 없어 오래 머물지 않았고, 영국 관리는 이를 '게으른 원주민' 탓으로 돌렸다."
+  heritage: []
+  sources: ["Jayeeta Sharma, 「'Lazy' Natives, Coolie Labour, and the Assam Tea Industry」, Modern Asian Studies 43권 6호(2009), 1287~1324쪽"]
+- id: sa-bengal-reform-women
+  unit: area
+  area: "벵골(인도 서벵골·방글라데시)"
+  modern: [인도, 방글라데시]
+  era: 식민 시대
+  from: 1814
+  to: 1860
+  topic: 신분·가족
+  title: 사티 금지와 과부 재혼법
+  text: "1814년 람 모한 로이는 모임을 열어 사티와 일부다처 같은 여성 억압을 글로 비판했고, 1829년 총독 벤팅크가 사티를 법으로 금했다. 이슈와르찬드라 비디아사가르는 여아 교육을 앞세워 여학교를 세우고 조혼과 일부다처를 공격했으며, 그의 노력으로 1856년 과부 재혼법이 통과되었다. 그는 아들을 과부와 결혼시켜 본을 보였다. 그러나 영국이 법을 제대로 집행하지 않아 혼인 연령을 정한 법은 대부분 사문화되었고, 일반 사람들 사이에는 이런 입법을 전통에 대한 간섭으로 보는 반감도 있었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 18과 「Social Changes in Modern India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson18.pdf)", "국립열린학교(NIOS), 같은 책 19과 「Popular Resistance to Company Rule」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson19.pdf)", "「British Impact」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/british-impact)"]
+- id: sa-english-education-new-middle-class
+  unit: region
+  era: 식민 시대
+  from: 1813
+  to: 1882
+  topic: 신분·가족
+  title: 영어 교육과 새 중산층
+  text: "1813년 헌장법은 선교사의 입국을 허용하고 회사가 해마다 10만 루피를 교육에 쓰게 했다. 동양학파와 영어파의 논쟁 끝에 1835년 맥콜리의 각서가 서자 교육 예산은 영어로 유럽 학문을 가르치는 곳에만 쓰이게 되었고, 목표는 대중이 아니라 소수 엘리트를 길러 아래로 퍼뜨리는 것(하향 여과)이었으며 이들은 관청의 하급 서기로 쓰일 것이었다. 1854년 우드 지침이 마을 초등학교에서 지구 칼리지까지의 학교 체계, 보조금, 여성 교육 지원을 정해 1857년 캘커타·봄베이·마드라스에 대학이 섰고, 1882년 헌터 위원회는 초등·여성 교육의 확대를 권고했다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 18과 「Social Changes in Modern India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson18.pdf)", "「British Impact」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/british-impact)"]
+- id: sa-muslim-reform-aligarh
+  unit: region
+  era: 식민 시대
+  from: 1800
+  to: 1900
+  topic: 신앙·풍습
+  title: 파라지 운동에서 알리가르까지
+  text: "무굴에서 영국으로 권력이 넘어가고 공용어 자리를 페르시아어에서 영어가 차지하자 무슬림 엘리트는 상실감을 느꼈다. 19세기 초 벵골 농민 사이의 파라지 운동(지도자 샤리아툴라, 1781~1839)은 신앙 고백·예배·단식·희사·순례 같은 의무로 돌아가자고 외쳤다. 델리 칼리지는 1830년대부터 이슬람 교육과 영어 교육을 함께 가르쳤으나 1857년 항쟁 뒤의 탄압으로 열기가 꺾였다. 사이이드 아흐마드 칸은 근대 교육이 길이라 보아 1875년 알리가르에 무함마단 앵글로 오리엔탈 칼리지를 세웠고, 1878년부터 대학 과정과 비무슬림 입학도 열었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 18과 「Social Changes in Modern India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson18.pdf)", "국립열린학교(NIOS), 같은 책 19과 「Popular Resistance to Company Rule」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson19.pdf)"]
+- id: sa-hindu-reform-samajes
+  unit: region
+  era: 식민 시대
+  from: 1828
+  to: 1900
+  topic: 신앙·풍습
+  title: 사마지와 선교단, 새로 짜인 신앙 모임
+  text: "1828년 벵골의 브라모 사마지는 유일신과 우파니샤드를 내세워 힌두교를 정화하려 했다. 서인도에서는 1849년 비밀 결사 파람한사 만달리가 카스트 구별 포기를 서약했고, 1867년 프라르타나 사마지가 우상 숭배와 사제의 지배, 카스트 경직을 비판했다. 1875년 다야난다 사라스와티가 아리아 사마지를 세워 베다로 돌아가자며 힌디어로 대중에게 다가갔으며, 1886년 라호르에 DAV 학교를 세웠다가 1893년 영어 교육 중시파와 구루쿨 교육파로 갈라졌다. 1897년 비베카난다가 라마크리슈나 미션을 세웠고, 판디타 라마바이·로케야 사카와트 후세인 같은 여성 개혁가도 활동했다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 18과 「Social Changes in Modern India」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson18.pdf)"]
+- id: sa-princely-states-indirect-rule
+  unit: region
+  era: 식민 시대
+  from: 1798
+  to: 1947
+  topic: 신분·가족
+  title: 영국의 그늘 아래 궁정, 토후국
+  text: "1798년 웰즐리가 퍼뜨린 부속동맹으로 토후는 전쟁과 외교 권한을 영국에 넘기고, 대신 외침과 왕위 다툼에서 보호받으며 보조금이나 병력 지원 의무를 졌다. 영국은 레지던트를 보내 감독했고, 1856년 말 영국은 아대륙 영토의 5분의 3, 토후국은 5분의 2와 인구의 3분의 1을 차지했다. 1857년 뒤 병합을 멈추고 입양 후계자를 인정하는 문서를 주어 지도가 굳었으며, 토후는 예포 21발에서 9발까지 서열로 나뉘었다. 1929년 보고서는 토후국을 562곳으로 헤아렸으나 주권적 과세·사법권을 가진 곳은 100곳 미만이었다."
+  heritage: []
+  sources: ["「Princely States」, Encyclopedia of India(https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/princely-states)", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 16과 「Establishment of British Rule in India till 1857」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson16.pdf)"]
+- id: sa-mysore-baroda-reforms
+  unit: country
+  entity: mysore
+  modern: [인도]
+  era: 식민 시대
+  from: 1799
+  to: 1940
+  topic: 생업·경제
+  title: 마이소르와 '개혁 토후국'의 학교·공장
+  text: "1799년 티푸 술탄이 패한 뒤 와디야르 가문이 복위했으나 영국에 어떤 토후국보다 큰 보조금을 내야 했다. 금광이 있는 자원 지역인 마이소르에서 마하라자 크리슈나라자(1884~1940)는 산업 계획을 세우고 대학과 공과대학을 세웠다. 바로다에서는 의무 초등교육과 이동 도서관, 은행·섬유·화학 산업을 시도했고, 트라방코르와 코친은 교육과 공공사업을 넓혔다. 1930년대까지 이 네 주와 약 20개 주에 대표 의회가 생겼지만 군주는 여전히 '자비로운 전제군주'로 권력 대부분을 쥐었다."
+  heritage: []
+  sources: ["「Princely States」, Encyclopedia of India(https://encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/princely-states)", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 16과 「Establishment of British Rule in India till 1857」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson16.pdf)"]
+- id: sa-nepal-rana-rank-system
+  unit: country
+  entity: nepal
+  modern: [네팔]
+  era: 식민 시대
+  from: 1877
+  to: 1945
+  topic: 신분·가족
+  title: 라나 가문의 등급과 갇힌 국왕
+  text: "라나 총리 가문은 계승 명부로 일족을 A·B·C 등급으로 나누어, A등급만 총리 같은 최고직에 오르고 B·C등급은 대령까지만 오르게 했다(찬드라 샴셰르, 1901~29). 국왕은 실권 없이 사실상 격리되었고, 군인이 맡은 경찰·부패 수사 기관이 경찰 국가를 받쳤고, 정권은 도전을 막으려 나라를 고립시켰다. 개혁은 느리고 작아서 1901년 3개월 재임한 데브 샴셰르가 여성 노예를 해방했고, 1920년 사티가 금지되었으며 1929년 노예제가 폐지되었다. 1930년대에 황마·성냥·면직 공장이 세워졌으나 인구 약 600만에 비해 성과는 미미했고 대부분이 글을 읽지 못했다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress), 『Nepal: A Country Study』 「The Ranas」(http://countrystudies.us/nepal/15.htm)"]
+- id: sa-nepal-army-service-ranas
+  unit: country
+  entity: nepal
+  modern: [네팔]
+  era: 식민 시대
+  from: 1877
+  to: 1945
+  topic: 생업·경제
+  title: 평민이 올라서는 길, 영국군 복무
+  text: "라나 정권은 영국 정부와 군대의 지지에 기댔고, 영국령 인도군 복무는 평민에게 사회적 상승과 해외 경험을 얻을 거의 유일한 통로였다. 1차 세계대전에 네팔 정부는 1만 6천 명 넘는 병력을 영국에 보냈고, 영국령 인도군의 네팔인 2만 6천 명 이상이 프랑스와 중동에서 싸웠다. 영국은 1919년 해마다 100만 인도 루피를 영구히 주기로 했고, 1920년 카트만두 주재 대표를 사절로 올렸으며, 1923년 영구 평화우호조약으로 네팔의 독립을 확인했다. 군대가 사회의 불만을 빼는 통로가 되는 동안 라나는 내부를 통제했다."
+  heritage: []
+  sources: ["미 의회도서관(Library of Congress), 『Nepal: A Country Study』 「The Ranas」(http://countrystudies.us/nepal/15.htm)"]
+- id: sa-ceylon-estate-labour
+  unit: country
+  entity: british-ceylon
+  modern: [스리랑카]
+  era: 식민 시대
+  from: 1820
+  to: 1900
+  topic: 생업·경제
+  title: 커피 농장에서 차 농장으로, 남인도 노동자
+  text: "실론의 커피 재배는 1820~30년대 소규모로 시작해 1840년대 섬 전역으로 퍼졌고, 1880년대에는 차 재배가 커피 농장을 대신했다. 커피 농장도 차 농장도 남인도에서 온 임금 노동자에 거의 전적으로 의존했다. 남인도와 실론 사이의 이동은 19세기 대부분 정부의 통제 없이 이루어졌고, 모집과 이동은 캉가니라 불린 중개 방식이 조율했다. 정부가 직접 나선 것은 19세기 말 이 방식의 약점이 드러난 뒤였다."
+  heritage: []
+  sources: ["Roland Wenzlhuemer, 「Indian Labour Immigration and British Labour Policy in Nineteenth-Century Ceylon」, Modern Asian Studies 41권 3호(2007), 575~602쪽(https://cambridge.org/core/journals/modern-asian-studies/article/indian-labour-immigration-and-british-labour-policy-in-nineteenthcentury-ceylon/BE7DEB404E26AF12E453664CFC7B2405)"]
+- id: sa-indian-entrepreneurs-mills
+  unit: region
+  era: 식민 시대
+  from: 1860
+  to: 1947
+  topic: 생업·경제
+  title: 상인 집안이 일군 방직·제철 공장
+  text: "1차 세계대전 전에는 영국 관리 대행사가 산업 자본의 75%를 쥐었고, 인도 상인은 은행 대신 가족과 카스트 조직에 기대어 자본을 모았다. 그래도 영국 경제가 흔들릴 때마다 틈이 열렸다. 대전 중 캘커타의 마르와리 사업가들이 황마 산업에 들어갔고, 서인도의 면직 공업은 구자라트 바니아·파르시·보라·바티야 같은 상인 집단이 이끌어 랭커셔와 겨루게 되었다. 타타가 세운 제철 회사도 이 흐름에서 나왔으며, 1929~33년 불황과 2차 대전 때도 국내 시장에서 이익을 냈지만 가난한 국민 탓에 성장은 눌려 있었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)", "「Industrial Labor and Wages, 1800–1947」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/industrial-labor-and-wages-1800-1947)"]
+- id: sa-bombay-mill-families
+  unit: area
+  area: "봄베이 관구(인도 마하라슈트라·구자라트)"
+  modern: [인도]
+  era: 식민 시대
+  from: 1880
+  to: 1947
+  topic: 신분·가족
+  title: 봄베이 방직 공장의 가족 노동
+  text: "봄베이 방직 공장은 1880년대에 전기가 들어온 뒤 하루 15시간까지 돌아갔고, 12시간 제한은 1911년에야 법으로 정해졌다. 일꾼은 비하르·오리사·콘칸·데칸 같은 농촌에서 와서 중개인과 잡버를 통해 일자리를 얻었고, 토지와 가족 관계를 농촌에 두었다. 임금이 가족을 부양하기에 모자라 아이를 포함한 온 가족이 일해야 했다. 여성은 같은 일에도 남자보다 적게 받았고 성희롱이 흔했으며, 공장의 여성 비율은 1896년 25%에서 1944년 12%로 줄었다."
+  heritage: []
+  sources: ["「Industrial Labor and Wages, 1800–1947」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/industrial-labor-and-wages-1800-1947)", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 17과 「Economic Effects of British Colonialism」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson17.pdf)"]
+# ── 본 조사 sa-contemporary (2026-12-06) ──
+- id: sa-contemporary-family-purdah-marriage
+  unit: region
+  era: 현대
+  from: 1947
+  to: 1995
+  topic: 신분·가족
+  title: 부모가 맺어 준 혼인과 여성의 격리
+  text: "남아시아 여러 사회에서 혼인은 두 집안을 잇는 일이어서 대개 부모가 짝을 정했고, 파키스탄과 방글라데시에서는 사촌 사이의 혼인도 흔했다. 인도 북부와 중부 농촌에서는 신부가 혼인한 뒤 시댁 어른 앞에서 얼굴을 가리고 집 안에서 지내는 파르다가 지위가 높은 집안일수록 엄했으나, 일손이 모자란 가난한 집 여성은 얼굴을 가린 채 들일을 했다. 스리랑카에서는 고종·외사촌 혼인이 선호되었고, 몰디브 여성은 얼굴을 가리거나 엄격히 격리되지 않았다. 교육과 바깥 일자리가 늘면서 도시와 상층에서는 파르다가 약해졌다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'Veiling and the Seclusion of Women'(http://countrystudies.us/india/84.htm)", "미 의회도서관, Pakistan: A Country Study, 'Traditional Kinship Patterns'(http://countrystudies.us/pakistan/30.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(http://countrystudies.us/bangladesh/33.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Family'(http://countrystudies.us/sri-lanka/41.htm)", "미 의회도서관, Maldives: A Country Study, 'Social Structure'(http://countrystudies.us/maldives/6.htm)"]
+
+- id: sa-contemporary-land-reform-ceilings
+  unit: region
+  era: 현대
+  from: 1950
+  to: 1994
+  topic: 생업·경제
+  title: 지주를 줄이고 땅 상한을 정한 토지 개혁
+  text: "독립 뒤 남아시아 나라들은 대토지 소유를 줄이는 개혁을 했지만 결과는 들쭉날쭉했다. 인도는 1970년대 초까지 자민다르를 사실상 없애 2천만 명이 넘는 옛 소작인이 점유권을 얻었으나, 소유 상한은 토지를 쪼개거나 가족에게 넘기는 방식으로 피해 가기 일쑤였다. 파키스탄은 1959년과 1972~1973년에 상한을 낮추어 재분배했고, 스리랑카는 1972년 개인 소유를 20헥타르로 묶었으나 넘겨받은 땅은 대부분 정부 기관과 협동조합으로 갔다. 그 뒤에도 인도에서는 땅 없는 농업 노동자가 1981년 5,540만 명에서 1990년대 초 7,370만 명으로 늘었다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'Agriculture'(http://countrystudies.us/india/102.htm)", "미 의회도서관, Pakistan: A Country Study, 'Agriculture'(http://countrystudies.us/pakistan/49.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Agriculture'(http://countrystudies.us/sri-lanka/51.htm)"]
+
+- id: sa-contemporary-shared-shrines-faith
+  unit: region
+  era: 현대
+  from: 1947
+  to: 1995
+  topic: 신앙·풍습
+  title: 종교의 경계를 넘나드는 순례와 축제
+  text: "남아시아의 신앙 생활은 교리의 경계보다 느슨하게 이어졌다. 인도 북부 마을에서는 무슬림도 홀리 잔치에 어울렸고, 파키스탄에서는 라호르의 다타 간지 박시나 신드의 세완 샤흐바즈 칼란다르 같은 수피 성자 묘가 널리 찾는 곳이었다. 스리랑카의 카타라가마 축제에는 불교도뿐 아니라 힌두교도가 무루간으로 모시며 찾았고 무슬림도 근처 모스크를 다녔다. 네팔에서는 힌두교도가 불교 사원에서, 불교도가 힌두 사원에서 예배했으며 1991년 인구의 89.5%가 힌두교도, 5.3%가 불교도로 응답했다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)", "미 의회도서관, Pakistan: A Country Study, 'Islam in Pakistani Society'(http://countrystudies.us/pakistan/39.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Buddhism'(http://countrystudies.us/sri-lanka/42.htm)", "미 의회도서관, Nepal: A Country Study, 'Religion'(http://countrystudies.us/nepal/33.htm)"]
+
+- id: sa-contemporary-village-houses
+  unit: region
+  era: 현대
+  from: 1947
+  to: 1995
+  topic: 의식주
+  title: 지형 따라 달라진 마을과 살림집
+  text: "인도의 마을은 대개 집이 한데 모여 골목을 이루고 들이 걸어서 닿는 곳에 있었으나, 서벵골과 케랄라는 집이 흩어져 있고 케랄라 일부는 길을 따라 늘어섰다. 집은 초가에서 기와 얹은 돌·벽돌집까지 다양했고 벽에는 흙을 바르는 일이 많았으며, 달리트의 집은 마을 변두리나 따로 떨어진 구역에 있었다. 방글라데시에서는 바리(집터)가 모여 파라를 이루었고 20세기 후반 대나무와 초가 사이로 벽돌집이 들어서기 시작했다. 부탄 산지에서는 가파른 땅 때문에 집을 줄지어 짓지 않고 무리지어 지었다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(http://countrystudies.us/bangladesh/31.htm)", "미 의회도서관, Bhutan: A Country Study, 'Housing'(http://countrystudies.us/bhutan/24.htm)"]
+
+- id: sa-india-caste-reservations-dalit
+  unit: country
+  entity: india
+  modern: [인도]
+  era: 독립 인도
+  from: 1947
+  to: 1995
+  topic: 신분·가족
+  title: 불가촉천민 금지와 지정 카스트의 현실
+  text: "헌법은 카스트 차별과 불가촉천민 제도를 금지했고, 달리트 지도자 암베드카르가 헌법 기초를 주도했다. 지정 카스트는 1991년 인구 조사에서 약 1억 3,800만 명(약 16%)이었으며 의회 의석, 공무원 일자리, 학비 지원에서 할당을 받았다. 그래도 1990년대 중반 달리트의 약 90%가 농촌에 살았고 그 절반 넘게가 땅 없는 농업 노동자여서 마을의 차별은 일상이었다. 도시에서는 군중 속에서 카스트가 잘 드러나지 않았지만 혼인은 여전히 같은 집단 안에서 이루어졌다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'Caste and Class'(http://countrystudies.us/india/89.htm)", "미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)"]
+
+- id: sa-india-life-cycle-rites
+  unit: country
+  entity: india
+  modern: [인도]
+  era: 독립 인도
+  from: 1947
+  to: 1995
+  topic: 신앙·풍습
+  title: 태어남에서 죽음까지 힌두 가정의 통과 의례
+  text: "정통 힌두 집안에서는 아이가 태어나면 아버지가 꿀과 응유, 정제 버터를 묻힌 금 숟가락을 아기 입술에 대는 의례를 하고, 이후 첫 쌀밥과 귀뚫기, 첫 머리 깎기가 이어졌다. 상위 카스트 소년은 여섯~열두 살 무렵 성스러운 끈을 두르는 의식으로 '두 번 태어난' 이가 되었고 낮은 신분 집단이 지위를 높이려 따라 하기도 했다. 혼인은 부모와 점성가가 날짜를 정했고 신랑 행렬과 성화 둘레의 일곱 걸음이 중심이었다. 죽으면 화장이 이상이어서 맏아들이 장작에 불을 놓고 유골은 성스러운 강에 뿌렸으며, 지역과 카스트에 따라 의례는 크게 달랐다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'Life-Cycle Rituals'(http://countrystudies.us/india/51.htm)"]
+
+- id: sa-india-cities-slums-middle-class
+  unit: country
+  entity: india
+  modern: [인도]
+  era: 독립 인도
+  from: 1947
+  to: 1995
+  topic: 의식주
+  title: 커지는 도시와 판자촌, 늘어난 중산층
+  text: "1991년 인도는 인구의 26%가량이 도시에 살았고 100만 명이 넘는 도시가 24곳이었으며, 뭄바이는 1,260만 명, 콜카타는 거의 1,100만 명이었다. 도시 성장의 절반쯤은 농촌에서 온 이주민 몫이어서 모든 큰 도시의 주택이 모자랐고, 가난한 이들은 흙·양철·마대로 지은 집이나 보도 위에서 살았다. 그런 판자촌에도 나름의 경제와 사회 조직이 있었다. 사무실·병원·법원에서 일하는 중산층은 1992년 추정으로 1억 5천만~1억 7,500만 명에 이르렀고 버스와 스쿠터로 출퇴근했다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'Urban Life'(http://countrystudies.us/india/91.htm)", "미 의회도서관, India: A Country Study, 'Caste and Class'(http://countrystudies.us/india/89.htm)"]
+
+- id: sa-pakistan-partition-muhajir-cities
+  unit: country
+  entity: pakistan
+  modern: [파키스탄]
+  era: 건국 초기
+  from: 1947
+  to: 1951
+  topic: 신분·가족
+  title: 분할의 피난민과 무하지르의 도시
+  text: "1947년 영국령 인도가 갈라지면서 약 1,200만~1,400만 명이 새 국경을 넘어 삶터를 옮겼다는 추정이 널리 쓰이며 미 의회도서관 자료는 보수적으로 1,200만~2,400만 명으로 적는다. 사망자는 25만 명에서 150만 명까지 추정이 갈려 많은 학자가 100만 명 안팎으로 보지만 산출 근거는 분명치 않다. 서파키스탄에서는 상업과 농업 식민지를 맡던 힌두·시크가 떠나고 인도에서 온 우르두어 무슬림이 그 자리를 채웠는데, 이들은 카라치 등 신드 도시에서 떠난 이들의 일자리를 이었다. 1951년에는 큰 도시 인구의 거의 절반이 이주민(무하지르)이었다."
+  heritage: []
+  sources: ["미 의회도서관, Pakistan: A Country Study, 'Problems at Independence'(http://countrystudies.us/pakistan/14.htm)", "UCLA 남아시아 센터, 'Partition of India'(https://southasia.ucla.edu/history-politics/independent-india/partition-of-india)"]
+
+- id: sa-pakistan-indus-canals-tenants
+  unit: country
+  entity: pakistan
+  modern: [파키스탄]
+  era: 현대
+  from: 1947
+  to: 1994
+  topic: 생업·경제
+  title: 인더스 수로와 소작농의 밀 농사
+  text: "파키스탄 농사는 세계에서 가장 큰 연속 관개망인 인더스 수로에 기댔고, 1990년대 초 1,600만 헥타르 넘는 땅에 물을 댈 수 있었다. 1960년 인더스 강물 조약으로 인더스·젤룸·체납은 파키스탄이, 라비·베아스·수틀레지는 인도가 쓰게 되었고 이어 망글라(1967)와 타르벨라 댐이 세워졌다. 독립 무렵 농장의 절반쯤은 소작이었고, 1994년 초에도 농민의 약 3분의 1(신드는 절반 가까이)이 소작인으로 수확의 거의 절반을 지주에게 냈다. 주식 밀은 1961~1990년 재배 면적이 70% 가까이, 단위 면적 수확이 221% 늘었다."
+  heritage: []
+  sources: ["미 의회도서관, Pakistan: A Country Study, 'Agriculture'(http://countrystudies.us/pakistan/49.htm)"]
+
+- id: sa-bangladesh-bari-chula-samaj
+  unit: country
+  entity: bangladesh
+  modern: [방글라데시]
+  era: 방글라데시 독립 이후
+  from: 1971
+  to: 1990
+  topic: 신분·가족
+  title: 바리와 촐라, 사마지로 이어진 농촌 살림
+  text: "방글라데시 농촌의 기본 단위는 한 집터 바리에 모여 사는 부계 확대 가족이었고, 그 안에서 부엌을 함께 쓰며 재산을 나누는 살림이 촐라였다. 아들은 결혼해도 아버지 밑에서 따로 집을 지어 살다가 아버지가 죽으면 형제가 살림을 갈랐다. 마을 분쟁은 마타브다르라는 원로들이 가려 주었고 이들 사이의 파벌 다툼이 사회·정치의 큰 힘이었다. 얼굴을 가리고 집에 머무는 완전한 파르다는 여성의 들일을 포기할 수 있는 집만 지킬 수 있어 대부분의 농가에는 어려웠고, 1980년대 후반 땅 없는 농촌 노동자는 40%에 이르렀다."
+  heritage: []
+  sources: ["미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(http://countrystudies.us/bangladesh/33.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(http://countrystudies.us/bangladesh/31.htm)"]
+
+- id: sa-bangladesh-1971-war-refugees
+  unit: country
+  entity: bangladesh
+  modern: [방글라데시]
+  era: 방글라데시 독립 전쟁
+  from: 1971
+  to: 1972
+  topic: 신분·가족
+  title: 1971년 전쟁과 인도로 간 피난민
+  text: "1971년 3월 25일 파키스탄군이 다카를 공격하면서 아홉 달 동안 전쟁이 이어졌고, 많은 벵골 사람이 집을 떠났다. 800만~1,000만 명이 이웃 인도 서벵골로 피난한 것으로 추정된다. 사망자는 연구마다 크게 갈려 여름 무렵까지 약 30만 명이라는 추정에서 전쟁 전체에 100만 명이 넘는다는 추정까지 있고 확정된 수치는 없다. 12월 인도군이 개입한 지 12일 만에 다카의 파키스탄군 약 9만 명이 항복하며 전쟁이 끝났다."
+  heritage: []
+  sources: ["미 의회도서관, Bangladesh: A Country Study, 'The War for Bangladeshi Independence, 1971'(http://countrystudies.us/bangladesh/17.htm)"]
+
+- id: sa-sri-lanka-tea-estates-tamil-labor
+  unit: country
+  entity: sri-lanka
+  modern: [스리랑카]
+  era: 독립 스리랑카
+  from: 1948
+  to: 1990
+  topic: 생업·경제
+  title: 차 농장의 인도계 타밀 일꾼과 논농사
+  text: "차·고무·코코넛은 19~20세기에 영국인이 산림을 사들여 세운 대농장에서 길렀고, 상시 노동은 남인도에서 건너온 타밀 이주민이 맡았으며 신할라 농민은 개간과 계절 일에 쓰였다. 1972년과 1975년 토지 개혁법으로 개인 소유를 20헥타르로 묶고 회사 농장을 국유화하자 차밭의 약 3분의 2가 국가 몫이 되었다. 쌀은 마하(8~10월 파종)와 얄라(4~5월) 두 철에 심었고 생산은 1970년대 초 약 140만 톤에서 1985년 270만 톤으로 늘었다. 1978년 시작한 마하웰리 사업은 건조 지대 약 59만 헥타르에 물을 대려 했다."
+  heritage: []
+  sources: ["미 의회도서관, Sri Lanka: A Country Study, 'Agriculture'(http://countrystudies.us/sri-lanka/51.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Ethnic Group Relations'(http://countrystudies.us/sri-lanka/39.htm)"]
+
+- id: sa-sri-lanka-buddhist-merit-gods
+  unit: country
+  entity: sri-lanka
+  modern: [스리랑카]
+  era: 독립 스리랑카
+  from: 1948
+  to: 1990
+  topic: 신앙·풍습
+  title: 공덕을 쌓는 불교와 신들에게 비는 일상
+  text: "스리랑카 불교도는 승려에게 음식과 물품을 바치고 사리탑을 참배하며 순례하는 일로 공덕을 쌓았고, 1980년대에는 세 교단에 승려 약 2만 명이 속해 있었다. 부처가 세속사에 직접 나서지 않는다고 여겨 일상의 소원은 비슈누·사만·파티니 같은 신에게 빌었다. 캔디의 불치(佛齒) 사원에서는 부처에게 음식을 올리고 옷을 입히는 의례가 힌두 사원 예배를 닮았다. 신할라 불교도·타밀 힌두교도·무슬림이 같은 순례지를 함께 찾는 일도 있었다."
+  heritage: [wh-450]
+  sources: ["미 의회도서관, Sri Lanka: A Country Study, 'Buddhism'(http://countrystudies.us/sri-lanka/42.htm)"]
+
+- id: sa-nepal-caste-ethnic-hills-terai
+  unit: country
+  entity: nepal
+  modern: [네팔]
+  era: 현대 네팔
+  from: 1950
+  to: 1991
+  topic: 신분·가족
+  title: 언덕의 브라만·체트리, 구릉의 여러 민족과 타라이
+  text: "네팔 사회는 카스트와 민족이 겹쳐 있었다. 힌두 브라만과 체트리는 인구의 절반 넘게를 차지하며 왕실과 관료 사회의 윗자리에 있었고, 1991년 보고서는 이들이 공무원·군·경찰 자리의 약 80%를 쥐었다고 적는다. 카트만두 계곡에는 상인과 장인으로 알려진 네와르가 살았고, 구릉 지대의 구룽·마가르·타망은 농사와 목축을 하며 구룽·마가르·라이는 영국·인도군 구르카 병사의 주된 공급처였다. 셰르파는 에베레스트 쪽에서 목축과 계절 교역을 했고, 남부 타라이의 타루족과 인도에서 건너온 마데시는 농업에 종사했다."
+  heritage: []
+  sources: ["미 의회도서관, Nepal: A Country Study, 'Caste and Ethnicity'(http://countrystudies.us/nepal/31.htm)"]
+
+- id: sa-bhutan-three-storey-house
+  unit: country
+  entity: bhutan
+  modern: [부탄]
+  era: 현대 부탄
+  from: 1950
+  to: 1990
+  topic: 의식주
+  title: 소를 아래층에 두는 3층 나무집
+  text: "부탄 고지 응갈롭 지역의 가족 주택은 흔히 3층이어서 1층에는 가축을 두고 2층에 살림방, 3층에 더 많은 거처와 창고를 두었으며 3층과 지붕 사이에는 트인 보관 공간이 있었다. 목재·돌·진흙·벽돌로 짓고 히말라야 폭풍을 견디도록 나무 지붕을 큰 돌로 눌렀으며 벽·문·창틀은 불교 문양과 상징색으로 꾸몄다. 집짓기는 마을이 함께하는 일이었고 1980년대에도 유리가 귀해 나무 덧창을 썼다. 남부의 네팔계 주민 마을은 대나무와 초가가 더 흔했다."
+  heritage: []
+  sources: ["미 의회도서관, Bhutan: A Country Study, 'Housing'(http://countrystudies.us/bhutan/24.htm)"]
+
+- id: sa-bhutan-marriage-weaving-women
+  unit: country
+  entity: bhutan
+  modern: [부탄]
+  era: 현대 부탄
+  from: 1950
+  to: 1990
+  topic: 신분·가족
+  title: 짝을 스스로 고르고 베를 짜는 집안 살림
+  text: "20세기 후반 부탄에서는 집안끼리 정하던 혼인이 서로 마음에 드는 사람끼리 맺는 혼인으로 바뀌었고 어린이 혼인은 거의 사라졌다. 신혼부부는 양쪽 부모 집 가운데 일손이 더 필요한 쪽에서 살았고, 일손이 넉넉하면 따로 살림을 차렸다. 여성은 집에서 양모를 주로 하고 비단과 면도 써 옷감을 짰으며, 가족은 옷과 침구, 장식품을 대부분 스스로 마련했다. 한 여성이 여러 남편을 두는 풍습은 20세기 중반 금지되었고 남성의 중혼은 첫 아내의 허락을 받을 때만 최대 세 아내까지 허용되었다."
+  heritage: []
+  sources: ["미 의회도서관, Bhutan: A Country Study, 'Marriage and Family Life'(http://countrystudies.us/bhutan/22.htm)"]
+
+- id: sa-contemporary-gulf-migrant-work
+  unit: region
+  era: 현대
+  from: 1980
+  to: 1995
+  topic: 생업·경제
+  title: 집을 떠나 걸프로 일하러 간 사람들
+  text: "농촌에서 일자리가 모자라자 사람들은 가족을 두고 몇 달씩 도시나 먼 곳으로 일하러 나갔다. 인도에서는 1983년 약 90만 명이 중동에 임시 거주자로 등록했고 1990년에는 100만 명이 넘는 것으로 추정되었으며, 케랄라 사람들이 송금을 보내오는 일이 두드러졌다. 방글라데시 농촌에서는 1980년대 자녀를 붐비는 시골에서 도시의 안정된 일자리로 보내려 했고 중동의 좋은 일자리는 혼처를 구할 때 높이 쳤다."
+  heritage: []
+  sources: ["미 의회도서관, India: A Country Study, 'Labor'(http://countrystudies.us/india/95.htm)", "미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(http://countrystudies.us/bangladesh/33.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(http://countrystudies.us/bangladesh/31.htm)"]
+# ── 본 조사 sa-early-medieval (2026-12-06) ──
+# 중세 전기(550~1206) 생활상 블럭 — 남아시아
+- id: sa-samanta-land-grants
+  unit: region
+  era: 중세 전기
+  from: 600
+  to: 1200
+  topic: 생업·경제
+  title: 땅으로 주는 급여와 삼만타
+  text: "굽타 이후 북인도에서는 왕이 브라만·사원뿐 아니라 관리에게도 땅을 내리는 일이 흔해졌다. 하르샤 시대(606~647)에 이미 관리와 종교인이 주로 토지로 보수를 받았고, 이렇게 받은 땅은 세금이 면제되어 받은 사람이 거둔 소출을 쓰고 간섭도 덜 받았다. 싸움에 진 왕이 땅을 돌려받는 대신 조공과 군사 지원을 약속하는 삼만타(봉신)도 늘어, 중앙이 약해지면 이들이 독립했다. 동전이 드물었다는 점이 이런 토지 급여가 퍼진 한 까닭으로 꼽힌다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 7과 「The Guptas and Their Successors」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)", "국립열린학교(NIOS), 같은 책 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Daud Ali, 「Medieval Temple Kingdoms」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/medieval-temple-kingdoms)"]
+- id: sa-tribal-peasants-kayastha
+  unit: region
+  era: 중세 전기
+  from: 600
+  to: 1200
+  topic: 신분·가족
+  title: 사냥꾼이 농민이 되고 서기 카야스타가 늘다
+  text: "토지 증여로 새 땅이 개간되면서 사냥에 기대던 부족민이 농사를 짓는 농민이 되어 슈드라로 브라만 사회에 편입되었다. 브라만도 증여받은 땅을 따라 내륙 곳곳으로 옮겨 가 자기 가치관을 퍼뜨렸다. 땅 증여 문서를 쓰는 서기 집단 카야스타는 증여가 늘수록 중요해졌다. 이렇게 새 집단이 들어오며 카스트 수가 불어났다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Daud Ali, 「Medieval Temple Kingdoms」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/medieval-temple-kingdoms)"]
+- id: sa-regional-languages-literature
+  unit: region
+  era: 중세 전기
+  from: 900
+  to: 1200
+  topic: 신앙·풍습
+  title: 산스크리트 곁에서 자란 지역어 문학
+  text: "왕국마다 지역 문화권이 자리 잡으면서 벵골어·아삼어·오리야어·마라티어 같은 오늘날 지역어가 이 무렵 모양을 갖추었다. 지역어 문학은 지역 왕의 후원으로 쓰였는데, 촐라 치하에서 캄반이 타밀어 라마야나를 지었고 카르나타카에서는 팜파가 칸나다어 시를 남겼다. 그래도 산스크리트는 학문의 언어로 엘리트 사이에 남았고, 카슈미르 왕들의 이야기를 담은 칼하나의 『라자타랑기니』 같은 작품이 나왔다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Hartmut E. Scharfe, 「Chola Dynasty」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/chola-dynasty)"]
+- id: sa-temple-styles-nagara-dravida
+  unit: region
+  era: 중세 전기
+  from: 600
+  to: 1200
+  topic: 신앙·풍습
+  title: 북쪽의 시카라, 남쪽의 비마나
+  text: "큰 사원은 왕의 힘과 부를 보이는 표지여서, 짓고 유지하려면 막대한 재물과 사람을 모을 수 있어야 했다. 북인도에서는 높은 탑(시카라)이 솟는 나가라 양식이 퍼졌고 찬델라 왕들이 카주라호에 칸다리야 마하데바 사원을 세웠다. 남인도의 드라비다 양식은 지성소 위 여러 층의 비마나, 기둥 많은 만다파, 담장의 높은 문 고푸람이 특징이며 촐라 때 절정에 이르렀다. 찰루키아가 지은 파타다칼 같은 혼합 양식은 베사라라 불렀다."
+  heritage: [wh-240, wh-250, wh-239]
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Deborah Gustlin·Zoe Gustlin, 『Asian Art History』 7.2절(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07:_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.2:_Early_Medieval_Empires_of_India_(550_CE__1200_CE))"]
+- id: sa-trade-decline-revival
+  unit: region
+  era: 중세 전기
+  from: 750
+  to: 1200
+  topic: 생업·경제
+  title: 시들었다가 되살아난 교역
+  text: "750~1000년 무렵 북인도는 유통된 동전이 드물고 도시도 쇠락한 모습이 유적에서 보여 교역이 위축된 시기로 여겨진다. 1000년 뒤에는 금화가 새로 나오고 교역품과 도시를 가리키는 기록이 늘었다. 새로 개간된 땅의 잉여 곡물이 교환 물자가 되었고, 712년 신드에 발판을 얻은 아랍 상인이 아라비아에서 중국까지 해안에 정착지를 이어 인도 물산을 내다 팔았기 때문이다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)"]
+- id: sa-rajput-rise
+  unit: area
+  area: "라자스탄·중부 인도 북부"
+  modern: [인도]
+  era: 중세 전기
+  from: 750
+  to: 1200
+  topic: 신분·가족
+  title: 새 무사 집단 라지푸트와 만들어진 족보
+  text: "프라티하라·차하마나·파라마라·찬델라 같은 라지푸트 가문의 기원은 사카·쿠샨·훈족 같은 외래 집단의 후손이라는 설과 크샤트리아 바르나의 일부라는 설로 갈린다. 오늘날 많은 학자는 라자스탄에서 농경 정착지가 늘어 지방 수장이 재력과 정치력을 얻은 일과 연결해 본다. 이들은 정통성을 얻으려고 갠지스 지방에서 브라만을 불러 왕실 의례를 맡기고 땅을 사례로 주었으며, 라마(태양 계통)나 크리슈나(달 계통)에 잇닿는 조상 이야기를 짓게 했다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)"]
+- id: sa-tantra-women-shudras
+  unit: region
+  era: 중세 전기
+  from: 500
+  to: 1000
+  topic: 신분·가족
+  title: 여성과 슈드라를 받아들인 탄트라
+  text: "5세기부터 브라만이 네팔·아삼·벵골·오리사·데칸 등 부족 지역에서 땅을 받아 정착하면서 부족의 의례와 신들이 브라만 종교에 섞여 들어갔다. 이런 융합에서 탄트라가 자랐고, 탄트라는 카스트와 성별의 구별을 두지 않아 여성과 슈드라를 신도로 받았다. 여성성을 힘의 원천으로 강조해 시바교·비슈누교는 물론 불교·자이나교에도 여신 숭배가 들어왔다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 7과 「The Guptas and Their Successors」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+- id: sa-southeast-asia-contact
+  unit: region
+  era: 중세 전기
+  from: 800
+  to: 1200
+  topic: 생업·경제
+  title: 향료를 찾아 동남아시아로 간 인도 상인
+  text: "인도와 동남아시아의 접촉은 800~1300년 무렵 절정이어서 인도식 이름의 왕과 왕조가 동남아 곳곳에 나타났다. 접촉의 바탕은 교역이었고 동남아의 카르다몸·백단·장뇌·정향이 서쪽으로 가는 주요 상품이었다. 상인을 따라 불교 승려와 브라만이 들어왔지만 현지 문화가 지워지지는 않아서 궁정과 종교에서 산스크리트를 쓰면서 지역어도 함께 썼고, 바르나 구분은 인도만큼 엄격하지 않았다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)"]
+- id: sa-vardhana-land-pay-nalanda
+  unit: country
+  entity: vardhana-dynasty
+  modern: [인도]
+  era: 바르다나 왕조
+  from: 606
+  to: 647
+  topic: 생업·경제
+  title: 하르샤 시대의 토지 급여와 마을이 먹여 살린 날란다
+  text: "하르샤(재위 606~647)의 제국은 굽타를 본떠 다스렸지만 봉신이 더 늘었고, 관리와 종교인은 보수를 주로 땅으로 받았다. 629~644년 인도를 다닌 중국 승려 현장은 두 번이나 가진 것을 모두 털리는 일을 겪어 치안이 굽타 때만 못했음을 보여 준다. 현장에 따르면 대승 불교 교육의 중심 날란다는 백 개 마을의 수입으로 운영되었고 외국 학생도 이곳에서 공부했다."
+  heritage: [wh-1502]
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 7과 「The Guptas and Their Successors」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+- id: sa-pallava-kanchi-mahabalipuram
+  unit: country
+  entity: pallava-dynasty
+  modern: [인도]
+  era: 팔라바 시대
+  from: 600
+  to: 800
+  topic: 신앙·풍습
+  title: 사원 도시 칸치와 통바위 사원
+  text: "팔라바의 도읍 칸치는 사원 도시이자 교역과 상업의 중심으로 자랐다. 7~8세기 팔라바 왕들은 비슈누와 시바 신상을 모시려고 돌로 사원을 지었는데, 나라심하바르만이 마하발리푸람에 통바위 하나씩을 깎아 만든 일곱 라타 사원을 세웠고 8세기에는 카일라스나트 사원이 지어졌다. 이 시기 남인도 돌 사원은 신상을 모시는 사원의 정해진 틀(비마나, 만다파)을 갖추기 시작했다."
+  heritage: [wh-249]
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 7과 「The Guptas and Their Successors」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)", "Fred W. Clothey, 「Tamil Religions」, Encyclopedia of Religion(1987, https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/tamil-religions)"]
+- id: sa-bhakti-alvars-nayanmars
+  unit: country
+  entity: pallava-dynasty
+  modern: [인도]
+  era: 팔라바 시대
+  from: 650
+  to: 900
+  topic: 신앙·풍습
+  title: 타밀 땅을 걸으며 노래한 박티 성자들
+  text: "7세기부터 타밀 지방에서는 비슈누를 섬기는 알바르와 시바를 섬기는 나야나르가 신에 대한 사랑을 노래해 박티를 퍼뜨렸다. 알바르는 열두 명이 약 4천 편의 시를 남겼고 나야나르 가운데 7세기의 카라이칼 암마이야르는 여성이었을 가능성이 있다. 이 무렵 브라만 정착촌(브라마데야)이 지주의 증여로 생겨 산스크리트 학문의 중심이 되었다."
+  heritage: []
+  sources: ["Fred W. Clothey, 「Tamil Religions」, Encyclopedia of Religion(1987, https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/tamil-religions)", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 7과 「The Guptas and Their Successors」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson7.pdf)"]
+- id: sa-chola-sabha-ur
+  unit: country
+  entity: chola-dynasty
+  modern: [인도, 스리랑카]
+  era: 촐라 제국
+  from: 985
+  to: 1200
+  topic: 생업·경제
+  title: 스스로 뽑은 이들이 꾸린 사바와 우르
+  text: "촐라 제국에서는 마을 수준의 자치가 두드러졌다. 브라만이 주로 사는 마을은 사바, 그 밖의 정착촌은 우르라는 회의가 맡았고, 주민이 정한 절차로 뽑힌 이들이 공공 공사·세금 거두기·사원 관리를 함께 처리했다. 왕은 먼 곳을 다스리려고 종속 통치자와 총독에게 권한을 나누면서도 지방 일에 직접 감독하고 끼어든 증거가 있다. 라자라자 1세 때는 토지 조사를 시켜 세 거두기를 정비했다."
+  heritage: []
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Hartmut E. Scharfe, 「Chola Dynasty」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/chola-dynasty)"]
+- id: sa-chola-maritime-trade
+  unit: country
+  entity: chola-dynasty
+  modern: [인도, 스리랑카]
+  era: 촐라 제국
+  from: 985
+  to: 1100
+  topic: 생업·경제
+  title: 코로만델 해안에서 수마트라와 중국으로
+  text: "촐라는 해군을 키워 코로만델 해안(촐라만달람)과 인도 양쪽 해안의 해상 교역을 쥐었고, 배는 수마트라·말라야와 남중국까지 닿았다. 스리위자야와는 대체로 우호적이어서 그 왕이 촐라 땅 나가파티남에 불교 승원을 짓도록 허락받았고, 1025년에는 말라야·스리위자야로 원정도 보냈다. 캄보디아와 버마 왕들의 사절이 오가고 큰 촐라 사절단이 중국에 갔다."
+  heritage: []
+  sources: ["Hartmut E. Scharfe, 「Chola Dynasty」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/chola-dynasty)", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)"]
+- id: sa-chola-brihadisvara-temple-economy
+  unit: country
+  entity: chola-dynasty
+  modern: [인도]
+  era: 촐라 제국
+  from: 1000
+  to: 1200
+  topic: 생업·경제
+  title: 땅과 곡식이 모이는 곳, 탄자부르의 사원
+  text: "라자라자 1세가 1009년 무렵 완공한 탄자부르 라자라제슈와라(브리하디슈와라) 사원은 중앙 성소 높이가 약 58미터에 이르고, 아들 라젠드라 1세는 강가이콘다촐라푸람에 더 큰 시바 사원을 지었다. 촐라 시대 사원은 세금 없는 땅을 받아 지방 경제의 한 축이 되었고, 교환과 토지·곡물 저장, 정치적 동맹의 중심 구실을 했다. 사원 의례를 위한 시바 청동상, 특히 춤추는 나타라자상은 이 무렵 전문 장인 학파가 만들어 냈다."
+  heritage: [wh-250]
+  sources: ["Hartmut E. Scharfe, 「Chola Dynasty」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/chola-dynasty)", "Fred W. Clothey, 「Tamil Religions」, Encyclopedia of Religion(1987, https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/tamil-religions)", "Daud Ali, 「Medieval Temple Kingdoms」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/medieval-temple-kingdoms)"]
+- id: sa-chola-devadasi
+  unit: country
+  entity: chola-dynasty
+  modern: [인도]
+  era: 촐라 제국
+  from: 985
+  to: 1200
+  topic: 신분·가족
+  title: 사원에 딸린 춤꾼 데바다시
+  text: "촐라 왕들은 사원마다 수백 명의 데바다시를 두었다. 데바다시는 신상 앞에서 의례 춤을 추는 여성들로, 브라만이 이들을 돌보았다. 이 제도는 이후 판디야·나야카·마라타 통치자에게 이어져 19세기까지 계속되었다."
+  heritage: [wh-250]
+  sources: ["Sunil Kothari, 「Dance Forms: Bharata Natyam」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/dance-forms-bharata-natyam)", "Fred W. Clothey, 「Tamil Religions」, Encyclopedia of Religion(1987, https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/tamil-religions)"]
+- id: sa-rashtrakuta-arab-traders-ellora
+  unit: country
+  entity: rashtrakuta-dynasty
+  modern: [인도]
+  era: 라슈트라쿠타 시대
+  from: 753
+  to: 973
+  topic: 생업·경제
+  title: 모스크를 허락한 항구와 엘로라의 순례자
+  text: "라슈트라쿠타는 아랍 상인과 사이가 좋았다. 아랍 기록에 따르면 이들은 왕국에서 모스크를 짓고 신앙을 지키는 것을 허락받았는데, 커지는 바다 교역에서 이익을 얻으려는 뜻이 있었다고 본다. 크리슈나 1세는 엘로라에 바위 하나로 깎은 카일라사 사원을 세웠다. 엘로라는 불교·힌두교·자이나교 석굴 34개가 늘어선 곳으로 부유한 후원자의 시주가 이어졌고 순례자와 나그네의 쉼터이기도 했다."
+  heritage: [wh-243]
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Deborah Gustlin·Zoe Gustlin, 『Asian Art History』 7.2절(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07:_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.2:_Early_Medieval_Empires_of_India_(550_CE__1200_CE))"]
+- id: sa-pala-buddhist-monastic-universities
+  unit: country
+  entity: pala-empire
+  modern: [인도, 방글라데시]
+  era: 팔라 제국
+  from: 750
+  to: 1161
+  topic: 신앙·풍습
+  title: 티베트 학승이 찾아온 팔라의 불교 대학
+  text: "팔라 왕들은 불교 신자로서 벵골·비하르에 승원(비하라)과 사원을 많이 세웠다. 다르마팔라가 비하르 바갈푸르 가까이에 세운 비크라마실라는 날란다처럼 인도 각지와 티베트에서 학생이 모여, 많은 산스크리트 경전이 티베트어로 옮겨졌고 그곳의 아티샤 디팡카라는 티베트에서 깊은 존경을 받았다. 9세기에는 샤일렌드라 왕이 날란다에 승원을 짓자 데바팔라가 마을 다섯 곳을 유지비로 내렸다. 12세기 말 튀르크계 군대의 공격으로 날란다와 비크라마실라는 무너졌다."
+  heritage: [wh-1502]
+  sources: ["국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)", "Deborah Gustlin·Zoe Gustlin, 『Asian Art History』 7.2절(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07:_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.2:_Early_Medieval_Empires_of_India_(550_CE__1200_CE))"]
+- id: sa-pala-monastery-cells-terracotta
+  unit: country
+  entity: pala-empire
+  modern: [인도]
+  era: 팔라 제국
+  from: 750
+  to: 1161
+  topic: 의식주
+  title: 안뜰을 둘러싼 승방과 테라코타 판
+  text: "비크라마실라 같은 팔라의 승원은 네모난 건물에 승방이 안뜰을 둘러싼 꼴이었고, 가운데에 탑이 서 있었다. 수도원 테라코타 판에는 신과 부처의 모습뿐 아니라 사냥하는 사람 같은 일상 장면도 새겨져 있다. 이런 네모난 승원 배치는 날란다에서 시작해 파하르푸르(오늘날 방글라데시) 등지의 승원이 이어받았다."
+  heritage: [wh-1502]
+  sources: ["Deborah Gustlin·Zoe Gustlin, 『Asian Art History』 7.2절(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07:_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.2:_Early_Medieval_Empires_of_India_(550_CE__1200_CE))", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)"]
+- id: sa-chandela-khajuraho-daily-life
+  unit: country
+  entity: chandela-dynasty
+  modern: [인도]
+  era: 찬델라 시대
+  from: 900
+  to: 1100
+  topic: 의식주
+  title: 모르타르 없이 쌓은 사암 사원, 일상을 새기다
+  text: "찬델라 왕조는 9~11세기에 카주라호에 사원을 약 80채 지은 것으로 전해지고 지금은 25채가 남아 있다. 사암 블록을 모르타르 없이 장부 이음으로 맞춘 이 사원들의 조각에는 신상뿐 아니라 눈 화장을 하는 여인 같은 일상 모습이 보인다. 가장 큰 칸다리야 마하데바 사원은 시바에게 바쳐졌고 높이가 약 31미터이다. 사원에는 의례용 목욕 공간이 있고 호수와 물가가 중시되었다."
+  heritage: [wh-240]
+  sources: ["Deborah Gustlin·Zoe Gustlin, 『Asian Art History』 7.2절(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07:_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.2:_Early_Medieval_Empires_of_India_(550_CE__1200_CE))", "국립열린학교(NIOS), 『History(Senior Secondary 315)』 8과 「India Between AD 750-1200」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson8.pdf)"]
+- id: sa-polonnaruwa-irrigation
+  unit: area
+  area: "폴론나루와(스리랑카)"
+  modern: [스리랑카]
+  era: 폴론나루와 시대
+  from: 1100
+  to: 1200
+  topic: 생업·경제
+  title: 촐라를 내보낸 뒤 이어진 폴론나루와의 물 관리
+  text: "촐라가 섬 북부를 차지하고 한때 섬 전체를 누르기도 했으나 11세기 말 쫓겨났다. 파라크라마바후 1세(재위 1153~1186)는 이를 이어 섬을 처음으로 하나로 묶고 폴론나루와를 수도로 삼았다. 그가 정비한 효율적인 관개 체계가 섬을 번영하게 했다."
+  heritage: []
+  sources: ["『The Columbia Encyclopedia』 6판, 「Parakrama Bahu I」(https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/parakrama-bahu-i)", "Hartmut E. Scharfe, 「Chola Dynasty」, Encyclopedia of India(https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/chola-dynasty)"]
+# ── 본 조사 sa-indus-vedic (2026-12-06) ──
+- id: sa-indus-brick-city-grid
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 의식주
+  title: 구운 벽돌로 쌓은 격자형 도시
+  text: "성숙기 인더스 도시는 높은 성채와 넓은 아랫마을로 나뉘고, 길을 직각으로 내어 격자 모양으로 짰다. 모헨조다로의 성채는 약 8헥타르, 아랫마을은 약 115헥타르로 추정되며, 벽돌은 보통 길이 28센티미터에 너비 14센티미터, 두께 7센티미터로 1:2:4 비율을 따랐다. 도시마다 벽돌 크기가 거의 같아서 도시 사이에 공통 규격이 있었던 것으로 본다. 홍수를 막으려고 6미터 넘는 높은 단 위에 건물을 올렸고, 이 일에 수백만 인일이 들었다는 추정이 있다."
+  heritage: [wh-138]
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)", "EBSCO Research Starters, 'Indus Valley Civilization' (https://www.ebsco.com/research-starters/history/indus-valley-civilization)"]
+- id: sa-indus-house-drain-well
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 의식주
+  title: 마당집, 우물, 길가 하수도
+  text: "도시 주택은 이웃집과 벽을 나누어 쓰고 가운데 마당을 둔 구조였으며, 바깥벽에는 작은 창만 몇 개 냈다. 욕실 물은 길가에 낸 구운 벽돌 하수도로 흘러나갔고, 형편이 나은 집에는 집마다 욕실이 있었다. 모헨조다로에는 우물이 약 700개 있었다는 추정이 있어 우물은 집 안과 골목에서 물을 얻는 기본 시설이었던 듯하다. 하라파의 우물 여섯 곳은 모두 공공 공간에 있었다."
+  heritage: [wh-138]
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)"]
+- id: sa-indus-dholavira-water
+  unit: country
+  entity: indus-civilization
+  modern: [인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 의식주
+  title: 건조 지대 돌라비라의 저수 시설
+  text: "구자라트 건조 지대의 돌라비라는 두꺼운 성벽 안쪽을 따라 큰 저수지 여러 개를 두었고, 그중 하나는 암반을 파서 만들었다. 바깥 성벽은 너비 약 18미터에 높이 9미터가 넘었다고 한다. 성채 북쪽에는 100×275미터쯤 되는 빈터가 있어 의식 마당이나 시장터로 쓰였을 것이라고 풀이한다. 같은 문명 안에서도 강가 도시와 건조 지대 도시는 물을 얻는 방법이 달랐다."
+  heritage: [wh-1645]
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)"]
+- id: sa-indus-crops-livestock
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 생업·경제
+  title: 겨울 곡식과 여름 곡식, 소·양·염소
+  text: "인더스 사람들은 겨울에 밀·보리와 완두 같은 콩류를 기르고, 여름에는 쌀·기장류와 우라드·말콩 같은 콩을 길렀다. 라키가르히 일대에서 나온 탄화 곡물의 방사성탄소 연대는 기장·겨울 콩이 기원전 2890~2630년, 쌀이 기원전 2430~2140년 무렵으로 나와 여름 작물이 일찍부터 쓰였음을 보여 준다. 여름 작물의 비중은 지역마다 달라서 라키가르히 주변 마을에서 더 두드러졌고, 연구자들은 어떤 작물이 실제로 도시 사람들의 주식이었는지는 아직 모른다고 말한다. 가축은 양·염소·소였고, 쟁기 모양 토제 장난감은 나왔지만 쟁깃날 실물은 나오지 않았다."
+  heritage: []
+  sources: ["Cambridge 대학교, 'Rice farming in India much older than thought' 보도 자료 (https://www.cam.ac.uk/research/news/rice-farming-in-india-much-older-than-thought-used-as-summer-crop-by-indus-civilisation)", "Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)"]
+- id: sa-indus-bead-craft
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 생업·경제
+  title: 구슬·조개·금속 장인
+  text: "인더스 장인은 홍옥수에 무늬를 새겨 넣고, 석제 활석을 구워 희게 만들며, 활석 가루로 작은 원반 구슬을 빚었다. 점토로 인형·팔찌·구슬·방추차와 토기를 만들었고, 구리·청동·납·주석을 다루는 금속 일도 있었다. 구자라트의 롯탈에는 현지 보석과 먼 곳 보석을 가공하는 공방이 있었다. 모든 정착지에서 공방이 나온 것은 아니지만 독특한 유물은 크고 작은 정착지 어디에서나 보여, 장인 기술이 널리 퍼져 있었음을 알 수 있다."
+  heritage: []
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)"]
+- id: sa-indus-weights-trade
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 생업·경제
+  title: 표준 저울추와 먼 바다·산지 교역
+  text: "인더스 도시들은 같은 규격의 저울추를 썼고, 추 돌감은 신드의 로리 구릉 한 곳에서 가져온 것으로 보인다. 바레인(딜문)에서도 하라파 규격의 저울추가 쓰였고, 메소포타미아 문서의 '멜루하'는 인더스 지역에서 오는 사치품을 가리키는 것으로 본다. 청금석은 지금의 아프가니스탄 북부에서, 홍옥수는 구자라트 남부에서, 활석은 라자스탄 남부에서 들어왔다. 롯탈은 캄바트만에 닿은 항구 도시로 바다 교역의 창구 구실을 했다."
+  heritage: []
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)", "EBSCO Research Starters, 'Indus Valley Civilization' (https://www.ebsco.com/research-starters/history/indus-valley-civilization)"]
+- id: sa-indus-seals-script
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 생업·경제
+  title: 인장과 해독되지 않은 인더스 문자
+  text: "활석 인장은 보통 동물 무늬 하나와 기호 한 줄로 이루어지고, 뒷면에 구멍이 있어 몸에 지닐 수 있었다. 점토 봉인이 남아 있어 인장은 물건을 주고받을 때 소유를 표시하는 데 쓰였음을 알 수 있다. 기호는 수백 개(자료에 따라 약 400~600)이고 글줄은 짧으며, 가장 긴 것도 돌라비라의 열 글자 안팎이다. 이 기호가 말을 적은 글자인지는 학계에서 아직 갈리며, 둘 이상의 언어로 쓴 대조 자료가 없어 해독되지 않았다."
+  heritage: [wh-1645]
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)"]
+- id: sa-indus-no-palace-society
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 신분·가족
+  title: 왕궁과 왕릉이 보이지 않는 도시 사회
+  text: "메소포타미아·이집트와 달리 인더스 도시에서는 분명한 궁전·왕릉·왕 명단이 나오지 않았고, 군대나 사제의 존재도 뚜렷하지 않다. 한편 벽돌 규격과 유물이 도시마다 비슷해 단일 국가, 도시별 통치자, 평등한 집단 연합 같은 여러 해석이 맞서 있고 합의된 학설은 없다. 주민 대부분은 장인과 상인으로 동네별로 모여 살았다고 설명하는 자료가 있으며, 성채의 큰 건물이 세속 용도인지 의례 용도인지도 풀리지 않았다."
+  heritage: []
+  sources: ["LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)", "W. W. Norton 교재 전자책, 'The Indus River Valley: A Parallel Culture' (https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/2.4-chapter02.xhtml)", "EBSCO Research Starters, 'Indus Valley Civilization' (https://www.ebsco.com/research-starters/history/indus-valley-civilization)"]
+- id: sa-indus-ritual-unknown
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 신앙·풍습
+  title: 신전 없는 의례의 흔적
+  text: "인더스 도시에서는 신전으로 확실히 판정된 건물이 없어 신앙은 간접 증거로만 짐작한다. 모헨조다로의 대욕장은 의례용 목욕 시설이었을 가능성이 거론되고, 칼리방안과 라키가르히 성채에서는 불 제단이 나왔다. 집에서 나온 여신상은 다산의 여신을 믿었다는 추측을 낳았고, 인장의 동물·신상 무늬를 후대 인도 신앙과 이어 보는 해석도 있으나 모두 추정이다."
+  heritage: [wh-138]
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "EBSCO Research Starters, 'Indus Valley Civilization' (https://www.ebsco.com/research-starters/history/indus-valley-civilization)", "LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)"]
+- id: sa-indus-burial-customs
+  unit: country
+  entity: indus-civilization
+  modern: [파키스탄, 인도]
+  era: 인더스 문명 성숙기
+  from: -2599
+  to: -1899
+  topic: 신앙·풍습
+  title: 토기를 곁들인 소박한 무덤
+  text: "인더스 무덤은 대개 구덩이에 시신을 반듯이 눕히고 머리와 발 쪽에 토기를 놓았다. 하라파 R37 묘지의 무덤에는 토기가 2~40점, 평균 15~20점 들어 있었다. 일부 여성 무덤에는 청동 거울과 구슬이 있었으나 전체적으로 부장품에 재산 차이가 크게 드러나지 않는다. 모헨조다로에서는 묘지가 발견되지 않았다."
+  heritage: []
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "EBSCO Research Starters, 'Indus Valley Civilization' (https://www.ebsco.com/research-starters/history/indus-valley-civilization)"]
+- id: sa-indus-late-harappan-decline
+  unit: area
+  area: "인더스·가가르하크라 평원(파키스탄·인도 북서부)"
+  modern: [파키스탄, 인도]
+  era: 인더스·베다 시대
+  from: -1899
+  to: -1499
+  topic: 생업·경제
+  title: 도시가 풀리고 마을로 흩어진 후기 하라파
+  text: "기원전 1900년 무렵부터 대부분의 큰 도시가 버려졌고, 모헨조다로에서는 집과 가마가 길과 공공 공간을 파고들었다. 후기 하라파 문화(약 기원전 1900~1500년)는 주카르·묘지 H 문화 같은 지역 문화로 나뉘어 이어졌다. 문자와 표준 저울추는 쓰이지 않게 되었고 메소포타미아와의 교역도 끊겼다. 원인으로 강줄기 변동과 가뭄, 몬순 이동이 거론되지만 모든 지역에 같은 원인을 적용하기는 어렵다는 지적이 있고, 사람들은 점차 동쪽의 작은 마을로 옮겨 갔다고 설명한다."
+  heritage: []
+  sources: ["Sahapedia, 'A Bronze Age Civilization in South Asia' (https://www.sahapedia.org/bronze-age-civilization-south-asia)", "LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)", "National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)"]
+- id: sa-vedic-cattle-pastoral
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 초기 베다 시대
+  from: -1499
+  to: -999
+  topic: 생업·경제
+  title: 소가 곧 재산인 초기 베다 사람들
+  text: "『리그베다』 시대 사람들은 소·양·염소·말을 길러 젖과 고기, 가죽을 얻었다. 부자를 '소가 많은 이', 딸을 '젖 짜는 이'로 부르고, 싸움을 뜻하는 말에 '소를 찾는다'는 뜻이 담겨 있어 소가 재산과 다툼의 중심이었음을 알 수 있다. 농사는 보리 같은 곡물을 보태는 정도였고, 사냥·목수·무두질·베짜기·수레 만들기·금속 일이 함께 있었으며 물건은 물물교환으로 주고받았다. 사제는 제사 값으로 소·말·금 장신구를 받았다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-vedic-iron-plough
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 후기 베다 시대
+  from: -999
+  to: -600
+  topic: 생업·경제
+  title: 철과 쟁기로 숲을 일군 갠지스 평원
+  text: "후기 베다 시대에는 농사가 생업의 중심이 되었고 보리에 더해 밀·쌀·콩류·기장·사탕수수·참깨를 길렀다. 쟁기는 소 여섯 마리나 여덟 마리에 매었다고 전하며, 인드라에게 '쟁기의 주인'이라는 별칭이 붙었다. 기원전 1000년 무렵부터 철기를 쓰면서 비가 많은 동쪽의 빽빽한 숲을 베고 밭을 넓혔는데, 철의 효과는 이 시대 끝 무렵에야 뚜렷해졌다. 회색 채색 토기 유적이 갠지스·야무나 두 강 사이 지역에서 늘어나고, 하스티나푸르·카우샴비 같은 곳은 수령·사제·장인이 사는 작은 도시처럼 커졌다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-vedic-food-dress
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 베다 시대
+  from: -1499
+  to: -600
+  topic: 의식주
+  title: 보리·밀·우유 식탁과 두 폭 옷
+  text: "베다 시대 식탁에는 보리와 밀, 우유·응유·정제 버터(기)와 채소·과일이 올랐고, 후기에는 쌀과 참기름도 쓰였다. 옷은 아래에 두르는 안타리야와 위에 걸치는 우타리야 두 장이 기본이었으며 남녀 옷이 대체로 비슷했다. 남녀 모두 여러 가지 장신구를 달았다. 제사에서 마시는 소마 즙은 식물에서 짠 취하게 하는 음료였다."
+  heritage: []
+  sources: ["INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)", "National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)"]
+- id: sa-vedic-early-family-jana
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 초기 베다 시대
+  from: -1499
+  to: -999
+  topic: 신분·가족
+  title: 부계 가족, 비스와 자나, 회의에 나선 여성
+  text: "초기 베다 사회의 기본 단위는 부계 가족이었고, 가족이 모여 씨족(비스)을, 씨족이 모여 부족(자나)을 이루었다. 부족 소속은 태생으로 정해지고 영토와 무관해서 바라타 부족은 땅이 아니라 사람을 가리켰다. 직업은 태어날 때 정해지지 않아 한 집안 사람이 서로 다른 일을 했고, 『리그베다』의 한 시인은 아버지가 의원이고 어머니가 곡식을 간다고 노래한다. 일부 자료는 여성이 부족 회의(사바·사미티)에 참석했고 시를 짓는 여성도 있었다고 설명한다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-vedic-varna-formation
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 후기 베다 시대
+  from: -999
+  to: -600
+  topic: 신분·가족
+  title: 네 바르나로 갈린 사회
+  text: "후기 베다 시대에는 사제(브라만)·무사(크샤트리아)·평민(바이샤)·예속 계층(수드라)의 네 바르나가 자리 잡았다. 제사가 늘면서 브라만의 힘이 커졌고, 바이샤는 농사·장사·수공업을 맡아 두 상층에 공물과 세를 바쳤다. 앞의 세 바르나는 성스러운 실을 거는 입문식을 받아 재생족이 되었지만 수드라는 받지 못해, 의례적 부정이라는 관념의 시작으로 본다. 초기에는 직업이 세습되지 않고 식사·혼인 제한도 엄격하지 않았다고 설명하며, 『리그베다』 끝 만달라의 푸루샤 찬가에 네 바르나가 나온다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-vedic-joint-family-ashrama
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 후기 베다 시대
+  from: -999
+  to: -600
+  topic: 신분·가족
+  title: 대가족과 고트라, 달라진 여성의 자리
+  text: "후기 베다 시대 가족은 3~4대가 함께 사는 대가족으로 커졌다. 서부 우타르프라데시의 아트란지케라와 아히차트라에서 나온 화덕 줄은 대가족의 밥이나 공동 식사를 위한 것으로 풀이한다. 같은 조상의 후손인 고트라끼리는 혼인하지 못하게 되었고, 혼인한 여성은 남편 집에서 살았다. 여성이 공공 모임에 나가는 일이 제한되고 일부 문헌은 딸을 근심의 근원으로 적었으며, 인생을 학생·가장·은둔으로 나누는 아슈라마 관념도 이 무렵 생겨났다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-vedic-fire-sacrifice-gods
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 초기 베다 시대
+  from: -1499
+  to: -999
+  topic: 신앙·풍습
+  title: 신전 없이 불 앞에서 드린 제사
+  text: "『리그베다』 사람들은 신전이나 신상 없이, 불을 피우고 제물을 바치는 제사(야즈나)로 신들을 불렀다. 신은 대부분 자연의 힘을 인격화한 남성 신이었고, 전쟁과 비의 신 인드라가 가장 자주 불리며, 불의 신 아그니는 집의 신이자 신과 사람 사이의 중개자였다. 소마는 식물이자 제사에서 마시는 취하게 하는 즙이었다. 사람들은 제사로 승전·자녀·소 떼 불리기·장수를 빌었고 사제는 소·금 같은 선물을 받았다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-vedic-grand-yajna-upanishad
+  unit: country
+  entity: vedic-india
+  modern: [인도, 파키스탄]
+  era: 후기 베다 시대
+  from: -999
+  to: -600
+  topic: 신앙·풍습
+  title: 거대한 제사와 우파니샤드의 물음
+  text: "후기 베다 시대에는 말 제사(아슈바메다)·즉위 제사(라자수야)·바자페야 같은 며칠씩 이어지는 큰 제사가 늘어났고, 짐승을 많이 죽이고 선물 대부분이 브라만에게 갔다. 이런 제사는 수령의 권위를 세우고 먼 곳 사람들을 한자리에 불러 영토 관념을 굳히는 구실도 했다. 비슈누·루드라 같은 신이 중요해지고 인드라·바루나는 밀려났다. 제사에 대한 반발도 일어나, 베다 끝 부분인 우파니샤드는 선행과 자기 절제를 권하며 업·윤회·해탈 관념을 내놓는다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+- id: sa-indus-to-vedic-migration-debate
+  unit: region
+  era: 인더스·베다 시대
+  from: -1899
+  to: -999
+  topic: 신앙·풍습
+  title: 인더스 뒤 베다 문화는 어디서 왔나
+  text: "베다 문헌을 지은 사람들은 인도·유럽어 계통 말을 쓰는 집단으로, 개설서 다수설은 초원에서 중앙아시아를 거쳐 여러 무리가 수백 년에 걸쳐 들어왔다고 본다. 근거로 기원전 1900~1500년 무렵 북서쪽 지역에서 보이는 말·바퀴살 수레·불 숭배·화장 같은 자취와 안드로노보·박트리아-마르기아나 유적을 든다. 한편 인더스 도시가 쇠퇴한 뒤의 시골 정착지에는 인더스 요소가 이어졌고, 새 사람과 토착민이 오래 섞였다고 설명한다. 인도 토착설을 주장하는 학자도 있으며, 예전의 '침입으로 인더스 도시가 무너졌다'는 설은 증거가 부족해 지금은 점진적 이주설이 선호된다."
+  heritage: []
+  sources: ["National Institute of Open Schooling, 『History』 모듈 1 4과 'The Vedic Age' (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson4.pdf)", "LibreTexts, 'The Indus River Valley Civilizations' (https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.01%3A_The_Indus_River_Valley_Civilizations)", "INFLIBNET, 'Vedic Culture' (https://ebooks.inflibnet.ac.in/icp01/chapter/vedic-culture/)"]
+# ── 본 조사 sa-maurya (2026-12-06) ──
+# 십육국·마우리아 시대(-600~-185) 생활상 블럭 — 열린 문서가 적어 일부만 (노트 참고)
+- id: sa-ganges-iron-plough-paddy
+  unit: area
+  area: "갠지스강 중류 평원(인도 북부)"
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -300
+  topic: 생업·경제
+  title: 철 쟁기가 연 동쪽 평원
+  text: "기원전 6세기 무렵 정치·경제의 중심이 서부 우타르프라데시에서 비가 더 많고 땅이 기름진 동부 우타르프라데시와 비하르로 옮겨 갔다. 비하르 일대의 철광석을 쓰기 쉬워지면서 사람들은 철제 도구와 쟁기날로 빽빽한 숲을 베고 단단한 땅을 갈았다. 기원전 500년 무렵의 쟁기날이 에타 지방 자케라에서 나왔고, 불교 문헌은 벼·사탕수수·겨자를 기르려면 여러 번 갈아엎어야 했다고 전한다. 늘어난 곡물은 수공업·교역·도시가 자라는 바탕이 되었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-ganges-second-urbanisation
+  unit: area
+  area: "갠지스강 중류 평원(인도 북부)"
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -300
+  topic: 생업·경제
+  title: 천 년 만에 되살아난 도시
+  text: "하라파 도시가 쇠퇴한 뒤 천 년 넘게 이어진 공백 끝에, 기원전 6세기부터 이번에는 인더스가 아니라 갠지스강 중류에서 도시가 다시 생겼다. 기원전 600~300년에 파탈리푸트라·라자그리하·슈라바스티·바라나시·바이샬리·카우샴비·우자이니 같은 60여 곳이 자랐다고 한다. 도시에는 직물·비단·보석·토기를 만드는 장인과 상인이 많이 살았고, 이들의 물건은 상인들이 다른 도시로 실어 날랐다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-ganges-trade-routes-jataka
+  unit: area
+  area: "갠지스강 평원~탁실라(인도 북부·파키스탄)"
+  modern: [인도, 파키스탄]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -300
+  topic: 생업·경제
+  title: 도시를 잇는 상로와 상인
+  text: "바라나시는 슈라바스티·카우샴비와 이어지는 교역 중심지였고, 슈라바스티는 카필라바스투·쿠시나라를 거쳐 바이샬리와 연결되었다. 본생담(자타카)에는 마가다·코살라의 상인이 마투라를 거쳐 탁실라까지 갔다는 이야기가 있다. 마투라는 우자이니와 구자라트 해안으로 가는 길목이기도 했다."
+  heritage: [wh-139]
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-punch-marked-coins
+  unit: area
+  area: "갠지스강 중류 평원(인도 북부)"
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -200
+  topic: 생업·경제
+  title: 도장을 눌러 찍은 은화
+  text: "교역이 늘면서 초승달·물고기·나무·산 같은 무늬를 눌러 찍은 타인 주화(펀치마크 주화)가 널리 쓰였다. 수천 점이 발견되었고, 연구자들은 약 550가지 종류를 가려냈다. 대부분 은으로, 이따금 구리로 만들었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-new-religions-merchant-patrons
+  unit: area
+  area: "갠지스강 중류 평원(인도 북부)"
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -300
+  topic: 신앙·풍습
+  title: 상인이 후원한 새 가르침
+  text: "농업과 교역이 커지면서 옛 평등한 공동체 질서가 흔들려 불평등과 갈등이 늘었고, 사람들은 폭력과 도둑질·거짓에서 벗어나는 길을 찾았다. 불교와 자이나교는 참된 행복이 재산이나 제사가 아니라 보시·검소·불살생·바른 행실에 있다고 가르쳤다. 부를 쌓고도 브라만에게 높은 대접을 받지 못하던 바이샤와 상인 집단은 이 비(非)베다 종교에 큰 시주를 했다. 불교 문헌에 따르면 이 무렵 62가지가 넘는 종파와 사상이 있었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-buddhist-sangha-open-to-women
+  unit: area
+  area: "마가다·코살라 일대(인도 비하르·우타르프라데시, 네팔 남부)"
+  modern: [인도, 네팔]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -300
+  topic: 신분·가족
+  title: 낮은 바르나와 여성에게 열린 승가
+  text: "전통에 따르면 붓다는 룸비니에서 태어나 보드가야에서 깨달음을 얻고 바라나시 근처 사르나트에서 첫 설법을 하며 승가를 세웠다. 붓다는 대중이 쓰는 팔리어로 가르쳤고, 낮은 바르나 사람과 여성도 승가에 들어오도록 허락했다고 한다. 이 점에서 불교는 브라만 중심 질서에 맞선 종교로 받아들여졌다."
+  heritage: [wh-666]
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-jain-household-vows
+  unit: area
+  area: "마가다·바이샬리 일대(인도 비하르)"
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -300
+  topic: 신앙·풍습
+  title: 집에 사는 신자의 작은 서원
+  text: "자이나교는 영혼의 정화를 목표로 삼아 불살생·진실·훔치지 않기·성적 절제·무소유의 다섯 큰 서원을 지키라고 가르쳤다. 출가한 수행자가 큰 서원을 지키는 데 비해 집에 사는 신자는 이를 누그러뜨린 작은 서원(아누브라타)을 따랐다. 마하비라는 일반 사람이 쓰는 프라크리트어로 가르침을 폈다. 엄격한 고행과 규율 때문에 대중에게 널리 퍼지기는 어려웠다고 평가한다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-vajji-ganasangha-assemblies
+  unit: area
+  area: "바이샬리 일대(인도 비하르)"
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -600
+  to: -450
+  topic: 신분·가족
+  title: 왕 없이 모여 정한 가나상가
+  text: "십육 대국 가운데 대부분은 왕이 다스렸지만 일부는 가나상가라 불린 과두 공화정이었다. 이곳에서는 세습 왕 대신 뽑힌 지도자가 주요 씨족과 가문의 우두머리로 이루어진 큰 회의의 도움을 받아 나라를 운영했다. 가장 이름난 나라는 릿차비 씨족이 다스린 밧지로, 수도는 바이샬리였다. 그래도 일반 백성이 정치에 참여한 것은 아니었고, 히말라야 기슭에 많던 가나상가는 차츰 마가다에 정복되었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-magadha-iron-plain-elephants
+  unit: country
+  entity: magadha-kingdom
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -543
+  to: -344
+  topic: 생업·경제
+  title: 마가다의 곡창·철·코끼리
+  text: "마가다는 비옥한 강 평원에서 나오는 넉넉한 농업 잉여로 큰 상비군을 먹여 살릴 수 있었다. 남쪽 숲에서는 목재와 코끼리를 얻었고 남부 비하르의 철 산지를 가까이 두어 무기와 농기구가 더 좋았다. 첫 수도 라지기르(기리브라자)는 다섯 언덕에 둘러싸여 자연 요새 구실을 했고, 우다인 때에는 갠지스강과 손강이 만나는 곳에 파탈리푸트라 요새가 세워져 상인과 군대가 오가기 좋은 중심이 되었다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-nanda-tax-burden
+  unit: country
+  entity: nanda-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -344
+  to: -320
+  topic: 생업·경제
+  title: 난다 왕조의 무거운 세금
+  text: "난다 왕조는 큰 군대를 거느렸고 칼링가까지 영토를 넓혔다고 전한다. 마지막 왕 다나난다는 일반 백성에게 무거운 세금을 매겼다고 알려져 민심을 잃었고, 이 불만을 이용해 찬드라굽타가 난다를 무너뜨리고 마우리아 제국을 세웠다고 본다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-maurya-ajivika-caves
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 신앙·풍습
+  title: 아지비카 수행자에게 바친 동굴
+  text: "마우리아 시기에는 불교·자이나교만 있었던 것이 아니다. 막칼리 고살라가 세운 아지비카 교단도 기원전 3세기 마가다에서 인기가 높아, 마우리아 왕들은 아지비카 수행자를 위해 여러 동굴을 시주했다."
+  heritage: []
+  sources: ["국립열린학교(NIOS, 인도 교육부 산하), 『History(Senior Secondary 315)』 5과 「From Janapadas to Empire」(https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson5.pdf)"]
+
+- id: sa-ashoka-edicts-dhamma
+  unit: country
+  entity: maurya-empire
+  modern: [인도, 파키스탄, 네팔, 아프가니스탄]
+  era: 십육국·마우리아 시대
+  from: -268
+  to: -232
+  topic: 신앙·풍습
+  title: 바위와 기둥에 새긴 아소카의 법
+  text: "아소카(재위 기원전 268~232년 무렵)는 칼링가 전쟁(기원전 261년 무렵) 뒤 자신의 가르침 '담마'를 절벽·동굴·돌기둥에 새겼다. 칙령은 인도·파키스탄·아프가니스탄·네팔에 걸쳐 흩어져 있고, 일부 기둥은 붓다의 탄생지 가까이와 인구가 모인 곳에 섰다. 대부분 브라흐미 문자로 쓰여 인도에서 가장 오래된 문자 기록으로 꼽힌다. 칙령은 질투·분노·잔인함을 버리고 부모·어른을 공경하며 가난한 이와 수행자에게 베풀라고 권했고, 불교를 강요하지 않고 모든 종교의 출가자와 재가자를 존중했다."
+  heritage: [wh-666]
+  sources: ["EBSCO Research Starters, 「Analysis: The Edicts of King Ashoka」(https://ebsco.com/research-starters/history/analysis-edicts-king-ashoka)"]
+
+- id: sa-maurya-provincial-governors-spies
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 신분·가족
+  title: 제국의 총독·마을 서기·정보원
+  text: "마우리아 왕은 대신 회의(만트리파리샤드)의 조언을 들으며 나라를 다스렸고, 개설서는 이 행정을 메가스테네스의 기록·『아르타샤스트라』·아소카 칙령에 비추어 설명한다. 칙령에 이름이 나오는 탁실라·웃자인·토살리·수바르나기리 같은 중심지에는 대개 왕실 가족이 총독으로 갔고, 『아르타샤스트라』에 따르면 속주 아래 군(비샤야)과 마을이 있어 마을마다 회계 담당과 세금 징수 관리를 두었다. 순시관 프라데시카가 5년마다 속주를 돌며 행정을 살폈고, 정보원들이 먼 지방 소식까지 왕에게 알렸다. 수도 둘레는 촘촘히 다스렸으나 유목·채집민이 사는 변두리는 우두머리와 관계를 맺는 정도에 머물렀다."
+  heritage: []
+  sources: ["KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 4단원 「The Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit4.pdf)", "George Israel, 「3.9 The Mauryan Empire (321-184 BCE)」, Humanities LibreTexts(https://human.libretexts.org/Courses/Harrisburg_Area_Community_College/History_101%3A_World_History_I_(Malick_and_Gurian)/03%3A_Ancient_and_Medieval_India/3.09%3A_The_Mauryan_Empire_(321-184_BCE))"]
+
+- id: sa-maurya-land-revenue-tolls
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 생업·경제
+  title: 토지세·통행세와 길드
+  text: "마우리아의 경제는 농사에 기대었고 국가 수입의 큰 몫이 토지세였다. 개설서는 거두는 몫이 수확의 6분의 1에서 4분의 1 사이였다고 하며, 마을이 함께 내는 세와 가축에 매기는 세, 무상 노동으로 바치는 비슈티 같은 세도 있었다고 전한다. 상인은 물건 값의 5분의 1을 통행세로 냈고 상업 감독관이 값을 정했으며, 장인은 길드(슈레니·푸가)에 들어 세 걷는 일을 도왔다. 은 타인주화가 세금과 관리 봉급에 쓰였고, 『아르타샤스트라』에 따르면 거둔 수입의 4분의 1은 관리 봉급과 공공사업에 돌려졌다."
+  heritage: []
+  sources: ["KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 5단원 「Society, Economy, Religion and Art in the Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit5.pdf)", "KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 4단원 「The Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit4.pdf)"]
+
+- id: sa-maurya-roads-wells-rest-houses
+  unit: country
+  entity: maurya-empire
+  modern: [인도, 파키스탄, 아프가니스탄]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 생업·경제
+  title: 길가의 우물과 쉼터, 먼 길 교역
+  text: "마우리아 왕들은 도로·수로·운하·쉼터·병원을 닦았고, 개설서는 아소카가 이런 시설을 수천 곳 후원했다고 쓴다. 『아르타샤스트라』를 근거로 한 설명에도 세입의 쓰임새로 길을 내고 가꾸기, 우물과 쉼터, 가로수 심기, 관개 사업이 들어 있다. 아소카 때는 먼 지방의 분쟁을 풀어 주는 순회 판관을 보내기도 했다. 탁실라와 웃자인은 먼 길 교역로 위에 있어 속주 중심지로 골랐고, 카이버 고개를 지나 그리스계 나라들과 서아시아로 비단·직물·향신료 같은 물건이 오갔다."
+  heritage: [wh-139]
+  sources: ["KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 4단원 「The Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit4.pdf)", "OpenStax, 『World History Volume 1, to 1500』 5.4 「Vedic India to the Fall of the Maurya Empire」(https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire)", "Boundless World History, 「The Maurya Empire」, LibreTexts(https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.05%3A_The_Maurya_Empire)"]
+
+- id: sa-maurya-pataliputra-palaces-boards
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 의식주
+  title: 파탈리푸트라의 궁전과 시 위원회
+  text: "파탈리푸트라는 갠지스강 가의 수도로, 셀레우코스가 보낸 사절 메가스테네스가 한동안 머물며 『인디카』에 도시와 사회를 적었으나 그 글은 후대 그리스 저자의 인용으로만 전한다. 메가스테네스는 궁전에 동굴 같은 방과 목욕 연못, 재스민·히비스커스·연꽃 정원이 있었다고 했다. 개설서는 이 도시를 30명의 시 위원회가 다섯 명씩 여섯 부로 나누어 맡았다고 설명하는데, 부마다 장인 일, 외국인, 출생·사망 등록, 상업, 제조품, 판매세를 담당했다. 발굴에서는 아소카 때의 석조 건물과 백 개 기둥 방이 나왔고, 찬드라굽타 때 건물은 대부분 나무여서 남지 않았다."
+  heritage: []
+  sources: ["KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 4단원 「The Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit4.pdf)", "KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 5단원 「Society, Economy, Religion and Art in the Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit5.pdf)", "OpenStax, 『World History Volume 1, to 1500』 5.4 「Vedic India to the Fall of the Maurya Empire」(https://openstax.org/books/world-history-volume-1/pages/5-4-vedic-india-to-the-fall-of-the-maurya-empire)"]
+
+- id: sa-maurya-seven-divisions-cultivators-slavery
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 신분·가족
+  title: 일곱 갈래 사회와 농민·여성·노예
+  text: "메가스테네스는 마우리아 사회를 철학자(브라만·슈라마나), 농민, 목동, 장인, 군인, 감독관, 평의원의 일곱 갈래로 적었고, 개설서는 이를 직업을 바꾸거나 밖과 혼인하지 못하는 신분으로 읽으면서도 브라만교·불교 문헌의 신분 구분과 다르다고 지적한다. 농민에는 지주와 슈드라 소작인·품팔이가 들었고, 국가는 개간한 땅에 슈드라 농민을 정착시켜 처음에는 세를 면해 주었다가 일이 자리 잡은 뒤 세를 매겼다. 금속공은 직조공·도공보다 높게 쳤고 군인이 가장 큰 계층이었으며, 여성은 호위·정보원·연기자로 일하거나 가난한 과부와 버림받은 아내가 일감을 받기도 했지만 대부분 가부장 질서 아래 있었다. 메가스테네스는 인도에 노예가 없다고 썼으나 『아르타샤스트라』는 속박 노동을 언급해 두 기록이 어긋난다."
+  heritage: []
+  sources: ["KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 5단원 「Society, Economy, Religion and Art in the Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit5.pdf)"]
+
+- id: sa-maurya-urban-goods-pottery-jewellery
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -321
+  to: -184
+  topic: 의식주
+  title: 도시 살림의 그릇·연장·장신구
+  text: "마우리아 도시 유적에서는 벽돌·돌·나무 건물과 많은 철제품이 나와 생활 수준이 높았음을 보여 준다. 북인도의 흑색 광택 토기는 남인도까지 퍼졌고, 윤이 나는 표면을 가진 마우리아 토기의 빼어난 보기로 꼽힌다. 탁실라에서는 아소카 시기의 장신구가 나와 금세공 솜씨를 알려 준다."
+  heritage: [wh-139]
+  sources: ["KKHSOU(크리슈나 칸타 한디키 주립열린대학), 『Political and Administrative History of India-I』 5단원 「Society, Economy, Religion and Art in the Mauryan Empire」(https://lmskkhsou.in/eservices/e-Resources/Resources/e-SLM/NEP/Master%20Degree/1st%20Semester/DSC/History/Administrative%20history/unit5.pdf)"]
+
+- id: sa-maurya-ashoka-royal-kitchen-animals
+  unit: country
+  entity: maurya-empire
+  modern: [인도]
+  era: 십육국·마우리아 시대
+  from: -260
+  to: -232
+  topic: 의식주
+  title: 왕실 부엌과 동물 보호 조치
+  text: "아소카는 담마 정책에 따라 제사와 왕실 부엌에서 잡을 수 있는 동물의 종류를 제한하고 사냥과 폭력적인 오락을 금했다. 사람과 가축 모두를 위한 치료도 그의 정책에 들었다."
+  heritage: []
+  sources: ["George Israel, 「3.9 The Mauryan Empire (321-184 BCE)」, Humanities LibreTexts(https://human.libretexts.org/Courses/Harrisburg_Area_Community_College/History_101%3A_World_History_I_(Malick_and_Gurian)/03%3A_Ancient_and_Medieval_India/3.09%3A_The_Mauryan_Empire_(321-184_BCE))", "Boundless World History, 「The Maurya Empire」, LibreTexts(https://human.libretexts.org/Under_Construction/History-Boundless-1581241200.epub/06%3A_Early_Civilizations_in_the_Indian_Subcontinent/6.05%3A_The_Maurya_Empire)"]
+# ── 본 조사 sa-mughal (2026-12-06) ──
+- id: sa-mughal-bazaar-banjara-hundi
+  unit: region
+  era: 무굴 시대
+  from: 1526
+  to: 1707
+  topic: 생업·경제
+  title: 바니아·반자라 상인과 환어음 후디
+  text: "마을의 곡물 상인(바니아)이 곡식을 장터(만디)로 모으면, 먼 길을 오가는 반자라 상인들이 면화·인디고·곡물·직물을 지방과 지방 사이로 날랐다. 벵골은 곡물·비단·설탕·모슬린을, 구자라트는 외국 물품과 고급 직물을 북인도로 보냈고, 간선 길에는 8~10마일 간격으로 나그네 숙소(사라이)가 있었다. 먼 거래에는 일정 기간 뒤 할인해 지급하는 환어음 후디가 쓰였고, 사라프라 불린 환전·금융업자가 사실상 사설 은행 노릇을 했다. 화폐는 은화 루피가 기본이었고 금화 무흐르와 동전 담이 함께 쓰였다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 「Socio-Economic Condition under the Mughals」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "OpenStax, 『World History, Volume 2』 2.1절 「India and International Connections」 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-akbar-land-survey-revenue
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1570
+  to: 1707
+  topic: 생업·경제
+  title: 땅을 재고 수확의 몫을 정하는 세입 제도
+  text: "아크바르 시기 토다르 말 등이 다듬은 자브트(다흐살라) 제도에서는 표준 자(일라히 가즈)와 대나무 마디를 쇠고리로 이은 측량줄로 밭을 재고, 땅을 경작 상태에 따라 네 등급으로 나눈 뒤 1570~1580년 열 해 평균 수확의 3분의 1을 국가 몫으로 삼았다. 카슈미르의 사프란 밭처럼 절반을 매긴 곳도, 멀탄·라자스탄처럼 4분의 1을 매긴 곳도 있었다. 그 몫은 지역 시세로 현금으로 바꿔 거두었고, 농민은 경작 면적과 작물, 납부액이 적힌 문서(파타)를 받았으나 실제 징수는 마을 수장이나 자민다르 손을 거쳤다. 흉작에는 감면하고 파종·농사 비용은 타카비 대출로 빌려주는 장치가 있었으나, 이 제도는 주로 북인도 여러 주에서 시행된 것이다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 2.3과 「Akbar as Administrator: Revenue and Military」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "OpenStax, 『World History, Volume 2』 2.1절 「India and International Connections」 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-farming-crops-irrigation
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1526
+  to: 1707
+  topic: 생업·경제
+  title: 밀·쌀·잡곡과 상품 작물, 우물 관개
+  text: "무굴 영토의 농사는 밀·보리·쌀·기장·콩류가 중심이었고, 면화·인디고·사탕수수·아편·향신료 같은 상품 작물이 세금과 교역의 몫을 키웠다. 우물에서 물을 길어 올리는 페르시아 바퀴와 운하·저수 시설이 한 해 여러 작물을 거두는 것을 도왔고, 쇠 보습과 거름 주기, 땅을 쉬게 하는 돌려짓기도 쓰였다고 한다. 황실과 귀족은 바그라 부르는 큰 정원에서 새 작물과 나무를 시험해 보기도 했다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 「Socio-Economic Condition under the Mughals」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "Human LibreTexts, 『Modern World History: New Perspectives (OERI)』 3.03 「Gunpowder Empires: Mughals」 (https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_(OERI)/03%3A_Expansive_Cultures_-_1500-1650/3.03%3A_Gunpowder_Empires-_Mughals)"]
+
+- id: sa-mughal-karkhana-artisans
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1556
+  to: 1707
+  topic: 생업·경제
+  title: 궁정 공방 카르카나와 독립 장인
+  text: "무굴 장인의 일은 두 갈래였다. 하나는 자기 밑천과 재료로 만드는 독립 장인, 다른 하나는 국가가 재료·연장·작업장을 대 주고 주문에 맞춰 일하는 궁정 공방(카르카나)이다. 카르카나는 라호르·아그라·아마다바드·카슈미르 등지에 있었고 천막·옷감·금은 세공·무기·약·향수 같은 물건을 만들었는데, 시장에 내다 팔기보다 궁정과 군영 수요, 귀족·사신에게 주는 선물을 채웠다. 17세기 중엽 프랑수아 베르니에는 델리 성 안의 큰 홀마다 자수공·금은 세공사·화가 같은 장인이 우두머리 밑에서 낮 동안 일하고 저녁에 집으로 돌아간다고 썼으며, 아들이 아버지 직업을 잇고 같은 직업끼리 혼인하는 관행도 기록했다."
+  heritage: []
+  sources: ["북벵골대학(University of North Bengal) 기관 저장소 공개 학위논문 5장 「Textiles under Mughals」 (https://ir.nbu.ac.in/server/api/core/bitstreams/dc3cf2a4-7722-4699-a4c1-c1e99d0b8926/content)", "퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-textiles-clothing
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄, 방글라데시]
+  era: 무굴 제국
+  from: 1556
+  to: 1707
+  topic: 의식주
+  title: 면·비단 옷감과 옷차림의 신분 차
+  text: "무굴 시기 도시나 읍에는 옷감을 짜지 않는 곳이 드물었고, 직조공은 면과 비단을 중심으로 모직·혼방까지 짰으며 평범한 사리는 6~7일, 고급품은 한 달 넘게 걸렸다. 옷감 값 차이는 컸다. 『아이니 아크바리』에 따르면 날염 면직물(친츠)은 가장 단순한 모슬린이나 비단보다 수십 배 쌌고, 말다 지방 모슬린 한 필을 17세기 무굴 장군 미르자 나탄이 4000루피에 샀다는 기록이 있다. 궁정과 귀족은 금은 자수 옷을 즐겼고 아크바르의 왕실 옷감 창고에는 수놓은 옷이 많았으며, 보통 사람들의 옷에 관한 증거는 적다. "
+  heritage: []
+  sources: ["북벵골대학(University of North Bengal) 기관 저장소 공개 학위논문 5장 「Textiles under Mughals」 (https://ir.nbu.ac.in/server/api/core/bitstreams/dc3cf2a4-7722-4699-a4c1-c1e99d0b8926/content)", "퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-royal-women-harem
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1556
+  to: 1707
+  topic: 신분·가족
+  title: 후궁 격리와 왕실 여성의 영향력
+  text: "아크바르는 무슬림과 힌두 지배 가문의 여성을 아내로 맞았고 힌두 아내에게 개종을 강요하지 않았으며, 혼례에는 두 전통이 섞였다. 한편 왕실 여성의 격리(푸르다)가 이 무렵 자리 잡아 공식 기록에서 여성 이름이 사라졌고, 이 관행이 힌두 지배층 가정으로도 퍼졌다. 그럼에도 자한기르의 아내 누르 자한은 공적 의례와 외교에 나서고 칙령을 내렸으며, 자한아라 같은 여성도 황제의 조언자로 정치에 관여했다. 부유한 왕실 여성들은 영지 수입을 교역에 투자해 그 이익으로 모스크·여행자 숙소를 짓고 예술가와 시인을 후원했다."
+  heritage: []
+  sources: ["OpenStax, 『World History, Volume 2』 2.1절 「India and International Connections」 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)", "퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-caste-occupation-mobility
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1526
+  to: 1707
+  topic: 신분·가족
+  title: 카스트·직업 세습과 제국의 등용
+  text: "무굴 시기에도 카스트는 직업과 혼인을 가르는 틀이었고, 세입을 거두는 일도 카스트 중개인 같은 지방 유력자의 협력에 기댔다. 일부 연구는 이 시기에 카스트가 더 정형화되었고 인도 무슬림도 비슷하게 신분 범주를 굳혔다고 본다. 제국의 행정과 군에서 공을 세우면 낮은 신분 출신도 높은 자리에 오를 길이 있었지만, 세습 직업에 얽힌 낙인이 이동을 막는 힘도 컸다. 아크바르는 신분 간 간격을 줄이려 애썼고 아우랑제브는 기존 질서를 지키는 쪽이었다고 개설서들은 대비한다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "Human LibreTexts, 『Modern World History: New Perspectives (OERI)』 3.03 「Gunpowder Empires: Mughals」 (https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_(OERI)/03%3A_Expansive_Cultures_-_1500-1650/3.03%3A_Gunpowder_Empires-_Mughals)"]
+
+- id: sa-mughal-akbar-religious-policy
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1556
+  to: 1605
+  topic: 신앙·풍습
+  title: 아크바르의 종교 대화와 순례세·지즈야 폐지
+  text: "아크바르는 1563년 힌두 순례세를 없앴고, 비무슬림에게 물리는 지즈야도 폐지했다(시점은 1564년설·1568년설·1579년설로 갈린다). 1575년에는 이바다트하나(예배의 집)를 지어 이슬람 학자와 다른 종교인, 포르투갈 예수회 사제까지 불러 토론하게 했다. 모든 종교에 평화를 주장하는 술흐이쿨(만인 평화)이 그 무렵 정치 이념으로 다듬어졌다. 무슬림에게는 샤리아가, 힌두에게는 힌두 법이 적용되었고 새 힌두 사원 건립도 허용되었다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 2.2과 「Policies of Akbar」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "OpenStax, 『World History, Volume 2』 2.1절 「India and International Connections」 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-aurangzeb-religion-nobility
+  unit: country
+  entity: mughal-empire
+  modern: [인도, 파키스탄]
+  era: 무굴 제국
+  from: 1658
+  to: 1707
+  topic: 신앙·풍습
+  title: 아우랑제브 시기의 종교 긴장과 힌두 귀족
+  text: "아우랑제브는 궁정의 다종교 토론을 그만두게 했고, 17세기 후반 지즈야를 되살렸으며(개설서에 1669년설과 1679년설이 함께 있다) 일부 힌두 사원이 헐렸다. 시크교 아홉째 구루 테그 바하두르는 1675년 델리에서 처형되어 시크 공동체의 반발이 커졌다. 한편 이 시기에도 힌두 귀족은 제국 지배층의 큰 몫이었고 아우랑제브의 주요 장수 가운데에도 힌두가 있었으며, 그가 벌인 일들을 정치적 동기로 보는 해석도 있다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 3.2과 「Aurangzeb: The Last of the Great Mughals」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "Human LibreTexts, 『Modern World History: New Perspectives (OERI)』 3.03 「Gunpowder Empires: Mughals」 (https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_(OERI)/03%3A_Expansive_Cultures_-_1500-1650/3.03%3A_Gunpowder_Empires-_Mughals)", "OpenStax, 『World History, Volume 2』 2.1절 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-tomb-gardens-capitals
+  unit: country
+  entity: mughal-empire
+  modern: [인도]
+  era: 무굴 제국
+  from: 1565
+  to: 1658
+  topic: 의식주
+  title: 정원 묘와 궁성 도시의 건축
+  text: "무굴 건축은 높은 대지 위에 묘를 세우고 담 두른 정원으로 둘러싼 후마윤 묘에서 본격적인 양식을 보였고, 이어 아그라성·파테푸르 시크리·아크바르 묘 등이 세워졌다. 샤 자한은 아그라에 타지마할을 짓고 1648년 수도를 델리로 옮겨 붉은 성을 지었는데, 이 도시에는 운하·물레바퀴·하수 시설이 있었다고 한다. 건축 사업은 재정에 부담이 되어 농민의 세 부담을 키웠다. 궁정은 페르시아어를 쓰고 세밀화를 후원했으며 산스크리트 저작을 페르시아어로 옮기는 번역소도 두었다."
+  heritage: [wh-232, wh-251, wh-252, wh-255, wh-231]
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.3과 「Architecture and Literature under the Mughals」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "OpenStax, 『World History, Volume 2』 2.1절 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-punjab-sikh-community
+  unit: area
+  area: "펀자브(인도·파키스탄)"
+  modern: [인도, 파키스탄]
+  era: 무굴 시대
+  from: 1600
+  to: 1707
+  topic: 신앙·풍습
+  title: 시크 공동체의 무장과 칼사 서약
+  text: "펀자브에서 나낙이 연 시크교는 하나의 형체 없는 신, 구루의 인도, 공동체 찬송(키르탄)과 성자들과의 모임(사트상)을 신앙의 중심에 두었다. 17세기 초 구루 아르잔이 처형된 뒤 그 아들 하르고빈드가 영적 지도와 세속 지도를 함께 맡았고, 1675년 아홉째 구루 테그 바하두르의 처형은 공동체의 저항을 키웠다. 열째 구루 고빈드 싱은 아난드푸르에 요새를 쌓고 1699년 바이사키 날 아난드푸르 사히브에서 '다섯 사랑받는 이(판즈 피아레)'를 세워 칼사 서약 공동체를 열었다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.2과 「Bhakti Movement」, 5.1과 「Sikhism: Religion and as a Military Force」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "OpenStax, 『World History, Volume 2』 2.1절 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-maratha-revenue-chauth
+  unit: country
+  entity: maratha-peshwa
+  modern: [인도]
+  era: 마라타 왕국
+  from: 1659
+  to: 1707
+  topic: 생업·경제
+  title: 마라타의 세입 제도와 초트·사르데슈무키
+  text: "시바지는 자기 영토의 세입을 토지세·관세와 함께 초트·사르데슈무키 두 부가세로 채웠고, 초트는 세입의 4분의 1, 사르데슈무키는 10분의 1이었다. 땅은 말릭 암바르 방식의 막대(카티)로 재었고 자기르다리(관직 대신 땅을 주는 제도)는 폐지되었으며, 데슈무크·데슈판데 같은 세습 지방 관리는 농민을 괴롭힌다고 보아 관직을 빼앗고 관습상 수당만 남겼다. 관리는 세습되지 않고 자주 옮겨 다녔으나 페슈와 시대에는 지방관직이 영구화되었다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 5.3과 「Maratha Administration」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-maratha-village-panchayat
+  unit: country
+  entity: maratha-peshwa
+  modern: [인도]
+  era: 마라타 왕국
+  from: 1659
+  to: 1818
+  topic: 신분·가족
+  title: 마을 파틸과 판차야트의 재판
+  text: "마라타 땅에서 가장 작은 행정 단위는 마을(마우자)이었고 우두머리는 파틸이었다. 마을의 민사 분쟁은 파틸의 관청이나 마을 사원에서 어른 모임(판차야트)이 듣고, 형사 사건은 파틸이 판결했다. 왕궁에는 민형사 항소를 듣는 하지르 마잘리스가 있었으나 체계적인 사법 부서는 발달하지 않았다. 땅에 세습 권리를 가진 미라스다르 농가는 시바지 아래에서 엄하게 감독받았다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 5.3과 「Maratha Administration」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-maharashtra-bhakti-marathi
+  unit: area
+  area: "마하라슈트라(데칸 서부)"
+  modern: [인도]
+  era: 마라타 왕국
+  from: 1550
+  to: 1707
+  topic: 신앙·풍습
+  title: 마라타 땅의 박티 성자와 마라티어
+  text: "16~17세기 마하라슈트라에서는 투카람·에크나트·라마다사·바만 판디트 같은 성자들이 카스트와 재산을 가리지 않는 신 앞의 평등을 설파했고, 그중에는 낮은 카스트 출신도 있었다. 에크나트는 모국어에 자부심을 가지라고 가르쳤고, 이러한 신앙·언어의 공통감이 시바지 이전부터 마라타 사람들의 일체감을 키웠다고 개설서는 본다. 시바지는 1674년 무렵 스스로 왕위에 오르며 궁정 언어를 페르시아어에서 마라티어로 바꾸고 산스크리트 정치 용어를 썼다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 5.2과 「Rise of Maratha Power」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)", "OpenStax, 『World History, Volume 2』 2.1절 (https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections)"]
+
+- id: sa-mughal-maratha-army-pay
+  unit: country
+  entity: maratha-peshwa
+  modern: [인도]
+  era: 마라타 왕국
+  from: 1659
+  to: 1749
+  topic: 생업·경제
+  title: 마발라 보병과 마라타 군의 급료·편성
+  text: "산악 지형에서 시바지는 마발라 보병과 기병을 중심으로 군을 짰고, 병사를 훈련보다 실전 성과로 뽑았다. 10명 단위의 나이크에서 시작해 하왈다르·줌라다르·하자리·사르노바트로 이어지는 계통이 있었고, 줌라다르는 해마다 100혼, 하자리는 500혼을 받는 등 급료는 주로 현금이었다. 기병은 나라가 말과 무기를 대 주는 바르기르와 자기 장비를 쓰는 실라다르로 나뉘었다. 시바지 시기 군에는 여성이나 무희를 데려오지 않았으나 페슈와 시기에는 병사 가족과 무희·곡예사가 군영에 따랐다."
+  heritage: []
+  sources: ["퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 5.3과 「Maratha Administration」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-bengal-murshid-quli-revenue
+  unit: country
+  entity: bengal-nawabs
+  modern: [인도, 방글라데시]
+  era: 벵골 나와브 시대
+  from: 1717
+  to: 1757
+  topic: 생업·경제
+  title: 무르시드 쿨리 칸의 세입 개편과 자민다르
+  text: "무르시드 쿨리 칸은 1717년 정식 수바다르가 되며 도읍을 다카에서 무르시다바드로 옮겼고, 1722년 새 세입 사정을 시행했다. 관리의 자기르를 직할 칼사 땅으로 바꾸고 징수를 청부업자(이자라다르)에게 맡겼는데, 이들은 보증 증서를 내야 했으며 대를 이으며 자민다르가 되어 라자·마하라자 칭호를 받는 이도 많았다. 세입 걷기가 쉽다고 보아 힌두를 자민다르로 선호했다고 하며, 벵골은 1702년부터 해마다 1크로르 루피를 제국 재무에 보냈다. 환전상(사후)·대금업자·중개상(바니안)이 활동했고 그중 자갓 세트가 두드러졌다."
+  heritage: []
+  sources: ["방글라페디아(방글라데시 아시아학회), 「Murshid Quli Khan」 (https://en.banglapedia.org/index.php/Murshid_Quli_Khan)", "퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 2.3과 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-bengal-silk-muslin-trade
+  unit: area
+  area: "벵골(서벵골·방글라데시)"
+  modern: [인도, 방글라데시]
+  era: 무굴 시대
+  from: 1600
+  to: 1757
+  topic: 생업·경제
+  title: 벵골의 비단·면·모슬린과 유럽 상인
+  text: "벵골은 곡물·비단·설탕·모슬린을 다른 지방으로 실어 내는 큰 생산지였고, 카심바자르는 비단, 말다는 고급 모슬린으로 이름났다. 무굴 시기 벵골의 흰 면직물은 동남아시아 쪽으로 수출되었고, 17세기부터 유럽 회사들이 면과 비단을 대량으로 사며 대금을 은으로 치렀다. 아랍·페르시아·아르메니아 상인도 벵골에서 활동했다."
+  heritage: []
+  sources: ["북벵골대학(University of North Bengal) 기관 저장소 공개 학위논문 5장 「Textiles under Mughals」 (https://ir.nbu.ac.in/server/api/core/bitstreams/dc3cf2a4-7722-4699-a4c1-c1e99d0b8926/content)", "방글라페디아(방글라데시 아시아학회), 「Murshid Quli Khan」 (https://en.banglapedia.org/index.php/Murshid_Quli_Khan)", "퐁디셰리대학 원격교육원(DDE), 『History of India 1526–1707 C.E.』(BA 역사 3학년 BAHS1931) 4.1과 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/3year/BAHS1931HistoryofIndia1526-1707CE.pdf)"]
+
+- id: sa-mughal-ceylon-cinnamon-rajakariya
+  unit: area
+  area: "실론 서남해안(스리랑카)"
+  modern: [스리랑카]
+  era: 네덜란드 동인도회사 시대
+  from: 1656
+  to: 1796
+  topic: 생업·경제
+  title: 왕에게 바치는 노동에서 회사의 시나몬으로
+  text: "스리랑카 서남 해안에서 시나몬과 코끼리는 왕이 독점하는 물건이었고, 신민이 왕에게 지는 무급 노동 의무(라자카리야)로 채집되었다. 네덜란드 동인도회사(VOC)는 포르투갈을 몰아낸 뒤 이 땅의 주권자 자리를 이어받아 같은 방식으로 시나몬을 얻었다. 1730년대에는 시나몬 생산을 쥐어짜는 정책과 코코넛 정원 세 인상(3분의 1에서 2분의 1)이 농민 봉기를 낳았고, 총독 반 임호프(1736~1739)는 토지 대장(톰보) 작성으로 세입 기반을 바꾸려 했다."
+  heritage: []
+  sources: ["N. R. Dewasiri, 『Peasant in Transition: Agrarian Society in Western Sri Lanka under Dutch Rule, 1740–1800』(라이덴대학 박사학위논문, 2007) 서론 (https://scholarlypublications.universiteitleiden.nl/ 핸들 1887/11469)"]
+
+- id: sa-mughal-ceylon-village-tombo
+  unit: area
+  area: "실론 서남해안(스리랑카)"
+  modern: [스리랑카]
+  era: 네덜란드 동인도회사 시대
+  from: 1740
+  to: 1796
+  topic: 의식주
+  title: 작은 마을의 논·밭·정원과 여성의 일
+  text: "1760년 무렵 작성된 토지 대장(톰보)은 마을 가구마다 가족, 카스트, 왕에게 지는 의무와 논·정원·화전(체나) 땅을 적었다. 농가는 논과 화전에서 잡곡·채소·얌을 가꾸고, 집은 코코넛·잭프루트·빈랑·바나나가 서 있는 넓은 정원(게와타)에 지었다. 아이 기르기와 음식 준비는 여성의 일이었고 멀리서 땔나무를 해 오는 것이 가장 힘든 일 가운데 하나였으며, 형제 여럿이 한 아내와 사는 혼인도 흔했다. 집은 한 핵가족이 살 만한 소박한 구조였다."
+  heritage: []
+  sources: ["N. R. Dewasiri, 『Peasant in Transition: Agrarian Society in Western Sri Lanka under Dutch Rule, 1740–1800』(라이덴대학 박사학위논문, 2007) 서론과 2장 (https://scholarlypublications.universiteitleiden.nl/ 핸들 1887/11469)"]
+
+- id: sa-mughal-nayaka-madurai-temple
+  unit: area
+  area: "마두라이(타밀나두)"
+  modern: [인도]
+  era: 나야카 시대
+  from: 1529
+  to: 1736
+  topic: 신앙·풍습
+  title: 나야카 왕과 미낙시 사원의 푸두 만다팜
+  text: "마두라이의 나야카 왕 티루말라(재위 1623~1659)는 미낙시-순다레슈바라 사원에 푸두 만다팜을 세운 후원자로 알려져 있다. 당대 산문시는 그를 전사보다 신자로 그렸고, 만다팜 기둥 줄에 선 살진 왕들 조각은 변해 가는 군주상을 보여 준다고 해석된다. 이 왕조의 기원은 안드라에서 타밀 땅으로 들어온 전사 농민 집단이었다."
+  heritage: []
+  sources: ["Gita V. Pai, 『Architecture of Sovereignty』(Cambridge University Press, 2023) 1장 「Constructing Kingship: Nayaka Rule in Early Modern Madurai」 21~52쪽 (https://www.cambridge.org/core/product/0B0B08D7B25D874D9E1319CC5B2AFDD1)"]
+# ── 본 조사 sa-sultanate (2026-12-06) ──
+- id: sa-sultanate-iqta-village-revenue
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 생업·경제
+  title: 이크타로 받은 급여와 마을의 세금 관리
+  text: "술탄국은 토지를 셋으로 갈랐다. 관리와 장군에게 급여 대신 맡긴 이크타, 궁정 살림을 대는 술탄 직할지, 종교인과 기관에 내린 면세지였다. 이크타를 받은 무크티는 거둔 세로 자기 군대를 먹이고 남은 몫을 도읍에 보내야 했으며, 이 통제는 발반과 알라웃딘 칼지 때 엄해졌다가 피루즈 샤 투글루크 때 이크타가 사실상 세습되며 느슨해졌다. 마을에서는 인도 이전부터 있던 쿠트·무캇담(촌장)과 파트와리(장부 담당)가 이들과 짝을 이뤄 세를 걷고 치안을 맡았다."
+  heritage: []
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.3절 「Economic Conditions: Evolution of Iqta System」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 12과 「Administrative System and Institutions」 12.5·12.6절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson12.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.3절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)"]
+
+- id: sa-sultanate-peasant-irrigation-orchards
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 생업·경제
+  title: 페르시아 물레바퀴와 운하, 빠듯한 농민의 살림
+  text: "농민은 인구 대부분을 이루었지만 한 덩어리가 아니었다. 고용 노동으로 큰 땅을 부치는 부농(쿠트·무캇담)이 있었고, 그 아래에 소농과 마을 하층민이 있었으며, 이들은 수확의 큰 몫을 세로 내고 중간 지주에게도 몫을 떼어 주었다. 술탄국 때부터 물을 길어 올리는 페르시아 물레바퀴가 쓰였고, 가야수딘 투글루크(1320~1325)와 피루즈 샤 투글루크가 운하를 크게 팠으며 피루즈는 델리 근처에 과수원 1200개를 만들었다. 그러나 세 부담과 기근·역병이 겹쳐 살림은 늘 빠듯했고, 무함마드 빈 투글루크가 도아브 지방의 세율을 올리자 큰 농민 봉기가 났다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.1·13.3·13.4절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.4절 「Reforms in Agriculture」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-delhi-markets-merchants
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 생업·경제
+  title: 델리의 시장과 상인, 어음, 은화 탕카
+  text: "13~14세기 델리는 이슬람 세계 동쪽에서 가장 큰 도시로 꼽혔고, 14세기 중엽 이곳에 머문 이븐 바투타가 그렇게 적었다. 곡물을 마을에서 도시로 나르는 카르와니(훗날 반자라)와 먼 길 교역을 하던 물탄 상인이 도시를 먹였고, 달랄이라는 중개인과 사라프라는 환전·금융업자가 거래를 거들었다. 알라웃딘 칼지는 곡물·옷감·말과 가축 시장을 따로 두고 값을 고정해 물가를 눌렀는데 그가 죽자 이 제도도 사라졌다. 화폐는 은화 탕카와 구리 동전 지탈이 중심이었고, 먼 곳에 돈을 보낼 때는 사라프가 발행하는 어음 훈디를 썼다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.6·13.7절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 12과 「Administrative System and Institutions」 12.7절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson12.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.5절 「Urban Economy」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-spinning-wheel-paper
+  unit: region
+  era: 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 의식주
+  title: 물레와 베틀, 종이와 주석 입힌 그릇
+  text: "13~14세기에 물레가 들어와 실 잣는 속도가 가락으로 잣던 때보다 여섯 배쯤 빨라졌고, 15세기에는 발로 밟는 구덩이 베틀이 퍼졌다. 터키계 지배층과 함께 종이 만들기와 제본이 들어와 14~15세기에 널리 쓰였고, 누에를 치는 양잠도 자리를 잡아 이란·아프가니스탄 생사 수입에 덜 기대게 되었다. 구리·놋그릇 안쪽에 주석을 입혀 음식이 산에 상하지 않게 하는 기술도 이때 들어왔다. 석회 모르타르와 아치 지붕 기술은 벽돌로 넓은 지붕을 얹은 큰 건물을 가능하게 했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.5절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.5절 「Urban Economy」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-staple-food-orchards
+  unit: region
+  era: 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 의식주
+  title: 쌀·밀·잡곡 식탁과 과일, 향신료
+  text: "주식은 쌀·밀·보리·수수와 여러 콩이었고, 사탕수수·목화·쪽 같은 돈 되는 작물과 과일, 후추·정향·생강·빈랑 같은 향신료도 길렀다. 14세기에는 사탕수수로 술을 빚는 일이 널리 퍼졌다. 대체로 힌두는 채식을, 무슬림은 고기를 즐겼고 수피를 따르는 사람은 고기를 피했다고 하며, 술과 아편은 두 공동체 모두에서 쓰였다. 의복과 음식 습관은 서로 접하며 변했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.1절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.4·4.2.8절 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-arch-dome-qutb
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1198
+  to: 1526
+  topic: 의식주
+  title: 아치와 돔, 쿠트브 단지에서 시작된 새 건축
+  text: "술탄국 건축의 새로움은 곡선으로 돌을 쌓는 진짜 아치와 돔, 석회 모르타르였다. 델리 쿠트브 단지의 쿠와트 알이슬람 모스크(1198)와 쿠트브 미나르(1199~1235)는 초기 사례로, 앞 시대 건물의 기둥과 석재를 다시 쓰고 지역 석공이 일한 흔적이 있다. 칼지 때는 붉은 사암과 흰 대리석 장식이 쓰였고(알라이 문, 1305), 투글루크 때는 비스듬한 성벽과 팔각형 묘당이 특징이 되었다. 같은 시기 벵골·구자라트·말와·데칸 등 지방 술탄국도 제 건축 양식을 키웠다."
+  heritage: [wh-233]
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.7절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.5절 「Urban Economy」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-elites-converts-slaves
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 신분·가족
+  title: 이주 무슬림 귀족, 개종한 인도 무슬림, 노예
+  text: "지배층은 튀르크·페르시아·아프가니스탄·아랍·아비시니아 출신 이주 무슬림이었고, 튀르크 우위는 칼지 왕조가 서면서 흔들려 여러 집단이 서로 혼인하며 비슷한 위치가 되었다. 낮은 카스트에서 개종한 인도 무슬림은 관직과 사회에서 낮게 취급되었고 옛 카스트 구분을 이어 갔다. 울라마는 종교법의 해석자로서 영향력이 컸다. 노예는 힌두와 무슬림 사회에 두루 있었고 군사 훈련을 받은 노예가 높이 오르기도 했는데, 쿠투브딘 아이박이 그런 예이며 피루즈 샤 투글루크는 8만 명이 넘는 노예를 사들였다고 한다."
+  heritage: []
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.6·4.2.7절 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 12과 「Administrative System and Institutions」 12.1~12.5절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson12.pdf)"]
+
+- id: sa-sultanate-women-purdah-remarriage
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 신분·가족
+  title: 여성의 자리, 푸르다와 재혼, 여왕 라지야
+  text: "상층 여성 사이에서는 푸르다(얼굴과 몸을 가리는 격리 관습)와 이른 혼인이 퍼졌고, 힌두 상층에서는 과부의 재혼이 막혀 사티가 행해졌다. 반대로 낮은 카스트에서는 푸르다가 없었고 이혼과 재혼, 과부의 재혼이 허용되었다. 무슬림 여성은 교육 기회가 적었으나 이혼하고 재혼할 수 있었으며 부모 재산의 몫을 청구할 수 있었다. 1236~1240년에는 일투트미시의 딸 라지야가 델리 술탄 자리에 올랐으나 튀르크 귀족의 반발로 물러났다."
+  heritage: []
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.8절 「Position of Women」, 2.1.6절 「Sultana Razia」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-sufi-khanqah-dargah
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 신앙·풍습
+  title: 수피 수도원 칸카와 성자 묘 순례
+  text: "수피 성자(피르)는 제자와 함께 칸카(수도 거처)에 살며 배움과 설법의 중심이 되었고, 사후에는 무덤(다르가)이 순례지가 되었다. 델리와 라자스탄에서는 치슈티 교단이, 펀자브와 신드에서는 수흐라와르디 교단이 활동했으며 14세기 델리의 니자무딘 아울리야가 이름났다. 치슈티는 가난한 이를 먹이고 술탄의 지원을 사양했으나 수흐라와르디는 후원금을 받았다. 음악 모임 사마에서 카왈리가 발달했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.1절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.2·11.4절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)"]
+
+- id: sa-sultanate-bhakti-poets-low-castes
+  unit: region
+  era: 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 신앙·풍습
+  title: 직조공과 무두장이가 읊은 박티 시
+  text: "박티는 한 인격신에게 몸을 맡기는 신앙으로, 13~14세기에 수공업 제품 수요가 늘어 도시로 옮겨 온 장인과 상인, 펀자브의 농민이 평등을 말하는 이 흐름에 끌렸다. 직조공이었던 카비르(1440년 무렵~1518)와 무두장이 라이다스는 카스트와 우상 숭배를 비판하며 사람들이 쓰는 말로 시를 지었다. 마하라슈트라에서는 나므데브(1270~1350) 등이 비토바 신을 섬겼고 신도는 해마다 두 번 판다르푸르로 순례했다. 벵골에서는 12세기 자야데바와 차이타냐가 크리슈나와 라다를 향한 사랑 노래를 퍼뜨렸다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.2절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.9절 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-festivals-polo-hunting
+  unit: country
+  entity: delhi-sultanate
+  modern: [인도, 파키스탄]
+  era: 델리 술탄국 시대
+  from: 1206
+  to: 1526
+  topic: 신앙·풍습
+  title: 홀리·이드와 말 위의 폴로
+  text: "사람들은 사냥, 씨름, 동물 싸움과 말 위에서 하는 공놀이 차우간(폴로)을 즐겼다. 힌두는 홀리·디왈리·다세라, 무슬림은 이드·나우루즈·샤베 바라트를 지냈고 장터와 축제가 크게 열렸다. 수피와 박티 성자들은 두 공동체가 서로를 존중하는 사회를 만들려 했고, 두 문화가 서로 스며 옷과 음식, 관습이 달라졌다."
+  heritage: []
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.9절 「Entertainments」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.1·14.2절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)"]
+
+- id: sa-sultanate-vijayanagara-guilds-ports
+  unit: country
+  entity: vijayanagara-empire
+  modern: [인도]
+  era: 비자야나가라 시대
+  from: 1336
+  to: 1565
+  topic: 생업·경제
+  title: 길드와 항구, 파남 금화로 오간 비자야나가라의 장사
+  text: "농업이 근본이었고 왕과 지방 영주가 저수지와 운하를 파 개간을 이끌었다. 직물·향료·금속 그릇 장인과 상인은 세티 또는 파타나스와미가 이끄는 길드(슈레니)로 모여 값과 환율을 정하고 사원에 시주했다. 금·구리 동전 바라하와 파남이 쓰였고 파남이 가장 흔했으며 서해안 호나바르·바트칼·캘리컷과 동해안 푸리칼·나가파티남 등에 배가 드나들었고 아랍 등지에서 말과 진주를 들이고 옷감·쌀·철·설탕·향신료를 팔았으며 15세기 이래 여행자들은 도읍의 시장이 풍성하다고 적었다. 반면 지방에서는 수확의 4분의 1에서 3분의 1에 이르는 세에 방목세·혼인세 등이 얹혀 농민의 부담이 컸다."
+  heritage: [wh-241]
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 5.3.3절 「Economic Conditions」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.8절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.1절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)"]
+
+- id: sa-sultanate-vijayanagara-nayaka-castes
+  unit: country
+  entity: vijayanagara-empire
+  modern: [인도]
+  era: 비자야나가라 시대
+  from: 1336
+  to: 1565
+  topic: 신분·가족
+  title: 아마라 나야카와 카스트의 신분 다툼
+  text: "왕은 바르나 질서의 수호자를 자처했고 브라만은 학자·사제이자 대신, 토지 소유자, 장부 담당 관리로 폭넓게 일하며 많은 땅을 받았다. 군사 지휘관인 나야카는 아마라(영지)를 받아 개간을 이끌고 세를 걷어 병마를 유지한 뒤 해마다 공물을 바쳤다. 경제가 발전하자 대장장이·금세공 등 장인 집단은 대접을 놓고 농민과 다투었는데, 1555년 벨루르 비문이 그 다툼을 전한다. 경제력을 가진 하층 카스트 일부는 사트 슈드라로 인정받아 성스러운 줄을 걸치기도 했다."
+  heritage: []
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 5.3.4절 「Social Conditions」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.8절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)"]
+
+- id: sa-sultanate-vijayanagara-women
+  unit: country
+  entity: vijayanagara-empire
+  modern: [인도]
+  era: 비자야나가라 시대
+  from: 1336
+  to: 1565
+  topic: 신분·가족
+  title: 시를 쓴 여성, 씨름꾼과 호위병, 과부의 재혼
+  text: "상류 여성은 음악과 무용을 포함해 교육을 받았고, 쿠마라캄파나의 아내 강가데비는 『마두라 비자얌』을, 티루말람바는 『바라담비카 파리나얌』을 썼다. 여성 중에는 씨름꾼·점성가·호위병·회계원·악사도 있었다. 과부의 재혼은 가능했고 국가는 과부의 혼인세를 면제해 이를 장려했다. 한편 왕과 귀족의 일부다처, 이른 결혼, 사티가 비문과 외국인 기록에 남아 있고, 신전에 딸린 무희나 독립한 교양 있는 기녀도 사회에서 큰 몫을 했다."
+  heritage: []
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 5.3.4절 「Position of Women」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.8절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)"]
+
+- id: sa-sultanate-vijayanagara-temples-festivals
+  unit: country
+  entity: vijayanagara-empire
+  modern: [인도]
+  era: 비자야나가라 시대
+  from: 1336
+  to: 1565
+  topic: 신앙·풍습
+  title: 함피의 사원과 마하나바미 축제
+  text: "시바파·비슈누파가 모두 퍼졌고 자이나교와 비라샤이바(카스트를 거부한 시바파)도 있었으며, 왕은 여러 종교를 포용하는 정책을 폈다고 한다. 크리슈나데바라야는 비슈누파였지만 다른 종교인에게도 호의적이었다고 포르투갈인 바르보사가 적었다. 도읍 함피에는 기둥이 빽빽한 만다파와 높은 문탑 고푸라를 갖춘 비타라 사원, 하자라 라마 사원이 세워졌고, 크리슈나데바라야 때 티루파티 사원이 크게 자랐다. 외국인 방문자들은 모두 마하나바미 축제의 성대함을 전했다."
+  heritage: [wh-241]
+  sources: ["퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 5.3.5·5.3.6절 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.7절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.8절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)"]
+
+- id: sa-sultanate-bahmani-deccani-migrants-madrasa
+  unit: country
+  entity: bahmani-sultanate
+  modern: [인도]
+  era: 바흐마니 술탄국 시대
+  from: 1347
+  to: 1527
+  topic: 신분·가족
+  title: 데칸 무슬림과 이주 무슬림, 비다르의 학교
+  text: "바흐마니 궁정 귀족은 오래전 데칸에 자리 잡은 데카니와 이란·이라크·중앙아시아에서 새로 온 아파키(파르데시)로 갈려 관직을 놓고 다퉜다. 이란 출신 상인으로 건너와 재상까지 오른 마흐무드 가완은 둘 사이를 조정하려 했고, 비다르에 교사와 학생 천 명을 수용하는 마드라사와 큰 도서관을 세웠다. 아라비아 말 수입과 고아·다볼 항구가 이란·이라크와의 교역에서 중요했다. 이 왕국은 비자야나가라와 라이추르 평야를 놓고 다투었지만 서로 건축과 문학을 주고받기도 했다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.3·11.7·11.8절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 5.4절 「The Bahmanis of the Deccan」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)"]
+
+- id: sa-sultanate-bengal-ports-brick-houses
+  unit: country
+  entity: bengal-sultanate
+  modern: [방글라데시, 인도]
+  era: 벵골 술탄국 시대
+  from: 1338
+  to: 1526
+  topic: 의식주
+  title: 쌀과 비단의 벵골, 대나무집에서 벽돌 건물로
+  text: "벵골은 쌀·사탕수수·목화·생강이 넉넉했고 직물 수출로 이름났으며, 치타공 항구를 통한 중국과의 교역이 번성했다. 일리아스 샤 왕조의 가야수딘 아잠 때에는 중국 왕의 요청으로 불교 승려를 보내기도 했다. 판두아와 가우르 같은 도읍에서는 대나무집에서 벽돌 건물로 옮겨 가며 휘어진 지붕이 생겼고, 아치와 작은 돔 지붕이 쓰였다. 페르시아어가 행정어였으나 벵골어도 지역어로 자랐다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.5절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.7절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.5절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)"]
+
+- id: sa-sultanate-kashmir-crafts-relief
+  unit: country
+  entity: kashmir-sultanate
+  modern: [인도, 파키스탄]
+  era: 카슈미르 술탄국 시대
+  from: 1339
+  to: 1526
+  topic: 생업·경제
+  title: 카슈미르의 종이·카펫·숄과 흉년 구호
+  text: "1339년 이슬람 왕조가 서면서 수피·리시 성자와 중앙아시아 이주민의 영향으로 사회가 달라졌고, 가난한 사람부터 점차 개종했다. 자인 알 아비딘(1420~1470) 때는 댐과 운하를 놓고 장부를 두었으며, 흉년에는 농민에게 곡식·사료·대출을 내주었다. 그는 시장을 통제하고 값을 정했으며 사마르칸트에 사람을 보내 종이 만들기와 제본을 배우게 했고, 카펫과 숄 짜기를 들여 카슈미르 공예의 바탕을 놓았다. 카슈미르는 이후에도 숄·카펫 중심지로 이름났다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.4절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 13과 「Economy」 13.5절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson13.pdf)"]
+
+- id: sa-sultanate-gujarat-ports-merchants
+  unit: country
+  entity: gujarat-sultanate
+  modern: [인도]
+  era: 구자라트 술탄국 시대
+  from: 1398
+  to: 1526
+  topic: 생업·경제
+  title: 구자라트의 항구, 자이나 상인과 보흐라
+  text: "구자라트는 비옥하고 항구가 번성한 지방으로 수공업으로 이름났다. 바닷길 교역은 자이나교 마르와리, 구자라트 상인, 무슬림 보흐라가 맡았고, 란데르 항에는 중국과 말라카의 물건이 들어와 인도 각지로 나갔다. 마흐무드 베가르하(재위 52년, 1511년 사망)는 1507년 포르투갈의 교역 독점을 깨려 했으나 결국 디우에 상관 터를 내주었다. 건축에서는 14세기에 허물어진 사원의 재료를 쓰다가 15세기에는 사원 구조를 본뜬 모스크 양식이 생겼다."
+  heritage: []
+  sources: ["국립개방학교(NIOS), 『History(고급중등 315)』 11과 「Emergence of Regional States in India」 11.6절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson11.pdf)", "퐁디셰리 대학 원격교육원, 『History of India 650-1526 CE』(BAHS 1924) 4.2.5절 「Urban Economy」 (https://dde.pondiuni.edu.in/files/StudyMaterials/UG/BA-History/2year/BAHS1924HistoryofIndia650-1526CE.pdf)", "국립개방학교(NIOS), 『History(고급중등 315)』 14과 「Cultural Developments in Medieval India」 14.7절 (https://digital.nios.ac.in/content/315en/315_History_Eng_Lesson14.pdf)"]
+
+- id: sa-sultanate-lanka-dry-zone-to-kotte
+  unit: area
+  area: "스리랑카 섬(폴론나루와에서 코테·자프나로)"
+  modern: [스리랑카]
+  era: 스리랑카 중세 후기
+  from: 1255
+  to: 1526
+  topic: 생업·경제
+  title: 건조 지대를 떠나 서남쪽 계피 해안으로
+  text: "1255년 무렵 칼링가 마가가 죽은 뒤 불안정기가 이어지며 싱할라 사람들은 북쪽 건조 지대의 폴론나루와를 떠나 남서쪽 습한 지대로 옮겨 갔다. 많은 노동과 조직이 필요하던 건조 지대 관개망이 무너지고 버려진 저수지에 말라리아 모기가 번식한 것이 재정착을 막았다. 쌀농사는 이어졌으나 이제는 거대한 관개망에 기대지 않았고, 대신 외국과의 교역, 특히 계피 수출이 중요해져 15세기 중엽 서해안 코테가 명목상 수도가 되었다. 북쪽 자프나 반도에서는 타밀 사람들이 진주 어장을 장악하고 힌두 전통에 기댄 독자 문화를 키웠다."
+  heritage: []
+  sources: ["미국 의회도서관, 『Sri Lanka: A Country Study』(1988) 「Sinhalese Migration to the South」·「A Weakened State」 (https://countrystudies.us/sri-lanka/7.htm)"]

@@ -3,6 +3,7 @@ import { useMediaQuery } from '../lib/useMediaQuery.ts';
 import { formatYear } from '../lib/year.ts';
 import { useAppStore } from '../store/useAppStore.ts';
 import type { Entity, HistoryEvent } from '../schema/index.ts';
+import { lifeUnitLabel, type LifeBlock } from '../heritage/life.ts';
 import { ABOUT_LIST_MIN, Sentences, splitSentences, withYears } from './aboutText.tsx';
 
 /**
@@ -69,9 +70,9 @@ export function EntityTabs({
   events: HistoryEvent[];
   /**
    * 선사 시대 항목이면 준다(2026-11-25 사본 시험). 탭('시작과 끝'·'특징')을 없애고 '시대 특징' 글을 바로 보인다:
-   * text(그 단계의 생활 글 — tags에 era인 사건)가 있으면 그 글과 출처를, 없으면(선사 단계 밖의 해) 항목의 특징 줄을 쓴다
+   * blocks(그 단계의 생활상 블럭 — heritage/life.ts)가 있으면 블럭마다 제목·단위와 글, 모은 출처를, 없으면(선사 단계 밖의 해) 항목의 특징 줄을 쓴다
    */
-  era?: { text?: HistoryEvent };
+  era?: { blocks: LifeBlock[] };
   successors: { id: string; name: string; from: number }[];
   onEvent: (e: HistoryEvent) => void;
   onSuccessor: (id: string, year: number) => void;
@@ -134,8 +135,7 @@ export function EntityTabs({
   );
   if (era) {
     // 선사 시대: 탭 없이 '시대 특징' 글만. 휴대폰은 '시대 특징' 단추로 펼치고(펼치면 바로 글), PC는 제목 아래에 늘 보인다
-    const eraSentences = era.text ? splitSentences(era.text.summary.ko) : t.features;
-    const eraRefs = era.text ? era.text.sources : t.refs;
+    const eraRefs = era.blocks.length ? [...new Set(era.blocks.flatMap((b) => b.sources))] : t.refs;
     return (
       <div className={mobile ? 'entity-tabs entity-tabs-mobile' : 'entity-tabs'}>
         <div className={mobile ? (open ? 'detail-box open' : 'detail-box') : undefined}>
@@ -148,7 +148,18 @@ export function EntityTabs({
           )}
           {(!mobile || open) && (
             <div className="tab-body">
-              <Sentences sentences={eraSentences} className="tab-list" list />
+              {era.blocks.length ? (
+                era.blocks.map((b) => (
+                  <div key={b.id} className="era-block">
+                    <h4 className="era-block-title">
+                      {b.title} <span className="life-tag life-unit">{lifeUnitLabel(b, (id) => id)}</span>
+                    </h4>
+                    <Sentences sentences={splitSentences(b.text)} className="tab-list" list />
+                  </div>
+                ))
+              ) : (
+                <Sentences sentences={t.features} className="tab-list" list />
+              )}
               {eraRefs.length > 0 && <p className="tab-refs">근거 자료: {eraRefs.join(' · ')}</p>}
             </div>
           )}

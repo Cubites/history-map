@@ -1,0 +1,1252 @@
+# ── 본 조사 sea-classical (2026-12-06) ──
+- id: sea-khmer-baray-rice
+  unit: country
+  entity: khmer-empire
+  modern: [캄보디아]
+  era: 앙코르 시대
+  from: 877
+  to: 1350
+  topic: 생업·경제
+  title: 바라이 저수지와 벼농사
+  text: "앙코르의 번영은 저수지와 수로에 기댔다. 인드라바르만 1세(재위 877~889)는 도읍 북쪽에 큰 저수지를 파서 논에 물을 댔고, 그 아들 야소바르만 1세(재위 889~900)는 둑이 길이 6km, 너비 1.6km가 넘는 동바라이를 만들었다. 장마에 덜 흔들리게 된 논에서 큰 벼 잉여가 나왔는데, 13~14세기에는 전쟁과 왕위 다툼으로 일손이 빠지면서 이 수리 체계가 낡아 갔다."
+  heritage: [wh-668]
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 1장 'The Angkorian Period' (https://tile.loc.gov/storage-services/master/frd/frdcstdy/ca/cambodiacountrys00ross/cambodiacountrys00ross_djvu.txt)", "OpenStax, 『World History, Volume 1』 5.3 (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-khmer-hierarchy-corvee-slaves
+  unit: country
+  entity: khmer-empire
+  modern: [캄보디아]
+  era: 앙코르 시대
+  from: 900
+  to: 1250
+  topic: 신분·가족
+  title: 왕과 브라만, 부역에 나선 평민과 노예
+  text: "앙코르 사회는 위계가 엄격해, 신으로 여겨진 왕이 땅과 백성을 모두 가진다고 보았다. 그 아래에 왕족과 브라만 사제, 10세기에 4천 명쯤이던 관리층이 있었고, 평민은 무거운 부역을 졌다. 석조 사원을 쌓는 데는 평민의 부역과 함께 많은 노예의 노동이 들어갔다고 개설서들은 본다."
+  heritage: [wh-668]
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 1장 'The Angkorian Period' (https://tile.loc.gov/storage-services/master/frd/frdcstdy/ca/cambodiacountrys00ross/cambodiacountrys00ross_djvu.txt)", "National Library of Australia, 'The way of life in the Khmer Empire' (https://www.library.gov.au/learn/digital-classroom/angkorkhmer-empire-802-1431/way-life-khmer-empire)"]
+- id: sea-khmer-thatch-houses
+  unit: country
+  entity: khmer-empire
+  modern: [캄보디아]
+  era: 앙코르 시대
+  from: 1100
+  to: 1350
+  topic: 의식주
+  title: 초가 지붕을 얹은 평민의 집
+  text: "돌로 지은 사원과 달리 앙코르 사람들이 사는 집은 나무로 지었고, 사원 부조에 그 모습이 남아 있다. 1296년 무렵 이곳에 온 중국 사신 주달관은 평민의 집에 초가만 얹을 수 있고 기와는 엄두도 못 낸다고 적었다. 관리의 집은 사당과 안방에만 기와를 올릴 수 있었고, 왕궁과 큰 집은 모두 동쪽을 향했다."
+  heritage: [wh-668]
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 1장 'The Angkorian Period' (https://tile.loc.gov/storage-services/master/frd/frdcstdy/ca/cambodiacountrys00ross/cambodiacountrys00ross_djvu.txt)", "National Library of Australia, 'The way of life in the Khmer Empire' (https://www.library.gov.au/learn/digital-classroom/angkorkhmer-empire-802-1431/way-life-khmer-empire)"]
+- id: sea-khmer-women-market
+  unit: country
+  entity: khmer-empire
+  modern: [캄보디아]
+  era: 앙코르 시대
+  from: 1100
+  to: 1350
+  topic: 신분·가족
+  title: 돗자리 시장을 지킨 여성 상인
+  text: "앙코르의 시장은 새벽 6시쯤 열려 한낮까지 섰고, 물건은 가게가 아니라 땅바닥 돗자리에 펼쳤다. 장사를 아는 사람은 여자들이었다고 주달관이 적었으며, 관리는 자릿값을 거두었다. 작은 거래는 쌀과 곡식으로, 그보다 큰 거래는 천으로, 가장 큰 거래는 금·은으로 값을 치렀고, 중국의 비단·주석·칠기·청자가 귀하게 팔렸다. 동남아 농민 여성의 지위가 유교 중국보다 높았다는 개설서의 설명과도 맞닿는다."
+  heritage: []
+  sources: ["National Library of Australia, 'The way of life in the Khmer Empire' (https://www.library.gov.au/learn/digital-classroom/angkorkhmer-empire-802-1431/way-life-khmer-empire)", "OpenStax, 『World History, Volume 1』 5.3 (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-khmer-gods-buddhas-hospitals
+  unit: country
+  entity: khmer-empire
+  modern: [캄보디아]
+  era: 앙코르 시대
+  from: 900
+  to: 1350
+  topic: 신앙·풍습
+  title: 신왕 숭배에서 불교와 병원으로
+  text: "초기 앙코르 왕들은 힌두 신왕 숭배를 따랐고 석조 사원은 신을 모시는 곳이자 왕의 무덤이었다. 대승불교도였던 자야바르만 7세(재위 1181~1218년 무렵)는 스스로를 보살로 내세우며 쉼터 200여 곳과 병원을 지었다. 스리랑카에서 몬 왕국을 거쳐 들어온 상좌부 불교는 개인의 구원과 검소를 강조해 왕의 숭배 체제에 맞섰다. 한편 주달관은 궁의 금탑에 땅의 주인인 아홉 머리 뱀 정령이 산다는 믿음을 전한다."
+  heritage: [wh-668]
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 1장 'The Angkorian Period' (https://tile.loc.gov/storage-services/master/frd/frdcstdy/ca/cambodiacountrys00ross/cambodiacountrys00ross_djvu.txt)", "National Library of Australia, 'The way of life in the Khmer Empire' (https://www.library.gov.au/learn/digital-classroom/angkorkhmer-empire-802-1431/way-life-khmer-empire)"]
+- id: sea-pagan-irrigation-granary
+  unit: country
+  entity: pagan-empire
+  modern: [미얀마]
+  era: 바간 시대
+  from: 1044
+  to: 1287
+  topic: 생업·경제
+  title: 건조 지대의 저수지와 쌀 곳간
+  text: "바간은 연 강수량 0.6m쯤인 건조 지대에 있고 열아홉 마을이 모인 데서 자랐다. 왕들은 이미 있던 저수지와 수로를 고치고 넓혔다. 아나우라타는 메이크틸라·쩍세 호수를 손보았고 알라웅시투(1112~1167)는 낭다 호수 등을 쌓았으며 나라파티시투는 쩍세 보와 대규모 무 운하 공사를 시작했다. 운하가 가장 온전하면 30만 에이커에 물을 댈 설계였고, 이 일대는 '쌀의 나라'로 불리는 곡창이 되었다."
+  heritage: [wh-1588]
+  sources: ["Janice Stargardt, 'Government and Irrigation in Burma: A Comparative Survey', Asian Studies 6(3), 1968, 358~362쪽 (https://asj.upd.edu.ph/mediabox/archive/ASJ-06-03-1968/stargardt-government%20and%20irrigation%20in%20burma-%20a%20comparative%20survey.pdf)", "Encyclopaedia Universalis, 'Pagan' (https://www.universalis.fr/encyclopedie/pagan/)"]
+- id: sea-pagan-brick-villages-temples
+  unit: country
+  entity: pagan-empire
+  modern: [미얀마]
+  era: 바간 시대
+  from: 1044
+  to: 1287
+  topic: 신앙·풍습
+  title: 사원 벽돌을 굽는 마을들
+  text: "이라와디강 가의 마을들이 사원과 탑에 쓸 벽돌을 만들어 냈는데, 부역으로 하거나 신앙 때문에 자원한 일이었고 벽돌에 새긴 글로 어느 마을 것인지 알 수 있다. 아나우라타(재위 1044~1077)가 몬족 승려 신 아라한의 가르침으로 상좌부 불교를 받아들여 국교로 삼은 뒤 팔리어와 몬어가 문화의 말이 되었다. 11세기부터 사원이 서고 알라웅시투 때 더 큰 성소가 이어졌지만, 집·궁궐·승원은 나무로 지어 모두 사라지고 벽돌 사원과 탑만 남았다."
+  heritage: [wh-1588]
+  sources: ["Encyclopaedia Universalis, 'Pagan' (https://www.universalis.fr/encyclopedie/pagan/)", "Janice Stargardt, 'Government and Irrigation in Burma: A Comparative Survey', Asian Studies 6(3), 1968 (https://asj.upd.edu.ph/mediabox/archive/ASJ-06-03-1968/stargardt-government%20and%20irrigation%20in%20burma-%20a%20comparative%20survey.pdf)"]
+- id: sea-daiviet-dikes-southward-paddies
+  unit: area
+  area: "홍강 삼각주(베트남 북부)"
+  modern: [베트남]
+  era: 리·쩐 왕조
+  from: 1010
+  to: 1400
+  topic: 생업·경제
+  title: 둑을 쌓고 남쪽으로 번진 논
+  text: "리 왕조의 왕들은 둑과 수로를 쌓고 고쳤고, 군인에게 해마다 여섯 달씩 고향에 돌아가 농사를 짓게 했다. 농민은 빼앗은 참파 땅에 정착해 논으로 일구며 삼각주를 따라 남쪽으로 옮겨 갔다. 13~14세기 홍강 동부 삼각주는 인구와 경제가 크게 늘어 청자 도자기 산업과 이름난 불교 종파, 학자·관료층이 자랐지만, 도자기·사찰·배에 쓸 벌목과 쩐 왕조의 제방 공사가 강의 흐름을 바꾸며 환경 부담이 커졌다."
+  heritage: []
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Ly Dynasty' (http://countrystudies.us/vietnam/8.htm)", "Li Tana, 'Towards an environmental history of the eastern Red River Delta, Vietnam, c.900-1400', Journal of Southeast Asian Studies 45(3), 2014, 315~337쪽 초록 (https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/towards-an-environmental-history-of-the-eastern-red-river-delta-vietnam-c9001400/B3859692B54891D35878E6B1F5B2C879)"]
+- id: sea-daiviet-ly-buddhism-exams
+  unit: country
+  entity: ly-dynasty
+  modern: [베트남]
+  era: 리 왕조
+  from: 1009
+  to: 1225
+  topic: 신앙·풍습
+  title: 탑을 세운 왕족과 면세 승려, 첫 과거
+  text: "리 왕조에서 왕족과 귀족은 절에 순례하고 탑을 세웠으며 더러 출가했다. 승려는 세금과 병역을 면제받는 토지 소유 특권층이 되었고, 민간 불교에는 주술·정령 신앙·의술이 섞여 있었다. 한편 하급 관리를 시험으로 뽑는 일이 1075년에 시작되었고 1076년에 국자감이 섰으며, 1089년에 9품 관제를 두면서 시험이 필수가 되었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Ly Dynasty' (http://countrystudies.us/vietnam/8.htm)", "Li Tana, 'Towards an environmental history of the eastern Red River Delta, Vietnam, c.900-1400', Journal of Southeast Asian Studies 45(3), 2014 초록 (https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/towards-an-environmental-history-of-the-eastern-red-river-delta-vietnam-c9001400/B3859692B54891D35878E6B1F5B2C879)"]
+- id: sea-daiviet-tran-landlords-peasants
+  unit: country
+  entity: tran-dynasty
+  modern: [베트남]
+  era: 쩐 왕조
+  from: 1300
+  to: 1400
+  topic: 신분·가족
+  title: 지주에 눌린 농민과 호꾸이리의 토지 제한
+  text: "쩐 왕조 후기인 14세기 말에는 왕실이 약해지며 지주들이 농민을 착취했고 농민 봉기가 여러 번 일었다. 이에 맞서 1400년 정권을 잡은 호꾸이리는 한 집안이 가질 땅을 제한하고 남는 국유지를 땅 없는 농민에게 빌려주었다. 이 개혁에 위협을 느낀 지주들이 명에 개입을 청하면서 개혁은 오래 이어지지 못했다. 같은 시기 홍강 동부는 인구 밀도가 급히 높아진 곳이었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Tran Dynasty'~'Ho Dynasty' (http://countrystudies.us/vietnam/9.htm)", "Li Tana, 'Towards an environmental history of the eastern Red River Delta, Vietnam, c.900-1400', Journal of Southeast Asian Studies 45(3), 2014 초록 (https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/towards-an-environmental-history-of-the-eastern-red-river-delta-vietnam-c9001400/B3859692B54891D35878E6B1F5B2C879)"]
+- id: sea-champa-women-spirits
+  unit: country
+  entity: champa
+  modern: [베트남]
+  era: 참파 독립기
+  from: 900
+  to: 1400
+  topic: 신분·가족
+  title: 힌두 왕권 곁의 정령 신앙과 여성의 지위
+  text: "참파 사회에서는 인도에서 온 브라만 계층과 시바 신과 이어진 왕권이 자리 잡았지만, 나무·바위·물의 정령을 섬기는 토착 신앙도 나란히 이어졌다. 중국 기록은 참파 여성의 지위가 남성보다 높았다고 전한다. 동남아 전반에서 농민 여성의 지위는 유교 질서 아래의 중국 여성보다 높았다는 것이 교재의 설명이다."
+  heritage: [wh-949]
+  sources: ["OpenStax, 『World History, Volume 1』 5.3 (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-region-village-paddy-elders
+  unit: region
+  era: 고전 왕국 시대
+  from: 900
+  to: 1400
+  topic: 생업·경제
+  title: 논과 저수조, 마을 어른의 협동
+  text: "동남아 농민은 물을 댄 논에서 벼를 길렀고 빗물 저수조를 만들고 산비탈에 계단을 깎았다. 계단 논은 서로 일손을 맞춰야 해서 마을 어른이 지도력의 바탕이 된 것으로 보인다. 화전을 일구는 곳에서는 땅이 지치면 이주해야 했다. 사회는 인도·중국보다 계층이 덜 갈렸고 큰 씨족보다 개별 가족이 중심이었다."
+  heritage: []
+  sources: ["OpenStax, 『World History, Volume 1』 5.3 (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)", "미 의회도서관, 『Thailand: A Country Study』, 초기 타이 정치 (http://countrystudies.us/thailand/5.htm)"]
+- id: sea-java-brantas-village-water
+  unit: area
+  area: "동부 자바 브란타스강 유역(인도네시아)"
+  modern: [인도네시아]
+  era: 고전 왕국 시대
+  from: 1000
+  to: 1500
+  topic: 생업·경제
+  title: 마을과 와테크가 맡은 물 관리
+  text: "브란타스강 유역의 동부 자바 왕국들은 옛 자바어 비문과 고고 자료로 볼 때 실제 물 관리를 와테크(지방 단위)와 마을에 맡겼다. 이 유역의 왕권은 앙코르·바간 같은 대륙부 국가보다 훨씬 분권적이었다고 최근 연구는 비교한다."
+  heritage: []
+  sources: ["T. Prasodjo, 『The confluence of water and power: water management in the Brantas river basin from the tenth to the sixteenth century CE』, 라이덴대 박사논문, 2022, 초록 (https://scholarlypublications.universiteitleiden.nl/access/item%3A3254368/view)", "Janice Stargardt, 'Government and Irrigation in Burma: A Comparative Survey', Asian Studies 6(3), 1968 (https://asj.upd.edu.ph/mediabox/archive/ASJ-06-03-1968/stargardt-government%20and%20irrigation%20in%20burma-%20a%20comparative%20survey.pdf)"]
+- id: sea-sukhothai-muang-villages
+  unit: country
+  entity: sukhothai-kingdom
+  modern: [태국]
+  era: 수코타이 시대
+  from: 1238
+  to: 1400
+  topic: 신분·가족
+  title: 마을이 모여 이룬 므앙
+  text: "타이족은 나라가 서기 전 흩어진 마을들을 므앙(소공국)으로 묶어 살았고, 므앙의 군주 차오는 개인적 자질과 후원-수혜 관계로 권위를 얻었다. 마을들은 중국·베트남 같은 강한 이웃에 맞서 땅을 지키려 힘을 합치곤 했다. 전통은 1238년 타이 수장들이 앙코르 북서쪽 변방 수코타이의 크메르 세력을 몰아내며 왕국이 섰다고 전한다."
+  heritage: [wh-574]
+  sources: ["미 의회도서관, 『Thailand: A Country Study』, 초기 타이 (http://countrystudies.us/thailand/5.htm)", "OpenStax, 『World History, Volume 1』 5.3 (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+# ── 본 조사 sea-colonial (2026-12-06) ──
+- id: sea-dutch-east-indies-cultivation-system
+  unit: country
+  entity: dutch-east-indies
+  modern: [인도네시아]
+  era: 네덜란드령 동인도 시기
+  from: 1830
+  to: 1870
+  topic: 생업·경제
+  title: 자바 마을에 매겨진 강제 재배
+  text: "1830년 총독 판 덴 보스가 도입한 재배 제도에서 자바 마을은 토지세 대신 커피·사탕수수·쪽 같은 수출 작물을 심어 정부에 정해진 값으로 넘기게 되었다. 서류상으로는 마을이 토지세를 내기 위해 재배하는 형식이었지만 실제로는 재배가 의무였고, 농민은 쌀농사에 쓸 시간과 힘이 모자랄 만큼 일을 맡았고 1840년대에는 쌀 부족과 기근, 전염병이 나타났다. 이 수익은 1830년대~1860년 네덜란드 국가 수입의 19~32%에 이르렀고, 1860년 소설 『막스 하벌라르』가 농민의 억압을 알려 자유주의 여론을 움직였고 정부 독점은 1860년대 초부터 걷히기 시작했으나 커피 강제 재배는 1917년까지 남았다."
+  heritage: []
+  sources: ["미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)", "미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.countrystudies.us/indonesia/13.htm)"]
+- id: sea-dutch-east-indies-export-plantations
+  unit: country
+  entity: dutch-east-indies
+  modern: [인도네시아]
+  era: 네덜란드령 동인도 시기
+  from: 1870
+  to: 1942
+  topic: 생업·경제
+  title: 수마트라의 농장과 유전
+  text: "1870년 토지법으로 외국인이 땅을 최대 75년 빌릴 수 있게 되면서 자바에 민간 기업이 들어왔다. 자바의 제도가 풀리고 수에즈 운하(1869)가 열리자 팜유·설탕·키나·카카오·차·커피·담배가 수출을 이끌었고, 20세기 초에는 메단·팔렘방·잠비 일대 대규모 고무 농장과 석유가 이를 넘어섰다. 수마트라와 동부 군도가 자바보다 수출품을 많이 내게 되었고, 소농의 고무 재배도 따로 자랐다. 주석은 방카와 빌리퉁에서 났고, 석유는 1884년 이후 수마트라에서 캐기 시작해 로열 더치 쉘이 전쟁 전 생산의 약 85%를 쥐었다."
+  heritage: []
+  sources: ["미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.countrystudies.us/indonesia/13.htm)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)"]
+- id: sea-dutch-east-indies-chinese-middlemen
+  unit: country
+  entity: dutch-east-indies
+  modern: [인도네시아]
+  era: 네덜란드령 동인도 시기
+  from: 1830
+  to: 1942
+  topic: 신분·가족
+  title: 중개인 화교와 토박이·신참의 구분
+  text: "네덜란드령 동인도의 화교는 1870년 무렵 약 25만 명에서 1930년 약 125만 명으로 늘어 군도 인구의 2% 안팎을 차지했다. 이민 1세대인 토톡과 현지에서 태어나 현지인과 혈통이 섞인 프라나칸으로 나뉘었다. 화교 중개인은 재배 제도 시기에 이익을 본 집단에 들었고, 20세기 초에는 바틱 거래에서 화교 상인과 겨루던 이슬람 상인들이 1909년 상인 단체를 세워 1912년 사레캇 이슬람이 되었다. 이 단체는 반(反)화교 정서를 호소의 큰 축으로 삼았고 1914년 초 회원이 36만 명에 이르렀다."
+  heritage: []
+  sources: ["미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.countrystudies.us/indonesia/13.htm)", "미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.countrystudies.us/indonesia/14.htm)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)"]
+- id: sea-dutch-east-indies-colonial-schools
+  unit: country
+  entity: dutch-east-indies
+  modern: [인도네시아]
+  era: 네덜란드령 동인도 시기
+  from: 1900
+  to: 1942
+  topic: 신분·가족
+  title: 좁은 학교 문과 딸들의 교육
+  text: "1900년 3600만 명이 넘는 군도 인구에 초등학교는 1500곳뿐이었고, 정부 마을 학교는 1906년에 시작해 1913년 3500곳, 1940년 1만 8000곳으로 늘었다. 네덜란드어로 가르치는 현지인 학교는 1915년 2만 명, 전쟁 직전 4만 5000명이 다녔다. 1920년 반둥에 기술 대학, 1924년 바타비아에 법학부가 열렸다. 자바 귀족 딸 카르티니(1879~1905)는 네덜란드어 교육을 받은 몇 안 되는 여성이었고, 그의 편지(1911 출간)에 힘입어 1913년 자바에 사립 기금으로 여학교가 세워졌다."
+  heritage: []
+  sources: ["미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.countrystudies.us/indonesia/14.htm)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)"]
+- id: sea-dutch-east-indies-islam-organizations
+  unit: country
+  entity: dutch-east-indies
+  modern: [인도네시아]
+  era: 네덜란드령 동인도 시기
+  from: 1891
+  to: 1942
+  topic: 신앙·풍습
+  title: 이슬람 정책과 새 신앙 단체
+  text: "1891~1904년 정부 자문관 스눅 후르흐로녀는 이슬람과 맞서지 말고 기존 종교 권위와 지방 관습(아닷) 수장들과 손잡자고 권했다. 이런 틀 안에서 이슬람 조직이 나와 1912년 무함마디야가 근대주의 흐름을, 1926년 나흐다툴 울라마가 보수 흐름을 대표했다. 학교는 수마트라의 이슬람 마을 학교와 기독교 지역(암본·바탁·마나도)이 평균보다 잘 갖춰져 있었다."
+  heritage: []
+  sources: ["미 의회도서관, Indonesia: A Country Study, 외도 팽창·이슬람 정책 장 (https://www.countrystudies.us/indonesia/12.htm)", "미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.countrystudies.us/indonesia/14.htm)"]
+- id: sea-dutch-east-indies-japanese-occupation-life
+  unit: country
+  entity: dutch-east-indies
+  modern: [인도네시아]
+  era: 일본 점령기
+  from: 1942
+  to: 1945
+  topic: 생업·경제
+  title: 점령기의 징발과 로무샤
+  text: "일본군은 식량과 필수품을 징발했고, 점령 말기에는 널리 굶주림이 퍼졌다. 로무샤라는 강제 노동에 동원된 사람은 개설서에 400만~1000만 명으로 추정되며 대부분 자바의 건설 공사에 투입되고 약 27만 명이 외도와 다른 점령지로 보내졌으며 이 가운데 전쟁이 끝났을 때 자바로 돌아온 사람은 약 5만 2000명이었다. 행정에서는 네덜란드어 대신 말레이어와 일본어가 쓰여 인도네시아어 표준화 논의가 이어졌고, 약 17만 명의 유럽인이 억류되어 남자 군 수용소의 사망률이 높았다."
+  heritage: []
+  sources: ["미 의회도서관, Indonesia: A Country Study, 일본 점령기 장 (https://www.countrystudies.us/indonesia/15.htm)"]
+- id: sea-cochinchina-rice-land-concentration
+  unit: country
+  entity: cochinchina
+  modern: [베트남]
+  era: 프랑스 식민 시기
+  from: 1862
+  to: 1930
+  topic: 생업·경제
+  title: 메콩 삼각주의 쌀과 소작
+  text: "프랑스 지배 아래 코친차이나의 쌀 수출은 1870년 연 22만 9000톤에 이르렀고, 첫 십 년 동안 이곳 세수가 열 배로 늘었다. 식민 정부는 메콩 삼각주의 큰 땅을 투기꾼에게 싼값에 팔아 베트남인 지주층을 키웠고, 일부 프랑스 이주민은 4000헥타르가 넘는 땅을 받았다. 1930년에는 지주의 25%가 쌀농사 땅의 80% 넘게 쥐었고 농촌 인구의 57%가 큰 농장에서 일하는 무토지 농민이었다. 화교는 쌀 거래와 소매를 중개하며 이 구조의 한 축이 되었다."
+  heritage: []
+  sources: ["미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.countrystudies.us/vietnam/16.htm)", "미 의회도서관, Vietnam: A Country Study, 민족주의 초기 장 (https://www.countrystudies.us/vietnam/17.htm)"]
+- id: sea-vietnam-french-school-quoc-ngu
+  unit: area
+  area: "베트남(코친차이나·안남·통킹)"
+  modern: [베트남]
+  era: 프랑스 식민 시기
+  from: 1900
+  to: 1925
+  topic: 신분·가족
+  title: 과거 시험의 끝과 프랑스식 학교
+  text: "1900년대 초 하노이·후에·사이공에 프랑스어로 가르치는 리세가 열렸지만 1925년에도 학령 아동의 10분의 1 이하만 학교에 다녔다. 한자 중심의 전통 과거 시험은 통킹에서 1915년, 안남에서 1918년 폐지되었다. 로마자 표기인 쿼옥응으로 쓴 출판물은 1865년 코친차이나에서 시작되었고 1913년 『동양잡지』, 1917년 『남풍』 같은 잡지가 나왔다. 1907년 민족 운동가를 길러 낸 동경의숙은 1년이 안 되어 폐쇄되었다."
+  heritage: []
+  sources: ["미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.countrystudies.us/vietnam/16.htm)", "미 의회도서관, Vietnam: A Country Study, 민족주의 초기 장 (https://www.countrystudies.us/vietnam/17.htm)"]
+- id: sea-vietnam-depression-peasants-workers
+  unit: area
+  area: "베트남(코친차이나·안남·통킹)"
+  modern: [베트남]
+  era: 프랑스 식민 시기
+  from: 1929
+  to: 1933
+  topic: 생업·경제
+  title: 대공황이 덮친 농민과 노동자
+  text: "1928~32년 세계 쌀값이 절반 넘게 떨어져 농민은 같은 세금과 빚을 갚으려면 쌀을 두 배 이상 팔아야 했고, 홍수와 기근, 식량 폭동이 농촌에 번졌다. 쌀 수출은 1928년 200만 톤 가까이에서 1931년 100만 톤 아래로 줄었고, 1930년 고무값은 1928년의 4분의 1 아래였다. 20세기 들어 네 배로 는 도시 노동자는 약 20만 명으로, 불황 동안 임금이 30~50% 깎이고 고용이 3분의 1쯤 줄었다. 파업은 1927년 7건에서 1930년 98건으로 늘었다."
+  heritage: []
+  sources: ["미 의회도서관, Vietnam: A Country Study, 대공황기 장 (https://www.countrystudies.us/vietnam/18.htm)", "미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.countrystudies.us/vietnam/16.htm)"]
+- id: sea-cambodia-protectorate-clerks-slavery
+  unit: country
+  entity: cambodia
+  modern: [캄보디아]
+  era: 프랑스 보호령 시기
+  from: 1863
+  to: 1941
+  topic: 신분·가족
+  title: 보호령 아래의 노예제 폐지 요구와 관료
+  text: "1863년 노로돔 왕이 프랑스 보호를 받아들였고, 1884년 조약은 노예제와 토지 사유 제도의 폐지를 요구했다. 노로돔은 포함의 압박 아래 서명했지만 지방 엘리트가 1885년 반란으로 맞서 개혁은 그의 사후로 미뤄졌다. 1887년 인도차이나 연방에 편입된 뒤 식민 관료제는 빠르게 커졌고 높은 자리는 프랑스인이 맡았으며 하급직에는 베트남인을 쓰는 일이 많아 캄보디아인의 자리는 좁았다. 1897년 이후 왕은 불교의 후원자라는 형식적 역할만 남았다."
+  heritage: []
+  sources: ["미 의회도서관, Cambodia: A Country Study, 프랑스 개입 장 (https://www.countrystudies.us/cambodia/10.htm)", "미 의회도서관, Cambodia: A Country Study, 보호령 행정 장 (https://www.countrystudies.us/cambodia/11.htm)"]
+- id: sea-siam-bowring-slavery-corvee
+  unit: country
+  entity: thailand
+  modern: [태국]
+  era: 방콕 왕조 후기
+  from: 1855
+  to: 1905
+  topic: 신분·가족
+  title: 부역과 노예에서 임금과 봉급으로
+  text: "1855년 몽꿋 왕이 영국과 보링 조약을 맺어 왕실 무역 독점이 끝나고 외국 상인이 중개인 없이 거래하게 되면서 시암 경제가 세계 화폐 질서에 엮였다. 몽꿋 시기에도 노예제는 거의 그대로였지만 쭐랄롱꼰(1868~1910) 때 점차 없어져 1905년에는 완전히 사라졌다. 현금 인두세와 징병제로 평민의 부역(프라이)이 쓸모를 잃었고, 공공 공사에는 흔히 화교가 맡은 임금 노동이 더 효율적이었다. 관리에게 봉급을 주면서 사람 수로 지위를 가르던 싹디나 제도도 필요가 없어졌다."
+  heritage: []
+  sources: ["미 의회도서관, Thailand: A Country Study, 몽꿋 시기 장 (https://www.countrystudies.us/thailand/15.htm)", "미 의회도서관, Thailand: A Country Study, 쭐랄롱꼰 시기 장 (https://www.countrystudies.us/thailand/16.htm)", "미 의회도서관, Thailand: A Country Study, 아유타야 사회 장 (https://www.countrystudies.us/thailand/9.htm)"]
+- id: sea-siam-chinese-immigrants-surnames
+  unit: country
+  entity: thailand
+  modern: [태국]
+  era: 방콕 왕조 후기
+  from: 1900
+  to: 1925
+  topic: 신분·가족
+  title: 늘어난 화교와 성씨법
+  text: "중국에서 오는 이민이 빠르게 늘어 1910년에는 타이 인구의 10%에 가까워졌고, 새로 온 사람들은 가족을 데리고 와 동화를 꺼렸으며 자체 학교를 운영했다. 화교는 오래전부터 국내 상업을 쥐었고, 아유타야 시기에도 부역 등록 의무가 없어 자유롭게 오가며 장사했다. 쌀 거래의 화교 제분업자와 중개인은 1905년 뒤 거의 십 년 간 이어진 불황의 원인으로 비난받았다. 1909년 성씨 의무화 법은 주로 화교를 겨냥해, 중국인 정체성을 버리거나 외국인 지위를 받아들이라는 선택을 사실상 요구했고 많은 사람이 이름만 타이식으로 바꾸었다."
+  heritage: []
+  sources: ["미 의회도서관, Thailand: A Country Study, 20세기 초 장 (https://www.countrystudies.us/thailand/17.htm)", "미 의회도서관, Thailand: A Country Study, 아유타야 사회 장 (https://www.countrystudies.us/thailand/9.htm)"]
+- id: sea-siam-reformed-sangha-schools
+  unit: country
+  entity: thailand
+  modern: [태국]
+  era: 방콕 왕조 후기
+  from: 1851
+  to: 1910
+  topic: 신앙·풍습
+  title: 개혁된 승가와 새 학교
+  text: "몽꿋은 왕이 되기 전 27년을 승려로 지내며 개혁 승단의 수장이 되어 불교에서 쌓인 미신을 걷어내고 부처의 본래 가르침을 되살리려 했다. 그의 시대에는 평민이 왕의 얼굴을 볼 수 있게 되고 왕실 관보에 법이 공포되었다. 쭐랄롱꼰은 왕실 자녀와 관리를 위한 유럽식 학교 셋(여학교 하나 포함)을 열고, 1891년 유럽 교육을 살핀 담롱 왕자를 공교육부 수장에 앉혔다. 철도가 1897년 방콕~아유타야부터 놓이기 시작했다."
+  heritage: []
+  sources: ["미 의회도서관, Thailand: A Country Study, 몽꿋 시기 장 (https://www.countrystudies.us/thailand/15.htm)", "미 의회도서관, Thailand: A Country Study, 쭐랄롱꼰 시기 장 (https://www.countrystudies.us/thailand/16.htm)"]
+- id: sea-american-philippines-friar-estates-tenancy
+  unit: country
+  entity: american-philippines
+  modern: [필리핀]
+  era: 미국 식민 시기
+  from: 1898
+  to: 1946
+  topic: 신분·가족
+  title: 소작과 은혜의 관계
+  text: "1904년 식민 정부는 수도사 단체의 영지 대부분을 720만 달러에 사들였다. 면적은 약 16만 6000헥타르였고 절반쯤이 마닐라 부근이었으며, 뒤에 필리핀인에게 되팔렸는데 산 사람은 대개 지주였고 소작인도 일부 있었다. 소작농과 분익농은 대지주와 빚 갚음(우탕 나 로오브)이나 친족에 기댄 후견 관계로 묶였고, 민족당 지도부는 토지 소유와 소작, 부의 불균형을 대체로 다루지 않았다. 선거권은 1916년 글을 아는 남자에게, 1938년 여성에게 넓어졌다."
+  heritage: []
+  sources: ["미 의회도서관, Philippines: A Country Study, 미국 통치 초기 장 (https://www.countrystudies.us/philippines/16.htm)", "미 의회도서관, Philippines: A Country Study, 정당과 엘리트 장 (https://www.countrystudies.us/philippines/17.htm)"]
+- id: sea-malaya-estate-labour-lines
+  unit: area
+  area: "말라야(말레이반도)"
+  modern: [말레이시아]
+  era: 영국 식민 시기
+  from: 1900
+  to: 1941
+  topic: 생업·경제
+  title: 노동자 숙소의 인도인 가족과 광산의 화교
+  text: "말라야 고무는 인도 남부 타밀 지역에서 온 값싼 노동력으로 빠르게 커졌다. 1929년 유럽인 농장이 쓴 노동자는 약 25만 8000명으로 80% 가량이 남인도 출신이었고, 아내와 큰 아이도 일자리를 얻어 가족 단위로 일했다. 이들은 농장 안 노동자 숙소에서 살며 낮은 임금과 빚, 고립 때문에 바깥 사회와 떨어져 있었다. 인도계 인구 비율은 1901년 6%에서 1921년 15%로 늘었다가 대공황 때 많은 노동자가 본국으로 돌려보내져 1947년 11%가 되었는데, 가난한 화교는 주로 주석 광산과 고무 농장에서 일했고, 주석 생산은 1912년 약 80%가 화교 경영이었으나 1931년에는 영국 기업이 3분의 2 안팎을 차지했다."
+  heritage: []
+  sources: ["EHM(말레이시아 경제사 자료), British colonial 'divide and rule' policy in Malaya (https://www.ehm.my/publications/articles/british-colonial-divide-and-rule-policy-in-malaya-echoes-of-india)", "EHM(말레이시아 경제사 자료), Malaya: Britain's forgotten war for rubber (https://www.ehm.my/publications/articles/malaya%E2%80%94britains-forgotten-war-for-rubber)"]
+- id: sea-malaya-schools-by-community
+  unit: area
+  area: "말라야(말레이반도)"
+  modern: [말레이시아]
+  era: 영국 식민 시기
+  from: 1900
+  to: 1941
+  topic: 신분·가족
+  title: 공동체마다 다른 학교와 말레이 농촌
+  text: "대부분의 말레이인은 농사와 고기잡이를 지켜 식민 경제가 일손을 다른 곳에서 들여왔다. 1931년 말레이인은 반도 인구의 49%로, 1901년의 약 63%에서 줄었다. 1905년 쿠알라캉사르에 영국 공립학교를 본뜬 말레이 칼리지가 세워져 지배층 자제가 정부 관직을 준비했고, 농촌 말레이 아이들은 말레이어로 4년의 기초 교육만 받았으며, 중국어·타밀어 학교는 따로 자라 공동체 사이를 갈라놓았다. 개발은 주석·고무 중심지인 서해안에 몰려 동해안 주들은 생계형 농어업에 머물렀다."
+  heritage: []
+  sources: ["EHM(말레이시아 경제사 자료), British colonial 'divide and rule' policy in Malaya (https://www.ehm.my/publications/articles/british-colonial-divide-and-rule-policy-in-malaya-echoes-of-india)", "EHM(말레이시아 경제사 자료), Malaya: Britain's forgotten war for rubber (https://www.ehm.my/publications/articles/malaya%E2%80%94britains-forgotten-war-for-rubber)"]
+- id: sea-burma-delta-rice-seasonal-labour
+  unit: area
+  area: "하부 버마(이라와디 삼각주·미얀마)"
+  modern: [미얀마]
+  era: 영국령 버마 시기
+  from: 1852
+  to: 1941
+  topic: 생업·경제
+  title: 삼각주의 쌀 개척과 계절 이주 노동
+  text: "1852년 영국이 페구를 병합한 뒤 쌀 수출 금지가 풀리고 세금을 현금으로 거두면서 농민이 현금 수입을 찾아 벼농사를 넓혔다. 하부 버마의 벼 경작 면적은 1870년 약 70만 헥타르에서 1900년 약 266만, 1920년 약 348만 헥타르로 늘었다. 일손이 모자라자 버마인 경작자는 둑 쌓기·모내기·수확·타작에 인도 노동자를 쓰고 버마인 또는 인도 체티아르 대금업자에게 자금을 빌렸다. 인도 노동자는 9월~3월 농사철에 와서 일하다 이듬해 3월부터 인도로 돌아가거나 도시의 정미소와 부두에서 임시 일을 구했고, 정미소는 유럽 회사가 쥐고 노동자는 계약자가 대 주었다."
+  heritage: []
+  sources: ["Amarjit Kaur, Indian Labour, Labour Standards, and Workers' Health in Burma and Malaya, 1900-1940 (Modern Asian Studies 40-2, 2006, 433~435쪽; https://rune.une.edu.au/web/handle/1959.11/350)", "Cheng Siok-Hwa, The Rice Industry of Burma, 1852-1940 (1968; 위 논문이 면적표와 정미 노동의 근거로 인용)"]
+- id: sea-burma-rangoon-tenements
+  unit: area
+  area: "랑군(양곤·미얀마)"
+  modern: [미얀마]
+  era: 영국령 버마 시기
+  from: 1900
+  to: 1941
+  topic: 의식주
+  title: 랑군의 정미소 노동자와 셋방
+  text: "랑군은 1900년대 이후 항구와 정미소가 커지며 이주민의 도시가 되었고, 1940년 이곳 남성 노동력의 73% 넘게가 인도인이어서 당시 조사자가 인도인 도시라고 적을 정도였다. 스틸 브라더스 같은 유럽 회사는 남자 직원만 쓰는 함석 막사를 주었지만 대부분의 인도 공장 노동자는 노동 청부인(마이스트리)이 빌려 준 셋방에 살았다. 한 칸에 40~50명이 몰려 사는 곳도 있었고 가족은 삼베 자루로 칸막이를 쳤으며 부부 위에 독신 남자의 잠자리를 걸어 맨 해먹식 침상도 있었고, 건기에는 바깥에서 자는 노동자도 있었다. 1930년 이런 집에 사는 노동자가 약 4만 2000명이라는 추정이 있으며 랑군 개발 신탁이 슬럼 정비를 벌였으나 주택난은 해결되지 않았다."
+  heritage: []
+  sources: ["Amarjit Kaur, Indian Labour, Labour Standards, and Workers' Health in Burma and Malaya, 1900-1940 (Modern Asian Studies 40-2, 2006, 447~452쪽; https://rune.une.edu.au/web/handle/1959.11/350)", "James Baxter, Report on Indian Immigration (Rangoon: Government Printer, 1941; 위 논문이 랑군 인구 구성의 근거로 인용)", "C. Kondapi, Indians Overseas, 1838-1949 (New Delhi, 1951; 위 논문이 1930년 수치의 근거로 인용)"]
+- id: sea-malaya-kangani-indenture-recruitment
+  unit: area
+  area: "말라야(말레이반도)"
+  modern: [말레이시아]
+  era: 영국 식민 시기
+  from: 1844
+  to: 1938
+  topic: 생업·경제
+  title: 인도 노동자를 데려온 계약과 칸가니
+  text: "말라야 고무 농장의 인도 노동자는 처음에는 농장주가 선금을 주고 3~5년(1904년 노동 조례 뒤 3년) 묶는 계약 노동으로 왔고 1844~1910년 약 25만 명이 이렇게 들어왔다. 1910년 계약제가 없어지고(마지막 계약은 1913년에 끝남) 이미 농장에서 일하는 노동자 칸가니가 고향 마을에서 사람을 모집하는 방식이 중심이 되어 1910년대에 해마다 5만~8만 명이 들어왔고, 1844~1938년 인도인 노동 이주의 약 62%가 이 방식이었다. 칸가니는 농장 상점 주인이자 대금업자 노릇도 해 노동자가 그에게 빚지기 쉬웠고, 여성과 부부를 데려오면 수수료를 더 받아 성비가 나아졌다. 정부가 돕지 않고 스스로 오는 노동자는 1920년 12%에서 1930년대 91% 넘게로 늘었고 칸가니 모집은 1938년 공식 폐지되었다."
+  heritage: []
+  sources: ["Amarjit Kaur, Labour brokers in migration: Understanding historical and contemporary transnational migration regimes in Malaya/Malaysia (International Review of Social History 57-2, 2012, 232~236쪽; https://doi.org/10.1017/S0020859012000478)", "EHM(말레이시아 경제사 자료), South Indian labour in Malayan rubber estates: profits over people 1884-1941 (https://www.ehm.my/publications/articles/south-indian-labour-in-malayan-rubber-estates-profits-over-people-1884–1941)"]
+- id: sea-malaya-chinese-tin-credit-ticket-kongsi
+  unit: area
+  area: "말라야(말레이반도)"
+  modern: [말레이시아]
+  era: 영국 식민 시기
+  from: 1850
+  to: 1931
+  topic: 신분·가족
+  title: 주석 광산의 신용 승선권과 콩시
+  text: "19세기 후반 말레이 군주들의 초청을 받은 해협 식민지의 화인 상인들이 주석 광산을 열었고, 노동자는 푸젠 해안·차오저우·주강 삼각주 일대에서 건너왔다. 많은 사람이 배삯을 중개인이 대 주는 신용 승선권으로 와서 싱가포르 대기소에서 고용주가 값을 치를 때까지 기다린 뒤 이자를 붙여 노동으로 갚았고 고용주가 나서지 않으면 이웃 지역에 넘겨지기도 했으며, 비밀결사가 도망을 막았다. 광산은 형제 결합에 바탕한 사업 조합 콩시가 운영해 외진 곳의 숙식·보호를 맡았다. 영국은 1877년 화인 보호관을 두고 1890년대 비밀결사를 금지했으며 1914년 화인 계약 모집을 폐지했고, 1920년대 광산 기계화로 서양 자본이 주도하면서 1931년에는 화인 이민자 대부분이 광산·농업이 아닌 상업과 소매업에 종사했다."
+  heritage: []
+  sources: ["Amarjit Kaur, Labour brokers in migration: Understanding historical and contemporary transnational migration regimes in Malaya/Malaysia (International Review of Social History 57-2, 2012, 238~242쪽; https://doi.org/10.1017/S0020859012000478)", "Yen Ching-Hwang, A Social History of the Chinese in Singapore and Malaya, 1800-1911 (Singapore, 1986; 위 논문이 비밀결사·콩시의 근거로 인용)"]
+# ── 본 조사 sea-contemporary (2026-12-06) ──
+- id: sea-vietnam-collective-farms
+  unit: country
+  entity: vietnam
+  modern: [베트남]
+  era: 사회주의 시기
+  from: 1959
+  to: 1986
+  topic: 생업·경제
+  title: 북부의 합작사와 남부의 집단화 저항
+  text: "북부에서는 1959~1960년부터 농가가 합작사로 묶이기 시작해 1965년에는 농가의 약 90%가 들어갔고, 1975년에는 대부분이 땅·농기구·가축·노동을 내놓는 고급 합작사에 속했다. 1976~1980년에는 계획 통제가 세져 노동 생산성이 떨어지고 일부 합작사에서는 수확이 줄었다. 남부에서는 1977년 중반 집단화를 시작했으나 자작농의 반발과 식량난 때문에 1978~1979년 말에 늦춰졌다. 고구마·카사바·옥수수 같은 부식 작물이 곡물 생산에서 차지하는 비중이 1975년 10% 아래에서 1970년대 말 20% 넘게 올랐고, 1986년에도 농업이 국민소득의 약 44%, 노동력의 약 3분의 2를 차지했다."
+  heritage: []
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Agriculture' (http://countrystudies.us/vietnam/49.htm)"]
+- id: sea-vietnam-family-law
+  unit: country
+  entity: vietnam
+  modern: [베트남]
+  era: 사회주의 시기
+  from: 1959
+  to: 1986
+  topic: 신분·가족
+  title: 3~4대 가족과 혼인법의 변화
+  text: "베트남의 전통 가족은 유교의 영향 아래 가부장적이어서, 아들을 통해 조상 제사를 잇는 일이 중요했고 3~4대가 한 지붕 아래 가장 연장자 남성의 권위로 살기도 했다. 여성은 논일과 장사에 나서고 가계 수입을 관리했으나 북부와 중부에서는 일부다처와 첩 제도가 널리 퍼져 있었다. 1959년 북쪽의 혼인가정법(1960년 시행)과 같은 해 남쪽 응오딘지엠 정권의 가족법은 모두 일부다처를 금지했고, 북쪽은 강제 혼인 금지와 혼인 연령(남 20, 여 18)을 정했다. 1977년 이 법이 남쪽에도 적용되었고 1986년 12월 새 법은 부부 평등과 가족계획 의무를 넣었으며, 1975년 무렵 북쪽 노동력의 60% 넘게를 여성이 차지했다."
+  heritage: []
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'The Family' (http://countrystudies.us/vietnam/41.htm)"]
+- id: sea-vietnam-religion-state
+  unit: country
+  entity: vietnam
+  modern: [베트남]
+  era: 분단과 통일 뒤
+  from: 1954
+  to: 1987
+  topic: 신앙·풍습
+  title: 불교·가톨릭·까오다이와 국가의 통제
+  text: "대승 불교가 다수의 신앙이었고, 가톨릭은 프랑스 지배기에 성장했으며 남부 지엠 정권 아래 더 퍼졌다. 1954~1955년에 약 65만 명의 가톨릭 신자가 남쪽으로 내려가고 약 60만 명이 북쪽에 남았다. 메콩 델타에서 20세기에 생긴 까오다이교(1~2백만 신자 주장)와 호아하오교(백만 명 넘는 신자)도 있었다. 1975년 이후 정부는 애국불교연락위원회(1981년 관변 베트남불교회)·애국가톨릭연대 같은 기구로 종교를 묶었고, 점성술·풍수·조상 제사 같은 민간 신앙은 1980년대에도 농촌과 고지에 남았다."
+  heritage: []
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Religion' (http://countrystudies.us/vietnam/42.htm)", "미 의회도서관, 『Vietnam: A Country Study』, 'The Family' (http://countrystudies.us/vietnam/41.htm)"]
+- id: sea-indonesia-green-revolution
+  unit: country
+  entity: indonesia
+  modern: [인도네시아]
+  era: 신질서
+  from: 1968
+  to: 1989
+  topic: 생업·경제
+  title: 비마스와 쌀 자급
+  text: "쌀은 칼로리의 절반 넘게를 차지하는 주식이었고 1980년대 말 약 2천만 농가가 벼농사에 기댔다. 정부는 개량 품종 종자에 값싼 비료·농약·융자·기술 지도를 묶은 비마스 사업으로 보급에 나서, 개량 품종을 심는 농가가 1975년 50%에서 1980년대 중반 85%로 늘었다. 벼 생산량은 1968년 1,200만 톤에서 1989년 2,900만 톤으로, 헥타르당 수확은 2.14톤에서 4.23톤으로 늘어 1985년 무렵 쌀 자급에 이르렀다. 농약을 지나치게 쓰며 갈색멸구 피해가 커지자 1988년 병충해 종합 관리로 방향을 돌렸고 1989년 농약 보조가 없어졌다."
+  heritage: []
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Food Crops' (http://countrystudies.us/indonesia/66.htm)"]
+- id: sea-indonesia-transmigration
+  unit: country
+  entity: indonesia
+  modern: [인도네시아]
+  era: 신질서
+  from: 1969
+  to: 1989
+  topic: 생업·경제
+  title: 자바에서 바깥 섬으로, 이주 정책과 통근 생활
+  text: "인구가 몰린 자바·발리·마두라에서 사람이 적은 섬으로 옮기는 이주 사업(트란스미그라시)이 1969~1989년에 약 73만 가구를 보냈고, 절반 가까이가 수마트라, 나머지는 칼리만탄·술라웨시·말루쿠·이리안자야로 갔다. 자바의 과밀을 크게 덜지는 못했고 토지 분쟁과 삼림 훼손이 따랐다. 한편 1971~1980년 자바 밖으로 나간 자바인이 73% 늘었고, 농촌 가구의 약 4분의 1은 한 명쯤이 일 년 중 일부를 도시에서 일했으며 버스로 50km 넘게 통근하는 사람도 많았다."
+  heritage: []
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Migration' (http://countrystudies.us/indonesia/34.htm)"]
+- id: sea-indonesia-1965-killings
+  unit: country
+  entity: indonesia
+  modern: [인도네시아]
+  era: 구질서에서 신질서로
+  from: 1965
+  to: 1966
+  topic: 신분·가족
+  title: 1965~66년 마을에서 일어난 학살
+  text: "1965년 9월 30일 군 장교 일부의 쿠데타 시도가 실패한 뒤, 같은 해 12월까지 동자바·발리·수마트라 일부에서 공산당(PKI) 당원과 지지자로 몰린 사람들에 대한 집단 살해가 번졌다. 이슬람 단체 나흘라툴 울라마의 청년 조직 안소르가 마을 단위에서 앞장섰고 화인도 폭력의 표적이 되었다. 희생자 추정은 7만 8천 명에서 2백만 명까지 넓게 갈리며, 개설서는 약 30만 명을 가장 개연성 있는 수치로 든다. PKI가 얼마나 관여했는지는 지금도 논쟁이며, 이 사건 뒤 수하르토가 권력을 쥐었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'The Coup' (http://countrystudies.us/indonesia/21.htm)"]
+- id: sea-indonesia-islam-santri-abangan
+  unit: country
+  entity: indonesia
+  modern: [인도네시아]
+  era: 신질서
+  from: 1950
+  to: 1992
+  topic: 신앙·풍습
+  title: 산트리와 아방안, 인구 87%의 이슬람
+  text: "1985년 인구의 86.9%(약 1억 4,300만 명)가 무슬림으로, 아체는 97.8%였고 칼리만탄 바랏·말루쿠는 50%를 조금 넘었다. 자바에서는 이슬람 학교(페산트렌)에서 공부하며 이슬람을 뚜렷이 따르는 산트리와, 토착·힌두·불교 신앙이 섞인 이슬람을 행하는 아방안(크자웬)을 나누는 말이 쓰였으나 그 구분의 뜻은 학계에서도 논쟁 중이었다. 전통주의 단체 나흘라툴 울라마와 근대주의 흐름은 도시 마드라사의 세속 과목 도입을 두고 갈렸고, 신비주의 크바틴난은 1973년 종교로 인정되었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Islam' (http://countrystudies.us/indonesia/37.htm)"]
+- id: sea-indonesia-food-clothing
+  unit: country
+  entity: indonesia
+  modern: [인도네시아]
+  era: 신질서
+  from: 1970
+  to: 1992
+  topic: 의식주
+  title: 밥, 사롱, 바틱 셔츠와 텔레비전
+  text: "쌀은 전국의 주식이었고 동부 섬에서는 옥수수·카사바·타로·사고가 주된 전분이었다. 식사는 상온의 음식을 뷔페처럼 차려 놓고 접시 가운데 밥, 가장자리에 고기와 양념을 놓아 손이나 숟가락·포크로 말없이 빨리 먹었다. 남성은 1990년대 초 공식 행사에 넥타이 없이 바틱 셔츠를 입었고, 여성은 사롱에 케바야 블라우스를 입었다. 1980년대에는 텔레비전이 퍼져 어른들도 영화보다 텔레비전을 즐겼고, 정부가 관리한 방송에서는 뉴스와 축구·복싱이 인기였다."
+  heritage: []
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Food, Clothing, and Popular Culture' (http://countrystudies.us/indonesia/43.htm)"]
+- id: sea-philippines-miracle-rice
+  unit: country
+  entity: philippines
+  modern: [필리핀]
+  era: 독립 이후
+  from: 1966
+  to: 1990
+  topic: 생업·경제
+  title: 기적의 쌀과 빚진 농가
+  text: "필리핀에 있는 국제미작연구소가 1960년대 중반 개발한 다수확 품종이 1965~66년 생산의 0%에서 1981~82년 81%로 퍼졌다. 관개 면적은 1960년대 중반 50만 헥타르 아래에서 1988년 150만 헥타르로 늘었고, 1970년대 말에는 쌀 순수입국에서 소규모 수출국이 되었다. 그러나 1980~85년 쌀 생산 증가율이 연 0.9%로 떨어졌다. 융자가 줄고 비료 값은 올랐으며 벼 값은 내려 농가 빚이 늘었고, 특히 관개가 안 되는 한계 농지가 줄어 1985년에는 53만 8천 톤을 수입했다."
+  heritage: []
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Rice and the Green Revolution' (http://countrystudies.us/philippines/62.htm)"]
+- id: sea-philippines-overseas-workers
+  unit: country
+  entity: philippines
+  modern: [필리핀]
+  era: 독립 이후
+  from: 1975
+  to: 1990
+  topic: 생업·경제
+  title: 해외로 나가는 계약 노동자
+  text: "육상 해외 고용 허가는 1975년 1만 2,500건에서 1988년 38만 5천 건으로 연 30%쯤 늘었고, 선원은 같은 기간 2만 3,500명에서 약 8만 6천 명이 되었다. 1980~1988년 파견은 모두 320만 건으로 이 시기 노동력 증가의 절반쯤에 해당했다. 1970~80년대에는 중동 행이 중심이었고 건설·운송·서비스 직종이 많았으며 평균 체류는 육상 3.1년, 선원 6.3년이었다. 1983~1988년 은행으로 들어온 송금은 약 46억 달러로 상품 수출의 14%에 맞먹었고, 1982년 해외고용청이 모집을 관리했다."
+  heritage: []
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Employment and Labor Relations' (http://countrystudies.us/philippines/73.htm)"]
+- id: sea-philippines-women-family
+  unit: country
+  entity: philippines
+  modern: [필리핀]
+  era: 독립 이후
+  from: 1970
+  to: 1990
+  topic: 신분·가족
+  title: 양계 친족과 일하는 여성
+  text: "필리핀은 스페인 이전부터 친족을 부계·모계 양쪽으로 따지는 사회였고, 에스파냐 지배기 이후 아내가 집안 돈을 맡는 일이 흔했다. 1990년 전후 여성은 가사 노동의 91%, 전문·기술직의 59.4%, 판매직의 57.9%를 차지했고, 시골에서 도시로 나가는 이주자의 3분의 2가 여성이었다. 대학원생의 64%가 여성이었지만 고위 공무원은 982명 가운데 159명뿐이어서 직장과 집안일을 함께 하는 이중 부담이 이야기된다. 이혼은 법으로 금지되고 1988년 가족법은 심리적 무능력·반복된 폭력 등을 혼인 무효 사유로 열었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'The Role and Status of Women' (http://countrystudies.us/philippines/44.htm)"]
+- id: sea-philippines-manila-squatters
+  unit: country
+  entity: philippines
+  modern: [필리핀]
+  era: 독립 이후
+  from: 1970
+  to: 1990
+  topic: 의식주
+  title: 마닐라의 무허가 주거지
+  text: "1980년대 중반 메트로마닐라는 국민총생산의 절반쯤을 만들었고, 주민의 절반 넘게가 일자리를 찾아 들어온 이주민이었다. 무허가 정착민은 물이나 하수 시설 없이 임시 가옥에 살며 쓰레기장 재활용, 행상, 임시 일로 생계를 이었고 대부분은 오래 살아온 가구였다. 1980년대 후반 도시 미화 사업으로 강제 철거가 잦았고, 일부 지역에서는 민간 조직이 땅 배분·도로·치안을 사실상 맡았다. 도시 가구는 시골보다 대가족이면서 하숙인이나 비친족이 함께 사는 경우가 많았다."
+  heritage: []
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Urban Social Patterns' (http://countrystudies.us/philippines/43.htm)", "미 의회도서관, 『Philippines: A Country Study』, 'Employment and Labor Relations' (http://countrystudies.us/philippines/73.htm)"]
+- id: sea-thailand-village-matrilocal
+  unit: area
+  area: "시암 중부·북부 농촌(태국)"
+  modern: [태국]
+  era: 현대
+  from: 1950
+  to: 1987
+  topic: 신분·가족
+  title: 막내딸 집을 잇는 농촌 가족과 품앗이
+  text: "태국 농촌에서는 결혼한 남자가 보통 처가에서 살았고, 막내딸 부부가 부모를 모시며 집을 물려받는 줄기형 확대 가족이 흔했다. 논이 모자라고 땅이 몇 사람에게 몰리면서 이 방식은 점차 줄었다. 농사철에는 가구끼리 같은 양의 노동을 맞바꾸는 품앗이가 있어 잔치와 어울림의 자리가 되었으나, 상업화와 무토지 농가 증가로 부유한 집은 임금 노동을 쓰게 되었다. 소작인은 풍작·흉작과 상관없는 고정 소작료를 내서 흉년에 빚이 쌓였고, 절(왓)은 마을의 모임·기금·노인 거처를 맡는 중심이었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Thailand: A Country Study』, 'Rural Social Patterns' (http://countrystudies.us/thailand/51.htm)", "미 의회도서관, 『Thailand: A Country Study』, 'Employment and Wages' (http://countrystudies.us/thailand/65.htm)"]
+- id: sea-thailand-merit-spirits
+  unit: area
+  area: "시암(태국)"
+  modern: [태국]
+  era: 현대
+  from: 1950
+  to: 1987
+  topic: 신앙·풍습
+  title: 공덕 쌓기와 집의 정령
+  text: "태국 사람 대부분은 열반보다 이승이나 내세의 처지를 낫게 하려는 공덕(분)을 쌓는 데 마음을 쓰고, 스님에게 음식을 올리고 절을 짓거나 가꾸며 의식을 후원하는 것이 주된 길이었다. 불교와 함께 집터를 지키는 정령을 모시는 작은 집을 기둥 위에 올리는 풍습이 중부에 널리 퍼져 있었고, 새해와 설치 기념일에 음식을 바쳤다. 논의 정령과 쌀의 여신에게도 파종·수확 때 제물을 올렸으며, 승려는 출생·혼례·장례 집안 의식에서 경을 읽고 성수를 주었다. 아들의 출가는 큰 공덕으로 여겨 부모도 함께 공덕을 얻는다고 보았다."
+  heritage: []
+  sources: ["미 의회도서관, 『Thailand: A Country Study』, 'Buddhist Doctrine and Popular Religion' (http://countrystudies.us/thailand/55.htm)", "미 의회도서관, 『Thailand: A Country Study』, 'Rural Social Patterns' (http://countrystudies.us/thailand/51.htm)"]
+- id: sea-cambodia-khmer-rouge-daily-life
+  unit: country
+  entity: cambodia
+  modern: [캄보디아]
+  era: 민주 캄푸치아
+  from: 1975
+  to: 1979
+  topic: 신분·가족
+  title: 도시 소개와 협동 공동체의 하루
+  text: "1975년 크메르 루주는 도시 주민을 농촌으로 내보내 '신인민'이라 부르며 정치적으로 의심했고, 이들은 가장 적은 쌀 배급을 받으며 숲과 늪지의 가장 힘든 일과 관개 공사에 동원되었다. 화폐는 폐지되어 쌀이 거래 수단이 되었고, 가구는 10~15가구 단위로 묶여 출신 성분을 기록당했으며 1976년 초부터는 공동 식사 체제가 퍼졌다. 사람들은 나이와 성별로 노동 조에 나뉘어 가족이 흩어졌고 의사들이 처형되거나 일을 못 해 의료가 거의 없었다. 불교는 반동 종교로 금지되어 승려가 환속·강제 노동을 당했고 약 5만 명이 숨졌다고 관찰자들은 추정하며, 전체 사망자 규모는 개설서마다 추정이 다르다."
+  heritage: []
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 'Society under the Angkar' (http://countrystudies.us/cambodia/29.htm)", "미 의회도서관, 『Cambodia: A Country Study』, 'Buddhism' (http://countrystudies.us/cambodia/48.htm)"]
+- id: sea-cambodia-wat-monks
+  unit: country
+  entity: cambodia
+  modern: [캄보디아]
+  era: 현대
+  from: 1950
+  to: 1987
+  topic: 신앙·풍습
+  title: 마을 절과 임시 출가, 절의 복구
+  text: "1970년 전후 캄보디아에는 3천 곳이 넘는 절에 승려 약 5만 3천 명과 사미 약 4만 명이 있었고, 마을 절은 승려들이 시골 마을의 유일한 글 아는 사람으로서 아이를 가르치는 곳이었다. 16세가 넘은 남자는 보통 한 해 안쪽으로 임시 출가했고, 이는 부모에게 큰 공덕이 되며 우기(4월 중순~7월 중순)에 많이 치렀다. 1979년 이후 절이 복구되었으나 1981년 승려 약 4,930명, 1987년에는 절마다 승려가 두세 명뿐이었다. 쫄츠남(새해)은 크메르 루주 시기에도 허용된 몇 안 되는 명절이었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 'Buddhism' (http://countrystudies.us/cambodia/48.htm)"]
+- id: sea-laos-farming-seasons
+  unit: country
+  entity: laos
+  modern: [라오스]
+  era: 현대
+  from: 1950
+  to: 1990
+  topic: 생업·경제
+  title: 화전과 논농사의 한 해
+  text: "라오스 농촌의 한 해는 계절과 농사에 맞춰 돌았다. 산지 화전 농가는 1~2월 밭을 트고 3월쯤 태워 5~6월 비 오기 직전에 심고 8월까지 김을 맸으며 11월 초에 늦벼를 거뒀다. 저지대 논농사는 첫 비에 못자리를 만들고 모내기에는 모든 일손이 필요해 품앗이가 모였으며 수확은 11월 중순쯤 끝났다. 길이 나빠 우기에는 멀리 가기 어려웠으며 1980년대 말부터는 일부 마을 사람이 건설 등의 임시 임금 노동을 하러 도시로 나갔다. "
+  heritage: []
+  sources: ["미 의회도서관, 『Laos: A Country Study』, 'The Pattern of Rural Life' (http://countrystudies.us/laos/56.htm)"]
+- id: sea-singapore-hdb
+  unit: country
+  entity: singapore
+  modern: [싱가포르]
+  era: 독립과 건설
+  from: 1960
+  to: 1988
+  topic: 의식주
+  title: 고층 공공주택에 사는 사람들
+  text: "1960년 세운 주택개발청(HDB)은 1985년까지 고층 공공 아파트 50만 호 넘게 지었는데, 식민지 시기 싱가포르개선신탁이 1927~1959년에 지은 것은 2만 3천 호였다. 1988년에는 싱가포르인의 88%(약 230만 명)가 HDB 주택에 살았다. 정부는 이주 보상과 주거 개선, 지역 공동체 형성과 인종 통합, 전통 아시아 가족 구조 유지를 목표로 삼았고, 주민이 중앙적립기금(CPF) 저축으로 집을 사게 해 '싱가포르에 대한 지분'을 갖게 했다. 매립으로 1965~1987년 땅이 약 50㎢ 늘었다."
+  heritage: []
+  sources: ["미 의회도서관, 『Singapore: A Country Study』, 'Land Management and Development' (http://countrystudies.us/singapore/31.htm)"]
+- id: sea-myanmar-nat-buddhism
+  unit: country
+  entity: myanmar
+  modern: [미얀마]
+  era: 독립 이후
+  from: 1948
+  to: 1987
+  topic: 신앙·풍습
+  title: 불교와 나트 신령 숭배
+  text: "미얀마 다수 버마족은 상좌부 불교를 전통 종교로 여겼고 시주와 공덕 쌓기를 중시했으며, 양곤의 쉐다곤 파고다와 만달레이 마하무니 불상 순례가 공동의 정체성을 길렀다. 이와 함께 불교 이전부터 이어진 나트(정령) 신앙이 있어 마을·도시·개인마다 수호 나트가 있다고 보았다. 폭력으로 숨진 이의 혼이 왕의 명령으로 수호령이 된 것으로 알려진 37 나트의 우두머리는 바간 근처 포파산과 이어지며, 춤추는 영매(나트 까도)가 나트 축제에서 제의를 맡았다."
+  heritage: [wh-1588]
+  sources: ["프레더릭 레만(Chit Hlaing), 'Burmese Religion', 『Encyclopedia of Religion』(1987), Encyclopedia.com (https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/burmese-religion)", "미 의회도서관, 『Thailand: A Country Study』, 'Buddhist Doctrine and Popular Religion' (http://countrystudies.us/thailand/55.htm)"]
+- id: sea-malaysia-nep-factories
+  unit: country
+  entity: malaysia
+  modern: [말레이시아]
+  era: 현대
+  from: 1960
+  to: 1990
+  topic: 생업·경제
+  title: 고무 재식, 토지 개발, 신경제정책과 공장
+  text: "정부는 오래된 고무나무를 새 품종으로 바꾸는 재식 보조금을 주었고, 나무가 자라는 7년 동안 소농의 소득이 끊기는 문제를 지원했다. 인구가 많은 지역의 소농에게 땅을 나눠 주는 토지 개발 사업은 약 4헥타르 단위로 구획해 주택과 생활비를 융자해 주었다. 1969년 5월 인종 충돌 뒤 1970~1990년 신경제정책은 부미푸트라의 자본 지분을 2%에서 30%로 올리는 것과 빈곤 감소를 내세웠는데, 가구 빈곤율은 약 49%에서 17%로 내려가고 부미푸트라 지분은 20.3%에 그쳤다. 1970년 무렵부터 페낭 같은 자유무역지대의 수출 공장이 전자 산업을 키웠고 제조업 비중은 GDP의 18.3%에서 30.2%가 되었다."
+  heritage: []
+  sources: ["John H. Drabble, 'The Economic History of Malaysia', EH.Net Encyclopedia (2004) (https://eh.net/encyclopedia/economic-history-of-malaysia/)"]
+# ── 본 조사 sea-early (2026-12-06) ──
+- id: sea-gulf-of-siam-shark-shellfish
+  unit: area
+  area: "타이 만 안쪽 해안(차오프라야 하구 동쪽, 타이)"
+  modern: [태국]
+  era: 선사·초기
+  from: -2500
+  to: -1500
+  topic: 의식주
+  title: 상어를 잡고 조개를 쌓은 하구 사람들
+  text: "기원전 2500년 무렵 타이 만 안쪽의 농 노르에서는 맹그로브가 둘러싼 만에서 상어·가오리를 잡고 돌고래를 사냥했으며, 조개 수백만 개를 모았다. 장식 무늬 토기와 간 돌도끼는 있었으나 재배 식물이나 가축의 흔적은 없다. 이 지역의 '해안 신석기' 사람들이 곧 농민은 아니었고, 농경으로 넘어갔다는 증거는 아직 확인되지 않았다. 그 북쪽 14킬로미터의 코크 파놈 디도 같은 하구의 풍부한 먹거리에 기대어 약 2000년경부터 다섯 세기 동안 이어졌다."
+  heritage: []
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-khok-phanom-di-women-graves
+  unit: area
+  area: "타이 만 안쪽 해안(코크 파놈 디, 타이)"
+  modern: [태국]
+  era: 선사·초기
+  from: -2000
+  to: -1500
+  topic: 신분·가족
+  title: 코크 파놈 디의 공동 무덤과 도자기 만드는 여성
+  text: "코크 파놈 디 사람들은 5미터 깊이까지 쌓인 무덤 터에 죽은 이를 촘촘히 묻었고, 남녀·아이·많은 영아가 한곳에 묻혔다. 뼈의 유전 특징으로 보아 17세대쯤 이어진 친족이었다고 본다. 토기는 여성이 만들어 교환망에 흘려보냈다고 추정하며, 어떤 여성은 조개구슬 12만 개가 넘는 부장품과 함께 묻혔고, 점토 벽과 회반죽 바닥을 갖춘 건물 안에 묻힌 여성 앞에는 쌍둥이로 보이는 신생아 둘이 한 무덤에 있었다. 초기에는 영아 사망률이 매우 높았고 빈혈을 앓았으며, 남성은 바다 일과 관련될 법한 튼튼한 윗몸을 가졌다."
+  heritage: []
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-rice-millet-farmers-south
+  unit: country
+  entity: southeast-asia-bronze-age
+  modern: [태국, 베트남, 라오스, 캄보디아]
+  era: 청동기 시대
+  from: -2200
+  to: -1000
+  topic: 생업·경제
+  title: 강가 숲을 열고 벼·조를 심은 마을
+  text: "양쯔강·황허 유역의 쌀·조 농민이 남쪽으로 퍼져 윈난 남부에 기원전 2650년 무렵, 베트남과 타이 해안에 기원전 2200~2000년, 내륙 코랏 고원에 기원전 1700~1500년에 닿은 것으로 보인다. 홍강·메콩강·짜오프라야강 유역의 작은 마을들은 지류 강가의 숲을 걷어 내고 벼를 일부 심었으며, 코끼리·악어부터 물고기·조개까지 잡히는 대로 먹었다. 개를 들여왔고 소와 돼지를 길렀다."
+  heritage: []
+  sources: ["Charles Higham·Thomas Higham·Katerina Douka, 'Dating the Bronze Age of Southeast Asia. Why Does It Matter?', Journal of Indo-Pacific Archaeology 43 (2019), 43~67쪽 (https://journals.lib.washington.edu/index.php/JIPA/article/view/15411/13069)", "C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-khorat-bronze-workshops
+  unit: area
+  area: "코랏 고원(타이 동북부)"
+  modern: [태국]
+  era: 선사·초기
+  from: -1700
+  to: -500
+  topic: 생업·경제
+  title: 구리 괴를 나눠 쓴 청동 마을과 반 치앙
+  text: "코랏 고원의 반 치앙·반 논 왓 같은 마을에는 기원전 1700~1500년 무렵 쌀·조 농사가 들어왔고, 청동 주조는 기원전 1100년 무렵 시작되었다는 것이 연구팀의 연대다(반 치앙에서는 기원전 2000년 무렵부터라고 보는 연구자도 있어 연대가 갈린다). 논 파 와이·푸 론 같은 광산 마을은 구리를 괴로 만들어 교환망에 내놓았다. 광산에서 먼 반 나 디에서는 구리와 주석을 섞어 작은 점토 가마에서 녹인 뒤 사암 거푸집으로 도끼·창·화살촉을 찍어 내고, 밀랍 주조로 장신구를 만들었다."
+  heritage: [wh-575]
+  sources: ["Charles Higham·Thomas Higham·Katerina Douka, 'Dating the Bronze Age of Southeast Asia. Why Does It Matter?', Journal of Indo-Pacific Archaeology 43 (2019), 43~67쪽 (https://journals.lib.washington.edu/index.php/JIPA/article/view/15411/13069)", "C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-khorat-bronze-graves-rank
+  unit: area
+  area: "코랏 고원(타이 동북부)"
+  modern: [태국]
+  era: 선사·초기
+  from: -1100
+  to: -500
+  topic: 신분·가족
+  title: 청동이 드물었던 무덤과 조금 앞선 이들
+  text: "청동기 시대 무덤에는 토기와 제물로 보이는 짐승 뼈, 슬레이트·대리석·홍옥수·옥·바닷조개로 만든 먼 곳의 장신구가 늘 함께 묻혔다. 일부 집단이 다른 집단보다 조금 부유한 경쟁적 서열은 있었으나 뚜렷하지는 않았고, 청동은 늘 드물어서 반 룸 카오에서는 무덤 110기 가운데 청동 부장품이 있는 것이 하나도 없었으며 다른 유적에서도 다섯 기 중 한 기를 넘지 않았다. 다만 반 논 왓의 기원전 1050~850년 묘지에는 구리 도끼와 장신구가 바닷조개·대리석과 함께 묻힌 무덤이 있어, 이를 두드러진 사람들의 무덤으로 해석한다."
+  heritage: [wh-575]
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)", "Charles Higham·Thomas Higham·Katerina Douka, 'Dating the Bronze Age of Southeast Asia. Why Does It Matter?', Journal of Indo-Pacific Archaeology 43 (2019), 43~67쪽 (https://journals.lib.washington.edu/index.php/JIPA/article/view/15411/13069)"]
+- id: sea-mun-valley-iron-age-burials
+  unit: area
+  area: "문강 유역(타이 동북부)"
+  modern: [태국]
+  era: 선사·초기
+  from: -300
+  to: 100
+  topic: 신앙·풍습
+  title: 쇠를 벼리고 벼 더미 위에서 치른 장례
+  text: "기원전 500년 무렵부터 동남아에서는 철을 녹여 장신구·연장·무기로 벼렸고, 문강 유역에는 둑과 해자로 둘러싼 큰 마을이 줄지어 생겼다. 노엔 우 로케의 무덤은 기원전 300년경~기원후 400년 사이 다섯 시기로 나뉘는데, 타오르는 벼 더미 위에서 시신을 부분적으로 화장하고 유리·마노·홍옥수 구슬과 청동 방울을 함께 묻는 장례가 있었다. 한 무덤에는 청동 허리띠 셋, 팔찌 150개 가량, 금박 입힌 은 귀고리가 묻혀 앞선 청동기 시대 무덤 수백 기를 합친 것보다 청동이 많았다."
+  heritage: []
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-ban-don-ta-phet-trade
+  unit: area
+  area: "중부 타이(반 돈 타 펫)"
+  modern: [태국]
+  era: 선사·초기
+  from: -400
+  to: 100
+  topic: 생업·경제
+  title: 인도·중국 교역망에 얹힌 철기 시대 마을
+  text: "기원전 500년 무렵 이후 동남아는 로마와 중국을 잇는 교환망의 한 고리가 되었다. 중부 타이의 반 돈 타 펫 철기 시대 묘지에서는 홍옥수·옥·유리·마노 장신구와 함께 주석을 많이 섞은 청동 그릇이 나왔는데, 그릇에는 동식물과 공들여 머리를 틀어 올린 여인들이 새겨져 있다. 홍옥수로 깎은 사자 장식은 불교를 나타낸 이른 사례로 해석되며, 연대는 기원전 4세기 초로 추정된다."
+  heritage: []
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-dong-son-bronze-drums
+  unit: area
+  area: "홍강 유역·마강 유역(베트남 북부)"
+  modern: [베트남]
+  era: 선사·초기
+  from: -500
+  to: 100
+  topic: 신앙·풍습
+  title: 별과 춤꾼을 새긴 동선 청동 북
+  text: "동선 청동 북은 버섯 모양에 윗면이 평평하고 옆에 손잡이가 달렸으며 큰 것은 68킬로그램이 넘는다. 윗면 가운데에는 별을 새기고 둘레에 배 경주, 무기를 든 전사, 케느 같은 악기·종·딸랑이를 부는 악사, 앉은 북 치는 사람 둘레를 도는 춤꾼을 띠 모양으로 새겼다. 장례와 의례에 쓰였고 무덤에서도 자주 나온다. 윈난과 북부 베트남에서만 450점이 넘게 발굴되었으며, 북이 신분과 지위를 나타내는 표지였다는 해석이 있다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Dong Son Culture' (https://ebsco.com/research-starters/anthropology/dong-son-culture)", "Bronze Drum Traditions of Vietnam and Southwest China: A Shared Indigenous Tradition, 케임브리지 대학교 리포지터리 (https://www.repository.cam.ac.uk/items/135c6dc9-bcde-4e40-b7ff-84debf37b449)", "C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-dong-son-boat-warriors
+  unit: area
+  area: "홍강 유역(베트남 북부)"
+  modern: [베트남]
+  era: 선사·초기
+  from: -500
+  to: 100
+  topic: 신앙·풍습
+  title: 배에서 지휘한 전사 귀족과 배 모양 널
+  text: "동선 북의 장식에는 깃털로 꾸민 전사 귀족이 전투용 통나무배에서 싸움을 지휘하는 모습이 나오며, 그림 속 무기는 쇠뇌·손도끼·창·투창·단검·방패다. 이런 전사들은 장식 무기와 함께 봉인한 나무 배 모양 널에 묻히기도 했다. 배 그림과 죽은 이가 서쪽 낙원으로 항해한다는 믿음이 있었을 것이라는 해석은 바다와 강을 오가는 삶이 이들에게 중요했음을 보여 준다."
+  heritage: []
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)", "EBSCO Research Starters, 'Dong Son Culture' (https://ebsco.com/research-starters/anthropology/dong-son-culture)"]
+- id: sea-red-river-rice-lac-lords
+  unit: area
+  area: "홍강 삼각주(베트남 북부)"
+  modern: [베트남]
+  era: 선사·초기
+  from: -500
+  to: -111
+  topic: 생업·경제
+  title: 홍강 삼각주의 벼농사와 물소
+  text: "동선 사람들은 벼를 주식으로 삼아 홍강 삼각주를 벼농사 지대로 일군 것으로 보이며, 개·돼지·물소를 길렀다. 이들은 큰 배를 만들어 바다를 오갔고 동선 양식 북이 중국 남부에서 인도네시아까지 발견된다. 홍강 하류에는 이미 기원전 3천년기 후반부터 풍응우옌 문화 마을이 있었다는 지적이 있다. 한에 편입되기 전 이곳은 락 영주가 다스렸고, 이들이 대규모 관개 시설을 조직했다고 전한다."
+  heritage: []
+  sources: ["EBSCO Research Starters, 'Dong Son Culture' (https://ebsco.com/research-starters/anthropology/dong-son-culture)", "EBSCO Research Starters, 'Vietnam: Ancient World' (https://ebsco.com/research-starters/history/vietnam-ancient-world)", "C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)"]
+- id: sea-lac-lords-han-incorporation
+  unit: area
+  area: "자오즈(교지)·홍강 삼각주(베트남 북부)"
+  modern: [베트남]
+  era: 선사·초기
+  from: -111
+  to: 39
+  topic: 신분·가족
+  title: 한에 편입된 뒤에도 관직을 지킨 락 영주
+  text: "기원전 207년 조타(찌에우 다)가 광저우를 도읍으로 남월을 세웠고, 기원전 111년 한 무제의 군대가 그 후계자들을 꺾어 남월을 한 제국에 넣었다. 한은 인도·인도네시아와의 해상 교역을 위한 보급 거점으로 비옥한 홍강 삼각주를 원했다. 처음에는 통치가 느슨해서 락 영주들이 봉건적 관직을 이어 갔다."
+  heritage: []
+  sources: ["Library of Congress, Vietnam: A Country Study, 'The Chinese Millennium' (https://countrystudies.us/vietnam/4.htm)", "EBSCO Research Starters, 'Vietnam: Ancient World' (https://ebsco.com/research-starters/history/vietnam-ancient-world)"]
+- id: sea-trung-sisters-han-tax-marriage
+  unit: area
+  area: "자오즈(교지)·홍강 삼각주(베트남 북부)"
+  modern: [베트남]
+  era: 선사·초기
+  from: 9
+  to: 100
+  topic: 신분·가족
+  title: 세금·혼인 개혁과 쯩 자매의 봉기
+  text: "기원후 1세기에 한은 세금을 올리고 혼인 제도를 손봐 베트남 사회를 부계 중심으로 바꾸려 했고, 기원후 9년 왕망이 제위를 차지하자 북쪽의 난민과 지식인들이 내려와 한문과 중국식 정치 전통을 퍼뜨렸다. 기원후 40년 무렵 락 영주의 아내 쯩짝과 동생 쯩니가 봉기했으나 마원이 이를 꺾었고, 이후 중국식 군현이 들어서 락 영주는 역사에서 사라졌다. 농민은 베트남말과 동남아 풍습을 지켰고, 여성의 지위가 비교적 높았던 사회로 쯩 자매가 자주 거론된다."
+  heritage: []
+  sources: ["Library of Congress, Vietnam: A Country Study, 'The Chinese Millennium' (https://countrystudies.us/vietnam/4.htm)", "EBSCO Research Starters, 'Vietnam: Ancient World' (https://ebsco.com/research-starters/history/vietnam-ancient-world)"]
+- id: sea-sa-huynh-jar-burials
+  unit: area
+  area: "중부·남부 베트남 해안(후에~나짱~호찌민 일대)"
+  modern: [베트남]
+  era: 선사·초기
+  from: -400
+  to: 100
+  topic: 신앙·풍습
+  title: 뚜껑 덮은 항아리에 묻은 사후인 사람들
+  text: "사후인 문화는 뚜껑을 덮은 항아리에 죽은 이를 묻는 무덤으로 알려졌으며, 후에에서 나짱에 이르는 해안에서 기원전 4~3세기에 나타나 기원후 1세기 말쯤 쇠퇴했다. 항아리는 원통형이나 달걀형이고 모자 모양 뚜껑을 덮는다. 항아리 안이나 곁에 청동·철 연장, 토기, 장신구를 넣었으며, 호찌민 시 일대의 종 까 보에서는 339기, 꼰 랑에서는 240기가 넘는 항아리 무덤이 확인되었다. 뒤이어 이 지역에는 참족 사회가 일어났다."
+  heritage: []
+  sources: ["New Perspectives in Southeast Asian and Pacific Prehistory (ANU Press, 2017), 사후인 문화 장 (https://press-files.anu.edu.au/downloads/press/n2320/html/ch18.xhtml)", "New Perspectives in Southeast Asian and Pacific Prehistory (ANU Press, 2017), 중부 베트남 철기 시대 장 (https://press-files.anu.edu.au/downloads/press/n2320/html/ch19.xhtml)"]
+- id: sea-sa-huynh-beads-sea-trade
+  unit: area
+  area: "중부·남부 베트남 해안(후에~나짱~호찌민 일대)"
+  modern: [베트남]
+  era: 선사·초기
+  from: -400
+  to: 100
+  topic: 생업·경제
+  title: 유리구슬과 옥 귀걸이가 오간 바닷길
+  text: "사후인 무덤 장신구의 90퍼센트 넘게가 구슬이며 홍옥수·마노·유리·금이 흔하다. 인도에서 비롯된 기법의 인도-태평양 유리구슬이 가장 많고, 종 까 보에서 나온 유리 대롱 찌꺼기로 보아 일부는 현지에서 만들었다. 옥으로 만든 세 돌기 귀걸이(링링오)와 쌍두 짐승 귀걸이는 사후인의 표지로, 필리핀에서도 비슷한 것이 나온다. 후한 시기 청동 거울·동전이 무덤에 든 것은 이 지역이 인도와 중국을 잇는 난하이 교역망의 일부였음을 보여 준다."
+  heritage: []
+  sources: ["New Perspectives in Southeast Asian and Pacific Prehistory (ANU Press, 2017), 사후인 문화 장 (https://press-files.anu.edu.au/downloads/press/n2320/html/ch18.xhtml)", "New Perspectives in Southeast Asian and Pacific Prehistory (ANU Press, 2017), 중부 베트남 철기 시대 장 (https://press-files.anu.edu.au/downloads/press/n2320/html/ch19.xhtml)"]
+- id: sea-austronesian-taiwan-philippines
+  unit: area
+  area: "필리핀·술라웨시·북보르네오·티모르(도서부 동남아)"
+  modern: [필리핀, 인도네시아, 말레이시아, 동티모르]
+  era: 선사·초기
+  from: -2500
+  to: -1500
+  topic: 생업·경제
+  title: 벼·조와 돼지를 싣고 바다를 건넌 오스트로네시아 사람들
+  text: "대만에서는 기원전 3000년경 벼 증거와 숲을 베어 낸 흔적이 보이며, 기원전 2500~1500년에는 필리핀·술라웨시·북보르네오·할마헤라·티모르 일대의 해안에 민무늬나 붉은 덧칠 토기 유적이 나타나고 티모르 유적에서는 집돼지가 나온다. 원시 오스트로네시아어 어휘에는 벼·조·사탕수수, 개와 돼지, 그리고 배가 있어서 이 확산을 농경민의 바다 이동으로 설명한다. 중국에서 대만, 대만에서 바탄 제도로 건너려면 120킬로미터쯤의 물길을 넘어야 했다."
+  heritage: []
+  sources: ["Peter Bellwood, 'Austronesian Prehistory in Southeast Asia', 『The Austronesians』(ANU Press), 5장 (https://press-files.anu.edu.au/downloads/press/p69411/html/ch05s02.html)", "Peter Bellwood, 'Austronesian Prehistory in Southeast Asia', 『The Austronesians』(ANU Press), 5장 (https://press-files.anu.edu.au/downloads/press/p69411/html/ch05s04.html)"]
+- id: sea-island-tubers-fruit-diet
+  unit: area
+  area: "서부 인도네시아·말레이 반도(도서부·반도부)"
+  modern: [인도네시아, 말레이시아]
+  era: 선사·초기
+  from: -2000
+  to: 100
+  topic: 의식주
+  title: 곡물에서 뿌리와 열매로, 적도의 먹거리
+  text: "적도 가까이로 내려오면서 오스트로네시아 사람들의 먹거리는 곡물에서 뿌리와 열매 쪽으로 기울었다. 원시 말레이-폴리네시아어 어휘에는 토란·빵나무·바나나·마·사고야자·코코넛이 들어 있다. 서부 자바와 수마트라 고지의 꽃가루는 기원전 2000년 이전에 이미 숲을 베어 농사를 지었다는 신호를 준다. 말레이 반도에는 오스트로아시아어를 쓰는 농경민이 기원전 3천년기에 먼저 내려와 있었다."
+  heritage: []
+  sources: ["Peter Bellwood, 'Austronesian Prehistory in Southeast Asia', 『The Austronesians』(ANU Press), 5장 (https://press-files.anu.edu.au/downloads/press/p69411/html/ch05s02.html)", "Peter Bellwood, 'Austronesian Prehistory in Southeast Asia', 『The Austronesians』(ANU Press), 5장 (https://press-files.anu.edu.au/downloads/press/p69411/html/ch05s04.html)"]
+- id: sea-island-canoe-timber-house
+  unit: area
+  area: "도서부 동남아(필리핀·인도네시아·북보르네오)"
+  modern: [필리핀, 인도네시아, 말레이시아]
+  era: 선사·초기
+  from: -2000
+  to: -500
+  topic: 의식주
+  title: 돛단 카누와 큰 목조 가옥
+  text: "원시 말레이-폴리네시아어에는 돛단 카누와 튼튼한 목조 가옥의 여러 부분을 가리키는 말이 있다. 이들의 바다 건너기는 인접한 월리시아 지역에서 4만 년 전부터 바다를 건넌 앞선 사람들의 항해 기술에서 일부를 배웠을 것이라는 견해도 있다. 기원전 1000년 무렵 뉴브리튼의 탈라세아 흑요석은 북보르네오에서 피지까지 약 6500킬로미터에 걸쳐 오갔다."
+  heritage: []
+  sources: ["Peter Bellwood, 'Austronesian Prehistory in Southeast Asia', 『The Austronesians』(ANU Press), 5장 (https://press-files.anu.edu.au/downloads/press/p69411/html/ch05s02.html)", "Peter Bellwood, 'Austronesian Prehistory in Southeast Asia', 『The Austronesians』(ANU Press), 5장 (https://press-files.anu.edu.au/downloads/press/p69411/html/ch05s04.html)"]
+- id: sea-ornaments-shell-carnelian-nephrite
+  unit: region
+  era: 선사·초기
+  from: -2000
+  to: 100
+  topic: 의식주
+  title: 조개·홍옥수·옥으로 몸을 꾸민 사람들
+  text: "동남아 초기 사람들은 먼 곳에서 들여온 재료로 몸을 꾸몄다. 기원전 2000년 무렵의 코크 파놈 디에서는 조개구슬과 조개 팔찌, 청동기 시대 마을에서는 슬레이트·대리석·홍옥수·옥·활석·바닷조개와 구리·주석 장신구, 철기 시대에는 유리·마노·금구슬이 쓰였다. 사후인과 동선 문화에서는 옥 귀걸이가 이름난 표지였고, 모양이 같은 귀걸이가 필리핀·타이에서도 나와 먼 곳과 이어진 교류를 보여 준다."
+  heritage: []
+  sources: ["C. F. W. Higham, 'Recent Advances in the Prehistory of South-east Asia', Proceedings of the British Academy 99 (1999), 75~85쪽 (https://www.thebritishacademy.ac.uk/documents/3845/99p075.pdf)", "New Perspectives in Southeast Asian and Pacific Prehistory (ANU Press, 2017), 사후인 문화 장 (https://press-files.anu.edu.au/downloads/press/n2320/html/ch18.xhtml)"]
+# ── 본 조사 sea-early-modern (2026-12-06) ──
+- id: sea-region-spice-pepper-forest-trade
+  unit: region
+  era: 근세
+  from: 1400
+  to: 1800
+  topic: 생업·경제
+  title: 향신료·후추와 숲 산물이 이끈 교역
+  text: "동남아시아는 동서를 잇는 바닷길 가운데 가장 붐비는 곳에 놓여 있었고, 숲과 바다에서 나는 진기한 산물이 국제 상인을 끌어당겼다. 15세기 말 말루쿠의 테르나테·티도레는 해마다 정향 약 52톤과 육두구 약 26톤을 내보냈고, 16세기에 포르투갈은 테르나테·암본에 거점을 세워 향신료를 독점하려 했으나 육두구의 중심 반다 제도는 얻지 못했다. 1567년 명이 민간 무역을 허용한 뒤 1600년 무렵부터는 중국 상인이 내륙 시장까지 들어가 후추·사슴 가죽·숲 산물을 사 갔고, 숲과 구릉에서 산물을 모아 파는 사람들이 이 교역에 물건을 댔다."
+  heritage: []
+  sources: ["Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(출판사 공개 발췌, https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)", "Peter Sluglett, 'The Spread of Islam in Southeast Asia c. 1275-c. 1625', MEI Insight 55 (싱가포르 국립대 중동연구소, 2012, https://mei.nus.edu.sg/wp-content/uploads/2012/03/Download-Insight-55-Sluglett-HERE2.pdf)", "미 의회도서관 Country Studies, Indonesia(https://countrystudies.us/indonesia/6.htm)", "Anthony Reid, 'Women Traders of Southeast Asia', 『History of World Trade Since 1450』(Gale), Encyclopedia.com 항목(https://encyclopedia.com/history/news-wires-white-papers-and-books/women-traders-southeast-asia)"]
+- id: sea-region-islam-port-cities
+  unit: region
+  era: 근세
+  from: 1400
+  to: 1700
+  topic: 신앙·풍습
+  title: 항구에서 섬 안쪽으로 번진 이슬람
+  text: "이슬람은 한 번의 사건이 아니라 오래 이어진 과정으로 퍼졌고, 15~16세기에 힘이 붙어 해안에서 섬 안쪽으로 번졌다. 인도 구자라트·말라바르 출신으로 보이는 무슬림 상인과 수피 교사가 길을 열었으며, 상인은 이슬람 상업망과 이슬람 법을 이용하려고 개종했다. 대체로 통치자가 먼저 개종한 뒤 백성에게 퍼졌고, 수피 교사들은 현지 전통에 맞춰 가르쳤으며 여성은 상업에서 활발한 역할을 이어 갔다. 자바 내륙에서는 힌두·불교 궁정의 정교한 의례와 겨루었고, 개종한 궁정도 화려한 의식을 대체로 남겼으며 발리는 대체로 힌두교로 남았다."
+  heritage: []
+  sources: ["Peter Sluglett, 'The Spread of Islam in Southeast Asia c. 1275-c. 1625', MEI Insight 55 (싱가포르 국립대 중동연구소, 2012, https://mei.nus.edu.sg/wp-content/uploads/2012/03/Download-Insight-55-Sluglett-HERE2.pdf)", "OpenStax, World History Volume 2, 2.2 The Malacca Sultanate(https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+- id: sea-region-women-market-traders
+  unit: region
+  era: 근세
+  from: 1400
+  to: 1800
+  topic: 생업·경제
+  title: 시장을 쥔 여성들과 외지 상인
+  text: "중국·유럽 여행자들은 동남아시아에서 여성이 가장 활발한 상인이라고 자주 적었고, 가장 낮은 시장 단계에서는 생산자가 직접 팔았는데, 식량·채소·도자기·옷감은 여성이, 쇠 연장과 고기는 남성이 주로 팔았다. 먼 바다를 오가는 일은 외지 남성 상인이 맡았기에 그들은 현지 여성과 손잡고 내륙 물산에 닿았다. 1500년 무렵 동부 자바 그리식의 니아이 피나테는 말루쿠·캄보디아까지 배를 보냈고, 1602년 베트남 중부에서는 네덜란드 사절이 먼 길을 온 여성 거상과 후추 값을 흥정했으며, 시암의 소엣 페구는 1646~1651년 네덜란드 상관과 궁정 사이의 거래를 쥐었다. 다만 가장 큰 거상은 대개 외국인이나 남성 통치자였고 여성은 낮은 단계의 상업을 지배했다."
+  heritage: []
+  sources: ["Anthony Reid, 'Women Traders of Southeast Asia', 『History of World Trade Since 1450』(Gale), Encyclopedia.com 항목(https://encyclopedia.com/history/news-wires-white-papers-and-books/women-traders-southeast-asia)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+- id: sea-region-marriage-inheritance-divorce
+  unit: region
+  era: 근세
+  from: 1400
+  to: 1800
+  topic: 신분·가족
+  title: 양쪽으로 잇는 상속과 흔한 이혼, 머무는 동안의 혼인
+  text: "상속은 대체로 부계·모계 양쪽으로 이어져 여성도 땅과 옷감·장신구 같은 재산을 가질 수 있었고, 수마트라 미낭카바우처럼 땅이 어머니 쪽으로만 내려가는 사회도 있었다. 일부 통치자를 뺀 보통 사람은 일부일처였고 이혼은 유럽이나 중국보다 훨씬 흔했다. 외지 상인은 머무는 동안만 현지 여성과 혼인하는 일이 많았는데, 1700년 무렵 버마를 본 알렉산더 해밀턴은 상인들이 머무는 기간만큼 아내를 얻고 그 아내가 가게를 꾸린다고 적었다. 이런 혼인으로 여성이 오래 낙인찍히지 않았고, 개설서는 인구가 적어 남녀 노동이 모두 귀했고 남녀가 서로 보완하는 관행이 있어 지위 격차가 작았다고 설명한다."
+  heritage: []
+  sources: ["Anthony Reid, 'Women Traders of Southeast Asia', 『History of World Trade Since 1450』(Gale), Encyclopedia.com 항목(https://encyclopedia.com/history/news-wires-white-papers-and-books/women-traders-southeast-asia)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+- id: sea-region-open-slavery-debt-bondage
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 신분·가족
+  title: 흐릿한 경계의 노예제와 채무 노예
+  text: "도시와 화폐 경제가 발달한 동남아시아의 노예제는 노예와 다른 예속의 경계가 흐리고 신분이 오를 길도 열려 있는 '열린' 체제로 설명된다. 사람이 노예가 되는 길은 전쟁 포로, 조약으로 강요된 공납, 형벌과 함께 빚이 있었는데, 특히 도시에서는 매매와 빚이 중요했고 빚으로 인한 예속은 거듭된 금지에도 이어졌다. 1660년 무렵부터는 인도 아대륙 대신 동남아 섬 지역이 인도양 노예 거래의 주된 공급지가 되었고 마카사르와 발리가 두 거점이었다. 노예는 대부분 집안일을 하는 하인이었으며 여성은 주로 가사에 쓰였다."
+  heritage: []
+  sources: ["'Slave Trade, Indian Ocean', 『Encyclopedia of Western Colonialism since 1450』(Encyclopedia.com 항목, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/slave-trade-indian-ocean)", "Alan Strathern, 'Thailand's First Revolution? The Ayutthaya Rebellion of 1688 and Global Patterns of Ruler Conversion to Monotheism', ARI Working Paper 258 (싱가포르 국립대 아시아연구소, 2017, https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps17_258.pdf)"]
+- id: sea-region-rice-fish-forest-livelihood
+  unit: region
+  era: 근세
+  from: 1400
+  to: 1800
+  topic: 의식주
+  title: 쌀·물고기·숲 산물로 꾸린 살림
+  text: "대륙부의 넓은 평야에서는 물을 대는 논농사가 인구를 늘려 저지대 왕국이 산간으로 영향을 넓히게 했고, 섬 지역에서는 자바가 논을 넓게 일굴 수 있는 드문 곳이었다. 사람들은 쌀과 물고기에 크게 기대고 숲과 구릉에서 나는 산물을 모아 살림을 보탰다. 모내기·수확·가공은 여성도 남성과 비슷하게 맡았고 옷감과 도자기도 여성의 일이었다. 15세기 말 이후 데마크가 중부 자바의 쌀을 배로 실어 내는 큰 수출항으로 자랐듯 쌀은 먹을거리이자 교역품이었다."
+  heritage: []
+  sources: ["Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)", "Anthony Reid, 'Women Traders of Southeast Asia', 『History of World Trade Since 1450』(Gale), Encyclopedia.com 항목(https://encyclopedia.com/history/news-wires-white-papers-and-books/women-traders-southeast-asia)", "Peter Sluglett, 'The Spread of Islam in Southeast Asia c. 1275-c. 1625', MEI Insight 55 (싱가포르 국립대 중동연구소, 2012, https://mei.nus.edu.sg/wp-content/uploads/2012/03/Download-Insight-55-Sluglett-HERE2.pdf)"]
+- id: sea-region-cloth-porcelain-market
+  unit: region
+  era: 근세
+  from: 1400
+  to: 1800
+  topic: 의식주
+  title: 항구 시장으로 들어온 옷감과 그릇
+  text: "말라카 같은 항구는 인도 면직물, 중국 도자기, 군도의 향신료가 모이는 큰 시장이었고, 그 물건이 동남아시아 사람들의 옷감과 그릇으로 흘러들었다. 시장에서 옷감과 도자기는 여성이 많이 팔았고 옷감·장신구는 여성이 물려받아 소유하는 재산이기도 했다. 새것을 받아들이려는 태도도 강해서, 개설서는 말레이 무슬림 왕이 네덜란드식 상의를 입고 자녀에게 줄 독일 자기 장식을 주문하곤 했다는 보기를 든다. 이는 궁정 상류층의 모습이다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 2.2 The Malacca Sultanate(https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate)", "Anthony Reid, 'Women Traders of Southeast Asia', 『History of World Trade Since 1450』(Gale), Encyclopedia.com 항목(https://encyclopedia.com/history/news-wires-white-papers-and-books/women-traders-southeast-asia)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+- id: sea-ayutthaya-phrai-corvee-debt-bondage
+  unit: country
+  entity: ayutthaya-kingdom
+  modern: [태국]
+  era: 아유타야 왕국
+  from: 1600
+  to: 1700
+  topic: 신분·가족
+  title: 부역을 피해 스스로 채무 노예가 된 평민
+  text: "아유타야의 평민(프라이)은 관리(쿤낭)의 장부에 올라 왕실 부역에 불려 나갔고, 관리들은 개인 시종(프라이 솜)과 빚으로 묶인 사람(핫)까지 거느렸다. 17세기에 상업이 커지자 부역 제도는 노동 시장이 자라는 데 걸림돌이 되었고, 프라이가 부역을 피하고 장사 밑천을 마련하려고 스스로 핫이 되는 일이 늘었으며 도망치는 사람도 많았다고 한 연구는 본다. 1688년 정변 때 관리들이 장부로 사람을 불러 모으고 시종과 채무 노비까지 동원할 수 있었던 것도 이 구조 덕이었고, 1690년 새 왕은 도적과 인구 이동을 단속하는 법을 서둘러 냈다."
+  heritage: []
+  sources: ["Alan Strathern, 'Thailand's First Revolution? The Ayutthaya Rebellion of 1688 and Global Patterns of Ruler Conversion to Monotheism', ARI Working Paper 258 (싱가포르 국립대 아시아연구소, 2017, https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps17_258.pdf)", "'Slave Trade, Indian Ocean', 『Encyclopedia of Western Colonialism since 1450』(Encyclopedia.com 항목, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/slave-trade-indian-ocean)"]
+- id: sea-ayutthaya-theravada-sangha-cosmopolitan
+  unit: country
+  entity: ayutthaya-kingdom
+  modern: [태국]
+  era: 아유타야 왕국
+  from: 1360
+  to: 1767
+  topic: 신앙·풍습
+  title: 승가가 깊이 박힌 국제 항구의 불교 왕국
+  text: "아유타야는 1360년 라마티보디가 상좌부 불교를 국교로 삼고 스리랑카에서 승가를 들여온 뒤 불교 왕국으로 이어졌다. 승가는 신분을 가리지 않고 사람들이 드나드는 제도였고 승려는 날마다 탁발로 속인을 만났다. 17세기 후반 도시는 네덜란드·페르시아·중국 상인이 오가는 국제 항구여서 선교사도 받아들였으나 개종하는 사람은 거의 없었다. 나라이 왕(재위 1656~88)을 개종시키려는 프랑스 사절(1685·1687)과 페르시아 사절은 실패했고, 이는 1688년 정변의 배경이 되었다."
+  heritage: []
+  sources: ["Alan Strathern, 'Thailand's First Revolution? The Ayutthaya Rebellion of 1688 and Global Patterns of Ruler Conversion to Monotheism', ARI Working Paper 258 (싱가포르 국립대 아시아연구소, 2017, https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps17_258.pdf)", "미 의회도서관 Country Studies, Thailand(https://countrystudies.us/thailand/7.htm)"]
+- id: sea-toungoo-war-captives-manpower
+  unit: country
+  entity: toungoo-dynasty
+  modern: [미얀마]
+  era: 따웅우 왕조
+  from: 1510
+  to: 1599
+  topic: 생업·경제
+  title: 전쟁이 실어 나른 사람과 장인
+  text: "따웅우의 확장은 땅보다 사람을 모으는 전쟁이었다. 초기 지도자 밍기뇨는 몬족 마을을 약탈해 포로와 코끼리·말을 얻어 인력을 늘렸고, 바인나웅은 샨 고원의 타이계 사람들을 끌어들여 아유타야 포위에 쓸 병력을 보태면서 중국 서남부와 해안을 잇는 육로 교역망을 쥐려 했다. 바인나웅은 1564년 승리 뒤 아유타야에 해마다 전투 코끼리 30마리와 은 300티칼을 바치게 했고, 이후 아유타야의 관리·화가·장인과 포로를 바고로 데려갔다. 몬 지역 인력을 통제하지 못한 것이 16세기 말 제국이 무너진 이유 가운데 하나로 꼽힌다."
+  heritage: []
+  sources: ["Pamaree Surakiat, 'Thai-Burmese Warfare during the Sixteenth Century and the Growth of the First Toungoo Empire', Journal of the Siam Society 93 (2005), 69~100쪽"]
+- id: sea-lan-xang-phrabang-buddhism
+  unit: country
+  entity: lan-xang
+  modern: [라오스]
+  era: 란쌍 왕국
+  from: 1354
+  to: 1690
+  topic: 신앙·풍습
+  title: 프라방 불상과 란쌍의 불교
+  text: "란쌍은 1354년 파응움이 비엔티안에서 왕위에 오르며 시작되었고, 1362~68년에는 왕이 받든 불교 방식과 기존 상좌부 전통 사이에 갈등이 있었다. 이 무렵 불교 사절이 들여온 프라방 불상은 왕국의 수호 상징이 되었고, 무앙 수아는 루앙프라방으로 이름이 바뀌었다. 상좌부 불교는 대륙부 대부분에서 지배적인 신앙이 되었다. 왕국은 1478~79년 베트남, 1536년 시암, 1571~1621년 버마의 침입을 막아 냈으나 1690년 왕위 다툼으로 셋으로 갈라졌다."
+  heritage: [wh-479]
+  sources: ["미 의회도서관 Country Studies, Laos(https://countrystudies.us/laos/6.htm)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+- id: sea-malacca-shahbandar-port-law
+  unit: country
+  entity: malacca-sultanate
+  modern: [말레이시아]
+  era: 말라카 술탄국
+  from: 1400
+  to: 1511
+  topic: 생업·경제
+  title: 샤반다르와 법전이 지킨 말라카 항구
+  text: "말라카는 1400년 무렵 세워져 해협 길목에서 아라비아·페르시아·인도·중국 상인을 끌어들였고, 지나는 배에는 통행세를 매겼다. 외국 상인은 네 지구에 나뉘어 살았고 지구마다 샤반다르라는 항만 관리가 감독하며 세금을 거두었다. 『말라카 법전』은 강도·간통·음주를 벌했고 『말라카 해사법』은 선상 다툼과 선장이 먼저 거래할 권리를 정해 이 항구를 다른 곳보다 안전하게 만들었다. 인도 면직물·중국 도자기·군도 향신료가 모이는 이곳에서 말레이어가 해안 교역의 공용어가 되었다."
+  heritage: []
+  sources: ["OpenStax, World History Volume 2, 2.2 The Malacca Sultanate(https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate)", "Peter Sluglett, 'The Spread of Islam in Southeast Asia c. 1275-c. 1625', MEI Insight 55 (싱가포르 국립대 중동연구소, 2012, https://mei.nus.edu.sg/wp-content/uploads/2012/03/Download-Insight-55-Sluglett-HERE2.pdf)"]
+- id: sea-aceh-pepper-route-rivalry
+  unit: country
+  entity: aceh-sultanate
+  modern: [인도네시아]
+  era: 아체 술탄국
+  from: 1496
+  to: 1600
+  topic: 생업·경제
+  title: 말라카를 겨눈 아체의 무슬림 교역
+  text: "아체 술탄국은 1496년 무렵 세워져 인도·중국과의 교역을 좌우하며 포르투갈이 쥔 말라카와 겨루었다. 포르투갈인 토메 피레스는 1512~1515년 말라카에서 북·동부 수마트라의 통치자가 모두 무슬림이라고 적었다. 아체는 조호르·자파라와 함께 또는 홀로 말라카의 요새 아파모사를 여러 번 공격했으나 함락하지 못했고, 이 쟁탈전이 포르투갈을 계속 방어에 묶어 두었다."
+  heritage: []
+  sources: ["Peter Sluglett, 'The Spread of Islam in Southeast Asia c. 1275-c. 1625', MEI Insight 55 (싱가포르 국립대 중동연구소, 2012, https://mei.nus.edu.sg/wp-content/uploads/2012/03/Download-Insight-55-Sluglett-HERE2.pdf)", "미 의회도서관 Country Studies, Indonesia(https://countrystudies.us/indonesia/6.htm)"]
+- id: sea-mataram-inland-java-islam-court
+  unit: country
+  entity: mataram-sultanate
+  modern: [인도네시아]
+  era: 마타람 술탄국
+  from: 1586
+  to: 1700
+  topic: 신앙·풍습
+  title: 자바 내륙 궁정과 이슬람의 만남
+  text: "자바 내륙에서 이슬람은 가장 큰 저항을 만났다. 힌두·불교 궁정에 정교한 의례가 있었고 상업과 상인을 낮게 보는 분위기가 있었기 때문이다. 그러나 상인이 부와 성공을 누리는 모습에서 이슬람이 부·권력과 이어져 받아들여졌고, 개종한 궁정은 화려한 의식을 대체로 남겼다. 1580년대 세나파티가 세운 마타람은 아궁(재위 1613~46)이 1625년 수라바야를 꺾은 뒤 반텐과 바타비아를 뺀 자바 대부분을 아울렀다."
+  heritage: []
+  sources: ["Peter Sluglett, 'The Spread of Islam in Southeast Asia c. 1275-c. 1625', MEI Insight 55 (싱가포르 국립대 중동연구소, 2012, https://mei.nus.edu.sg/wp-content/uploads/2012/03/Download-Insight-55-Sluglett-HERE2.pdf)", "OpenStax, World History Volume 2, 2.2 The Malacca Sultanate(https://openstax.org/books/world-history-volume-2/pages/2-2-the-malacca-sultanate)"]
+- id: sea-voc-settlement-slave-populations
+  unit: country
+  entity: voc
+  modern: [인도네시아, 말레이시아]
+  era: 네덜란드 동인도 회사
+  from: 1650
+  to: 1700
+  topic: 신분·가족
+  title: 회사 거점에 살던 노예들
+  text: "네덜란드 동인도 회사의 동남아 거점에는 많은 노예가 살았다. 1680년대 추산으로 바타비아에 약 2만 6천 명, 암본에 약 1만 600명, 반다에 약 3,700명, 말라카에 약 1,850명(1682), 마카사르에 약 1,500명이 있었고 회사가 직접 소유한 수는 바타비아 1,430명 등 일부였다. 대부분 집안일을 하는 하인이었고 여성은 주로 가사에 쓰였으나 일부는 짐꾼·농사·광산·어업·수공업·장사에서도 일했다. 높은 사망률과 낮은 출산, 해방과 도주로 인구가 불안정해 바타비아만 해마다 1,300~2,600명을 새로 사들였다고 추산된다."
+  heritage: []
+  sources: ["'Slave Trade, Indian Ocean', 『Encyclopedia of Western Colonialism since 1450』(Encyclopedia.com 항목, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/slave-trade-indian-ocean)"]
+- id: sea-later-le-family-inheritance-ancestor-property
+  unit: country
+  entity: later-le-dynasty
+  modern: [베트남]
+  era: 후 레 왕조
+  from: 1460
+  to: 1778
+  topic: 신분·가족
+  title: 제사 재산과 딸의 몫을 둘러싼 레 왕조의 가족 질서
+  text: "후 레 왕조 이후 국가는 신유학 원칙으로 가족을 부계 중심으로 짜려 했고, 『국조형률』(레 법전)과 판결집 『홍덕선정서』에 그 뜻이 드러난다. 법전 388조는 아들이 없을 때만 딸이 제사 재산(향화)을 물려받게 했다. 옛 설은 아들딸 균분 상속이 법과 관행이었다고 보았으나, 역사학자 Nhung Tuyet Tran(2018)은 법전이 균분을 정하지 않았고 18세기 말 유언장에서도 딸이 같은 몫을 받지 못했다고 논증한다. 서평자는 1794년 하노이 인근 마을의 유언에서 딸이 제사 의무를 맡는 대가로 아들과 같은 몫을 받은 사례를 들어 균분과 불균분 두 방식이 함께 있었다고 본다."
+  heritage: []
+  sources: ["Miyazawa Chihiro, 서평 Nhung Tuyet Tran, 『Familial Properties: Gender, State, and Society in Early Modern Vietnam, 1463-1778』(University of Hawai'i Press, 2018), Southeast Asian Studies 8(3) (2019, https://englishkyoto-seas.org/2019/12/vol-8-no-3-book-reviews-miyazawa-chihiro)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+- id: sea-nguyen-women-merchants-wartime-village
+  unit: country
+  entity: nguyen-lords
+  modern: [베트남]
+  era: 응우옌 주
+  from: 1600
+  to: 1778
+  topic: 생업·경제
+  title: 전쟁과 부역 속에서 장사를 이끈 베트남 여성
+  text: "17~18세기 베트남에서는 막·찐·응우옌 세력 사이의 내전과 부역·군역으로 남성이 집을 비운 사이 여성이 농사와 장사를 많이 맡았다. 1602년 코친차이나에서 네덜란드 사절은 수도에서 일부러 온 여성 거상과 후추 값을 놓고 흥정했다. 자본을 모은 여성들은 길·둑·다리·시장을 짓는 데 돈을 댔고, 지역 지도자와 관리는 그 덕을 새긴 비석을 세우고 제사를 약속했으며 이 기부는 남편 친족의 요구에서 재산을 지켜 주는 구실도 했다. 다만 이를 여성의 특별한 권력이나 옛 모계 사회의 흔적으로 보는 데는 반론이 있고, 국가는 부계 가족 질서를 세우려 했다."
+  heritage: []
+  sources: ["Miyazawa Chihiro, 서평 Nhung Tuyet Tran, 『Familial Properties: Gender, State, and Society in Early Modern Vietnam, 1463-1778』(University of Hawai'i Press, 2018), Southeast Asian Studies 8(3) (2019, https://englishkyoto-seas.org/2019/12/vol-8-no-3-book-reviews-miyazawa-chihiro)", "Anthony Reid, 'Women Traders of Southeast Asia', 『History of World Trade Since 1450』(Gale), Encyclopedia.com 항목(https://encyclopedia.com/history/news-wires-white-papers-and-books/women-traders-southeast-asia)"]
+- id: sea-spanish-philippines-galleon-chinese-slave-raids
+  unit: country
+  entity: spanish-philippines
+  modern: [필리핀]
+  era: 스페인령 필리핀
+  from: 1565
+  to: 1815
+  topic: 생업·경제
+  title: 갈레온 항구 마닐라와 남쪽의 노예 습격
+  text: "마닐라와 멕시코를 잇는 갈레온 무역은 1815년 마지막 배가 닿을 때까지 정부 독점으로 운영되었다. 마닐라의 중국인 공동체는 스페인의 차별에 불만이 컸고, 1762년 영국이 마닐라를 점령하자 노동력과 무장 인원을 영국 쪽에 댔다. 한편 남부 무슬림 세력의 습격으로 기독교도 필리핀인 수천 명이 노예로 잡혀 갔고 이 습격은 18세기 후반에도 큰 문제였으며, 필리핀 남부는 17세기 후반 인도양 노예 거래의 한 공급지이기도 했다. 필리핀은 기독교가 다수 신앙이 된 동남아의 드문 곳이다."
+  heritage: []
+  sources: ["미 의회도서관 Country Studies, Philippines(https://countrystudies.us/philippines/5.htm)", "'Slave Trade, Indian Ocean', 『Encyclopedia of Western Colonialism since 1450』(Encyclopedia.com 항목, https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/slave-trade-indian-ocean)", "Barbara Watson Andaya·Leonard Y. Andaya, 『A History of Early Modern Southeast Asia, 1400-1830』(Cambridge University Press, 2015), 서론(https://assets.cambridge.org/97805218/89926/excerpt/9780521889926_excerpt.pdf)"]
+# ── 본 조사 sea-indianized (2026-12-06) ──
+- id: sea-region-wetrice-stilt-villages
+  unit: region
+  era: 초기 국가 시기
+  from: 100
+  to: 900
+  topic: 의식주
+  title: 강가의 논과 높이 지은 집
+  text: "동남아시아 사람들은 물이 닿는 강가와 해안에 먼저 마을을 이루었고, 숲과 산이 길을 막아 이동은 뱃길이 더 쉬웠다. 농민은 물을 댄 논에서 벼를 키우고 빗물을 저수지에 모았으며 언덕에는 계단 논을 팠다. 홍수를 피해 집을 기둥 위에 높이 짓거나 언덕에 지었고, 식사는 물고기·곡물·코코넛이 중심이었다. 계단 논은 여러 가구의 협력이 필요해서 경험 많은 연장자가 마을을 이끄는 경우가 많았을 것으로 본다."
+  heritage: []
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)", "미 의회도서관, Cambodia: A Country Study, 푸난 항 (https://countrystudies.us/cambodia/5.htm)"]
+- id: sea-region-monsoon-sea-trade
+  unit: region
+  era: 초기 국가 시기
+  from: 100
+  to: 900
+  topic: 생업·경제
+  title: 계절풍을 타는 바다 교역
+  text: "6월부터 11월까지는 남서풍이 인도에서 말레이반도로, 12월부터 5월까지는 반대 방향으로 배를 밀어 주어 항해 철이 정해져 있었다. 수마트라는 말라카 해협과 순다 해협 사이에 놓여 중국에서 계절풍을 타고 온 배가 들르는 자연스러운 기항지였다. 해안 항구의 상인·뱃사람과 이들에게 물자를 대는 농민·어민이 교역망을 이루었고, 이 교역을 통해 인도 종교와 문자가 들어왔다. 기원전 300년 무렵부터 동남아 선원이 중국과 거래한 것으로 본다."
+  heritage: []
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)", "EBSCO Research Starters, Srivijaya (https://ebsco.com/research-starters/history/srivijaya)"]
+- id: sea-region-family-women-status
+  unit: region
+  era: 초기 국가 시기
+  from: 100
+  to: 900
+  topic: 신분·가족
+  title: 작은 가족 단위와 여성의 위치
+  text: "동남아의 농민 사회는 인도나 중국처럼 큰 부계 씨족이 아니라 부부와 자녀 중심의 작은 가족 단위가 더 중요했다. 대다수 농민 공동체에서 여성은 유교 사회인 중국보다 지위가 높았고, 중국 기록은 참파에서 여성이 남성보다 높은 지위를 누린다고 적었다. 사제와 왕 계급은 인도 종교가 들어온 뒤에 비로소 뚜렷해졌다고 본다. 푸난 건국 설화에 여왕 류예(소마)가 나오는 것도 이런 사회상과 이어서 볼 수 있다."
+  heritage: []
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)", "EBSCO Research Starters, Funan (https://ebsco.com/research-starters/history/funan)"]
+- id: sea-region-spirits-and-indic-religions
+  unit: region
+  era: 초기 국가 시기
+  from: 300
+  to: 900
+  topic: 신앙·풍습
+  title: 정령 신앙 위에 얹힌 힌두교와 불교
+  text: "곡식·목재·바람·비에 올리는 의례와 조상·정령 숭배는 인도 종교가 들어온 뒤에도 이어졌다. 힌두교와 불교는 300~600년 무렵부터 인도에서 들어와 토착 신앙과 함께 자리 잡았다. 몬·크메르 지역에서는 힌두교와 불교가 갈등 없이 공존했고, 불교는 공식 종교가 된 뒤에도 일상에서는 여러 지역 신들의 숭배를 받아들였다."
+  heritage: []
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)", "미 의회도서관, Thailand: A Country Study, 몬과 크메르 (https://countrystudies.us/thailand/4.htm)"]
+- id: sea-funan-delta-canals-rice
+  unit: country
+  entity: funan
+  modern: [캄보디아, 베트남]
+  era: 푸난
+  from: 100
+  to: 550
+  topic: 생업·경제
+  title: 메콩 삼각주의 물길과 벼농사
+  text: "푸난의 경제는 물고기잡이와 벼농사에 기댔고, 인구는 메콩강과 톤레삽강 아래쪽 강변 마을에 모여 있었다. 내륙의 관개 체계가 쌀 잉여를 낳았다고 하며, 200km가 넘는 운하로 바다를 오가는 배가 시암만까지 닿았다는 설명도 있다. 마을 사이의 이동과 소식 전달은 대부분 물길로 이루어졌다. 5세기에 가장 번성했고 6세기 초부터 내분이 이어졌다."
+  heritage: []
+  sources: ["미 의회도서관, Cambodia: A Country Study, 푸난 (https://countrystudies.us/cambodia/5.htm)", "EBSCO Research Starters, Funan (https://ebsco.com/research-starters/history/funan)"]
+- id: sea-funan-oc-eo-port-trade
+  unit: country
+  entity: funan
+  modern: [캄보디아, 베트남]
+  era: 푸난
+  from: 100
+  to: 550
+  topic: 생업·경제
+  title: 옥에오 항구와 바다 건너온 물건
+  text: "푸난의 으뜸 항구 옥에오(지금의 베트남 땅)에서는 로마·페르시아·인도·그리스 계통의 유물이 나왔다. 푸난은 중국으로 가는 인도 상인들이 들르는 길목이었고, 인도의 상인·사절·바라문이 늘면서 교류가 깊어졌다. 5세기 무렵 푸난은 속국의 조공을 받아 캄보디아 북부·라오스 남부·타이 남부·말레이반도 북부까지 영향을 미쳤다."
+  heritage: []
+  sources: ["미 의회도서관, Cambodia: A Country Study, 푸난 (https://countrystudies.us/cambodia/5.htm)", "OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-funan-liuye-kaundinya-court
+  unit: country
+  entity: funan
+  modern: [캄보디아]
+  era: 푸난
+  from: 100
+  to: 550
+  topic: 신분·가족
+  title: 여왕 류예 설화와 인도식 궁정
+  text: "푸난 건국 설화에서는 인도에서 온 카운디냐가 여왕 류예(소마)와 혼인해 왕조를 열었다고 전한다. 5세기에 이르러 궁정 의례와 정치 제도는 인도식을 따랐고 산스크리트어가 널리 쓰였으며 인도 문자에 바탕한 문자와 마누 법전도 들어왔다. 그러나 카스트 제도는 받아들이지 않았다. 후대 캄보디아에는 푸난의 전통으로 허리에 두르는 옷 삼폿과 나가(뱀신) 전설이 이어진다."
+  heritage: []
+  sources: ["미 의회도서관, Cambodia: A Country Study, 푸난 (https://countrystudies.us/cambodia/5.htm)", "EBSCO Research Starters, Funan (https://ebsco.com/research-starters/history/funan)"]
+- id: sea-champa-port-centers-trade
+  unit: country
+  entity: champa
+  modern: [베트남]
+  era: 참파
+  from: 200
+  to: 900
+  topic: 생업·경제
+  title: 여러 거점이 엮인 참파의 교역
+  text: "참파는 중부 베트남 해안에 자리해 큰 농업 기반이 없었고, 쌀·소금·뿔·백단향을 거래하며 교역으로 이어진 여러 거점으로 이루어져 있었다. 사람들은 기원전 500년 무렵부터 바다로 건너와 인도에서 필리핀까지 장사를 했다고 본다."
+  heritage: []
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-champa-shiva-brahman-spirits
+  unit: country
+  entity: champa
+  modern: [베트남]
+  era: 참파
+  from: 200
+  to: 900
+  topic: 신앙·풍습
+  title: 시바 숭배, 바라문, 토착 정령
+  text: "참파에는 인도에서 바라문 사제 계층과 시바 숭배가 들어왔고 토착 정령 숭배와 함께 이어졌다. 인도 문자는 나뭇잎에 쓰였고 비문은 9세기까지 산스크리트어로 새겼다. 중국 기록은 참파가 여성에게 남성보다 높은 지위를 주었다고 적는다."
+  heritage: []
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-pyu-walled-cities-water
+  unit: country
+  entity: pyu-city-states
+  modern: [미얀마]
+  era: 퓨 도시국가
+  from: -100
+  to: 900
+  topic: 의식주
+  title: 벽돌 성벽 안의 퓨 도시와 물 관리
+  text: "퓨의 가장 큰 도시 시리크세트라는 두꺼운 벽돌 성벽 안에 1,857ha를 감쌌고, 성벽 밖에도 비슷한 넓이의 지역이 있었다. 안쪽에는 방어한 궁성 구역, 성문, 스투파, 사원이 있었고, 성 안팎에 벽돌 언덕이 280곳 가까이 남아 있다. 건조 지대에 자리한 도시들은 물을 끌고 가두는 시설과 함께 발달했고, 시리크세트라에서는 기원전 2세기부터 기원후 9세기까지 물 관리와 도시 발달의 네 단계가 확인된다."
+  heritage: [wh-1444]
+  sources: ["Stargardt 외, 'Early urban archaeology in Southeast Asia: the first evidence for a Pyu habitation site at Sri Ksetra, Myanmar', Antiquity Project Gallery 89(348), 2015 (https://www.cambridge.org/core/product/152AB2032D9CF1EACA26648936879556/core-reader)"]
+- id: sea-pyu-wooden-house-surfaces
+  unit: country
+  entity: pyu-city-states
+  modern: [미얀마]
+  era: 퓨 도시국가
+  from: 450
+  to: 800
+  topic: 의식주
+  title: 시리크세트라의 목조 주거 흔적
+  text: "시리크세트라의 야한다 언덕을 발굴하자 5세기 중반부터 7세기 말(8세기까지 이어졌을 수도 있음)의 다져진 생활 바닥, 조리 흔적, 새끼줄 무늬 토기, 쇠못이 나왔다. 쇠못은 근처에 나무로 지은 건물이 있었음을 가리킨다. 이 도시 안에서 오래 이어진 생활을 보여 주는 미얀마 최초의 층위 기록이다. 이 점은 한 곳의 발굴에 근거하므로 퓨 도시 전체의 모습으로 넓혀 읽지는 않는다."
+  heritage: [wh-1444]
+  sources: ["Stargardt 외, 'Early urban archaeology in Southeast Asia: the first evidence for a Pyu habitation site at Sri Ksetra, Myanmar', Antiquity Project Gallery 89(348), 2015 (https://www.cambridge.org/core/product/152AB2032D9CF1EACA26648936879556/core-reader)"]
+- id: sea-pyu-cremation-urns-buddhism
+  unit: country
+  entity: pyu-city-states
+  modern: [미얀마]
+  era: 퓨 도시국가
+  from: 400
+  to: 800
+  topic: 신앙·풍습
+  title: 화장 항아리와 스투파 곁의 묘지
+  text: "퓨 사람들은 시신을 화장해 항아리에 담았고, 5~7세기 무렵에는 불교 스투파 둘레에, 6~7세기에는 계단식 묘지 구역에 항아리를 모았다. 도장을 찍고 홈을 파 새긴 토기에는 불교와 힌두교 무늬가 함께 보여 인도 종교와의 접촉을 알려 준다. 비슷하게 꾸민 토기가 태국의 드바라바티 유적에서도 나온다."
+  heritage: [wh-1444]
+  sources: ["Stargardt 외, 'Early urban archaeology in Southeast Asia: the first evidence for a Pyu habitation site at Sri Ksetra, Myanmar', Antiquity Project Gallery 89(348), 2015 (https://www.cambridge.org/core/product/152AB2032D9CF1EACA26648936879556/core-reader)", "미 의회도서관, Thailand: A Country Study, 몬과 크메르 (https://countrystudies.us/thailand/4.htm)"]
+- id: sea-dvaravati-mon-theravada
+  unit: country
+  entity: dvaravati
+  modern: [태국]
+  era: 드바라바티
+  from: 600
+  to: 1000
+  topic: 신앙·풍습
+  title: 몬족의 상좌부 불교와 지역 신앙
+  text: "몬족은 푸난이 쇠퇴한 6세기 무렵 옛 푸난 북부에서 드바라바티를 세웠고, 8세기에 스리랑카 선교사가 상좌부 불교를 전했다. 몬족은 이를 열렬히 받아들이고 크메르와 말레이 사람들에게 전했으나, 일상에서는 여러 지역 신 숭배를 흡수했다. 힌두교는 불교 가치가 표현되는 문화적 배경 구실을 했다. 10세기에 앙코르가 드바라바티와 짜오프라야 계곡을 지배했다."
+  heritage: []
+  sources: ["미 의회도서관, Thailand: A Country Study, 몬과 크메르 (https://countrystudies.us/thailand/4.htm)", "Stargardt 외, Antiquity Project Gallery 89(348), 2015 (https://www.cambridge.org/core/product/152AB2032D9CF1EACA26648936879556/core-reader)"]
+- id: sea-srivijaya-palembang-monks
+  unit: area
+  area: "스리위자야(수마트라 팔렘방 일대)"
+  modern: [인도네시아]
+  era: 스리위자야 시기
+  from: 650
+  to: 1000
+  topic: 신앙·풍습
+  title: 팔렘방의 불교 승려들
+  text: "스리위자야는 7세기에 큰 불교 중심지였고, 671년 중국 승려 의정이 인도로 가는 길에 팔렘방(중국 기록의 포서)에서 6개월쯤 머물며 승려가 1,000명이 넘는다고 적었다. 비문은 왕을 종교적 스승, 어쩌면 보살로 보았음을 시사하고 7세기에 이미 밀교의 영향이 있었다. 스리위자야가 불교를 유지하는 동안 마타람의 샤일렌드라 왕가는 시바 신앙으로 돌아섰다."
+  heritage: []
+  sources: ["EBSCO Research Starters, Srivijaya (https://ebsco.com/research-starters/history/srivijaya)", "OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-srivijaya-strait-trade-lord
+  unit: area
+  area: "스리위자야(수마트라·말레이반도 남부)"
+  modern: [인도네시아, 말레이시아]
+  era: 스리위자야 시기
+  from: 670
+  to: 1025
+  topic: 생업·경제
+  title: 해협을 쥔 '산의 군주'
+  text: "스리위자야는 수마트라와 말레이반도 남부를 아울렀고 팔렘방은 무시강 가의 최초 수도로 보인다. 지배자들은 스스로를 '산의 군주'라 부르며 불교를 후원해 말라카 해협과 인도양 교역을 강화했다. 이 교역은 중국·중동·남아시아와 이어졌고, 10~11세기 바닷길 교역에 생긴 문제와 촐라와의 경쟁이 쇠퇴의 한 원인이었다. 해협 항구의 주민 생활은 사료가 적어 많은 부분이 알려져 있지 않다."
+  heritage: []
+  sources: ["EBSCO Research Starters, Srivijaya (https://ebsco.com/research-starters/history/srivijaya)", "OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)"]
+- id: sea-mataram-borobudur-pilgrims
+  unit: country
+  entity: mataram-kingdom
+  modern: [인도네시아]
+  era: 마타람 왕국
+  from: 775
+  to: 860
+  topic: 신앙·풍습
+  title: 보로부두르와 순례객의 공양
+  text: "샤일렌드라 왕들이 중부 자와에 높이 100피트가 넘는 거대한 불교 기념물 보로부두르를 세웠다. 동남아 각지의 순례객들은 점토판과 토기를 공양으로 남겼고, 가까운 곳에서 나온 9세기 난파선은 이슬람 세계와의 교역을 보여 준다. 마타람의 샤일렌드라 왕가는 스리위자야와 달리 시바 신앙으로 돌아섰다는 설명도 있다."
+  heritage: [wh-592]
+  sources: ["OpenStax, 『World History Volume 1』 5.3 Korea, Japan, and Southeast Asia (https://openstax.org/books/world-history-volume-1/pages/5-3-korea-japan-and-southeast-asia)", "EBSCO Research Starters, Srivijaya (https://ebsco.com/research-starters/history/srivijaya)"]

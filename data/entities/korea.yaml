@@ -741,7 +741,7 @@
     - 구석기 시대에는 무리를 이루어 살았고 지도자는 있었으나 계급이 없는 평등 사회였음
     - 기원전 8000년 무렵부터 토기와 간석기를 쓰며 정착한 신석기 시대로 이어짐
     - 고조선은 청동기 시대(기원전 2000~1500년 무렵부터)에 나타남
-  startEvents: [paleolithic]
+  startEvents: []  # 선사 글(paleolithic)은 생활상 블럭으로 옮김(2026-12-06, data/life/)
   endEvents: []
   basis:
     type: national_institution
