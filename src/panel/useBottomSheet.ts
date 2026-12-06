@@ -15,6 +15,12 @@ const keyboardHeld = () => document.documentElement.classList.contains('keyboard
  */
 export type SheetState = 'min' | 'closed' | 'half' | 'open';
 const ORDER: SheetState[] = ['min', 'closed', 'half', 'open'];
+/** 지도의 권역 단추를 펼칠 때 보내는 창 이벤트: 판을 내림 단계로 내린다(2026-12-06, map/WorldMap.tsx) */
+export const SHEET_LOWER_EVENT = 'history-map:sheet-lower';
+/** 권역 단추를 접을 때 보내는 창 이벤트. detail이 true(다른 권역을 고르지 않음)이면 내리기 전 단계로 되돌리고, false면 내림 그대로 둔다 */
+export const SHEET_RESTORE_EVENT = 'history-map:sheet-restore';
+/** 아래 판을 쓰는 화면 폭(styles.css의 휴대폰 @media와 같음) */
+const SHEET_MEDIA = '(max-width: 768px)';
 
 /**
  * 휴대폰 아래 나라 정보 패널을 끌어 올리고 내리는 판(바텀 시트)으로 (2026-10-28, DESIGN.md §6.5).
@@ -153,6 +159,31 @@ export function useBottomSheet(active: boolean, contentKey: unknown, raise = fal
   useEffect(() => {
     if (!halfStep && !raiseRef.current) setState((s) => (s === 'half' ? 'closed' : s));
   }, [halfStep]);
+
+  // 권역 단추를 펼치면 내림으로 내리고, 고르지 않고 접으면 내리기 전 단계로 되돌린다(2026-12-06).
+  // 그사이 손잡이로 다른 단계로 옮겼으면(내림이 아니면) 되돌리지 않는다. PC는 판이 아니므로 하지 않는다
+  const stateRef = useRef(state);
+  stateRef.current = state;
+  const loweredFrom = useRef<SheetState | null>(null);
+  useEffect(() => {
+    if (!active) return;
+    const onLower = () => {
+      if (!window.matchMedia(SHEET_MEDIA).matches || stateRef.current === 'min') return;
+      loweredFrom.current = stateRef.current;
+      setState('min');
+    };
+    const onRestore = (e: Event) => {
+      const back = loweredFrom.current;
+      loweredFrom.current = null;
+      if (back && (e as CustomEvent<boolean>).detail && stateRef.current === 'min') setState(back);
+    };
+    window.addEventListener(SHEET_LOWER_EVENT, onLower);
+    window.addEventListener(SHEET_RESTORE_EVENT, onRestore);
+    return () => {
+      window.removeEventListener(SHEET_LOWER_EVENT, onLower);
+      window.removeEventListener(SHEET_RESTORE_EVENT, onRestore);
+    };
+  }, [active]);
 
   // 검색창을 누르면 펼친 판을 접는다(검색 결과가 패널에 가리지 않게)
   useEffect(() => {

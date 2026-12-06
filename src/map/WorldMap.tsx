@@ -28,6 +28,7 @@ import {
 import { focusTarget, isRelic, placeActive } from '../lib/events.ts';
 import { inRegion, moveYearOf, onMapAt, shownAt, useHeritage, type Heritage } from '../heritage/heritage.ts';
 import { useWarShapes } from '../data/warShapes.ts';
+import { SHEET_LOWER_EVENT, SHEET_RESTORE_EVENT } from '../panel/useBottomSheet.ts';
 import { apartFrom } from '../lib/apartColor.ts';
 import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
@@ -243,7 +244,10 @@ export default function WorldMap({ data }: { data: StaticData }) {
   const [regionsClosing, setRegionsClosing] = useState(false);
   const regionsRef = useRef<HTMLDivElement>(null);
   const regionsTimer = useRef(0);
-  const closeRegions = useCallback(() => {
+  // 휴대폰에서 권역 단추를 펼치면 아래 나라 정보 판을 내림 단계로 내리고(펼친 단추가 판에 가리지 않게), 다른 권역을 고르지 않고 접으면
+  // 원래 높이로 되돌린다(2026-12-06 운영자 지시). 판(panel/useBottomSheet.ts)에 창 이벤트로 알린다. 전쟁 보기의 전역 단추에는 하지 않는다
+  const closeRegions = useCallback((restoreSheet = true) => {
+    window.dispatchEvent(new CustomEvent(SHEET_RESTORE_EVENT, { detail: restoreSheet }));
     window.clearTimeout(regionsTimer.current);
     setRegionsClosing(true);
     regionsTimer.current = window.setTimeout(() => {
@@ -252,15 +256,17 @@ export default function WorldMap({ data }: { data: StaticData }) {
     }, REGIONS_CLOSE_MS);
   }, []);
   useEffect(() => () => window.clearTimeout(regionsTimer.current), []);
-  const pickRegion = (choose: () => void) => {
+  /** changed: 지금과 다른 권역(전역)을 고르는 단추인지. 지금 권역 단추를 다시 눌러 접으면 고르지 않은 것으로 보고 판을 되돌린다 */
+  const pickRegion = (choose: () => void, changed: boolean) => {
     // 접혀 있거나 접히는 중이면 (다시) 펼친다
     if (!regionsOpen || regionsClosing) {
       window.clearTimeout(regionsTimer.current);
       setRegionsClosing(false);
       setRegionsOpen(true);
+      if (!war) window.dispatchEvent(new Event(SHEET_LOWER_EVENT));
       return;
     }
-    closeRegions();
+    closeRegions(!changed);
     choose();
   };
   useEffect(() => {
@@ -766,6 +772,13 @@ export default function WorldMap({ data }: { data: StaticData }) {
   // 처음 화면(동아시아)과 창 크기가 바뀐 뒤에도 맞춘다
   useEffect(() => followRegion(), [followRegion]);
 
+  // 시간이 걸리는 움직임(이동 애니메이션·멈춘 뒤 다시 그리기)은 시작할 때의 함수가 아니라 늘 최신 그리기 함수를 부른다(2026-12-06).
+  // 전에는 시작할 때의 draw를 0.5초 내내 썼다. 그래서 전쟁 보기를 처음 열 때 움직이는 사이에 전쟁 도형(wars/<id>.json)이 도착하면,
+  // 도형으로 그린 화면을 옛 draw가 다시 덮었다. 멈춘 뒤의 마지막 그리기도 옛 함수라 전선 없이 남았다(사건 블럭의 "전선 보기"로 처음 들어갈 때만)
+  const latest = useRef({ draw, requestDraw, followRegion });
+  useLayoutEffect(() => {
+    latest.current = { draw, requestDraw, followRegion };
+  });
   const setMoving = useCallback(
     (moving: boolean) => {
       window.clearTimeout(settleTimer.current);
@@ -775,11 +788,11 @@ export default function WorldMap({ data }: { data: StaticData }) {
       }
       settleTimer.current = window.setTimeout(() => {
         movingRef.current = false;
-        requestDraw();
-        followRegion();
+        latest.current.requestDraw();
+        latest.current.followRegion();
       }, SETTLE_MS);
     },
-    [requestDraw, followRegion],
+    [],
   );
 
   /** d3-zoom 내부 배율을 현재 시점과 맞춘다 (버튼으로 시점을 바꾼 뒤) */
@@ -1002,7 +1015,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
         });
         // 세계가 화면보다 좁을 때의 가로 위치도 부드럽게 가운데로
         viewRef.current = constrain(size, s0, { ...next, dx: startView.dx * (1 - e) });
-        draw();
+        latest.current.draw();
         if (t < 1) animation.current = requestAnimationFrame(step);
         else {
           flying.current = false;
@@ -1012,7 +1025,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
       };
       animation.current = requestAnimationFrame(step);
     },
-    [size, s0, draw, setMoving, syncZoom],
+    [size, s0, setMoving, syncZoom],
   );
   // 나라 정보 판의 높이가 바뀌면(내림 ↔ 접힘, 이름란 높이 변화) 그에 맞춰 지도를 옮긴다(2026-11-26).
   // 판이 가리는 높이(.app의 --sheet-cover)가 바뀌는 것을 지켜보다가, 판이 움직이는 시간(0.22초) 동안 가린 높이를 새 값까지 바꿔 가며 시점을 다시 맞춘다.
@@ -1045,7 +1058,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
         const e = t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
         coverRef.current = from + (next - from) * e;
         viewRef.current = constrain(size, s0, viewRef.current);
-        draw();
+        latest.current.draw();
         if (t < 1) raf = requestAnimationFrame(step);
         else setMoving(false);
       };
@@ -1057,7 +1070,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
       cancelAnimationFrame(raf);
       coverRef.current = target;
     };
-  }, [size, s0, draw, requestDraw, setMoving]);
+  }, [size, s0, requestDraw, setMoving]);
   // 전쟁 보기를 열면 전쟁 지역으로 확대하고, 닫으면 들어오기 전 위치로 돌아간다
   const beforeWar = useRef<View | null>(null);
   useEffect(() => {
@@ -1329,7 +1342,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
               pickRegion(() => {
                 chooseRegion('all');
                 animateTo({ lon: viewRef.current.lon, lat: 0, k: MIN_ZOOM });
-              })
+              }, regionFilter !== 'all')
             }
           >
             <span className="ui-bg" aria-hidden="true" />
@@ -1337,7 +1350,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
           </button>
           {/* 권역 열 개(2026-11-21): 순서는 regions.ts REGION_BUTTONS, 누르면 그 권역의 focus(없으면 bounds)로 옮긴다 */}
           {REGION_BUTTONS.map((id, i) => (
-            <button key={id} type="button" aria-pressed={regionFilter === id} style={{ '--i': REGION_BUTTONS.length - 1 - i } as CSSProperties} onClick={() => pickRegion(() => chooseRegion(id))}>
+            <button key={id} type="button" aria-pressed={regionFilter === id} style={{ '--i': REGION_BUTTONS.length - 1 - i } as CSSProperties} onClick={() => pickRegion(() => chooseRegion(id), regionFilter !== id)}>
               <span className="ui-bg" aria-hidden="true" />
               {REGION_FILTER_INFO[id].short}
             </button>
@@ -1356,7 +1369,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
               type="button"
               aria-pressed={t.id === theater.id}
               style={{ '--i': war.theaters.length - 1 - i } as CSSProperties}
-              onClick={() => pickRegion(() => (t.id === theater.id ? undefined : enterWar(war.id, t.id, entryYear(t, year), null)))}
+              onClick={() => pickRegion(() => (t.id === theater.id ? undefined : enterWar(war.id, t.id, entryYear(t, year), null)), t.id !== theater.id)}
             >
               <span className="ui-bg" aria-hidden="true" />
               {t.name}

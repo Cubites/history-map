@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import type { LoadedEntity, StaticData } from '../data/staticData.ts';
 import { focusTarget, isEraText } from '../lib/events.ts';
-import { prehistoryStage } from '../lib/year.ts';
+import { barEndYear, prehistoryStage } from '../lib/year.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
-import { useAppStore, type HeritageMakerFilter, type HeritageOwnTab, type HeritageTab } from '../store/useAppStore.ts';
+import { useAppStore, type HeritageMakerFilter, type HeritageTab } from '../store/useAppStore.ts';
 import { CountryList } from '../panel/CountryList.tsx';
 import { Sentences, splitSentences } from '../panel/aboutText.tsx';
 import { scrollToPanelTop } from '../panel/scrollUnderHeader.ts';
@@ -41,10 +41,6 @@ const MAKER_FILTERS: [HeritageMakerFilter, string][] = [
 /** 빈 목록 안내 글의 끝: 필터를 걸었으면 "국가유산 가운데 '만든 나라 없음'에 드는 것이 없습니다" */
 const MAKER_EMPTY: Record<HeritageMakerFilter, string> = { all: '국가유산이', made: "국가유산 가운데 '만든 나라 있음'에 드는 것이", none: "국가유산 가운데 '만든 나라 없음'에 드는 것이" };
 
-const OWN_TABS: [HeritageOwnTab, string][] = [
-  ['held', '가진 국가유산'],
-  ['own', '이 나라의 국가유산'],
-];
 
 /** 목록 제목의 시간 글: 선사 단계면 단계 이름, 아니면 100년 구간(예: 1500–1599년) */
 function spanLabel(year: number, start: number) {
@@ -64,7 +60,12 @@ export function HeritageBrowser({ data }: { data: StaticData }) {
   const setMaker = useAppStore((s) => s.setHeritageMaker);
   const all = useHeritage(data);
   const start = data.timeline.range[0];
-  const shown = useMemo(() => all.filter((h) => inRegion(h, regionFilter) && shownAt(h, year, start)), [all, regionFilter, year, start]);
+  // 연도 막대 오른쪽 끝 해부터는 권역의 국가유산을 시기와 상관없이 모두 보인다(2026-12-06 운영자 지시). 세계 전체는 그대로 100년 구간만
+  const whole = year >= barEndYear(data.timeline.range) && regionFilter !== 'all';
+  const shown = useMemo(
+    () => all.filter((h) => inRegion(h, regionFilter) && (whole || shownAt(h, year, start))),
+    [all, regionFilter, year, start, whole],
+  );
   const where = regionFilter === 'all' ? '세계' : REGION_FILTER_INFO[regionFilter].short;
   const span = spanLabel(year, start);
   return (
@@ -81,7 +82,8 @@ export function HeritageBrowser({ data }: { data: StaticData }) {
         <HeritageList
           data={data}
           items={maker === 'all' ? shown : shown.filter((h) => (maker === 'none') === h.stateless)}
-          title={`${span} ${where}의 국가유산`}
+          whole={whole}
+          title={whole ? `${where}의 국가유산 전체` : `${span} ${where}의 국가유산`}
           filter={
             <div className="heritage-filter" role="radiogroup" aria-label="만든 나라로 거르기">
               {MAKER_FILTERS.map(([key, label]) => (
@@ -92,7 +94,11 @@ export function HeritageBrowser({ data }: { data: StaticData }) {
               ))}
             </div>
           }
-          empty={`${regionFilter === 'all' ? '' : `${REGION_FILTER_INFO[regionFilter].label} 권역에는 `}이 ${year < start ? '단계' : '구간'}에 제작이 시작된 ${MAKER_EMPTY[maker]} 없습니다.`}
+          empty={
+            whole
+              ? `${REGION_FILTER_INFO[regionFilter].label} 권역에는 ${MAKER_EMPTY[maker]} 없습니다.`
+              : `${regionFilter === 'all' ? '' : `${REGION_FILTER_INFO[regionFilter].label} 권역에는 `}이 ${year < start ? '단계' : '구간'}에 제작이 시작된 ${MAKER_EMPTY[maker]} 없습니다.`
+          }
         />
       )}
       {tab === 'life' && <LifeText data={data} />}
@@ -101,51 +107,53 @@ export function HeritageBrowser({ data }: { data: StaticData }) {
 }
 
 /**
- * 나라를 골랐을 때(국가유산 모드): 그 나라의 "가진 국가유산"(지금 가진 것)과 "이 나라의 국가유산"(귀속되는 것·만든 것)을 탭으로 따로 본다.
- * 둘 다 보는 해의 100년 구간(선사는 단계)에 제작이 시작된 것만. 고른 나라의 목록이라 권역 고르기는 걸지 않는다(사건 목록과 같음)
+ * 나라를 골랐을 때(국가유산 모드): 그 나라가 지금 가진 국가유산 한 목록.
+ * 귀속 나라로 거르던 "이 나라의 국가유산" 탭은 2026-12-06 운영자 지시로 없앴다(세계유산은 모두 옮길 수 없는 건물·유적이라 서 있는 나라와 같고, 귀속 칸이 비어 늘 0건이었음).
+ * 연도 막대 오른쪽 끝 해부터는 "보유 중인 국가유산"으로 시기와 상관없이 모두, 그 앞 해는 보는 해의 100년 구간(선사는 단계)에 제작이 시작된 것만.
+ * 고른 나라의 목록이라 권역 고르기는 걸지 않는다(사건 목록과 같음)
  */
 export function CountryHeritage({ data, entity }: { data: StaticData; entity: LoadedEntity }) {
-  const tab = useAppStore((s) => s.heritageOwnTab);
-  const setTab = useAppStore((s) => s.setHeritageOwnTab);
   const year = useAppStore((s) => s.year);
   const all = useHeritage(data);
   const start = data.timeline.range[0];
+  const now = year >= barEndYear(data.timeline.range);
   const items = useMemo(
-    () =>
-      all.filter(
-        (h) =>
-          shownAt(h, year, start) &&
-          (tab === 'held'
-            ? h.presentCountries.includes(entity.id)
-            : h.madeBy === entity.id || (h.attribution !== 'unknown' && h.attributedTo.includes(entity.id))),
-      ),
-    [all, year, start, tab, entity.id],
+    () => all.filter((h) => h.presentCountries.includes(entity.id) && (now || shownAt(h, year, start))),
+    [all, year, start, now, entity.id],
   );
-  const span = spanLabel(year, start);
   return (
     <section className="heritage-browser heritage-country">
-      <div className="tab-row heritage-tabs" role="tablist">
-        {OWN_TABS.map(([key, label]) => (
-          <button key={key} type="button" role="tab" aria-selected={tab === key} className={tab === key ? 'tab on' : 'tab'} onClick={() => setTab(key)}>
-            {label}
-          </button>
-        ))}
-      </div>
       <HeritageList
         data={data}
         items={items}
-        title={`${span} ${tab === 'held' ? '가진 국가유산' : '이 나라의 국가유산'}`}
+        whole={now}
+        title={now ? '보유 중인 국가유산' : `${spanLabel(year, start)} 가진 국가유산`}
         empty={
-          tab === 'held'
-            ? `이 ${year < start ? '단계' : '구간'}에 제작이 시작된 국가유산 가운데 ${entity.names.ko}에 있는 것이 없습니다.`
-            : `이 ${year < start ? '단계' : '구간'}에 제작이 시작된 ${entity.names.ko}의 국가유산이 없습니다.`
+          now
+            ? `${entity.names.ko}에 있는 국가유산이 없습니다.`
+            : `이 ${year < start ? '단계' : '구간'}에 제작이 시작된 국가유산 가운데 ${entity.names.ko}에 있는 것이 없습니다.`
         }
       />
     </section>
   );
 }
 
-function HeritageList({ data, items, title, empty, filter }: { data: StaticData; items: Heritage[]; title: string; empty: string; filter?: ReactNode }) {
+/** whole: 시기와 상관없이 모두 보이는 목록(연도 막대 오른쪽 끝 해). 이때는 줄을 눌러도 해를 옮기지 않고, 펼친 줄의 "이 시기로 이동"으로 옮긴다 */
+function HeritageList({
+  data,
+  items,
+  title,
+  empty,
+  filter,
+  whole = false,
+}: {
+  data: StaticData;
+  items: Heritage[];
+  title: string;
+  empty: string;
+  filter?: ReactNode;
+  whole?: boolean;
+}) {
   return (
     <div className="heritage-list">
       <h3>
@@ -157,7 +165,7 @@ function HeritageList({ data, items, title, empty, filter }: { data: StaticData;
       ) : (
         <ol className="event-list">
           {items.map((h) => (
-            <HeritageItem key={h.id} heritage={h} data={data} />
+            <HeritageItem key={h.id} heritage={h} data={data} whole={whole} />
           ))}
         </ol>
       )}
@@ -168,9 +176,10 @@ function HeritageList({ data, items, title, empty, filter }: { data: StaticData;
 /**
  * 국가유산 한 줄. 접혀 있을 때는 시기(표기 글, 사건의 연도 자리)와 이름, 만든 나라가 있으면 그 나라.
  * 누르면 펼치고(store.heritageId) 그 유산을 만든 시대(이동할 해)와 원래 자리로 지도를 옮긴다. 펼친 줄을 다시 누르면 접는다.
+ * 전체 목록(whole, 연도 막대 오른쪽 끝 해)에서는 해를 옮기지 않고 자리만 옮긴다 — 해는 펼친 줄의 "이 시기로 이동"으로(2026-12-06 운영자 지시).
  * 귀속 구분은 블럭 왼쪽 띠의 색·모양으로 가른다(.heritage-attr-*)
  */
-function HeritageItem({ heritage: h, data }: { heritage: Heritage; data: StaticData }) {
+function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: StaticData; whole: boolean }) {
   const expanded = useAppStore((s) => s.heritageId === h.id);
   const current = useAppStore((s) => inMaking(h, s.year));
   const openHeritage = useAppStore((s) => s.openHeritage);
@@ -216,7 +225,7 @@ function HeritageItem({ heritage: h, data }: { heritage: Heritage; data: StaticD
     }
     openHeritage(h.id);
     const y = moveYearOf(h, data.timeline.range[0]);
-    if (y !== null && y !== useAppStore.getState().year) setYear(y);
+    if (!whole && y !== null && y !== useAppStore.getState().year) setYear(y);
     if (h.origin?.at) focusPoint(h.origin.at);
     else if (h.madeBy) focusMap(h.madeBy);
   };
@@ -246,7 +255,7 @@ function HeritageItem({ heritage: h, data }: { heritage: Heritage; data: StaticD
         </span>
         <span className="event-toggle" aria-hidden="true">{expanded ? '▴' : '▾'}</span>
       </div>
-      {expanded && <HeritageDetails heritage={h} data={data} />}
+      {expanded && <HeritageDetails heritage={h} data={data} whole={whole} />}
     </li>
   );
 }
@@ -255,10 +264,11 @@ const placeText = (p: HeritagePlace) => (p.at ? p.name : `${p.name} (좌표 없�
 const samePlace = (a: HeritagePlace, b: HeritagePlace) => a === b || (a.name === b.name && a.at?.[0] === b.at?.[0] && a.at?.[1] === b.at?.[1]);
 
 /** 펼친 줄의 나머지 정보. 자료에 없는 칸은 줄을 그리지 않는다 */
-function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: StaticData }) {
+function HeritageDetails({ heritage: h, data, whole }: { heritage: Heritage; data: StaticData; whole: boolean }) {
   const selectFocus = useAppStore((s) => s.selectFocus);
-  const select = useAppStore((s) => s.select);
-  const setTab = useAppStore((s) => s.setHeritageTab);
+  const setYear = useAppStore((s) => s.setYear);
+  // 전체 목록에서만: 그 유산을 만든 시대(이동할 해)로 옮기는 링크. 해를 모르면 두지 않는다
+  const moveYear = whole ? moveYearOf(h, data.timeline.range[0]) : null;
   const name = (id: string) => data.entities.get(id)?.names.ko ?? id;
   const sentences = h.summary ? splitSentences(h.summary) : [];
   const related = h.relatedEvents.flatMap((id) => data.events.find((e) => e.id === id) ?? []);
@@ -314,7 +324,8 @@ function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: Stat
           ))}
         </ol>
       )}
-      {(related.length > 0 || h.lifeTextId) && (
+      {/* 링크 줄: 관련 사건, 그 아래 "이 시기로 이동"(전체 목록에서만). 예전 "이 무렵의 생활" 링크 자리이고, 그 링크는 2026-12-06 운영자 지시로 없앴다 */}
+      {(related.length > 0 || moveYear !== null) && (
         <ul className="tab-events heritage-links">
           {related.map((e) => (
             <li key={e.id}>
@@ -323,17 +334,10 @@ function HeritageDetails({ heritage: h, data }: { heritage: Heritage; data: Stat
               </button>
             </li>
           ))}
-          {h.lifeTextId && (
+          {moveYear !== null && (
             <li>
-              <button
-                type="button"
-                className="link-button"
-                onClick={() => {
-                  select(null);
-                  setTab('life');
-                }}
-              >
-                이 무렵의 생활 →
+              <button type="button" className="link-button" onClick={() => setYear(moveYear)}>
+                이 시기로 이동 →
               </button>
             </li>
           )}

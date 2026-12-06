@@ -290,7 +290,7 @@ export function EventPanel({ data }: { data: StaticData }) {
       )}
 
       {/* 2026-10-28: '이 시기의 전쟁'(고른 나라가 참전한 전쟁 목록)은 지도 왼쪽 위 "주요 전쟁" 목록과 겹쳐 없앰 */}
-      {/* 국가유산 모드(2026-12-04): 사건 목록 대신 그 나라의 "가진 국가유산"·"이 나라의 국가유산". 선사 시대 항목은 지금처럼 유물·유적 목록 */}
+      {/* 국가유산 모드(2026-12-04): 사건 목록 대신 그 나라의 "가진(보유 중인) 국가유산" 목록. 선사 시대 항목은 지금처럼 유물·유적 목록 */}
       {heritageMode && !relicMode ? (
         <CountryHeritage key={`heritage:${entity.id}`} data={data} entity={entity} />
       ) : (

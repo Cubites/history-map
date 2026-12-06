@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { LoadedEntity, LoadedEvent, StaticData } from '../data/staticData.ts';
-import { isEraText, isRelic } from '../lib/events.ts';
+import { isRelic } from '../lib/events.ts';
 import { isAlive, prehistoryStage } from '../lib/year.ts';
 import type { LonLat } from '../schema/index.ts';
 import { REGION_FILTERS, REGION_FILTER_INFO, unitsOf, type RegionFilter, type RegionFilterUnit } from '../schema/regions.ts';
@@ -81,8 +81,6 @@ export interface Heritage {
   sources: HeritageSource[];
   /** 설명 글(있으면 펼친 줄에 보인다) */
   summary?: string;
-  /** "이 무렵의 생활" 글(사건 자료의 tags era) id. 있으면 펼친 줄에 생활상 탭으로 가는 링크 */
-  lifeTextId?: string;
 }
 
 // ── 100년 구간 (2.1.1 "시간 단위") ─────────────────────────
@@ -206,7 +204,7 @@ function countriesOf(names: string[], index: Map<string, LoadedEntity>) {
 }
 
 /** 선사 relic 사건 → 국가유산 (어댑터). 나라 없는 유산이고, 보이는 단계는 시작한 단계(year)뿐이다 */
-function relicToHeritage(event: LoadedEvent, data: StaticData, index: Map<string, LoadedEntity>, unesco: Map<string, UnescoSite>): Heritage {
+function relicToHeritage(event: LoadedEvent, index: Map<string, LoadedEntity>, unesco: Map<string, UnescoSite>): Heritage {
   const whId = event.id.match(/^pre-wh-(\d+)$/)?.[1] ?? Object.entries(RELIC_OF_UNESCO).find(([, id]) => id === event.id)?.[0];
   const site = whId ? unesco.get(whId) : undefined;
   // 지금 있는 나라: 세계유산 자료가 있으면 그 나라, 없으면 이름 끝 괄호(예: "쇼베 동굴 (프랑스)"), 한국 자료는 대한민국
@@ -220,7 +218,6 @@ function relicToHeritage(event: LoadedEvent, data: StaticData, index: Map<string
   const kind: HeritageKind = RELIC_OBJECTS.has(event.id) ? 'object' : 'site';
   const origin = place ? { name: place.name, at } : null;
   const stage = prehistoryStage(event.year).year;
-  const life = data.events.find((e) => isEraText(e) && e.year === stage);
   return {
     id: event.id,
     name: event.title.ko,
@@ -243,7 +240,6 @@ function relicToHeritage(event: LoadedEvent, data: StaticData, index: Map<string
     relatedEvents: [],
     sources: [...event.sources.map((label) => ({ label })), ...(whId ? [{ label: '유네스코 세계유산 목록', url: whcUrl(whId) }] : [])],
     summary: event.summary.ko,
-    lifeTextId: life?.id,
   };
 }
 
@@ -258,7 +254,6 @@ function unescoToHeritage(site: UnescoSite, data: StaticData, index: Map<string,
   const pointUnit = units.length === 0 && site.at ? unitOfPoint(site.at) : undefined;
   const firstBlock = centuryBlock(data.timeline.range[0])[0];
   const stage = site.period && site.period.from < firstBlock ? prehistoryStage(site.period.from).year : null;
-  const life = stage !== null ? data.events.find((e) => isEraText(e) && e.year === stage) : undefined;
   const origin = { name: site.representative ? `${site.ko} (연속 유산의 대표 자리)` : site.ko, at: site.at };
   return {
     id: `wh-${site.id}`,
@@ -283,7 +278,6 @@ function unescoToHeritage(site: UnescoSite, data: StaticData, index: Map<string,
       ...(site.links.ko ? [{ label: '위키백과', url: site.links.ko }] : []),
       ...(site.links.en ? [{ label: '위키백과(영어)', url: site.links.en }] : []),
     ],
-    lifeTextId: life?.id,
   };
 }
 
@@ -292,7 +286,7 @@ function buildHeritage(data: StaticData, sites: UnescoSite[]): Heritage[] {
   const byId = new Map(sites.map((s) => [s.id, s]));
   const relics = data.events.filter(isRelic);
   const relicIds = new Set(relics.map((e) => e.id));
-  const list = relics.map((e) => relicToHeritage(e, data, index, byId));
+  const list = relics.map((e) => relicToHeritage(e, index, byId));
   for (const site of sites) {
     // 선사 자료와 같은 세계유산은 선사 자료 쪽 한 건만 둔다
     if (relicIds.has(`pre-wh-${site.id}`) || relicIds.has(RELIC_OF_UNESCO[site.id] ?? '')) continue;

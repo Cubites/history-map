@@ -10,8 +10,6 @@ export type MapMode = 'events' | 'heritage';
 export type HeritageTab = 'countries' | 'heritage' | 'life';
 /** 국가유산 탭 맨 위의 필터: 전체 / 만든 나라 있음 / 만든 나라 없음(2026-12-04 운영자 결정 — 전에는 '나라 없는 유산' 탭을 따로 두었음) */
 export type HeritageMakerFilter = 'all' | 'made' | 'none';
-/** 국가유산 모드에서 나라를 골랐을 때의 두 목록: 가진 국가유산 / 이 나라의 국가유산 (2.1.1 "나라마다 목록 둘") */
-export type HeritageOwnTab = 'held' | 'own';
 
 interface AppState {
   year: number;
@@ -79,9 +77,6 @@ interface AppState {
   /** 국가유산 탭의 필터. 처음은 '전체' */
   heritageMaker: HeritageMakerFilter;
   setHeritageMaker: (filter: HeritageMakerFilter) => void;
-  /** 국가유산 모드에서 고른 나라의 목록 탭 */
-  heritageOwnTab: HeritageOwnTab;
-  setHeritageOwnTab: (tab: HeritageOwnTab) => void;
   /**
    * 고른(목록에서 펼친) 국가유산 id (heritage/heritage.ts의 Heritage.id — 선사 자료는 사건 id, 세계유산 시험 자료는 wh-<번호>).
    * 지도 자리 표시(다음 조각)도 이 값으로 고른 유산을 강조하면 된다. 해를 옮겨도 풀리지 않는다(누르면 그 유산의 해로 옮기므로)
@@ -214,7 +209,6 @@ export const useAppStore = create<AppState>((set) => ({
             frontDate: null,
             heritageTab: 'heritage',
             heritageMaker: 'all',
-            heritageOwnTab: 'held',
             heritageId: null,
           },
     ),
@@ -233,8 +227,6 @@ export const useAppStore = create<AppState>((set) => ({
   setHeritageTab: (heritageTab) => set({ heritageTab }),
   heritageMaker: 'all',
   setHeritageMaker: (heritageMaker) => set({ heritageMaker }),
-  heritageOwnTab: 'held',
-  setHeritageOwnTab: (heritageOwnTab) => set({ heritageOwnTab }),
   heritageId: null,
   openHeritage: (heritageId) => set({ heritageId }),
   pointFocus: null,

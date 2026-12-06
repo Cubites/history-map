@@ -85,6 +85,15 @@ export function clampYear(year: number, [start, end]: [number, number]): number 
   return Math.min(end, Math.max(start, year));
 }
 
+/**
+ * 연도 막대를 오른쪽 끝으로 끌었을 때 고르는 해(timeline/MapYearControls.tsx의 끌기 계산과 같음: 10년 단위로 반올림).
+ * 자료의 끝 해(range[1], 2026)가 아니라 그 10년대의 첫 해(2020)다. 국가유산 모드의 "오른쪽 끝 해부터" 규칙이 쓴다
+ */
+export function barEndYear(range: [number, number]): number {
+  const [min, max] = [decadeOf(range[0]), decadeOf(range[1])];
+  return clampYear(min + Math.round((max - min) / 10) * 10, range);
+}
+
 export function isAlive(entity: { from: number; to: number | null }, year: number): boolean {
   return entity.from <= year && (entity.to === null || year <= entity.to);
 }

@@ -1342,12 +1342,12 @@ button {
 }
 
 /* 국가유산 모드의 정보창(2026-12-04, 사본 시험 — heritage/HeritagePanel.tsx).
-   나라를 고르지 않았을 때 나라 목록 자리의 탭 셋(나라·국가유산·생활상, 국가유산 탭 맨 위에 만든 나라 필터), 나라를 골랐을 때 사건 목록 자리의 탭 둘(가진 국가유산·이 나라의 국가유산).
+   나라를 고르지 않았을 때 나라 목록 자리의 탭 셋(나라·국가유산·생활상, 국가유산 탭 맨 위에 만든 나라 필터), 나라를 골랐을 때 사건 목록 자리의 가진(보유 중인) 국가유산 목록.
    탭은 나라 상세정보 탭(.tab-row)과 같은 모양, 목록 줄은 사건 블럭(.event*)을 다시 쓴다 */
 :root { --heritage-disputed: #c9792b; }
 .heritage-browser { margin-top: 4px; }
 .heritage-country { margin-top: 18px; }
-/* 휴대폰 폭에서 탭 이름(가진 국가유산 등)이 넘치면 낱말 단위로 두 줄 */
+/* 휴대폰 폭에서 탭 이름이 넘치면 낱말 단위로 두 줄 */
 .heritage-tabs .tab { padding: 6px 2px; word-break: keep-all; line-height: 1.35; }
 .heritage-list h3 { margin: 12px 0 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
 /* 만든 나라 필터(2026-12-04): 목록 제목 아래 한 줄에 슬롯(알약) 모양 셋. 고른 것은 유산 색으로 채운다.
