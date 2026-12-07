@@ -1,0 +1,142 @@
+# 스페인 내전 (DESIGN.md §4.5). 2026-12-07 작업 war-sc
+# 전역 하나: main(스페인 — 이베리아반도·발레아레스 제도·스페인령 모로코 북부).
+# 그리는 법: 장면마다 공화파 진영 = 공화파 지대 경유점 다각형 ∩ 바탕 − 그 안에서 버틴 국민파 거점, 국민파 진영 = 바탕 − 공화파(두 진영이 바탕을 겹침 없이 나눔).
+#   바탕은 그해 스페인(본토·발레아레스·카나리아·세우타·멜리야)과 스페인령 모로코를 합친 것이다. 공화파 지대 경계는 개설서 전황도 수준 어림.
+#   스페인령 모로코·카나리아 제도·마요르카는 모든 장면에서 국민파. 카나리아 제도는 전역 범위에서 멀리 떨어져 빌드가 진영 덩어리를 범위 상자로 자를 때 빠지므로
+#   전쟁 보기에서는 빈 땅으로 보인다(평소 지도는 스페인 그대로).
+# 외국 지원(독일 콘도르 군단·이탈리아 의용군·소련 무기·국제 여단)은 진영 색으로 칠하지 않는다. 그 나라들은 참전국에 넣지 않고 전투 설명에만 적었다.
+# 점령 geojson(spanish-civil-war/<날짜>-<진영>.geojson)은 생성기 scripts/wars/spanish-civil-war/gen.mjs가 만든다(npm run gen:wars).
+#   지명 좌표는 위키백과 API(en·es)로 받았고, 전선은 위키백과 각 전투 문서의 점령 날짜와 앤터니 비버 『스페인 내전』 부도로 어림했다.
+#   1939-04-01 장면은 공화파 땅이 없어 국민파 지역 하나만 둔다.
+# 연 단위 영토는 해 끝 모습이지만 이 기간 스페인 국경은 바뀌지 않았고, 바탕을 두 진영이 모두 덮으므로 화면에는 차이가 없다.
+# 날짜는 양력.
+
+id: spanish-civil-war
+name: 스페인 내전
+calendar: gregorian
+# 공화파는 빨강, 국민파는 짙은 회색(이웃 프랑스·프랑스령 모로코의 파랑, 스페인 평소 노랑, 포르투갈 초록과 갈리게)
+factions:
+  - { id: republican, name: 공화파, entity: spanish-republic-faction, color: "#c2453b" }
+  - { id: nationalist, name: 국민파, entity: spanish-nationalist-faction, color: "#55606e" }
+# 스페인은 1939년 2월 27일 영국·프랑스가 프랑코 정부를 인정하기 전까지 국제적으로 인정된 공화국 정부 쪽으로 둔다
+participants:
+  - { entity: spain, faction: republican }
+  - { entity: spanish-morocco, faction: nationalist }
+  - { entity: spanish-republic-faction, faction: republican }
+  - { entity: spanish-nationalist-faction, faction: nationalist }
+sources: ["앤터니 비버 『스페인 내전』", "휴 토머스 『The Spanish Civil War』", "위키백과 「스페인 내전」·「Spanish Civil War」·「Guerra civil española」", "위키백과 「Battle of Madrid」·「Battle of Guadalajara」·「Battle of Málaga (1937)」·「War in the North」·「Battle of Brunete」·「Ofensiva del Levante」·「Frente del Segre」·「Cierre de la bolsa de Mérida」·「Catalonia Offensive」 등 각 전투 문서"]
+
+theaters:
+  - id: main
+    name: 스페인
+    replaces: [spain, spanish-morocco]
+    marker: [-3.2, 39.8]
+    bounds: [[-10.0, 35.0], [4.6, 44.0]]
+    battles:
+      - { name: 바다호스 전투, at: [-6.9753, 38.8803], date: 1936-08-14, winner: nationalist, summary: "야게가 이끈 아프리카군이 세비야에서 북쪽으로 올라와 바다호스 성벽을 뚫고 도시를 차지했습니다. 점령 뒤 많은 포로와 시민이 처형되었습니다." }
+      - { name: 이룬 전투, at: [-1.7888, 43.3378], date: 1936-08-27, winner: nationalist, summary: "몰라의 북부군이 프랑스 국경 도시 이룬을 공격해 9월 5일 차지하고 기푸스코아와 프랑스 사이 길을 끊었습니다. 9월 13일에는 산세바스티안도 국민파 손에 들어갔습니다." }
+      - { name: 톨레도 알카사르 구원, at: [-4.0206, 39.8581], date: 1936-09-27, winner: nationalist, summary: "모스카르도 대령의 국민파 수비대가 두 달 넘게 공화파에게 에워싸여 버틴 톨레도 알카사르에 바렐라의 부대가 들어와 포위를 풀었습니다. 프랑코는 마드리드로 곧장 가는 대신 군대를 톨레도로 돌렸습니다." }
+      - { name: 마드리드 공방전, at: [-3.7279, 40.4446], date: 1936-11-08, winner: republican, summary: "국민파가 카사 데 캄포와 대학 도시 쪽에서 마드리드로 쳐들어왔으나, 민병대와 막 도착한 국제 여단이 소련제 전차·비행기의 도움을 받아 도시를 지켰습니다. 11월 하순 국민파는 정면 공격을 멈췄습니다." }
+      - { name: 하라마 전투, at: [-3.49, 40.25], date: 1937-02-06, summary: "국민파가 마드리드와 발렌시아를 잇는 길을 끊으려고 하라마강을 건넜으나, 국제 여단이 든 공화파의 반격에 막혀 길까지 닿지 못했습니다. 양쪽 모두 큰 손실을 입고 전선은 참호전으로 굳었습니다." }
+      - { name: 말라가 함락, at: [-4.42, 36.7194], date: 1937-02-08, winner: nationalist, summary: "케이포 데 야노의 남부군과 이탈리아 의용군이 서쪽과 북쪽에서 말라가로 진격해 2월 8일 도시를 차지했습니다. 알메리아 쪽 해안 길로 피란하던 시민들이 바다와 하늘에서 공격을 받았습니다." }
+      - { name: 과달라하라 전투, at: [-2.8692, 40.7606], date: 1937-03-08, winner: republican, summary: "이탈리아 의용군이 북동쪽에서 마드리드를 에워싸려고 과달라하라로 내려왔으나, 3월 18일 공화파가 반격해 브리우에가를 되찾고 이탈리아군을 물리쳤습니다." }
+      - { name: 게르니카 폭격, at: [-2.6767, 43.3169], date: 1937-04-26, summary: "독일 콘도르 군단과 이탈리아 공군이 바스크 지방의 작은 도시 게르니카를 폭격해 도시 대부분이 불타고 많은 시민이 죽었습니다. 피카소는 이 일을 그림 「게르니카」로 고발했습니다." }
+      - { name: 빌바오 함락, at: [-2.9236, 43.2569], date: 1937-06-19, winner: nationalist, summary: "국민파가 '철의 고리'라 불린 빌바오 방어선을 6월 12일 뚫고 19일 도시를 차지했습니다. 공세를 이끌던 몰라는 6월 3일 비행기 사고로 죽어 다빌라가 지휘를 이어받았습니다." }
+      - { name: 브루네테 전투, at: [-3.9936, 40.4], date: 1937-07-06, winner: nationalist, summary: "공화파가 마드리드 서쪽 국민파 전선을 깨려고 브루네테를 공격해 첫날 차지했으나, 국민파가 반격해 7월 24일 되찾았습니다. 공화파는 키호르나 등 마을 몇 곳만 지키고 큰 손실을 입었습니다." }
+      - { name: 산탄데르 전투, at: [-3.805, 43.4628], date: 1937-08-14, winner: nationalist, summary: "국민파와 이탈리아 의용군이 레이노사 쪽에서 칸타브리아로 밀고 들어가 8월 26일 산탄데르를 차지했습니다. 바스크 부대는 산토냐에서 이탈리아군에게 항복했습니다." }
+      - { name: 벨치테 전투, at: [-0.7542, 41.3064], date: 1937-08-24, winner: republican, summary: "공화파가 사라고사를 노리고 아라곤에서 공세를 펴 킨토와 벨치테(9월 6일)를 차지했습니다. 그러나 사라고사까지는 나아가지 못했습니다." }
+      - { name: 테루엘 전투, at: [-1.1072, 40.3436], date: 1937-12-15, winner: nationalist, summary: "공화파가 혹한 속에 테루엘을 공격해 1938년 1월 8일 도시를 차지했으나, 국민파가 반격해 2월 22일 되찾았습니다." }
+      - { name: 아라곤 공세, at: [-0.0396, 41.2367], date: 1938-03-07, winner: nationalist, summary: "국민파가 아라곤 전선을 무너뜨리고 3월 카스페, 4월 3일 레리다를 차지했습니다. 4월 15일 비나로스에서 지중해에 닿아 공화국 땅을 둘로 갈랐습니다." }
+      - { name: 에브로 전투, at: [0.4769, 41.0773], date: 1938-07-25, winner: nationalist, summary: "공화파가 7월 25일 새벽 에브로강을 건너 간데사 앞까지 나아갔으나 도시를 차지하지 못했고, 석 달 넘는 국민파의 반격 끝에 11월 16일 강 건너로 물러났습니다. 내전에서 가장 크고 오래 이어진 싸움이었습니다." }
+      - { name: 바르셀로나 함락, at: [2.1769, 41.3828], date: 1939-01-26, winner: nationalist, summary: "1938년 12월 23일 시작된 카탈루냐 공세에서 국민파가 타라고나(1월 15일)를 거쳐 1월 26일 바르셀로나에 들어왔습니다. 공화파 군대와 피란민 수십만 명이 프랑스 국경으로 물러났습니다." }
+      - { name: 마드리드 함락, at: [-3.7033, 40.4169], date: 1939-03-28, winner: nationalist, summary: "3월 초 카사도 대령이 네그린 정부에 맞서 정변을 일으키고 프랑코와 협상하려 했으나 거절당했고, 3월 28일 국민파가 저항 없이 마드리드에 들어왔습니다." }
+    snapshots:
+      - date: 1936-07-20
+        title: 군부 반란과 두 지대
+        summary: 7월 17일 스페인령 모로코에서 군부가 반란을 일으켰고 18~19일 본토의 여러 수비대가 뒤따랐습니다. 반란은 갈리시아·카스티야 라 비에하·나바라와 세비야·사라고사 등에서 성공했으나, 마드리드·바르셀로나·발렌시아·빌바오에서는 노동자 민병대와 정부 편 군경이 막아 냈습니다. 7월 20일 무렵 스페인은 서부의 국민파 지대와 동부·중부·남부의 공화파 지대로 갈렸고, 북부 해안도 공화파에 남았습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1936-07-20-nationalist.geojson }
+          - { faction: republican, geojson: spanish-civil-war/1936-07-20-republican.geojson }
+        arrows:
+          - { faction: nationalist, path: [[-5.38, 35.57], [-5.55, 36.2], [-5.99, 37.35]], label: 아프리카군 해협 건넘 }
+          - { faction: nationalist, path: [[-3.7, 42.34], [-3.65, 41.6], [-3.58, 41.15]], label: 몰라 군 과다라마 산줄기로 }
+          - { faction: republican, path: [[2.17, 41.38], [0.9, 41.55], [0.0, 41.5]], label: 카탈루냐 민병대 아라곤으로 }
+        holds:
+          - { name: 오비에도, at: [-5.845, 43.36], faction: nationalist }
+          - { name: 톨레도, at: [-4.0244, 39.8567], faction: nationalist }
+          - { name: 알바세테, at: [-1.8558, 38.9956], faction: nationalist }
+
+      - date: 1936-11-08
+        title: 마드리드 공방 시작
+        summary: 독일·이탈리아의 수송기로 해협을 건넌 아프리카군은 8월 바다호스, 9월 탈라베라를 차지하고 9월 27일 톨레도 알카사르의 포위를 풀었습니다. 북쪽에서는 몰라의 부대가 9월 이룬·산세바스티안을 차지했고, 10월 프랑코가 국민파 총사령관 겸 국가 원수가 되었습니다. 11월 6일 공화국 정부가 발렌시아로 옮겨 간 뒤 8일 국민파가 카사 데 캄포와 카라반첼 쪽에서 마드리드를 공격했으나, 민병대와 막 도착한 국제 여단이 도시를 지켰습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1936-11-08-nationalist.geojson }
+          - { faction: republican, geojson: spanish-civil-war/1936-11-08-republican.geojson }
+        arrows:
+          - { faction: nationalist, path: [[-6.33, 38.9], [-5.5, 39.6], [-4.83, 39.96], [-4.03, 39.86]], label: 아프리카군 북진 }
+          - { faction: nationalist, path: [[-3.95, 40.33], [-3.82, 40.4], [-3.74, 40.43]], label: 마드리드 공격 }
+          - { faction: nationalist, path: [[-1.65, 42.82], [-1.79, 43.34], [-1.99, 43.32]], label: 이룬·산세바스티안 점령 }
+          - { faction: nationalist, path: [[-6.5, 43.3], [-6.07, 43.39], [-5.85, 43.36]], label: 오비에도 회랑 }
+        holds:
+          - { name: 오비에도, at: [-5.845, 43.36], faction: nationalist }
+          - { name: 산타 마리아 데 라 카베사 성소, at: [-4.035, 38.1793], faction: nationalist }
+
+      - date: 1937-03-23
+        title: 과달라하라 전투 끝
+        summary: 국민파는 1937년 2월 하라마강을 건너 마드리드와 발렌시아를 잇는 길을 끊으려 했으나 막혔고, 같은 달 8일 이탈리아 의용군과 함께 말라가를 차지했습니다. 3월 8일 이탈리아 의용군이 북동쪽 과달라하라에서 마드리드를 에워싸려 했으나 공화파가 반격해 브리우에가를 되찾았고 23일 무렵 전투가 끝났습니다. 마드리드를 바로 차지하지 못한 프랑코는 북부 지대로 공세를 돌렸습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1937-03-23-nationalist.geojson }
+          - { faction: republican, geojson: spanish-civil-war/1937-03-23-republican.geojson }
+        arrows:
+          - { faction: nationalist, path: [[-2.65, 41.05], [-2.78, 40.92], [-2.87, 40.8]], label: 이탈리아 의용군 남진 }
+          - { faction: republican, path: [[-3.05, 40.7], [-2.93, 40.75], [-2.85, 40.82]], label: 브리우에가 반격 }
+          - { faction: nationalist, path: [[-4.6, 36.62], [-4.42, 36.72], [-3.52, 36.75]], label: 말라가 점령 }
+          - { faction: nationalist, path: [[-3.65, 40.3], [-3.55, 40.27], [-3.48, 40.25]], label: 하라마강 도하 }
+        holds:
+          - { name: 오비에도, at: [-5.845, 43.36], faction: nationalist }
+          - { name: 산타 마리아 데 라 카베사 성소, at: [-4.035, 38.1793], faction: nationalist }
+
+      - date: 1937-10-21
+        title: 히혼 함락과 북부 전역 끝
+        summary: 국민파는 3월 말 비스카야 공세를 시작해 4월 26일 게르니카를 폭격했고 6월 19일 빌바오, 8월 26일 산탄데르를 차지했습니다. 공화파는 7월 마드리드 서쪽 브루네테, 8~9월 아라곤의 벨치테에서 공세를 펴 국민파의 북진을 늦추려 했으나 큰 땅을 얻지 못했습니다. 9월 시작된 아스투리아스 공세 끝에 10월 21일 히혼이 함락되어 공화파의 북부 지대가 모두 사라졌습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1937-10-21-nationalist.geojson }
+          - { faction: republican, geojson: spanish-civil-war/1937-10-21-republican.geojson }
+        arrows:
+          - { faction: nationalist, path: [[-2.93, 43.26], [-3.8, 43.46], [-4.75, 43.42]], label: 빌바오·산탄데르를 거쳐 서쪽으로 }
+          - { faction: nationalist, path: [[-4.75, 43.42], [-5.2, 43.47], [-5.66, 43.53]], label: 히혼으로 }
+          - { faction: republican, path: [[-4.0, 40.56], [-4.0, 40.46], [-3.99, 40.41]], label: 브루네테 공세 }
+          - { faction: republican, path: [[-0.5, 41.43], [-0.65, 41.35], [-0.74, 41.31]], label: 벨치테 공격 }
+
+      - date: 1938-07-25
+        title: 에브로 전투 시작
+        summary: 공화파는 1937년 12월 테루엘을 공격해 1938년 1월 차지했으나 2월 22일 다시 잃었고, 3월 국민파의 아라곤 공세로 아라곤 전선이 무너졌습니다. 4월 3일 레리다가 함락되고 15일 국민파가 비나로스에서 지중해에 닿아 공화국 땅은 카탈루냐와 중남부로 갈렸으며, 7월 국민파는 발렌시아 북쪽 방어선 앞에서 멈췄고 서쪽에서는 라 세레나의 공화파 지대를 차지했습니다. 공화파는 7월 25일 새벽 에브로강을 건너 마지막 큰 공세를 시작했습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1938-07-25-nationalist.geojson }
+          - { faction: republican, geojson: spanish-civil-war/1938-07-25-republican.geojson }
+        arrows:
+          - { faction: republican, path: [[0.62, 41.13], [0.53, 41.09], [0.45, 41.07]], label: 에브로강 도하 }
+          - { faction: nationalist, path: [[0.0, 40.95], [0.3, 40.65], [0.48, 40.47]], label: 비나로스까지(4월 15일) }
+          - { faction: nationalist, path: [[-0.03, 39.98], [-0.15, 39.86]], label: 발렌시아 쪽으로 }
+          - { faction: nationalist, path: [[-5.7, 39.2], [-5.62, 38.87], [-5.54, 38.72]], label: 라 세레나 포위 }
+
+      - date: 1939-02-10
+        title: 카탈루냐 전역 끝
+        summary: 에브로 전투는 11월 16일 공화파가 강 건너로 물러나며 끝났고, 국민파는 12월 23일 카탈루냐 공세를 시작했습니다. 국민파는 1월 26일 바르셀로나, 2월 2일 지로나를 차지하고 2월 10일 프랑스 국경을 막았으며, 공화파 군대와 피란민 수십만 명이 국경을 넘었습니다. 2월 9일에는 메노르카도 국민파에 넘어가 공화파에는 마드리드와 발렌시아를 잇는 중남부만 남았습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1939-02-10-nationalist.geojson }
+          - { faction: republican, geojson: spanish-civil-war/1939-02-10-republican.geojson }
+        arrows:
+          - { faction: nationalist, path: [[1.25, 41.12], [1.7, 41.25], [2.17, 41.38]], label: 바르셀로나로 }
+          - { faction: nationalist, path: [[2.17, 41.38], [2.82, 41.98], [2.95, 42.27], [2.86, 42.46]], label: 프랑스 국경까지 }
+          - { faction: nationalist, path: [[2.9, 39.75], [3.84, 40.0]], label: 메노르카 항복 }
+
+      - date: 1939-04-01
+        title: 전쟁 끝
+        summary: 2월 27일 영국과 프랑스가 프랑코 정부를 인정했고, 3월 초 마드리드에서는 카사도 대령이 네그린 정부에 맞서 정변을 일으켜 공화파끼리 싸움이 벌어졌습니다. 3월 26일 국민파의 마지막 공세가 시작되자 남은 전선이 무너져 28일 마드리드에 들어갔고, 31일까지 남은 공화파 땅을 모두 차지했습니다. 4월 1일 프랑코가 전쟁이 끝났다고 선언했습니다.
+        areas:
+          - { faction: nationalist, geojson: spanish-civil-war/1939-04-01-nationalist.geojson }
+        arrows:
+          - { faction: nationalist, path: [[-3.78, 40.36], [-3.7, 40.42]], label: 마드리드 입성 }
+          - { faction: nationalist, path: [[-0.6, 39.85], [-0.38, 39.47]], label: 발렌시아로 }
+          - { faction: nationalist, path: [[-0.38, 39.47], [-0.48, 38.9], [-0.48, 38.35]], label: 알리칸테로 }

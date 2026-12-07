@@ -1,0 +1,104 @@
+# 전쟁 보기 지점 정답표: spanish-civil-war (main). war-sc 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en·es).
+# 기대: 진영 id(republican·nationalist).
+
+# main 1936-07-20
+- { name: "마드리드", at: [-3.7033, 40.4169], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: republican, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현", note: "병영 반란을 민병대가 진압" }
+- { name: "바르셀로나", at: [2.1769, 41.3828], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: republican, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현", note: "7월 19~20일 반란 진압" }
+- { name: "빌바오", at: [-2.9236, 43.2569], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: republican, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현" }
+- { name: "바다호스", at: [-6.9753, 38.8803], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Badajoz_(1936)", from: "war-sc 구현", note: "8월 14일 함락 전까지 공화파" }
+- { name: "말라가", at: [-4.42, 36.7194], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: republican, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현" }
+- { name: "마온", at: [4.2611, 39.8875], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Mallorca", from: "war-sc 구현", note: "메노르카는 공화파에 남음" }
+- { name: "세비야", at: [-5.995, 37.3886], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현", note: "케이포 데 야노가 장악" }
+- { name: "사라고사", at: [-0.8833, 41.65], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현" }
+- { name: "우에스카", at: [-0.4167, 42.1333], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://es.wikipedia.org/wiki/Frente_de_Arag%C3%B3n", from: "war-sc 구현" }
+- { name: "테루엘", at: [-1.1072, 40.3436], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://es.wikipedia.org/wiki/Frente_de_Arag%C3%B3n", from: "war-sc 구현" }
+- { name: "카세레스", at: [-6.3667, 39.4833], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현" }
+- { name: "팔마", at: [2.65, 39.5667], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Mallorca", from: "war-sc 구현" }
+- { name: "이비사", at: [1.4328, 38.9089], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Mallorca", from: "war-sc 구현", note: "8월 9일 공화파 상륙 전" }
+- { name: "오비에도", at: [-5.845, 43.36], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_Oviedo", from: "war-sc 구현", note: "아란다 대령이 장악, 공화파에 에워싸임" }
+- { name: "톨레도", at: [-4.0244, 39.8567], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_the_Alc%C3%A1zar", from: "war-sc 구현", note: "7월 21일 공화파 부대가 들어오기 전" }
+- { name: "알바세테", at: [-1.8558, 38.9956], war: spanish-civil-war, theater: main, date: "1936-07-20", expect: nationalist, url: "https://en.wikipedia.org/wiki/Spanish_coup_of_July_1936", from: "war-sc 구현", note: "치안대가 쥐고 있다가 7월 25일 공화파가 되찾음" }
+
+# main 1936-11-08
+- { name: "마드리드", at: [-3.7033, 40.4169], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://es.wikipedia.org/wiki/Batalla_de_Madrid", from: "war-sc 구현" }
+- { name: "헤타페", at: [-3.7311, 40.3047], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://es.wikipedia.org/wiki/Batalla_de_Madrid", from: "war-sc 구현", note: "11월 4일 함락" }
+- { name: "카사 데 캄포", at: [-3.7559, 40.4229], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://es.wikipedia.org/wiki/Batalla_de_Madrid", from: "war-sc 구현", note: "11월 8일 국민파 공격" }
+- { name: "아랑후에스", at: [-3.6028, 40.0333], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Jarama", from: "war-sc 구현" }
+- { name: "톨레도", at: [-4.0244, 39.8567], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_the_Alc%C3%A1zar", from: "war-sc 구현", note: "9월 27일 국민파" }
+- { name: "바다호스", at: [-6.9753, 38.8803], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Badajoz_(1936)", from: "war-sc 구현" }
+- { name: "메리다", at: [-6.3333, 38.9], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Badajoz_(1936)", from: "war-sc 구현", note: "8월 11일 국민파" }
+- { name: "돈베니토", at: [-5.8617, 38.9545], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://es.wikipedia.org/wiki/Cierre_de_la_bolsa_de_M%C3%A9rida", from: "war-sc 구현", note: "라 세레나 공화파 지대" }
+- { name: "말라가", at: [-4.42, 36.7194], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://es.wikipedia.org/wiki/Batalla_de_M%C3%A1laga_(1937)", from: "war-sc 구현", note: "1937년 2월 8일 함락 전" }
+- { name: "그라나다", at: [-3.6, 37.175], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://es.wikipedia.org/wiki/Batalla_de_M%C3%A1laga_(1937)", from: "war-sc 구현" }
+- { name: "과달라하라", at: [-3.1674, 40.6337], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Guadalajara", from: "war-sc 구현" }
+- { name: "시구엔사", at: [-2.6392, 41.0692], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Sig%C3%BCenza", from: "war-sc 구현", note: "10월 15일 국민파" }
+- { name: "이룬", at: [-1.7888, 43.3378], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Ir%C3%BAn", from: "war-sc 구현", note: "9월 5일 국민파" }
+- { name: "산세바스티안", at: [-1.9856, 43.3214], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Campaign_of_Gipuzkoa", from: "war-sc 구현", note: "9월 13일 국민파" }
+- { name: "빌바오", at: [-2.9236, 43.2569], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://en.wikipedia.org/wiki/War_in_the_North", from: "war-sc 구현" }
+- { name: "히혼", at: [-5.7, 43.5333], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: republican, url: "https://en.wikipedia.org/wiki/War_in_the_North", from: "war-sc 구현" }
+- { name: "오비에도", at: [-5.845, 43.36], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_Oviedo", from: "war-sc 구현", note: "10월 16~17일 회랑으로 이어짐" }
+- { name: "산타 마리아 데 라 카베사 성소", at: [-4.035, 38.1793], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_Santuario_de_Nuestra_Se%C3%B1ora_de_la_Cabeza", from: "war-sc 구현", note: "1937년 5월 1일까지 국민파가 버팀" }
+- { name: "우에스카", at: [-0.4167, 42.1333], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://es.wikipedia.org/wiki/Frente_de_Arag%C3%B3n", from: "war-sc 구현" }
+- { name: "테루엘", at: [-1.1072, 40.3436], war: spanish-civil-war, theater: main, date: "1936-11-08", expect: nationalist, url: "https://es.wikipedia.org/wiki/Frente_de_Arag%C3%B3n", from: "war-sc 구현" }
+
+# main 1937-03-23
+- { name: "말라가", at: [-4.42, 36.7194], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: nationalist, url: "https://es.wikipedia.org/wiki/Batalla_de_M%C3%A1laga_(1937)", from: "war-sc 구현", note: "2월 8일 함락" }
+- { name: "모트릴", at: [-3.5167, 36.75], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: nationalist, url: "https://es.wikipedia.org/wiki/Batalla_de_M%C3%A1laga_(1937)", from: "war-sc 구현", note: "전선은 동쪽 알부뇰에서 멈춤" }
+- { name: "알메리아", at: [-2.4639, 36.8417], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: republican, url: "https://es.wikipedia.org/wiki/Batalla_de_M%C3%A1laga_(1937)", from: "war-sc 구현" }
+- { name: "브리우에가", at: [-2.8692, 40.7606], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Guadalajara", from: "war-sc 구현", note: "3월 18일 공화파가 되찾음" }
+- { name: "알마드로네스", at: [-2.7722, 40.9022], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Guadalajara", from: "war-sc 구현", note: "3월 9일 이탈리아군 점령" }
+- { name: "이타", at: [-3.0494, 40.8247], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Guadalajara", from: "war-sc 구현", note: "3월 11일 국민파 점령" }
+- { name: "과달라하라", at: [-3.1674, 40.6337], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Guadalajara", from: "war-sc 구현" }
+- { name: "산마르틴 데 라 베가", at: [-3.5722, 40.2094], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Jarama", from: "war-sc 구현", note: "하라마 전투로 국민파" }
+- { name: "모라타 데 타후냐", at: [-3.4364, 40.2294], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Jarama", from: "war-sc 구현" }
+- { name: "마드리드", at: [-3.7033, 40.4169], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: republican, url: "https://es.wikipedia.org/wiki/Batalla_de_Madrid", from: "war-sc 구현" }
+- { name: "빌바오", at: [-2.9236, 43.2569], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: republican, url: "https://en.wikipedia.org/wiki/War_in_the_North", from: "war-sc 구현", note: "3월 31일 비스카야 공세 전" }
+- { name: "오비에도", at: [-5.845, 43.36], war: spanish-civil-war, theater: main, date: "1937-03-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_Oviedo", from: "war-sc 구현" }
+
+# main 1937-10-21
+- { name: "히혼", at: [-5.7, 43.5333], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/War_in_the_North", from: "war-sc 구현", note: "10월 21일 함락" }
+- { name: "산탄데르", at: [-3.805, 43.4628], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/War_in_the_North", from: "war-sc 구현", note: "8월 26일 함락" }
+- { name: "빌바오", at: [-2.9236, 43.2569], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/War_in_the_North", from: "war-sc 구현", note: "6월 19일 함락" }
+- { name: "오비에도", at: [-5.845, 43.36], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/Siege_of_Oviedo", from: "war-sc 구현" }
+- { name: "벨치테", at: [-0.7542, 41.3064], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Belchite_(1937)", from: "war-sc 구현", note: "9월 6일 공화파" }
+- { name: "킨토", at: [-0.4975, 41.4248], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Belchite_(1937)", from: "war-sc 구현", note: "8월 공화파" }
+- { name: "사라고사", at: [-0.8833, 41.65], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Belchite_(1937)", from: "war-sc 구현" }
+- { name: "테루엘", at: [-1.1072, 40.3436], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Teruel", from: "war-sc 구현", note: "12월 공화파 공격 전" }
+- { name: "키호르나", at: [-4.0561, 40.4264], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_Brunete", from: "war-sc 구현", note: "브루네테 전투 뒤 공화파" }
+- { name: "브루네테", at: [-3.9936, 40.4], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Brunete", from: "war-sc 구현", note: "7월 24일 국민파가 되찾음" }
+- { name: "마드리드", at: [-3.7033, 40.4169], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: republican, url: "https://es.wikipedia.org/wiki/Batalla_de_Madrid", from: "war-sc 구현" }
+- { name: "바르셀로나", at: [2.1769, 41.3828], war: spanish-civil-war, theater: main, date: "1937-10-21", expect: republican, url: "https://en.wikipedia.org/wiki/Spanish_Civil_War", from: "war-sc 구현" }
+
+# main 1938-07-25
+- { name: "테루엘", at: [-1.1072, 40.3436], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Teruel", from: "war-sc 구현", note: "2월 22일 국민파가 되찾음" }
+- { name: "레리다", at: [0.6333, 41.6167], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://es.wikipedia.org/wiki/Frente_del_Segre", from: "war-sc 구현", note: "4월 3일 함락" }
+- { name: "발라게르", at: [0.8056, 41.7904], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://es.wikipedia.org/wiki/Frente_del_Segre", from: "war-sc 구현", note: "국민파 다리목" }
+- { name: "간데사", at: [0.4397, 41.0553], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_the_Ebro", from: "war-sc 구현", note: "공화파가 차지하지 못함" }
+- { name: "코르베라", at: [0.4769, 41.0773], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: republican, url: "https://en.wikipedia.org/wiki/Battle_of_the_Ebro", from: "war-sc 구현", note: "도하 첫날 공화파" }
+- { name: "토르토사", at: [0.5211, 40.8125], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://en.wikipedia.org/wiki/Aragon_Offensive", from: "war-sc 구현", note: "4월 국민파" }
+- { name: "비나로스", at: [0.4754, 40.4704], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://en.wikipedia.org/wiki/Aragon_Offensive", from: "war-sc 구현", note: "4월 15일 국민파가 바다에 닿음" }
+- { name: "카스테욘", at: [-0.0331, 39.9831], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://es.wikipedia.org/wiki/Ofensiva_del_Levante", from: "war-sc 구현", note: "6월 14일 국민파" }
+- { name: "사군토", at: [-0.2783, 39.68], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: republican, url: "https://es.wikipedia.org/wiki/Ofensiva_del_Levante", from: "war-sc 구현", note: "XYZ선 남쪽" }
+- { name: "발렌시아", at: [-0.3764, 39.47], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: republican, url: "https://es.wikipedia.org/wiki/Ofensiva_del_Levante", from: "war-sc 구현" }
+- { name: "바르셀로나", at: [2.1769, 41.3828], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: republican, url: "https://en.wikipedia.org/wiki/Catalonia_Offensive", from: "war-sc 구현" }
+- { name: "카스투에라", at: [-5.5443, 38.723], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://es.wikipedia.org/wiki/Cierre_de_la_bolsa_de_M%C3%A9rida", from: "war-sc 구현", note: "7월 24일 라 세레나 지대 닫힘" }
+- { name: "돈베니토", at: [-5.8617, 38.9545], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: nationalist, url: "https://es.wikipedia.org/wiki/Cierre_de_la_bolsa_de_M%C3%A9rida", from: "war-sc 구현" }
+- { name: "마온", at: [4.2611, 39.8875], war: spanish-civil-war, theater: main, date: "1938-07-25", expect: republican, url: "https://en.wikipedia.org/wiki/Spanish_Civil_War", from: "war-sc 구현" }
+
+# main 1939-02-10
+- { name: "바르셀로나", at: [2.1769, 41.3828], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Catalonia_Offensive", from: "war-sc 구현", note: "1월 26일 함락" }
+- { name: "지로나", at: [2.8211, 41.9844], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Catalonia_Offensive", from: "war-sc 구현", note: "2월 2일 함락" }
+- { name: "피게레스", at: [2.95, 42.2667], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Catalonia_Offensive", from: "war-sc 구현", note: "2월 8일 함락" }
+- { name: "마온", at: [4.2611, 39.8875], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Spanish_Civil_War", from: "war-sc 구현", note: "2월 9일 메노르카 항복" }
+- { name: "마드리드", at: [-3.7033, 40.4169], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: republican, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }
+- { name: "발렌시아", at: [-0.3764, 39.47], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: republican, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }
+- { name: "알메리아", at: [-2.4639, 36.8417], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: republican, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }
+- { name: "하엔", at: [-3.7711, 37.7667], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: republican, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }
+- { name: "카스테욘", at: [-0.0331, 39.9831], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: nationalist, url: "https://es.wikipedia.org/wiki/Ofensiva_del_Levante", from: "war-sc 구현" }
+- { name: "테루엘", at: [-1.1072, 40.3436], war: spanish-civil-war, theater: main, date: "1939-02-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Teruel", from: "war-sc 구현" }
+
+# main 1939-04-01
+- { name: "마드리드", at: [-3.7033, 40.4169], war: spanish-civil-war, theater: main, date: "1939-04-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현", note: "3월 28일 국민파 입성" }
+- { name: "발렌시아", at: [-0.3764, 39.47], war: spanish-civil-war, theater: main, date: "1939-04-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }
+- { name: "알메리아", at: [-2.4639, 36.8417], war: spanish-civil-war, theater: main, date: "1939-04-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }
+- { name: "카르타헤나", at: [-0.9842, 37.6019], war: spanish-civil-war, theater: main, date: "1939-04-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Final_offensive_of_the_Spanish_Civil_War", from: "war-sc 구현" }

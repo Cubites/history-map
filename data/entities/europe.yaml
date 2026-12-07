@@ -224,6 +224,45 @@
     refs: ["빈 회의 최종 의정서(1815)", "파리 조약(1898)"]
     foundingNote: 카스티야와 아라곤이 합친 1479년을 시작으로 봄
 
+# 스페인 내전 전쟁 보기의 진영 대표 항목(땅 없는 지역 항목, 도형 없음). 연 단위 지도는 내전기에도 스페인 하나로 그림
+- id: spanish-republic-faction
+  level: region
+  names: { ko: 스페인 공화파, en: Spanish Republicans, native: Bando republicano }
+  from: 1936
+  to: 1939
+  color: "#c2453b"
+  summary: 스페인 내전(1936~1939)에서 1931년에 세워진 제2공화국 정부를 지킨 편. 인민 전선 정부와 노동조합 민병대, 바스크·카탈루냐 자치 정부가 함께했고 소련의 무기와 국제 여단의 도움을 받았음
+  mapNote: 지도에는 땅을 그리지 않음. 내전기 진영은 전쟁 보기에서만 나눔
+  endNote: 1939년 3월 말 마드리드와 남은 땅을 잃고 4월 1일 프랑코가 승리를 선언하며 끝남
+  features:
+    - 마드리드·바르셀로나·발렌시아와 동부·남동부 해안을 끝까지 지킴
+    - 1937년 가을 북부 지대를, 1938년 봄 아라곤을 잃고 땅이 카탈루냐와 중남부로 갈림
+  startEvents: [spanish-civil-war-1936]
+  endEvents: [spanish-civil-war-1936]
+  basis:
+    type: primary_source
+    refs: ["앤터니 비버 『스페인 내전』"]
+    foundingNote: 군부 반란에 맞서 공화국 정부를 지킨 1936년 7월부터
+
+- id: spanish-nationalist-faction
+  level: region
+  names: { ko: 스페인 국민파, en: Spanish Nationalists, native: Bando sublevado }
+  from: 1936
+  to: 1939
+  color: "#55606e"
+  summary: 스페인 내전(1936~1939)에서 1936년 7월 공화국 정부에 맞서 일어난 군부와 그 편. 프랑코가 이끌었고 팔랑헤당·카를로스파가 함께했으며 독일·이탈리아의 군대와 무기를 지원받았음
+  mapNote: 지도에는 땅을 그리지 않음. 내전기 진영은 전쟁 보기에서만 나눔
+  endNote: 1939년 4월 1일 프랑코가 승리를 선언해 내전이 끝나고 프랑코 정권이 스페인 전체를 다스림
+  features:
+    - 스페인령 모로코의 아프리카군을 앞세워 서부와 북부에서 세력을 넓힘
+    - 1936년 10월 프랑코를 총사령관이자 국가 원수로 세움
+  startEvents: [spanish-civil-war-1936]
+  endEvents: [spanish-civil-war-1936]
+  basis:
+    type: primary_source
+    refs: ["앤터니 비버 『스페인 내전』"]
+    foundingNote: 군부가 반란을 일으킨 1936년 7월부터
+
 - id: portugal
   level: polity
   names: { ko: 포르투갈, en: Portugal, native: Portugal }

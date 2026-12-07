@@ -528,9 +528,9 @@ async function runIslands(_ctx: Context, opt: Options): Promise<CheckResult> {
 // 지난 성공 때와 같으면 건너뛴다(통과로 치고 notes에 '입력 그대로 — 지난 결과 재사용'). 국경·전쟁 파일·생성기 코드가 바뀐 커밋에서만 돈다. 실패한 실행은 해시를 남기지 않는다.
 // (genWars는 전쟁 쪽만 따로 시험·재사용할 수 있게 내보낸다.)
 
-/** 전쟁 생성기가 만드는 data/wars 아래 파일: 맨 위 YAML(머리·europe 전역·overview 전역을 다시 쓰고 손으로 쓴 asia-pacific 전역은 그대로 둠)과 geojson 폴더(청일·국공 내전은 전쟁 폴더 하나, 러일 전쟁은 전역 폴더 둘). 아래 비교는 폴더 바로 아래 파일만 읽으므로 하위 폴더가 있는 전쟁은 전역 폴더를 따로 적는다 */
+/** 전쟁 생성기가 만드는 data/wars 아래 파일: 맨 위 YAML(머리·europe 전역·overview 전역을 다시 쓰고 손으로 쓴 asia-pacific 전역은 그대로 둠)과 geojson 폴더(청일·국공 내전·스페인 내전은 전쟁 폴더 하나, 러일 전쟁은 전역 폴더 둘). 아래 비교는 폴더 바로 아래 파일만 읽으므로 하위 폴더가 있는 전쟁은 전역 폴더를 따로 적는다 */
 const WARS_GEN_YAML = ['eu-02-world-war-2.yaml'];
-const WARS_GEN_DIRS = ['world-war-1', 'world-war-2/europe', 'world-war-2/asia-pacific', 'world-war-2/overview', 'sino-japanese-war', 'russo-japanese-war/main', 'russo-japanese-war/sakhalin', 'chinese-civil-war'];
+const WARS_GEN_DIRS = ['world-war-1', 'world-war-2/europe', 'world-war-2/asia-pacific', 'world-war-2/overview', 'sino-japanese-war', 'russo-japanese-war/main', 'russo-japanese-war/sakhalin', 'chinese-civil-war', 'spanish-civil-war'];
 /** 전쟁 생성이 읽는 입력: 폴더(안의 모든 파일)와 파일 */
 const WARS_GEN_INPUT_DIRS = ['data/geo', 'data/wars', 'data/base/fragments', 'scripts/wars'];
 const WARS_GEN_INPUT_FILES = ['scripts/build-data/geo.ts', 'package-lock.json'];

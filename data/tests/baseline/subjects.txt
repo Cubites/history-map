@@ -818,6 +818,8 @@ subjects soviet-north-korea-1945 soviet-north
 subjects soviet-north-korea-1945 usamgik
 subjects spanish-civil-war-1936 nazi-germany
 subjects spanish-civil-war-1936 spanish-morocco
+subjects spanish-civil-war-1936 spanish-nationalist-faction
+subjects spanish-civil-war-1936 spanish-republic-faction
 subjects spanish-succession-1701 habsburg-monarchy
 subjects spanish-succession-1701 holy-roman-empire
 subjects sparta-thebes-404bc aetolian-league
