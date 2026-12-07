@@ -3,13 +3,14 @@
 //   저장소 경로   없으면 이 스크립트가 든 저장소. 입력(data/geo·data/base·node_modules)은 여기서 읽는다.
 //   --out 폴더    data/wars를 저장소 대신 <폴더>/data/wars에 쓰고 거기서 읽는다(저장소 data/wars는 건드리지 않음. test:geo의 gen 검사가 씀).
 //                 처음에는 저장소 data/wars 맨 위 파일(YAML)만 복사해 시작하고 geojson 폴더는 새로 만든다.
-//   --only 이름   그 생성기만 돈다(쉼표로 여럿). 이름: world-war-1, europe, asia-pacific, overview, sino-japanese-war (world-war-2 = europe·asia-pacific·overview 셋). 다른 이름·옵션은 오류
+//   --only 이름   그 생성기만 돈다(쉼표로 여럿). 이름: world-war-1, europe, asia-pacific, overview, sino-japanese-war, russo-japanese-war (world-war-2 = europe·asia-pacific·overview 셋). 다른 이름·옵션은 오류
 // 순서와 하는 일 (앞 결과를 뒤가 읽으므로 순서를 바꾸지 않는다):
 //   1 world-war-1    data/wars/world-war-1/*.geojson
 //   2 europe         data/wars/world-war-2/europe/*.geojson + eu-02-world-war-2.yaml의 머리와 europe 전역(뒤에 붙은 다른 전역은 그대로 둠)
 //   3 asia-pacific   data/wars/world-war-2/asia-pacific/*.geojson (YAML은 손으로 쓴 asia-pacific 전역을 그대로 둠)
 //   4 overview       data/wars/world-war-2/overview/*.geojson + eu-02-world-war-2.yaml 끝의 overview 전역 (2·3의 YAML·geojson을 읽음)
 //   5 sino-japanese-war  data/wars/sino-japanese-war/*.geojson (청일 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+//   6 russo-japanese-war data/wars/russo-japanese-war/<전역>/*.geojson (러일 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 // 국경(data/geo)을 고친 뒤에는 npm run gen:geo → npm run gen:wars 순서로 돌린다. 생성기는 한 번 돌리면 같은 입력에서 바이트까지 같은 결과를 낸다.
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';
@@ -21,6 +22,7 @@ const STEPS = [
   { id: 'asia-pacific', file: 'world-war-2/asia-pacific/gen.mjs' },
   { id: 'overview', file: 'world-war-2/overview/gen.mjs' },
   { id: 'sino-japanese-war', file: 'sino-japanese-war/gen.mjs' },
+  { id: 'russo-japanese-war', file: 'russo-japanese-war/gen.mjs' },
 ];
 const args = parseArgs(process.argv.slice(2));
 const want = (args.only ?? STEPS.map((s) => s.id)).flatMap((n) => (n === 'world-war-2' ? ['europe', 'asia-pacific', 'overview'] : [n]));

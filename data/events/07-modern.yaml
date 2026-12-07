@@ -345,6 +345,7 @@
   tags: [war, diplomacy]
   sources: ["『고종실록』 고종 41년", "「한일 의정서」"]
   places: [{ name: "제물포", at: [126.6, 37.47] }, { name: "뤼순", at: [121.25, 38.82] }, { name: "봉천", at: [123.43, 41.8] }, { name: "쓰시마 해전", at: [129.6, 34.3] }]
+  front: { war: russo-japanese-war, theater: main, date: 1904-02-09 }
 
 - id: dokdo-annexation-1905
   year: 1905

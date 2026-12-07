@@ -1,0 +1,176 @@
+# 러일 전쟁 (DESIGN.md §4.5). 2026-12-07 작업 war-rj
+# 전역 둘: main(만주·한국), sakhalin(사할린). 사할린을 한 전역에 넣으면 범위가 너무 커져 만주 장면이 작아진다.
+# 대한제국 땅은 어느 진영으로도 칠하지 않아 평소 영토로 보인다. 그 위에 일본군이 실제로 머문·지나며 차지한 길(폭 20~30km 띠)만 덮는다.
+#   1904-02-23 한일 의정서 뒤에도 대한제국 전체를 일본 색으로 칠하지 않는다(강요된 의정서를 편 바꿈으로 그리지 않음).
+# 청은 1904-02 국외 중립을 선언했으므로 진영에 넣지 않는다. 1900년부터 러시아군이 주둔한 만주 중 랴오허 동쪽을 러시아 진영으로, 그 위에 일본군 점령지를 덮는다.
+#   랴오허 서쪽 중립 지대는 칠하지 않아 청의 평소 영토로 보인다. 관둥주(뤼순·다롄)는 러시아 조차지라 entities: [russia]가 칠한다.
+# 점령·주둔 geojson(russo-japanese-war/<전역>/<날짜>-<진영>.geojson)은 생성기 scripts/wars/russo-japanese-war/gen.mjs가 만든다(npm run gen:wars).
+#   경유점 지명 좌표는 위키백과·위키데이터로 대조했고, 전선은 일본 참모본부 전사와 위키백과 전투 문서의 점령 날짜로 어림했다(교과서 전황도 수준).
+# 날짜는 양력(일본은 1873년부터 양력, 국제 문헌도 양력). 러시아 율리우스력 날짜는 쓰지 않는다.
+# 연 단위 영토는 해 끝 모습이라 1905년 장면에서는 관둥주와 남사할린이 이미 일본 영토로 나온다(1905-01-02 뤼순 함락, 1905-07-31 사할린 점령 뒤라 장면과 어긋나지 않음).
+
+id: russo-japanese-war
+name: 러일 전쟁
+calendar: gregorian
+# 진영 색은 따로 정하지 않고 러시아·일본의 나라색을 쓴다. 대한제국·청과 갈리고, 전역 범위 밖 러시아 영토와 색이 이어진다
+factions:
+  - { id: russia, name: 러시아군, entity: russia }
+  - { id: japan, name: 일본군, entity: japan }
+participants:
+  - { entity: russia, faction: russia }
+  - { entity: japan, faction: japan }
+sources: ["일본 참모본부 『明治三十七八年日露戦史』", "미국 육군사관학교 『West Point Atlas of War: Russo-Japanese War』", "위키백과 「러일 전쟁」·「日露戦争」·「Russo-Japanese War」·「List of battles of the Russo-Japanese War」", "위키백과 「Battle of Nanshan」·「Battle of Shaho」·「Battle of Mukden」·「Japanese invasion of Sakhalin」 등 각 전투 문서"]
+
+theaters:
+  - id: main
+    name: 만주·한국
+    marker: [123.4, 41.0]
+    bounds: [[117.5, 33.0], [132.0, 44.5]]
+    routes:
+      - name: 일본 제1군 (구로키 다메모토)
+        faction: japan
+        points:
+          - { at: [125.75, 39.02], date: 1904-02-21, label: 평양 }
+          - { at: [125.66, 39.62], date: 1904-03-18, label: 안주 }
+          - { at: [124.53, 40.2], label: 의주 }
+          - { at: [124.46, 40.2], date: 1904-05-01, label: 주롄청 }
+          - { at: [124.07, 40.45], date: 1904-05-06, label: 펑황청 }
+          - { at: [123.75, 40.97], date: 1904-06-27, label: 모톈링 }
+          - { at: [123.18, 41.28], date: 1904-09-04, label: 랴오양 }
+      - name: 일본 제2군 (오쿠 야스카타)
+        faction: japan
+        points:
+          - { at: [122.33, 39.4], date: 1904-05-05, label: 피쯔워 상륙 }
+          - { at: [121.72, 39.1], date: 1904-05-26, label: 진저우 }
+          - { at: [122.06, 39.78], date: 1904-06-15, label: 더리쓰 }
+          - { at: [122.52, 40.62], date: 1904-07-25, label: 다스차오 }
+          - { at: [123.18, 41.28], date: 1904-09-04, label: 랴오양 }
+      - name: 일본 제3군 (노기 마레스케)
+        faction: japan
+        points:
+          - { at: [121.6, 38.9], date: 1904-05-30, label: 다롄 }
+          - { at: [121.26, 38.85], date: 1905-01-02, label: 뤼순 }
+    battles:
+      - { name: 뤼순 기습, at: [121.27, 38.78], date: 1904-02-08, summary: "일본 연합 함대의 어뢰정이 선전 포고 전날 밤 뤼순항 바깥에 머물던 러시아 태평양 함대를 기습해 전함 두 척과 순양함 한 척에 피해를 입혔습니다." }
+      - { name: 제물포 해전, at: [126.52, 37.35], date: 1904-02-09, winner: japan, summary: "제물포 앞바다에서 일본 함대에 막힌 러시아 순양함 바랴크와 포함 코레예츠가 싸운 뒤 스스로 배를 가라앉혔습니다. 같은 날 일본군이 제물포에 상륙했습니다." }
+      - { name: 압록강 전투, at: [124.48, 40.21], date: 1904-04-30, winner: japan, summary: "일본 제1군이 압록강을 건너 5월 1일 주롄청 앞 러시아군 진지를 무너뜨렸습니다. 러일 전쟁에서 일본 육군이 거둔 첫 승리였습니다." }
+      - { name: 난산 전투, at: [121.72, 39.08], date: 1904-05-26, winner: japan, summary: "일본 제2군이 랴오둥반도의 좁은 목 진저우 남쪽 난산의 러시아군 진지를 큰 피해를 내며 빼앗았습니다. 러시아군은 뤼순으로 물러났습니다." }
+      - { name: 더리쓰 전투, at: [122.06, 39.78], date: 1904-06-14, winner: japan, summary: "뤼순을 구하러 남쪽으로 내려온 러시아군을 일본 제2군이 와팡뎬 북쪽 더리쓰에서 물리쳤습니다." }
+      - { name: 모톈링 전투, at: [123.75, 40.97], date: 1904-06-27, winner: japan, summary: "일본 제1군이 펑황청에서 랴오양으로 가는 길목의 고개 모톈링을 차지했습니다. 러시아군은 7월 중순 되찾으려 했으나 물러났습니다." }
+      - { name: 다스차오 전투, at: [122.52, 40.62], date: 1904-07-24, winner: japan, summary: "일본 제2군이 철도의 갈림목 다스차오에서 러시아군을 물리치고, 이튿날 마을과 랴오허 어귀의 잉커우로 가는 길을 손에 넣었습니다." }
+      - { name: 시무청 전투, at: [122.91, 40.7], date: 1904-07-31, winner: japan, summary: "슈옌에서 북쪽으로 올라온 일본 제4군이 하이청 동남쪽 시무청의 러시아군을 물리쳤습니다. 러시아군은 하이청을 버리고 랴오양으로 모였습니다." }
+      - { name: 황해 해전, at: [121.7, 38.4], date: 1904-08-10, summary: "블라디보스토크로 빠져나가려던 뤼순의 러시아 함대를 일본 연합 함대가 황해에서 가로막았습니다. 기함이 맞은 러시아 함대는 대부분 뤼순으로 되돌아갔습니다." }
+      - { name: 울산 해전, at: [129.94, 35.07], date: 1904-08-14, winner: japan, summary: "울산 앞바다에서 일본 제2함대가 블라디보스토크의 러시아 순양함대를 만나 한 척을 가라앉히고 나머지를 쫓아냈습니다." }
+      - { name: 뤼순 제1차 총공격, at: [121.27, 38.87], date: 1904-08-19, winner: russia, summary: "일본 제3군이 뤼순 요새 동북쪽 보루들을 정면으로 공격했으나 1만 5천여 명을 잃고 물러났습니다. 이후 포위전이 길어졌습니다." }
+      - { name: 랴오양 전투, at: [123.18, 41.28], date: 1904-08-24, winner: japan, summary: "일본 제1·2·4군이 랴오양의 러시아 주력을 세 방향에서 공격했습니다. 제1군이 타이쯔허를 건너 옆을 위협하자 러시아군은 9월 3일 밤 펑톈으로 물러났습니다." }
+      - { name: 사허 전투, at: [123.38, 41.6], date: 1904-10-05, summary: "러시아군이 랴오양을 되찾으려고 공세에 나섰으나 일본군의 반격에 막혔습니다. 두 군대는 사허를 사이에 두고 참호를 파 겨울을 났습니다." }
+      - { name: 203고지 점령, at: [121.19, 38.83], date: 1904-12-05, winner: japan, summary: "일본 제3군이 큰 희생을 치르고 뤼순항을 내려다보는 203고지를 빼앗았습니다. 이곳에서 포격을 이끌어 항구 안의 러시아 함대를 가라앉혔습니다." }
+      - { name: 뤼순 함락, at: [121.26, 38.85], date: 1905-01-02, winner: japan, summary: "동북쪽 보루들까지 무너지자 러시아군 사령관 스테셀이 항복 문서에 서명했습니다. 다섯 달 넘는 포위전 끝에 뤼순이 일본군 손에 들어갔습니다." }
+      - { name: 흑구대 전투, at: [123.09, 41.52], date: 1905-01-25, summary: "러시아군이 훈허 서쪽에서 일본군 왼쪽 끝의 흑구대·산데푸를 공격했습니다. 흑구대는 한때 빼앗았으나 산데푸를 뚫지 못하고 물러났습니다." }
+      - { name: 펑톈 전투, at: [123.43, 41.8], date: 1905-02-21, winner: japan, summary: "일본군 다섯 군이 펑톈의 러시아군을 공격하고 제3군이 서쪽으로 돌아 뒤를 끊으려 했습니다. 러시아군은 3월 10일 펑톈을 버리고 톄링 쪽으로 물러났습니다." }
+      - { name: 쓰시마 해전, at: [130.15, 34.45], date: 1905-05-27, winner: japan, summary: "유럽에서 먼 길을 돌아온 러시아 발트 함대를 일본 연합 함대가 쓰시마 앞바다에서 맞아 이틀 동안 거의 전멸시켰습니다. 러시아는 강화에 나섰습니다." }
+    snapshots:
+      - date: 1904-02-09
+        title: 제물포 상륙과 뤼순 기습
+        summary: 대한제국은 1월에 국외 중립을 선언했으나, 일본군은 2월 8일 제물포에 상륙하고 그날 밤 뤼순항의 러시아 함대를 기습했습니다. 9일에는 제물포 앞바다에서 러시아 군함 두 척이 스스로 가라앉았고 일본군이 한성에 들어왔습니다. 일본은 23일 한일 의정서를 강요해 대한제국의 군사 요지를 쓸 수 있게 했습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1904-02-09-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1904-02-09-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[123.6, 38.3], [122.3, 38.55], [121.35, 38.76]], label: 연합 함대 뤼순 기습 }
+          - { faction: japan, path: [[125.9, 37.15], [126.55, 37.45]], label: 제물포 상륙 }
+          - { faction: japan, path: [[126.65, 37.48], [126.97, 37.56]], label: 한성으로 }
+
+      - date: 1904-05-01
+        title: 압록강 전투
+        summary: 2월 하순 평양, 3월 안주에 들어간 일본 제1군이 4월 하순 의주에 모였습니다. 제1군은 4월 30일부터 압록강을 건너 5월 1일 주롄청 앞 러시아군 진지를 무너뜨렸고, 러시아군은 펑황청 쪽으로 물러났습니다. 랴오허 서쪽은 청이 중립 지대로 두었습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1904-05-01-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1904-05-01-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[124.58, 40.14], [124.49, 40.22]], label: 압록강 도하 }
+          - { faction: russia, path: [[124.4, 40.26], [124.08, 40.44]], label: 러시아군 후퇴 }
+          - { faction: japan, path: [[125.66, 39.62], [124.9, 39.85], [124.56, 40.15]], label: 제1군 }
+
+      - date: 1904-05-26
+        title: 난산 전투
+        summary: 5월 5일 랴오둥반도 피쯔워에 상륙한 일본 제2군이 철도를 끊고, 26일 진저우 남쪽 난산의 러시아군 진지를 큰 피해를 내며 빼앗았습니다. 러시아군은 뤼순으로 물러났고 일본군은 30일 다롄에 들어갔습니다. 제1군은 펑황청을 차지했고 다구산에도 일본군이 상륙했습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1904-05-26-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1904-05-26-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[122.75, 39.1], [122.36, 39.37]], label: 제2군 상륙 }
+          - { faction: japan, path: [[122.0, 39.3], [121.74, 39.1]], label: 난산 공격 }
+          - { faction: japan, path: [[123.65, 39.6], [123.59, 39.86]], label: 다구산 상륙 }
+          - { faction: russia, path: [[121.68, 39.03], [121.3, 38.87]], label: 뤼순으로 후퇴 }
+
+      - date: 1904-09-04
+        title: 랴오양 전투
+        summary: 일본군은 6월 더리쓰, 7월 다스차오와 시무청에서 이기며 북쪽으로 올라갔고, 8월 24일부터 랴오양에서 러시아 주력과 맞붙었습니다. 러시아군은 9월 3일 밤 펑톈(봉천)으로 물러났고 일본군은 4일 랴오양에 들어갔습니다. 뤼순에서는 일본 제3군의 8월 첫 총공격이 큰 피해를 입고 실패했고, 러시아 함대는 황해와 울산 앞바다에서 일본 함대에 막혔습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1904-09-04-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1904-09-04-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[122.9, 41.0], [123.15, 41.25]], label: 제2·4군 }
+          - { faction: japan, path: [[123.55, 41.15], [123.33, 41.38]], label: 제1군 타이쯔허 도하 }
+          - { faction: russia, path: [[123.2, 41.33], [123.42, 41.76]], label: 펑톈으로 후퇴 }
+          - { faction: japan, path: [[121.6, 38.95], [121.32, 38.88]], label: 제3군 뤼순 포위 }
+
+      - date: 1904-10-17
+        title: 사허 전투
+        summary: 러시아군이 10월 5일 랴오양을 되찾으려고 남쪽으로 공세를 폈으나, 일본군이 반격해 사허 북쪽으로 밀어냈습니다. 두 군대는 17일 무렵 싸움을 멈추고 사허를 사이에 두고 참호를 파 겨울을 났습니다. 뤼순 요새는 아직 러시아군이 지키고 있었습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1904-10-17-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1904-10-17-japan.geojson }
+        arrows:
+          - { faction: russia, path: [[123.43, 41.78], [123.36, 41.58]], label: 러시아군 공세 }
+          - { faction: japan, path: [[123.3, 41.45], [123.38, 41.6]], label: 일본군 반격 }
+          - { faction: russia, path: [[124.2, 41.45], [123.85, 41.35]], label: 번시후 공격 }
+
+      - date: 1905-01-02
+        title: 뤼순 함락
+        summary: 일본 제3군이 12월 5일 뤼순항을 내려다보는 203고지를 빼앗아 항구 안의 러시아 함대를 포격으로 가라앉혔습니다. 동북쪽 보루들도 무너지자 러시아군 사령관 스테셀이 1월 2일 항복 문서에 서명했습니다. 만주에서는 두 군대가 사허를 사이에 두고 겨울을 나고 있었습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1905-01-02-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1905-01-02-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[121.15, 38.9], [121.19, 38.84]], label: 203고지 }
+          - { faction: japan, path: [[121.4, 38.92], [121.29, 38.87]], label: 동북쪽 보루 공격 }
+
+      - date: 1905-03-10
+        title: 펑톈 점령
+        summary: 1월 말 러시아군이 흑구대·산데푸에서 일본군 왼쪽을 쳤으나 뚫지 못했습니다. 뤼순에서 올라온 제3군까지 더한 일본군이 2월 하순부터 펑톈을 공격하자, 러시아군은 3월 10일 펑톈을 버리고 톄링 쪽으로 물러났습니다. 5월 27~28일 쓰시마 앞바다에서 일본 연합 함대가 러시아 발트 함대를 거의 전멸시켰고, 9월 5일 「포츠머스 조약」이 맺어졌습니다.
+        areas:
+          - { faction: russia, entities: [russia] }
+          - { faction: russia, geojson: russo-japanese-war/main/1905-03-10-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/main/1905-03-10-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[122.95, 41.55], [123.05, 41.9], [123.3, 41.98]], label: 제3군 서쪽 우회 }
+          - { faction: japan, path: [[124.2, 41.45], [123.97, 41.84]], label: 압록강군 푸순으로 }
+          - { faction: japan, path: [[123.4, 41.62], [123.43, 41.77]], label: 펑톈 입성 }
+          - { faction: russia, path: [[123.45, 41.85], [123.72, 42.2]], label: 톄링으로 후퇴 }
+
+  - id: sakhalin
+    name: 사할린
+    marker: [142.7, 49.5]
+    bounds: [[141.0, 45.5], [144.5, 54.5]]
+    battles:
+      - { name: 사할린 남부 상륙, at: [142.77, 46.63], date: 1905-07-07, winner: japan, summary: "일본군이 사할린 남쪽 아니와만에 상륙해 이튿날 코르사코프, 10일 블라디미롭카를 차지했습니다. 남부의 러시아군은 산속으로 물러났다가 16일 항복했습니다." }
+      - { name: 사할린 북부 상륙, at: [142.15, 50.9], date: 1905-07-24, winner: japan, summary: "일본군이 섬 북쪽 알렉산드롭스크 가까이 상륙하자 랴푸노프가 이끄는 러시아군은 도시를 버리고 물러났다가 31일 항복했습니다." }
+    snapshots:
+      - date: 1905-07-31
+        title: 사할린 점령
+        summary: 쓰시마 해전 뒤 강화 회담을 앞두고 일본군이 7월 7일 사할린 남부에 상륙해 코르사코프와 블라디미롭카를 차지했습니다. 24일에는 북부 알렉산드롭스크 가까이 상륙했고, 31일 랴푸노프가 이끄는 러시아군이 항복했습니다. 9월 5일 「포츠머스 조약」으로 북위 50도 남쪽 사할린이 일본 땅이 되었습니다.
+        areas:
+          - { faction: russia, geojson: russo-japanese-war/sakhalin/1905-07-31-russia.geojson }
+          - { faction: japan, geojson: russo-japanese-war/sakhalin/1905-07-31-japan.geojson }
+        arrows:
+          - { faction: japan, path: [[142.95, 46.2], [142.8, 46.6]], label: 남부 상륙 }
+          - { faction: japan, path: [[142.75, 46.65], [142.73, 46.95]], label: 블라디미롭카로 }
+          - { faction: japan, path: [[141.65, 50.95], [142.12, 50.92]], label: 북부 상륙 }

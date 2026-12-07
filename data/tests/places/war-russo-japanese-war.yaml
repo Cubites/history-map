@@ -1,0 +1,62 @@
+# 전쟁 보기 지점 정답표: russo-japanese-war (main·sakhalin). war-rj 구현에서 근거 URL과 함께 만듦(좌표는 위키백과·위키데이터).
+# 기대: 진영 id | none(대한제국 땅·랴오허 서쪽 중립 지대처럼 어느 진영도 덮지 않음) | front.
+
+# main 1904-02-09
+- { name: "인천", at: [126.6333, 37.4833], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Chemulpo_Bay", from: "war-rj 구현", tolerance: 3, note: "2월 8일 일본군 제물포 상륙. 좌표가 육지 자료 해안선 밖이라 청일 정답표처럼 tolerance 3" }
+- { name: "서울", at: [126.99, 37.56], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Chemulpo_Bay", from: "war-rj 구현", note: "2월 9일 상륙 부대 한성 입성" }
+- { name: "평양", at: [125.7475, 39.0167], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: none, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "일본군 선발대 평양 입성은 2월 21일" }
+- { name: "뤼순", at: [121.2569, 38.8508], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: russia, url: "https://en.wikipedia.org/wiki/List_of_battles_of_the_Russo-Japanese_War", from: "war-rj 구현", note: "러시아 관둥주·태평양 함대 근거지" }
+- { name: "펑톈", at: [123.4281, 41.8025], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: russia, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "1900년부터 러시아군이 주둔한 만주(랴오허 동쪽)" }
+- { name: "신민", at: [122.823, 41.997], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: none, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "랴오허 서쪽, 청의 중립 지대" }
+- { name: "훈춘", at: [130.3576, 42.8679], war: russo-japanese-war, theater: main, date: "1904-02-09", expect: russia, url: "https://www.miasu.socanth.cam.ac.uk/projects/borders/places/hunchun", from: "war-rj 반영(R1)", note: "1900년 7월 러시아 카자크 연대가 점령해 러일 전쟁 끝까지 약 5년 주둔. 간도 귀속 논쟁 지역(gando-disputed)도 러시아군 점령으로 칠함(RJ-16)" }
+
+# main 1904-05-01
+- { name: "의주", at: [124.5319, 40.1969], war: russo-japanese-war, theater: main, date: "1904-05-01", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)", from: "war-rj 구현", note: "4월 하순 일본 제1군 의주 집결" }
+- { name: "주롄청", at: [124.4626, 40.2013], war: russo-japanese-war, theater: main, date: "1904-05-01", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)", from: "war-rj 구현", note: "5월 1일 러시아군 진지를 무너뜨림" }
+- { name: "평양", at: [125.7475, 39.0167], war: russo-japanese-war, theater: main, date: "1904-05-01", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "2월 21일 선발대 입성 뒤 일본군 길" }
+- { name: "펑황청", at: [124.0667, 40.45], war: russo-japanese-war, theater: main, date: "1904-05-01", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_the_Yalu_River_(1904)", from: "war-rj 구현", note: "러시아군이 물러난 곳, 일본군 입성은 5월 6일 무렵" }
+- { name: "랴오양", at: [123.176, 41.279], war: russo-japanese-war, theater: main, date: "1904-05-01", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Liaoyang", from: "war-rj 구현", note: "러시아 만주군 본영" }
+
+# main 1904-05-26
+- { name: "진저우", at: [121.7202, 39.0985], war: russo-japanese-war, theater: main, date: "1904-05-26", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Nanshan", from: "war-rj 구현", note: "5월 25~26일 진저우·난산 점령" }
+- { name: "피쯔워", at: [122.3336, 39.3971], war: russo-japanese-war, theater: main, date: "1904-05-26", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Nanshan", from: "war-rj 구현", note: "5월 5일까지 제2군 상륙" }
+- { name: "다롄", at: [121.6, 38.9], war: russo-japanese-war, theater: main, date: "1904-05-26", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Nanshan", from: "war-rj 구현", note: "일본군 입성은 5월 30일" }
+- { name: "와팡뎬", at: [121.9796, 39.6271], war: russo-japanese-war, theater: main, date: "1904-05-26", expect: russia, url: "https://en.wikipedia.org/wiki/List_of_battles_of_the_Russo-Japanese_War", from: "war-rj 구현", note: "6월 14~15일 더리쓰(와팡뎬 북쪽) 전투 때까지 러시아군" }
+- { name: "펑황청", at: [124.0667, 40.45], war: russo-japanese-war, theater: main, date: "1904-05-26", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "5월 초 일본 제1군 입성" }
+- { name: "슈옌", at: [123.281, 40.291], war: russo-japanese-war, theater: main, date: "1904-05-26", expect: russia, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "일본 제10사단 입성은 6월 8일 무렵" }
+
+# main 1904-09-04
+- { name: "랴오양", at: [123.176, 41.279], war: russo-japanese-war, theater: main, date: "1904-09-04", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Liaoyang", from: "war-rj 구현", note: "9월 4일 일본군 입성" }
+- { name: "하이청", at: [122.6852, 40.8824], war: russo-japanese-war, theater: main, date: "1904-09-04", expect: japan, url: "https://en.wikipedia.org/wiki/List_of_battles_of_the_Russo-Japanese_War", from: "war-rj 구현", note: "7월 31일 시무청 전투 뒤 러시아군이 버림" }
+- { name: "잉커우", at: [122.219, 40.625], war: russo-japanese-war, theater: main, date: "1904-09-04", expect: japan, url: "https://en.wikipedia.org/wiki/List_of_battles_of_the_Russo-Japanese_War", from: "war-rj 구현", note: "7월 24~25일 다스차오 전투 뒤 일본군 차지" }
+- { name: "뤼순", at: [121.2569, 38.8508], war: russo-japanese-war, theater: main, date: "1904-09-04", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur", from: "war-rj 구현", note: "포위 중인 요새(1905-01-02 항복)" }
+- { name: "다롄", at: [121.6, 38.9], war: russo-japanese-war, theater: main, date: "1904-09-04", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Nanshan", from: "war-rj 구현", note: "5월 30일 일본군 입성" }
+- { name: "펑톈", at: [123.4281, 41.8025], war: russo-japanese-war, theater: main, date: "1904-09-04", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Liaoyang", from: "war-rj 구현", note: "러시아군이 물러난 곳" }
+
+# main 1904-10-17
+- { name: "옌타이", at: [123.3333, 41.4333], war: russo-japanese-war, theater: main, date: "1904-10-17", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Shaho", from: "war-rj 구현", note: "사허 전투 때 옌타이 탄광 둘레는 일본군 뒤쪽" }
+- { name: "번시후", at: [123.768, 41.329], war: russo-japanese-war, theater: main, date: "1904-10-17", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Shaho", from: "war-rj 구현", note: "일본군 오른쪽 끝, 러시아군 동부 지대의 공격을 막음" }
+- { name: "펑톈", at: [123.4281, 41.8025], war: russo-japanese-war, theater: main, date: "1904-10-17", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Shaho", from: "war-rj 구현", note: "사허 북쪽 러시아군 뒤" }
+- { name: "칭허청", at: [124.2254, 41.4546], war: russo-japanese-war, theater: main, date: "1904-10-17", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Mukden", from: "war-rj 구현", note: "1905년 2월까지 러시아 칭허청 지대" }
+- { name: "뤼순", at: [121.2569, 38.8508], war: russo-japanese-war, theater: main, date: "1904-10-17", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur", from: "war-rj 구현", note: "포위 중인 요새" }
+
+# main 1905-01-02
+- { name: "뤼순", at: [121.2569, 38.8508], war: russo-japanese-war, theater: main, date: "1905-01-02", expect: japan, url: "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur", from: "war-rj 구현", note: "1월 2일 항복" }
+- { name: "203고지", at: [121.1934, 38.8286], war: russo-japanese-war, theater: main, date: "1905-01-02", expect: japan, url: "https://en.wikipedia.org/wiki/Siege_of_Port_Arthur", from: "war-rj 구현", note: "12월 5일 점령" }
+- { name: "산데푸", at: [123.0869, 41.5215], war: russo-japanese-war, theater: main, date: "1905-01-02", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Sandepu", from: "war-rj 구현", note: "1월 25~29일 러시아군이 공격한 일본군 왼쪽 끝 진지" }
+- { name: "랴오양", at: [123.176, 41.279], war: russo-japanese-war, theater: main, date: "1905-01-02", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Shaho", from: "war-rj 구현", note: "사허 남쪽 일본군 뒤" }
+- { name: "펑톈", at: [123.4281, 41.8025], war: russo-japanese-war, theater: main, date: "1905-01-02", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Mukden", from: "war-rj 구현", note: "3월 10일까지 러시아군" }
+
+# main 1905-03-10
+- { name: "펑톈", at: [123.4281, 41.8025], war: russo-japanese-war, theater: main, date: "1905-03-10", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Mukden", from: "war-rj 구현", note: "3월 10일 오전 일본군 입성" }
+- { name: "푸순", at: [123.957, 41.881], war: russo-japanese-war, theater: main, date: "1905-03-10", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "3월 10일 압록강군 점령" }
+- { name: "칭허청", at: [124.2254, 41.4546], war: russo-japanese-war, theater: main, date: "1905-03-10", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Mukden", from: "war-rj 구현", note: "2월 23~24일 러시아군 물러남" }
+- { name: "톄링", at: [123.726, 42.2237], war: russo-japanese-war, theater: main, date: "1905-03-10", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Mukden", from: "war-rj 구현", note: "러시아군 후퇴 길, 일본군 입성은 3월 16일" }
+- { name: "카이위안", at: [124.038, 42.546], war: russo-japanese-war, theater: main, date: "1905-03-10", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Mukden", from: "war-rj 구현", note: "톄링 북쪽 러시아군 후퇴 길" }
+- { name: "신민", at: [122.823, 41.997], war: russo-japanese-war, theater: main, date: "1905-03-10", expect: none, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89", from: "war-rj 구현", note: "랴오허 서쪽, 청의 중립 지대" }
+
+# sakhalin 1905-07-31
+- { name: "코르사코프", at: [142.7667, 46.6333], war: russo-japanese-war, theater: sakhalin, date: "1905-07-31", expect: japan, url: "https://en.wikipedia.org/wiki/Japanese_invasion_of_Sakhalin", from: "war-rj 구현", tolerance: 3, note: "7월 8일 점령. 좌표가 빌드 해안선 밖 1.1km" }
+- { name: "블라디미롭카", at: [142.7333, 46.9667], war: russo-japanese-war, theater: sakhalin, date: "1905-07-31", expect: japan, url: "https://en.wikipedia.org/wiki/Japanese_invasion_of_Sakhalin", from: "war-rj 구현", note: "7월 10일 점령(지금 유즈노사할린스크)" }
+- { name: "알렉산드롭스크", at: [142.15, 50.9], war: russo-japanese-war, theater: sakhalin, date: "1905-07-31", expect: japan, url: "https://en.wikipedia.org/wiki/Japanese_invasion_of_Sakhalin", from: "war-rj 구현", tolerance: 3, note: "7월 24일 상륙, 31일 러시아군 항복. 좌표가 빌드 해안선 밖 0.1km" }
+- { name: "니콜라옙스크", at: [140.7333, 53.15], war: russo-japanese-war, theater: sakhalin, date: "1905-07-31", expect: russia, url: "https://en.wikipedia.org/wiki/Japanese_invasion_of_Sakhalin", from: "war-rj 구현", note: "대륙 쪽 러시아 영토" }
