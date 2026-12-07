@@ -5,7 +5,7 @@ import { barEndYear, prehistoryStage } from '../lib/year.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
 import { useAppStore, type HeritageMakerFilter, type HeritageTab } from '../store/useAppStore.ts';
 import { CountryList } from '../panel/CountryList.tsx';
-import { Sentences, splitSentences } from '../panel/aboutText.tsx';
+import { ABOUT_LIST_MIN, Sentences, splitSentences } from '../panel/aboutText.tsx';
 import { scrollToPanelTop } from '../panel/scrollUnderHeader.ts';
 import {
   ATTRIBUTION_LABEL,
@@ -304,7 +304,7 @@ function HeritageDetails({ heritage: h, data, whole }: { heritage: Heritage; dat
   return (
     // 펼친 내용 안의 링크·단추를 눌러도 줄이 접히지 않게 누름을 줄까지 올리지 않는다
     <div className="heritage-details" onClick={(e) => e.stopPropagation()}>
-      {sentences.length > 0 && <Sentences sentences={sentences} className="event-summary" list={false} />}
+      {sentences.length > 0 && <Sentences sentences={sentences} className="event-summary" list={sentences.length >= ABOUT_LIST_MIN} />}
       {facts.length > 0 && (
         <dl className="heritage-facts">
           {facts.map(([label, value]) => (
