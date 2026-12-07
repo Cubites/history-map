@@ -74,6 +74,7 @@
     - { from: prc, to: dprk, note: "조선인 부대의 입북" }
   tags: [war, politics]
   sources: ["「중화인민공화국 중앙 인민 정부 공고」(1949)", "국사편찬위원회 『한국사』"]
+  front: { war: chinese-civil-war, theater: main, date: 1946-06-26 }
 
 - id: north-land-reform-1946
   year: 1946

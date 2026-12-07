@@ -1,0 +1,153 @@
+# 국공 내전 (DESIGN.md §4.5). 2026-12-07 작업 war-cc
+# 전역 하나: main(중국 — 만주·화북·화중·화남·하이난·타이완). 신장·티베트·외몽골은 범위 밖.
+# 그리는 법: 장면마다 공산당 진영 = 해방구 다각형 ∩ 바탕 − 국민당이 쥔 도시·철도, 국민당 진영 = 바탕 − 공산당(두 진영이 바탕을 겹침 없이 나눔).
+#   바탕은 그해 중국 땅(1946~1948 장면 roc, 1949·1950 장면 prc + roc)에서 티베트·신장을 뺀 것이다. 해방구 경계는 교과서 전황도 수준 어림.
+# 티베트(1913~1950 사실상 독립, 진사강 서쪽)와 신장은 어느 진영도 칠하지 않는다. replaces: [roc, prc]라서 전쟁 보기에서는 두 나라의 평소 빨강이 사라지고
+#   티베트·신장이 빈 땅으로 보인다(평소 빨강으로 두면 공산당 진영 색과 거의 같아 공산당 땅처럼 보였다).
+# 뤼다(뤼순·다롄)는 1945~1955 소련군 주둔지였으나 국민당군 상륙을 소련이 막았고 행정은 공산당 쪽이었으므로 모든 장면에서 공산당 진영으로 칠한다.
+# 점령 geojson(chinese-civil-war/<날짜>-<진영>.geojson)은 생성기 scripts/wars/chinese-civil-war/gen.mjs가 만든다(npm run gen:wars).
+#   지명 좌표는 위키백과 API(en·zh)로 받았고, 전선은 위키백과 전역 문서의 점령 날짜와 West Point Atlas 중국 내전 지도로 어림했다.
+# 연 단위 영토는 해 끝 모습이라 1949년 장면(1월·4월 포함)의 바탕은 중화인민공화국 + 타이완의 중화민국이다. 바탕을 두 진영이 모두 덮으므로 화면에는 차이가 없다.
+# 날짜는 양력.
+
+id: chinese-civil-war
+name: 국공 내전
+calendar: gregorian
+# 국민당군 색은 2차 대전 전쟁 보기의 중국 진영 색과 같게 둔다. 공산당군은 중화인민공화국 나라색(1949-10-01 전에도 공산당 진영 대표 항목으로 빌림)
+factions:
+  - { id: nationalist, name: 국민당군, entity: roc, color: "#d9a43a" }
+  - { id: communist, name: 공산당군, entity: prc }
+participants:
+  - { entity: roc, faction: nationalist }
+  - { entity: prc, faction: communist }
+sources: ["미국 육군사관학교 『West Point Atlas of War: The Chinese Civil War』", "Odd Arne Westad 『Decisive Encounters: The Chinese Civil War, 1946–1950』", "위키백과 「국공 내전」·「Chinese Civil War」·「第二次国共内战」", "위키백과 「Liaoshen campaign」·「Huaihai campaign」·「Pingjin campaign」·「Yangtze River Crossing campaign」·「Landing Operation on Hainan Island」 등 각 전역 문서"]
+
+theaters:
+  - id: main
+    name: 중국
+    replaces: [roc, prc]
+    marker: [114.0, 34.0]
+    bounds: [[97.0, 17.5], [135.0, 53.6]]
+    battles:
+      - { name: 중원 돌파, at: [114.49, 31.69], date: 1946-06-26, summary: "후베이·허난 경계 쉬안화뎬 일대에 에워싸여 있던 리셴녠의 중원군이 국민당군의 총공격 직전 포위를 뚫었습니다. 주력은 서쪽 친링 산지로, 일부는 동쪽 장쑤·안후이 쪽 해방구로 빠져나갔습니다." }
+      - { name: 쑤중 전역, at: [120.59, 32.25], date: 1946-07-13, winner: communist, summary: "쑤위가 이끈 화중 야전군이 장쑤 중부 루가오·하이안 일대에서 밀고 들어오는 국민당군을 여러 차례 기습해 이겼습니다. 그러나 병력에서 밀린 공산군은 가을에 이 지역에서 물러났습니다." }
+      - { name: 장자커우 점령, at: [114.89, 40.77], date: 1946-10-11, winner: nationalist, summary: "푸쭤이의 국민당군 기병이 빠르게 진격해 진차지 해방구의 중심 도시 장자커우를 차지했습니다." }
+      - { name: 라이우 전역, at: [117.59, 36.15], date: 1947-02-20, winner: communist, summary: "천이·쑤위가 이끈 화둥 야전군이 산둥 중부 라이우에서 남쪽으로 내려오던 리셴저우의 국민당군을 에워싸 사흘 만에 5만여 명을 없앴습니다." }
+      - { name: 옌안 점령, at: [109.49, 36.65], date: 1947-03-19, winner: nationalist, summary: "후쭝난의 국민당군이 남쪽에서 밀고 올라와 공산당 중앙이 있던 옌안을 차지했습니다. 공산당 지도부는 도시를 미리 비우고 산베이의 산지로 옮겨 다녔습니다." }
+      # 멍량구 좌표는 멍인현(위키 좌표 [117.945, 35.71]) 남동쪽 산 어림
+      - { name: 멍량구 전역, at: [118.0, 35.56], date: 1947-05-13, winner: communist, summary: "화둥 야전군이 산둥 멍인현의 멍량구 산에 국민당군 정예 정편 제74사단을 에워싸 5월 16일 무너뜨렸습니다. 사단장 장링푸는 이 싸움에서 죽었습니다." }
+      # 황허 도하 자리는 둥아~푸현 사이 나루 어림
+      - { name: 류덩 대군 황허 도하, at: [115.9, 36.05], date: 1947-06-30, winner: communist, summary: "류보청·덩샤오핑이 이끈 진지루위 야전군 12만 명이 산둥 서남부에서 황허를 건넜습니다. 루시난에서 국민당군을 물리친 뒤 8월 말 다볘산으로 들어가 공산군이 전략 공세로 돌아서는 첫걸음이 되었습니다." }
+      - { name: 스자좡 전투, at: [114.51, 38.04], date: 1947-11-06, winner: communist, summary: "진차지 야전군이 엿새 동안 공격해 11월 12일 스자좡을 차지했습니다. 공산군이 처음으로 큰 도시를 힘으로 빼앗은 싸움이었습니다." }
+      - { name: 창춘 포위전, at: [125.33, 43.9], date: 1948-05-23, winner: communist, summary: "동북 야전군이 창춘을 에워싸고 식량이 들어가는 길을 끊어 성안에서 굶어 죽은 사람이 많았습니다. 10월 중순 국민당군 일부가 돌아서고 나머지가 항복해 창춘이 공산당 손에 들어갔습니다." }
+      - { name: 지난 전투, at: [117.02, 36.67], date: 1948-09-16, winner: communist, summary: "화둥 야전군이 산둥의 성도 지난을 여드레 동안 공격해 9월 24일 차지하고 국민당군 사령관 왕야오우를 붙잡았습니다." }
+      - { name: 진저우 전투, at: [121.15, 41.13], date: 1948-10-14, winner: communist, summary: "동북 야전군이 랴오시 회랑의 요충 진저우를 총공격해 이튿날 차지했습니다. 만주의 국민당군은 산하이관 안으로 물러날 육로가 끊겼습니다." }
+      # 헤이산·다후산 일대 어림
+      - { name: 랴오시 회전, at: [122.12, 41.69], date: 1948-10-26, winner: communist, summary: "진저우를 되찾으려고 선양에서 서쪽으로 나온 랴오야오샹의 군단을 동북 야전군이 헤이산·다후산 일대에서 에워싸 이틀 만에 무너뜨렸습니다." }
+      - { name: 화이하이 전역, at: [117.78, 34.3], date: 1948-11-06, winner: communist, summary: "쉬저우 일대에서 화둥·중원 야전군이 국민당군 주력과 맞붙었습니다. 녠좡·솽두이지·천관좡에서 국민당군 군단들을 차례로 무너뜨리고 1949년 1월 10일 두위밍을 붙잡았습니다." }
+      - { name: 타이위안 전투, at: [112.55, 37.87], date: 1948-10-05, winner: communist, summary: "공산군이 옌시산이 지키던 산시성의 성도 타이위안을 에워쌌습니다. 반년 넘게 이어진 포위 끝에 1949년 4월 24일 총공격으로 도시를 차지했습니다." }
+      - { name: 톈진 전투, at: [117.21, 39.13], date: 1949-01-14, winner: communist, summary: "동북 야전군이 톈진을 총공격해 하루 남짓 만에 차지하고 수비군 13만여 명을 없앴습니다. 이 싸움 뒤 베이핑의 푸쭤이가 평화 협상에 응했습니다." }
+      # 도강 자리는 퉁링·구이츠 사이 가운데 무리 나루 어림
+      - { name: 도강 전역, at: [117.75, 30.95], date: 1949-04-20, winner: communist, summary: "제2·3야전군이 동쪽 장인에서 서쪽 후커우까지 500km 남짓한 창장강을 나무배로 건넜습니다. 강 방어선은 곧 무너졌고 4월 23일 난징이 함락되었습니다." }
+      - { name: 상하이 전역, at: [121.47, 31.23], date: 1949-05-12, winner: communist, summary: "제3야전군이 상하이 둘레의 국민당군 진지를 보름 동안 공격해 5월 27일 도시를 차지했습니다." }
+      - { name: 구닝터우 전투, at: [118.31, 24.48], date: 1949-10-25, winner: nationalist, summary: "제3야전군 9천여 명이 진먼섬 서북쪽 구닝터우에 상륙했으나 배가 모자라 뒤따르는 부대가 건너오지 못했습니다. 상륙한 부대는 국민당군의 반격에 사흘 만에 전멸했습니다." }
+      - { name: 청두 함락, at: [104.06, 30.66], date: 1949-12-27, winner: communist, summary: "제2야전군과 제1야전군 일부가 청두 분지의 후쭝난 군을 에워싸자 국민당군 여러 부대가 공산당 쪽으로 돌아섰고, 12월 27일 청두가 공산당 손에 들어갔습니다." }
+      - { name: 하이난섬 상륙, at: [109.69, 19.95], date: 1950-04-16, winner: communist, summary: "제4야전군이 레이저우반도에서 나무배로 충저우 해협을 건너 하이난섬 북쪽 해안에 올랐습니다. 섬의 공산당 유격대와 함께 국민당군을 몰아내 5월 1일 섬 전체를 차지했습니다." }
+    snapshots:
+      - date: 1946-06-26
+        title: 중원 포위 돌파와 전면 내전
+        summary: 일본이 항복한 뒤 국민당과 공산당은 협상을 이어 갔으나, 만주에서는 4~5월 쓰핑·창춘을 두고 큰 싸움이 벌어져 국민당군이 쑹화강 남쪽까지 올라갔습니다. 6월 26일 국민당군이 쉬안화뎬에 에워싸인 리셴녠의 중원군을 공격하자 중원군은 포위를 뚫고 빠져나갔고, 이로써 전면 내전이 시작되었습니다. 공산당은 만주 북부와 화북·산둥의 농촌 근거지(해방구)를 쥐고, 국민당군은 큰 도시와 철도를 지켰습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1946-06-26-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1946-06-26-communist.geojson }
+        arrows:
+          - { faction: communist, path: [[114.4, 31.7], [113.2, 32.1], [111.8, 32.6]], label: 중원군 서쪽 돌파 }
+          - { faction: communist, path: [[114.7, 31.75], [115.8, 32.2], [116.9, 32.6]], label: 중원군 동쪽 돌파 }
+          - { faction: nationalist, path: [[124.4, 43.2], [125.3, 43.9], [125.7, 44.5]], label: 국민당군 쑹화강까지 }
+
+      - date: 1947-03-19
+        title: 국민당군의 옌안 점령
+        summary: 국민당군은 1946년 하반기에 청더·화이인·장자커우·안둥을 차지하고 1947년 2월 산둥의 린이에 들어갔습니다. 2월 하순 라이우에서는 공산군에게 크게 졌지만, 3월 19일 후쭝난의 군대가 공산당 중앙이 있던 옌안을 점령했습니다. 마오쩌둥 등 공산당 지도부는 옌안을 미리 비우고 산베이의 산지를 옮겨 다니며 싸움을 이끌었습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1947-03-19-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1947-03-19-communist.geojson }
+        arrows:
+          - { faction: nationalist, path: [[109.4, 35.75], [109.37, 36.1], [109.48, 36.58]], label: 후쭝난 군 옌안으로 }
+          - { faction: communist, path: [[109.55, 36.72], [109.9, 37.1], [110.1, 37.5]], label: 공산당 지도부 산베이로 }
+          - { faction: nationalist, path: [[118.2, 34.6], [118.35, 35.03]], label: 린이 점령 }
+          - { faction: communist, path: [[117.9, 36.35], [117.65, 36.18]], label: 라이우 포위 }
+
+      - date: 1948-11-02
+        title: 랴오선 전역과 선양 점령
+        summary: 1947년 여름부터 공산군이 반격에 나서 류보청·덩샤오핑의 군대가 황허를 건너 다볘산으로 내려가고, 11월에는 스자좡을, 1948년 9월에는 지난을 차지했습니다. 9월 12일 시작된 랴오선 전역에서 린뱌오의 동북 야전군은 10월 15일 진저우를 점령했고, 창춘의 국민당군이 10월 중순 항복한 뒤 랴오시에서 랴오야오샹의 군단을 무너뜨렸습니다. 11월 2일 선양과 잉커우가 함락되어 만주 전체가 공산당 손에 들어갔습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1948-11-02-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1948-11-02-communist.geojson }
+        arrows:
+          - { faction: communist, path: [[121.6, 41.5], [121.2, 41.17]], label: 진저우 공격 }
+          - { faction: nationalist, path: [[123.2, 41.85], [122.6, 41.75], [122.2, 41.7]], label: 랴오야오샹 군단 서쪽으로 }
+          - { faction: communist, path: [[122.5, 41.6], [123.0, 41.75], [123.35, 41.8]], label: 선양으로 }
+          - { faction: nationalist, path: [[122.2, 40.6], [121.8, 40.3]], label: 잉커우에서 바닷길로 철수 }
+
+      - date: 1949-01-10
+        title: 화이하이 전역 끝
+        summary: 11월 6일 쉬저우를 둘러싸고 시작된 화이하이 전역에서 공산군은 녠좡에서 황바이타오의 군단을, 솽두이지에서 황웨이의 군단을 무너뜨렸습니다. 쉬저우를 버리고 서남쪽으로 빠져나가던 두위밍의 군대도 천관좡 일대에서 에워싸여 1월 10일 무너졌고 두위밍은 붙잡혔습니다. 북쪽에서는 핑진 전역으로 장자커우와 탕산이 함락되고 베이핑·톈진이 포위되었습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1949-01-10-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1949-01-10-communist.geojson }
+        arrows:
+          - { faction: nationalist, path: [[117.15, 34.25], [116.85, 34.1], [116.62, 34.02]], label: 두위밍 군 서남쪽으로 }
+          - { faction: communist, path: [[116.9, 34.35], [116.6, 34.05]], label: 천관좡 포위 }
+          - { faction: communist, path: [[118.2, 39.7], [117.6, 39.4], [117.3, 39.2]], label: 핑진 전역 }
+
+      - date: 1949-01-31
+        title: 베이핑 입성
+        summary: 공산군은 1월 14일 톈진을 총공격해 이튿날 차지했습니다. 베이핑을 지키던 푸쭤이는 협상에 응해 1월 22일부터 군대를 성 밖으로 내보냈고, 31일 인민해방군이 베이핑에 들어왔습니다. 그사이 장제스는 1월 21일 총통에서 물러나 리쭝런이 대리를 맡았고, 공산군은 벙부·허페이를 차지하며 창장강 북쪽 기슭까지 나아갔습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1949-01-31-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1949-01-31-communist.geojson }
+        arrows:
+          - { faction: communist, path: [[116.15, 39.75], [116.38, 39.89]], label: 베이핑 입성 }
+          - { faction: communist, path: [[117.0, 39.27], [117.19, 39.14]], label: 톈진 함락 }
+          - { faction: communist, path: [[117.4, 32.8], [117.3, 32.2], [117.6, 31.6]], label: 창장강 북쪽 기슭으로 }
+
+      - date: 1949-04-23
+        title: 창장강 도하와 난징 점령
+        summary: 리쭝런 정부와의 베이핑 평화 회담이 깨지자 인민해방군은 4월 20일 밤부터 장인에서 후커우에 이르는 창장강을 건넜습니다(도강 전역). 강을 지키던 국민당군이 무너지거나 돌아서면서 공산군은 우후·전장을 거쳐 4월 23일 국민당 정부의 수도 난징을 차지했습니다. 북쪽에서 오래 버티던 타이위안도 이튿날 함락되었습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1949-04-23-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1949-04-23-communist.geojson }
+        arrows:
+          - { faction: communist, path: [[120.25, 32.05], [120.3, 31.75]], label: 동쪽 무리 도하 }
+          - { faction: communist, path: [[117.6, 31.15], [117.8, 30.85]], label: 가운데 무리 도하 }
+          - { faction: communist, path: [[116.7, 30.4], [116.85, 30.05]], label: 서쪽 무리 도하 }
+          - { faction: communist, path: [[118.62, 32.16], [118.77, 32.06]], label: 난징 입성 }
+
+      - date: 1949-10-01
+        title: 중화인민공화국 수립
+        summary: 인민해방군은 5월 항저우·우한·시안·상하이, 8월 창사·푸저우·란저우를 차지했고, 9월에는 칭하이·닝샤를 차지하고 쑤이위안과 신장의 국민당 쪽 지도자들이 공산당에 넘어갔습니다. 10월 1일 마오쩌둥은 베이징 톈안먼에서 중화인민공화국 수립을 선포했습니다. 이때 국민당은 광둥·광시와 쓰촨·구이저우·윈난, 하이난과 타이완을 쥐고 있었고, 후난 남부에서는 헝바오 전역이 벌어지고 있었습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1949-10-01-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1949-10-01-communist.geojson }
+        arrows:
+          - { faction: communist, path: [[112.9, 27.65], [112.65, 27.1]], label: 헝바오 전역 }
+          - { faction: communist, path: [[114.3, 25.7], [113.75, 24.95]], label: 광둥으로 }
+          - { faction: communist, path: [[117.75, 24.62], [118.02, 24.52]], label: 샤먼으로 }
+          - { faction: communist, path: [[103.85, 36.1], [102.0, 36.6]], label: 칭하이로 }
+        holds:
+          - { name: 진먼, at: [118.33, 24.44], faction: nationalist }
+          - { name: 마쭈, at: [119.93, 26.15], faction: nationalist }
+
+      - date: 1950-05-01
+        title: 하이난섬 점령
+        summary: 인민해방군은 1949년 10월 광저우, 11월 구이양·구이린·충칭, 12월 청두를 차지했고, 윈난의 루한도 12월 공산당 편으로 돌아섰습니다. 국민당 정부는 12월 타이베이로 옮겼고, 10월 진먼섬 구닝터우 상륙전에서는 공산군이 크게 졌습니다. 1950년 3~4월 레이저우반도에서 바다를 건넌 공산군이 하이난섬에 올라 5월 1일 섬 전체를 차지했고, 타이완·진먼·마쭈와 저우산 군도는 국민당이 지켰습니다.
+        areas:
+          - { faction: nationalist, geojson: chinese-civil-war/1950-05-01-nationalist.geojson }
+          - { faction: communist, geojson: chinese-civil-war/1950-05-01-communist.geojson }
+        arrows:
+          - { faction: communist, path: [[110.15, 20.4], [109.75, 20.0]], label: 충저우 해협 도하 }
+          - { faction: communist, path: [[110.3, 20.4], [110.35, 20.05]], label: 하이커우로 }
+          - { faction: nationalist, path: [[109.5, 18.2], [110.6, 17.6]], label: 국민당군 하이난에서 철수 }
+        holds:
+          - { name: 진먼, at: [118.33, 24.44], faction: nationalist }
+          - { name: 마쭈, at: [119.93, 26.15], faction: nationalist }

@@ -1,0 +1,98 @@
+# 전쟁 보기 지점 정답표: chinese-civil-war (main). war-cc 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API).
+# 기대: 진영 id | none(티베트처럼 어느 진영도 덮지 않음) | front.
+
+# main 1946-06-26
+- { name: "하얼빈", at: [126.6409, 45.7576], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://en.wikipedia.org/wiki/Battle_of_Siping", from: "war-cc 구현", note: "4월 28일 소련군이 물러난 뒤 공산군 입성, 6월 휴전 때 쑹화강 북쪽 공산당 땅" }
+- { name: "창춘", at: [125.326, 43.897], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Siping", from: "war-cc 구현", note: "5월 23일 국민당군 입성" }
+- { name: "쓰핑", at: [124.3506, 43.1668], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Siping", from: "war-cc 구현", note: "5월 19일 국민당군 점령(제2차 쓰핑 전투)" }
+- { name: "장자커우", at: [114.886, 40.769], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "진차지 해방구 중심, 국민당군 점령은 1946년 10월 11일" }
+- { name: "청더", at: [117.963, 40.953], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "러허의 공산당 거점, 국민당군 점령은 8월 하순" }
+- { name: "다퉁", at: [113.367, 40.097], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "국민당군이 지킨 도시(8~9월 공산군이 에워쌌으나 풀림)" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://en.wikipedia.org/wiki/Taiyuan_campaign", from: "war-cc 구현", note: "옌시산의 산시성 성도" }
+- { name: "옌안", at: [109.494, 36.65], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://en.wikipedia.org/wiki/Battle_of_Yan%27an", from: "war-cc 구현", note: "공산당 중앙 소재지" }
+- { name: "지난", at: [117.0207, 36.6702], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Jinan", from: "war-cc 구현", note: "국민당군이 지킨 산둥 성도" }
+- { name: "린이", at: [118.3564, 35.1038], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "산둥 해방구 중심, 국민당군 점령은 1947년 2월" }
+- { name: "다롄", at: [121.6, 38.9], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://en.wikipedia.org/wiki/Soviet_occupation_of_Manchuria", from: "war-cc 구현", note: "소련군 주둔지(뤼다), 행정은 공산당 쪽" }
+- { name: "쉬안화뎬", at: [114.4905, 31.6873], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "중원군이 에워싸였던 곳, 6월 26일 포위 돌파" }
+- { name: "창두", at: [97.17, 31.143], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Chamdo", from: "war-cc 구현", note: "티베트 정부 땅(진사강 서쪽), 어느 진영도 칠하지 않음" }
+- { name: "하이청", at: [122.6852, 40.8824], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E9%9E%8D%E6%B5%B7%E6%88%98%E5%BD%B9", from: "war-cc 반영", note: "5월 말 공산군이 차지했으나 6월 9일 국민당군이 되찾음" }
+- { name: "다스차오", at: [122.5, 40.64], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E9%9E%8D%E6%B5%B7%E6%88%98%E5%BD%B9", from: "war-cc 반영", note: "6월 9일 국민당군이 되찾음(좌표는 옛 역 둘레 어림)" }
+- { name: "잉커우", at: [122.219, 40.625], war: chinese-civil-war, theater: main, date: "1946-06-26", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E9%9E%8D%E6%B5%B7%E6%88%98%E5%BD%B9", from: "war-cc 반영", note: "국민당 暫編 20사가 지킴, 공산군이 차지하지 못함" }
+
+# main 1947-03-19
+- { name: "옌안", at: [109.494, 36.65], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Yan%27an", from: "war-cc 구현", note: "3월 19일 후쭝난 군 입성" }
+- { name: "장자커우", at: [114.886, 40.769], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "1946년 10월 11일 국민당군 점령" }
+- { name: "린이", at: [118.3564, 35.1038], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "2월 15일 국민당군 점령" }
+- { name: "창춘", at: [125.326, 43.897], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Siping", from: "war-cc 구현", note: "국민당군 동북 거점" }
+- { name: "안둥", at: [124.3943, 40.1211], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "1946년 10월 국민당군 점령, 1947년 6월 공산군이 되찾음" }
+- { name: "하얼빈", at: [126.6409, 45.7576], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "공산당 동북국 소재지" }
+- { name: "옌타이", at: [121.4478, 37.4646], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: communist, url: "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98", from: "war-cc 구현", note: "자오둥 해방구, 국민당군 상륙은 1947년 10월" }
+- { name: "멍인", at: [117.945, 35.71], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: communist, url: "https://en.wikipedia.org/wiki/Menglianggu_campaign", from: "war-cc 구현", note: "산둥 중부 산지 해방구(5월 멍량구 전역)" }
+- { name: "다롄", at: [121.6, 38.9], war: chinese-civil-war, theater: main, date: "1947-03-19", expect: communist, url: "https://en.wikipedia.org/wiki/Soviet_occupation_of_Manchuria", from: "war-cc 구현", note: "소련군 주둔지(뤼다)" }
+
+# main 1948-11-02
+- { name: "선양", at: [123.4281, 41.8025], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: communist, url: "https://en.wikipedia.org/wiki/Liaoshen_campaign", from: "war-cc 구현", note: "11월 2일 공산군 점령, 랴오선 전역 끝" }
+- { name: "창춘", at: [125.326, 43.897], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: communist, url: "https://en.wikipedia.org/wiki/Siege_of_Changchun", from: "war-cc 구현", note: "10월 중순 국민당군 항복" }
+- { name: "진저우", at: [121.148, 41.129], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: communist, url: "https://en.wikipedia.org/wiki/Liaoshen_campaign", from: "war-cc 구현", note: "10월 15일 공산군 점령" }
+- { name: "후루다오", at: [120.837, 40.711], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://en.wikipedia.org/wiki/Liaoshen_campaign", from: "war-cc 구현", note: "국민당군이 11월 9일까지 바닷길로 철수" }
+- { name: "지난", at: [117.0207, 36.6702], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: communist, url: "https://en.wikipedia.org/wiki/Battle_of_Jinan", from: "war-cc 구현", note: "9월 24일 공산군 점령" }
+- { name: "베이핑", at: [116.3975, 39.9067], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://en.wikipedia.org/wiki/Pingjin_campaign", from: "war-cc 구현", note: "푸쭤이의 화북 초비 총사령부" }
+- { name: "장자커우", at: [114.886, 40.769], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://en.wikipedia.org/wiki/Pingjin_campaign", from: "war-cc 구현", note: "12월 24일 공산군 점령" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://en.wikipedia.org/wiki/Taiyuan_campaign", from: "war-cc 구현", note: "10월 5일부터 공산군이 에워쌈" }
+- { name: "쉬저우", at: [117.187, 34.265], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://en.wikipedia.org/wiki/Huaihai_campaign", from: "war-cc 구현", note: "화이하이 전역 직전 국민당군 집결지" }
+- { name: "시안", at: [108.9422, 34.2611], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "후쭝난의 시안 수정공서" }
+- { name: "화이인", at: [119.02, 33.59], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E6%B7%AE%E5%AE%89%E5%B8%82", from: "war-cc 반영", note: "1948년 12월 공산군 점령(칭장푸 옛 성, 좌표 어림)" }
+- { name: "화이안", at: [119.14, 33.5], war: chinese-civil-war, theater: main, date: "1948-11-02", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E6%B7%AE%E5%AE%89%E5%B8%82", from: "war-cc 반영", note: "1948년 12월 공산군 점령(추저우 옛 성, 좌표 어림)" }
+
+# main 1949-01-10
+- { name: "쉬저우", at: [117.187, 34.265], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: communist, url: "https://en.wikipedia.org/wiki/Huaihai_campaign", from: "war-cc 구현", note: "12월 1일 국민당군이 버리고 공산군 입성" }
+- { name: "천관좡", at: [116.5775, 34.0068], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: communist, url: "https://en.wikipedia.org/wiki/Huaihai_campaign", from: "war-cc 구현", note: "1월 10일 두위밍 군 전멸" }
+- { name: "장자커우", at: [114.886, 40.769], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: communist, url: "https://en.wikipedia.org/wiki/Pingjin_campaign", from: "war-cc 구현", note: "1948년 12월 24일 공산군 점령" }
+- { name: "톈진", at: [117.2054, 39.1336], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Beiping%E2%80%93Tianjin", from: "war-cc 구현", note: "1월 15일 함락" }
+- { name: "베이핑", at: [116.3975, 39.9067], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Pingjin_campaign", from: "war-cc 구현", note: "1월 31일 공산군 입성" }
+- { name: "벙부", at: [117.389, 32.917], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "1월 20일 무렵 국민당군 철수" }
+- { name: "허페이", at: [117.2273, 31.8206], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "1월 21일 공산군 입성" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: nationalist, url: "https://en.wikipedia.org/wiki/Taiyuan_campaign", from: "war-cc 구현", note: "포위 중" }
+- { name: "난양", at: [112.5786, 33.018], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: communist, url: "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%98%B3%E5%B8%82", from: "war-cc 반영", note: "1948년 11월 4일 공산군이 난양 전역 점령" }
+- { name: "덩현", at: [112.087, 32.688], war: chinese-civil-war, theater: main, date: "1949-01-10", expect: communist, url: "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%98%B3%E5%B8%82", from: "war-cc 반영", note: "난양 분지, 1948년 11월 공산당 쪽" }
+
+# main 1949-01-31
+- { name: "베이핑", at: [116.3975, 39.9067], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: communist, url: "https://en.wikipedia.org/wiki/Pingjin_campaign", from: "war-cc 구현", note: "1월 31일 공산군 입성" }
+- { name: "톈진", at: [117.2054, 39.1336], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: communist, url: "https://en.wikipedia.org/wiki/Battle_of_Beiping%E2%80%93Tianjin", from: "war-cc 구현", note: "1월 15일 공산군 점령" }
+- { name: "허페이", at: [117.2273, 31.8206], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "1월 21일 공산군 입성" }
+- { name: "난징", at: [118.7789, 32.0608], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: nationalist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "국민당 정부 수도, 4월 23일 함락" }
+- { name: "우한", at: [114.2975, 30.595], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: nationalist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "바이충시 군 근거지, 5월 중순 함락" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: nationalist, url: "https://en.wikipedia.org/wiki/Taiyuan_campaign", from: "war-cc 구현", note: "포위 중, 4월 24일 함락" }
+- { name: "칭다오", at: [120.3827, 36.0669], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "6월 2일 국민당군 철수" }
+- { name: "신양", at: [114.091, 32.149], war: chinese-civil-war, theater: main, date: "1949-01-31", expect: nationalist, url: "https://zh.wikipedia.org/wiki/%E4%BF%A1%E9%98%B3%E5%8E%BF", from: "war-cc 반영", note: "1949년 4월 1일 제4야전군 40군이 점령(信阳市 문서도 4월 1일)" }
+
+# main 1949-04-23
+- { name: "난징", at: [118.7789, 32.0608], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: communist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "4월 23일 공산군 입성" }
+- { name: "우후", at: [118.4331, 31.3526], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: communist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "4월 22일 무렵 공산군 점령" }
+- { name: "장인", at: [120.295, 31.839], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: communist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "동쪽 무리 도하, 장인 요새 수비군이 돌아섬" }
+- { name: "상하이", at: [121.4692, 31.2325], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "5월 27일 함락" }
+- { name: "항저우", at: [120.153, 30.267], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "5월 3일 함락" }
+- { name: "우한", at: [114.2975, 30.595], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Yangtze_River_Crossing_campaign", from: "war-cc 구현", note: "5월 중순 함락" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: chinese-civil-war, theater: main, date: "1949-04-23", expect: nationalist, url: "https://en.wikipedia.org/wiki/Taiyuan_campaign", from: "war-cc 구현", note: "4월 24일 함락" }
+
+# main 1949-10-01
+- { name: "베이징", at: [116.3975, 39.9067], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "중화인민공화국 수립 선포" }
+- { name: "창사", at: [112.939, 28.228], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "8월 초 평화롭게 넘겨짐" }
+- { name: "란저우", at: [103.8268, 36.0606], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "8월 26일 공산군 점령" }
+- { name: "광저우", at: [113.26, 23.13], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "10월 14일 함락" }
+- { name: "헝양", at: [112.572, 26.894], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "헝바오 전역 중, 10월 8일 무렵 함락" }
+- { name: "충칭", at: [106.5504, 29.5637], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chengdu_campaign", from: "war-cc 구현", note: "11월 30일 함락" }
+- { name: "청두", at: [104.0633, 30.66], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chengdu_campaign", from: "war-cc 구현", note: "12월 27일 함락" }
+- { name: "쿤밍", at: [102.7094, 25.0464], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "12월 루한이 공산당 편으로" }
+- { name: "샤먼", at: [118.0889, 24.4796], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Guningtou", from: "war-cc 구현", tolerance: 3, note: "10월 17일 함락. 좌표가 육지 자료 해안선 밖 0.1km라 tolerance 3" }
+- { name: "타이베이", at: [121.5625, 25.0375], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "국민당 정부가 12월 옮겨 옴" }
+- { name: "하이커우", at: [110.3488, 20.0186], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Hainan_Island", from: "war-cc 구현", note: "1950년 4월 23일 함락" }
+- { name: "창두", at: [97.17, 31.143], war: chinese-civil-war, theater: main, date: "1949-10-01", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Chamdo", from: "war-cc 구현", note: "티베트 정부 땅, 1950년 10월 창두 전투까지" }
+
+# main 1950-05-01
+- { name: "하이커우", at: [110.3488, 20.0186], war: chinese-civil-war, theater: main, date: "1950-05-01", expect: communist, url: "https://en.wikipedia.org/wiki/Battle_of_Hainan_Island", from: "war-cc 구현", note: "4월 23일 공산군 입성" }
+- { name: "광저우", at: [113.26, 23.13], war: chinese-civil-war, theater: main, date: "1950-05-01", expect: communist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "1949년 10월 14일 공산군 점령" }
+- { name: "청두", at: [104.0633, 30.66], war: chinese-civil-war, theater: main, date: "1950-05-01", expect: communist, url: "https://en.wikipedia.org/wiki/Chengdu_campaign", from: "war-cc 구현", note: "1949년 12월 27일 공산군 점령" }
+- { name: "타이베이", at: [121.5625, 25.0375], war: chinese-civil-war, theater: main, date: "1950-05-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Chinese_Civil_War", from: "war-cc 구현", note: "중화민국 정부 소재지" }
+- { name: "진먼", at: [118.33, 24.44], war: chinese-civil-war, theater: main, date: "1950-05-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Guningtou", from: "war-cc 구현", note: "1949년 10월 구닝터우 전투로 지킴" }
+- { name: "딩하이", at: [122.1068, 30.0198], war: chinese-civil-war, theater: main, date: "1950-05-01", expect: nationalist, url: "https://en.wikipedia.org/wiki/Battle_of_Dengbu_Island", from: "war-cc 구현", note: "저우산 군도, 5월 16일 국민당군 철수" }
