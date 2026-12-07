@@ -44,6 +44,7 @@ const out = sites.map((s) => {
     representative: !!s.coord?.representative,
     period: p ? { from: p.from, to: p.to ?? null, label: labelOf(p) } : null,
     links: { ko: s.links?.ko ?? null, en: s.links?.en ?? null },
+    summary: s.summary?.ko ?? null,
   };
 });
 

@@ -196,6 +196,8 @@ export interface UnescoSite {
   representative: boolean;
   period: { from: number; to: number | null; label: string } | null;
   links: { ko: string | null; en: string | null };
+  /** 설명글(3~5문장). 쓸 사실이 모자라 비운 건과 선사 자료와 겹치는 건은 null */
+  summary?: string | null;
 }
 
 function countriesOf(names: string[], index: Map<string, LoadedEntity>) {
@@ -278,6 +280,7 @@ function unescoToHeritage(site: UnescoSite, data: StaticData, index: Map<string,
       ...(site.links.ko ? [{ label: '위키백과', url: site.links.ko }] : []),
       ...(site.links.en ? [{ label: '위키백과(영어)', url: site.links.en }] : []),
     ],
+    summary: site.summary ?? undefined,
   };
 }
 
