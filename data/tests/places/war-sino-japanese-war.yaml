@@ -1,0 +1,53 @@
+# 전쟁 보기 지점 정답표: sino-japanese-war / main. war-sj 구현에서 근거 URL과 함께 만듦(좌표는 위키백과·위키데이터).
+# 기대: 진영 id | none(조선 땅처럼 어느 진영도 덮지 않음) | front.
+
+# 1894-07-29
+- { name: "서울", at: [126.99, 37.56], war: sino-japanese-war, theater: main, date: "1894-07-29", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "7월 23일 일본군 경복궁 점령" }
+- { name: "인천", at: [126.6333, 37.4833], war: sino-japanese-war, theater: main, date: "1894-07-29", expect: japan, url: "https://en.wikipedia.org/wiki/First_Sino-Japanese_War", from: "war-sj 구현", tolerance: 3, note: "6월부터 일본군 상륙지(제물포). 좌표가 육지 자료 해안선 밖이라 경계까지 1.8km" }
+- { name: "성환", at: [127.1385, 36.9418], war: sino-japanese-war, theater: main, date: "1894-07-29", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "7월 28~29일 성환 전투" }
+- { name: "공주", at: [127.1247, 36.4556], war: sino-japanese-war, theater: main, date: "1894-07-29", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "성환·아산에서 물러난 청군이 공주로 모였다가 평양으로 감" }
+- { name: "평양", at: [125.7475, 39.0167], war: sino-japanese-war, theater: main, date: "1894-07-29", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Pyongyang_(1894)", from: "war-sj 구현", note: "청군 평양 도착은 8월 4일" }
+
+# 1894-09-17
+- { name: "평양", at: [125.7475, 39.0167], war: sino-japanese-war, theater: main, date: "1894-09-17", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Pyongyang_(1894)", from: "war-sj 구현", note: "9월 15일 공격, 16일 아침 입성" }
+- { name: "개성", at: [126.5528, 37.9717], war: sino-japanese-war, theater: main, date: "1894-09-17", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Pyongyang_(1894)", from: "war-sj 구현", note: "서울에서 평양으로 가는 일본군 길" }
+- { name: "황주", at: [125.7478, 38.7058], war: sino-japanese-war, theater: main, date: "1894-09-17", expect: japan, url: "https://en.wikipedia.org/wiki/Battle_of_Pyongyang_(1894)", from: "war-sj 구현", note: "평양 남쪽 일본군 길" }
+- { name: "안주", at: [125.66, 39.62], war: sino-japanese-war, theater: main, date: "1894-09-17", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Pyongyang_(1894)", from: "war-sj 구현", note: "청군 후퇴 길, 일본군은 아직 오지 않음" }
+- { name: "단둥", at: [124.3943, 40.1211], war: sino-japanese-war, theater: main, date: "1894-09-17", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "압록강 건너 청 땅(안둥)" }
+
+# 1894-10-26
+- { name: "의주", at: [124.5319, 40.1969], war: sino-japanese-war, theater: main, date: "1894-10-26", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "10월 23일 제1군 압록강 도착" }
+- { name: "주롄청", at: [124.4481, 40.1717], war: sino-japanese-war, theater: main, date: "1894-10-26", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "10월 26일 아침 무혈 입성" }
+- { name: "단둥", at: [124.3943, 40.1211], war: sino-japanese-war, theater: main, date: "1894-10-26", expect: japan, url: "https://en.wikipedia.org/wiki/First_Sino-Japanese_War", from: "war-sj 구현", note: "26일까지 청군이 후산~안둥 압록강 선을 버림" }
+- { name: "펑황청", at: [124.0646, 40.4543], war: sino-japanese-war, theater: main, date: "1894-10-26", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "10월 29~30일 점령" }
+- { name: "화위안커우", at: [122.6097, 39.5514], war: sino-japanese-war, theater: main, date: "1894-10-26", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "10월 24일 제2군 상륙 시작" }
+- { name: "진저우", at: [121.7202, 39.0985], war: sino-japanese-war, theater: main, date: "1894-10-26", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "11월 6일 점령" }
+
+# 1894-11-21
+- { name: "뤼순", at: [121.2569, 38.8508], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "11월 21일 총공격, 22일까지 점령" }
+- { name: "다롄", at: [121.6, 38.9], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "진저우(11월 6일) 남쪽" }
+- { name: "진저우", at: [121.7202, 39.0985], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "11월 6일 점령" }
+- { name: "펑황청", at: [124.0646, 40.4543], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "10월 29~30일 점령" }
+- { name: "슈옌", at: [123.2831, 40.2786], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://en.wikipedia.org/wiki/First_Sino-Japanese_War", from: "war-sj 구현", note: "11월 15일 점령" }
+- { name: "하이청", at: [122.7474, 40.8523], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "12월 13일 점령" }
+- { name: "가이핑", at: [122.3496, 40.4015], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "1895년 1월 10일 점령" }
+- { name: "의주", at: [124.5319, 40.1969], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "제1군 압록강 도하 뒤 일본군 길" }
+- { name: "롄산관", at: [123.7522, 40.9678], war: sino-japanese-war, theater: main, date: "1894-11-21", expect: japan, url: "https://www.jacar.go.jp/english/jacarbl-fsjwar-e/smart/main/18941111/index.html", from: "war-sj 반영(R1)", note: "11월 11일 점령, 슈옌 입성 뒤 다구산·슈옌·롄산관에 전초. 12월 5일 차오허커우로 물러나기 전" }
+
+# 1895-02-12
+- { name: "하이청", at: [122.7474, 40.8523], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "1894년 12월 13일 점령" }
+- { name: "가이핑", at: [122.3496, 40.4015], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "1월 10일 점령" }
+- { name: "웨이하이웨이", at: [122.1152, 37.5125], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "1월 30일 남안 포대, 2월 2일 북안 점령" }
+- { name: "룽청", at: [122.4867, 37.1653], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "1월 20일 룽청만 상륙" }
+- { name: "잉커우", at: [122.2344, 40.6679], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "3월 7일 점령" }
+- { name: "뉴좡", at: [122.5311, 40.947], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "3월 4~5일 점령" }
+- { name: "다스차오", at: [122.5021, 40.6328], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "잉커우와 하이청 사이 청군 쪽" }
+- { name: "옌타이", at: [121.4478, 37.4646], war: sino-japanese-war, theater: main, date: "1895-02-12", expect: qing, url: "https://en.wikipedia.org/wiki/First_Sino-Japanese_War", from: "war-sj 구현", note: "산둥 작전은 웨이하이웨이 쪽만" }
+
+# 1895-03-09
+- { name: "잉커우", at: [122.2344, 40.6679], war: sino-japanese-war, theater: main, date: "1895-03-09", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "3월 7일 점령" }
+- { name: "뉴좡", at: [122.5311, 40.947], war: sino-japanese-war, theater: main, date: "1895-03-09", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "3월 4~5일 점령" }
+- { name: "톈좡타이", at: [122.1395, 40.8392], war: sino-japanese-war, theater: main, date: "1895-03-09", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "3월 9일 톈좡타이 전투" }
+- { name: "다스차오", at: [122.5021, 40.6328], war: sino-japanese-war, theater: main, date: "1895-03-09", expect: japan, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "하이청·잉커우 사이" }
+- { name: "랴오양", at: [123.176, 41.279], war: sino-japanese-war, theater: main, date: "1895-03-09", expect: qing, url: "https://en.wikipedia.org/wiki/First_Sino-Japanese_War", from: "war-sj 구현", note: "랴오양은 끝까지 청군" }
+- { name: "판산", at: [121.996, 41.243], war: sino-japanese-war, theater: main, date: "1895-03-09", expect: qing, url: "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%B8%85%E6%88%A6%E4%BA%89", from: "war-sj 구현", note: "랴오허 서쪽, 톈좡타이 북서쪽" }

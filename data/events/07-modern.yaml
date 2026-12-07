@@ -199,6 +199,7 @@
   tags: [war]
   sources: ["『고종실록』 고종 31년", "「시모노세키 조약」"]
   places: [{ name: "풍도", at: [126.38, 37.1] }, { name: "성환", at: [127.13, 36.92] }, { name: "평양", at: [125.75, 39.02] }, { name: "황해 해전", at: [123.5, 39.3] }]
+  front: { war: sino-japanese-war, date: 1894-07-29 }
 
 - id: gabo-reform-1894
   year: 1894
