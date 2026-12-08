@@ -1811,7 +1811,7 @@
   title: 땅을 다시 나눈 농촌
   text: "1940년대 말~1950년대 초 중국에서는 마을마다 작업대가 들어가 부유한 집의 땅을 가난한 농민에게 나누었다. 이때 정한 지주·부농·중농·빈농 구분은 대물림되어 1980년 무렵까지 군 입대, 대학 진학, 혼인에까지 영향을 주었다. 땅을 나눠 받은 가족 농가 경영은 오래가지 못하고 1958년 인민공사로 다시 집단 경영으로 넘어갔다."
   heritage: []
-  sources: ["Library of Congress, China: A Country Study (1987), 'Collectivization and Class Status' (https://countrystudies.us/china/46.htm)"]
+  sources: ["Library of Congress, China: A Country Study (1987), 'Collectivization and Class Status' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-smaller-families
   unit: region
   era: 현대
@@ -1821,7 +1821,7 @@
   title: 작아지는 가족과 노부모 부양
   text: "일본에서는 3세대 가구 비율이 1970년 19%에서 1983년 15%로 줄고 부부만 사는 가구와 노인 1인 가구가 늘었다. 그래도 1986년 조사에서 60% 넘는 사람이 노부모는 자녀 가운데 한 명과 함께 살아야 한다고 답했다. 중국 도시에서는 집이 모자라 신혼부부가 부모와 함께 사는 일이 흔했고, 건강한 조부모가 어린 아이를 돌보는 일이 직장 탁아소 못지않게 큰 몫을 했다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'Family' (https://countrystudies.us/japan/69.htm)", "Library of Congress, China: A Country Study (1987), 'Families and Marriage' (https://countrystudies.us/china/56.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'Family' (https://www.loc.gov/item/91029874/)", "Library of Congress, China: A Country Study (1987), 'Families and Marriage' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-japan-lifetime-employment
   unit: country
   entity: japan
@@ -1833,7 +1833,7 @@
   title: 평생 고용과 연공 임금
   text: "대기업은 학교를 갓 졸업한 이들을 뽑아 정년(남성은 대개 60세)까지 쓰며 훈련하고, 임금은 낮게 시작해 근속에 따라 올렸으며 주택 보조·상여·연금 같은 복지도 주었다. 1960년대에는 이런 회사에 들어가는 것이 새 중산층 자녀의 목표였다. 그러나 1985년 임금 노동자 가구의 대부분은 이런 혜택이 없는 중소기업 소속이었고, 대기업에서도 여성이 많던 임시직은 승진과 복지에서 빠지고 불황에 가장 먼저 해고되었다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'Workplace' (https://countrystudies.us/japan/71.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'Workplace' (https://www.loc.gov/item/91029874/)"]
 - id: ea-contemporary-japan-women-work
   unit: country
   entity: japan
@@ -1845,7 +1845,7 @@
   title: 새 법과 여성의 일과 가정
   text: "1946년 여성이 투표권을 얻고 1947년 헌법과 1948년 민법이 배우자와 직업 선택, 재산 소유, 이혼 청구, 자녀 양육권을 보장했다. 1950년대 여성 노동자는 대부분 젊은 미혼이었지만 1987년에는 여성 노동력의 약 66%가 기혼이었다. 많은 여성이 결혼이나 출산 때 일을 그만두었다가 막내가 학교에 들어간 뒤 저임 시간제·공장 일로 돌아왔고, 평균 임금은 남성의 60% 안팎이었다. 1986년 남녀고용기회균등법이 시행되었다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'The Lives of Women' (https://countrystudies.us/japan/73.htm)", "Library of Congress, Japan: A Country Study (1994), 'Family' (https://countrystudies.us/japan/69.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'The Lives of Women' (https://www.loc.gov/item/91029874/)", "Library of Congress, Japan: A Country Study (1994), 'Family' (https://www.loc.gov/item/91029874/)"]
 - id: ea-contemporary-japan-elderly-care
   unit: country
   entity: japan
@@ -1857,7 +1857,7 @@
   title: 노인의 일과 부양
   text: "자녀와 함께 사는 노인은 1970년 77%에서 1985년 65%로 줄었지만 다른 선진국보다 여전히 높았다. 60세 이상의 주된 수입원은 공적 연금이 1981년 35%에서 1986년 53%로 커졌고 자녀에게 기대는 비율은 16%에서 9%로 줄었다. 1987년 65세 이상은 남성 36%, 여성 15%가 일하고 있었으며, 와상 노인 돌봄은 주로 며느리 같은 가족 여성이 맡았다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'The Elderly' (https://countrystudies.us/japan/74.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'The Elderly' (https://www.loc.gov/item/91029874/)"]
 - id: ea-contemporary-japan-life-cycle-rites
   unit: country
   entity: japan
@@ -1869,7 +1869,7 @@
   title: 신사에서 절까지, 통과 의례
   text: "아기는 태어난 지 한 달 무렵 신사를 찾고 세 살·다섯 살·일곱 살과 스무 살에 다시 찾는다. 1980년대 초 결혼식은 예식장이 41%, 신사·절이 8% 남짓, 교회가 4% 가까이였고, 장례와 기일 의례는 대개 불교 승려가 맡았다. 이렇게 하나의 종교에 매이지 않고 일의 성격에 따라 신도·불교·기독교 의례를 골라 쓰는 것이 일반적이었다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'Religious Practice' (https://countrystudies.us/japan/66.htm)", "Library of Congress, Japan: A Country Study (1994), 'Religion and Philosophical Traditions' (https://countrystudies.us/japan/59.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'Religious Practice' (https://www.loc.gov/item/91029874/)", "Library of Congress, Japan: A Country Study (1994), 'Religion and Philosophical Traditions' (https://www.loc.gov/item/91029874/)"]
 - id: ea-contemporary-japan-new-year-obon
   unit: country
   entity: japan
@@ -1881,7 +1881,7 @@
   title: 설과 오봉의 가족 모임
   text: "1월 1~3일 가족이 모여 신사에 새해 복을 빌고, 섣달 그믐에는 국수를 먹으며, 일부는 기모노를 입는다. 8월 중순(지역에 따라 7월)의 오봉에는 집 제단과 조상 무덤을 청소하고 멀리 사는 친척이 고향으로 돌아와 춤을 추고 절에서 기도한다. 마쓰리는 대체로 신사와 벼농사에서 비롯해 많은 사람이 구경하거나 가마를 메며 참여한다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'Religious Practice' (https://countrystudies.us/japan/66.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'Religious Practice' (https://www.loc.gov/item/91029874/)"]
 - id: ea-contemporary-japan-neighborhood
   unit: country
   entity: japan
@@ -1893,7 +1893,7 @@
   title: 도시 동네의 일상
   text: "도시의 집들은 서로 바싹 붙어 있지만 상점이 가까워 신선한 식품을 날마다 사 먹을 수 있고, 대중교통은 붐비지만 정확하다. 장인·상인이 많은 도심에서는 동네회·상점회·신사 조직이 위생, 의용 소방, 방재, 방범과 노인·어린이 모임을 맡았고, 새 주택지에서는 지자체가 이를 더 많이 맡았다. 이웃의 평판은 혼인과 취업 뒷조사에도 쓰일 만큼 중요했다."
   heritage: []
-  sources: ["Library of Congress, Japan: A Country Study (1994), 'Neighborhood' (https://countrystudies.us/japan/70.htm)"]
+  sources: ["Library of Congress, Japan: A Country Study (1994), 'Neighborhood' (https://www.loc.gov/item/91029874/)"]
 - id: ea-contemporary-china-communes
   unit: country
   entity: prc
@@ -1905,7 +1905,7 @@
   title: 인민공사와 묶인 농민
   text: "1958년 수십 개 마을을 묶은 인민공사가 들어서 농업 경영과 지방 행정을 함께 맡았다. 소비의 단위는 여전히 가구였고, 호구와 배급 제도가 농민을 태어난 마을에 묶어 두었다. 농촌에서 위로 올라가려면 대·공사 간부가 되거나 트럭 운전사 같은 드문 기술직을 얻어야 했다. 당시 마을은 전국에 약 90만 곳, 마을마다 1000~2000명이 살았다."
   heritage: []
-  sources: ["Library of Congress, China: A Country Study (1987), 'Collectivization and Class Status' (https://countrystudies.us/china/46.htm)", "Library of Congress, China: A Country Study (1987), 'Community Structure' (https://countrystudies.us/china/53.htm)"]
+  sources: ["Library of Congress, China: A Country Study (1987), 'Collectivization and Class Status' (https://www.loc.gov/item/87600493/)", "Library of Congress, China: A Country Study (1987), 'Community Structure' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-china-household-contract
   unit: country
   entity: prc
@@ -1917,7 +1917,7 @@
   title: 가구 청부제와 농촌 시장
   text: "1970년대 말 수확이 낮은 지역에서 시험이 시작되어 1982~83년 겨울까지 인민공사가 폐지되고 향(鄕)이 대신 들어섰다. 집단 생산대가 해체되어 땅이 가구에 계약으로 넘어갔고 땅은 여전히 집단 소유라 사고팔 수 없었다. 마을마다 곡식을 심어야 한다는 규정이 사라지고 특화와 시장이 커졌으며 농촌 소득이 빠르게 올랐다."
   heritage: []
-  sources: ["Library of Congress, China: A Country Study (1987), 'Decollectivization' (https://countrystudies.us/china/47.htm)"]
+  sources: ["Library of Congress, China: A Country Study (1987), 'Decollectivization' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-china-housing-shortage
   unit: country
   entity: prc
@@ -1929,7 +1929,7 @@
   title: 좁은 도시 집과 싼 집세
   text: "1950~1980년 사이에 집이 거의 지어지지 않아 도시에서는 한 가족이 방 하나에 살며 부엌과 화장실을 다른 가구와 나눠 쓰는 일이 흔했다. 집세는 아주 낮아 가계 소득의 5%를 넘기 드물었지만, 소득이 올라도 집으로 바꿀 수 없었다. 혼인이 집 배정을 기다리며 미뤄지기도 했고 젊은이들은 결혼 전까지 부모와 함께 살았다. 1980~85년에는 이전 30년보다 더 많은 도시 주택이 지어졌으나 공급은 여전히 모자랐다."
   heritage: []
-  sources: ["Library of Congress, China: A Country Study (1987), 'Housing' (https://countrystudies.us/china/55.htm)"]
+  sources: ["Library of Congress, China: A Country Study (1987), 'Housing' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-china-one-child
   unit: country
   entity: prc
@@ -1941,7 +1941,7 @@
   title: 한 자녀 정책과 가족
   text: "1970년대 중반에는 도시 두 명, 농촌 서너 명이 권장 한도였으나 1979년부터 도시와 농촌 모두에 한 자녀를 장려했다. 한 자녀 증명서를 받은 부부는 현금 상여, 긴 출산 휴가, 육아 지원, 주택 우대를 받았다. 도시에서는 양육비와 주택 유인 덕에 잘 지켜졌으나 농촌은 부모가 자식에게 노후를 기대 첫아이의 성별을 더 중시하고 할당·낙태·불임 압력 보도도 있어 성과가 낮았다."
   heritage: []
-  sources: ["Library of Congress, China: A Country Study (1987), 'Population Control Programs' (https://countrystudies.us/china/34.htm)", "Library of Congress, China: A Country Study (1987), 'Families and Marriage' (https://countrystudies.us/china/56.htm)"]
+  sources: ["Library of Congress, China: A Country Study (1987), 'Population Control Programs' (https://www.loc.gov/item/87600493/)", "Library of Congress, China: A Country Study (1987), 'Families and Marriage' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-china-religion
   unit: country
   entity: prc
@@ -1953,7 +1953,7 @@
   title: 사라진 의례와 집안의 신앙
   text: "1950년대에는 승려가 속인으로 돌아가고 사원이 토지개혁으로 땅을 잃었으며, 1966~67년 홍위병이 사원과 가정의 조상 위패를 부수었다. 가게에서 제사 용품을 팔지 않아 가족이 직접 만들어 집에서 조상과 신을 모셨고, 장례는 전문 성직자 없이 친족끼리 치렀다. 1978년 뒤 일부 사원이 사적지로 다시 열리고 승려·도사가 법복을 입고 의례를 재개했으며 교회도 다시 문을 열었다."
   heritage: []
-  sources: ["Library of Congress, China: A Country Study (1987), 'Religion' (https://countrystudies.us/china/61.htm)"]
+  sources: ["Library of Congress, China: A Country Study (1987), 'Religion' (https://www.loc.gov/item/87600493/)"]
 - id: ea-contemporary-mongolia-herding-diet
   unit: country
   entity: mongolia
@@ -1965,7 +1965,7 @@
   title: 여섯 가축과 젖 중심의 식생활
   text: "몽골인은 양·말·소·염소·낙타·야크를 기르며 그중 말이 가장 귀하고 양이 생계의 바탕으로 젖과 고기, 털, 가죽, 땔감용 똥을 준다. 식사는 고기보다 유제품이 많고 발효 말젖(아이락)과 중국에서 들여온 차를 마셨다. 늦가을에 가축을 잡아 고기를 말리거나 얼려 겨울을 났고 채소와 생선은 전통적으로 즐기지 않았다. 야영지는 풀이 떨어지면 옮기고, 겨울 숙영지는 물과 바람막이가 있고 바람이 눈을 쓸어 주는 곳을 골랐다."
   heritage: []
-  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Pastoral Nomadism' (https://countrystudies.us/mongolia/39.htm)"]
+  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Pastoral Nomadism' (https://www.loc.gov/item/90006289/)"]
 - id: ea-contemporary-mongolia-negdel
   unit: country
   entity: mongolia
@@ -1977,7 +1977,7 @@
   title: 협동조합 네그델의 유목
   text: "1950년대 말에 목축이 집단화되어 협동조합이 평균 약 300가구를 묶고 경계가 대체로 군(솜)과 같았다. 조합이 가축과 목초지 사용권을 갖고 가구는 개인 가축을 전체의 20%까지 둘 수 있었으며, 소득은 현물과 가축 판매 수익으로 받았다. 야영은 두~여섯 가구가 이루었고, 1950년대부터 겨울 우리와 사료가 지원되며 트랜지스터 라디오로 기상 경보를 받았다. 정책은 유목을 없애지 않고 현대화하는 데 목적이 있었다."
   heritage: []
-  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Collectivized Farming and Herding' (https://countrystudies.us/mongolia/42.htm)", "Library of Congress, Mongolia: A Country Study (1989), 'Pastoral Nomadism' (https://countrystudies.us/mongolia/39.htm)"]
+  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Collectivized Farming and Herding' (https://www.loc.gov/item/90006289/)", "Library of Congress, Mongolia: A Country Study (1989), 'Pastoral Nomadism' (https://www.loc.gov/item/90006289/)"]
 - id: ea-contemporary-mongolia-buddhism-lost
   unit: country
   entity: mongolia
@@ -1989,7 +1989,7 @@
   title: 사원이 사라진 뒤의 불교
   text: "20세기 초 외몽골에는 583개 사원이 있었고 1920년대에는 승려가 남성 인구의 약 3분의 1이었다. 1930년대 중반 탄압을 거쳐 1938년 남은 사원이 해산되어 건물은 관청이나 학교가 되었다. 1970년대 초에는 울란바토르의 간단 사원(승려 약 100명)만 기능했지만, 노인들의 참배와 집 안의 불상, 일상 언어의 불교 표현 속에 신앙은 이어졌다. 1979·1982년 달라이 라마가 방문했다."
   heritage: []
-  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Buddhism' (https://countrystudies.us/mongolia/47.htm)"]
+  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Buddhism' (https://www.loc.gov/item/90006289/)"]
 - id: ea-hanbando-bronze-settlement-dwelling
   unit: area
   modern:

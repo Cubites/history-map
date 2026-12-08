@@ -12,7 +12,7 @@
   title: 라나 가문의 등급과 갇힌 국왕
   text: "라나 총리 가문은 계승 명부로 일족을 A·B·C 등급으로 나누어, A등급만 총리 같은 최고직에 오르고 B·C등급은 대령까지만 오르게 했다(찬드라 샴셰르, 1901~29). 국왕은 실권 없이 사실상 격리되었고, 군인이 맡은 경찰·부패 수사 기관이 경찰 국가를 받쳤고, 정권은 도전을 막으려 나라를 고립시켰다. 개혁은 느리고 작아서 1901년 3개월 재임한 데브 샴셰르가 여성 노예를 해방했고, 1920년 사티가 금지되었으며 1929년 노예제가 폐지되었다. 1930년대에 황마·성냥·면직 공장이 세워졌으나 인구 약 600만에 비해 성과는 미미했고 대부분이 글을 읽지 못했다."
   heritage: []
-  sources: ["미 의회도서관(Library of Congress), 『Nepal: A Country Study』 「The Ranas」(http://countrystudies.us/nepal/15.htm)"]
+  sources: ["미 의회도서관(Library of Congress), 『Nepal: A Country Study』 「The Ranas」(https://www.loc.gov/item/93012226/)"]
 - id: sa-nepal-army-service-ranas
   unit: country
   entity: nepal
@@ -24,7 +24,7 @@
   title: 평민이 올라서는 길, 영국군 복무
   text: "라나 정권은 영국 정부와 군대의 지지에 기댔고, 영국령 인도군 복무는 평민에게 사회적 상승과 해외 경험을 얻을 거의 유일한 통로였다. 1차 세계대전에 네팔 정부는 1만 6천 명 넘는 병력을 영국에 보냈고, 영국령 인도군의 네팔인 2만 6천 명 이상이 프랑스와 중동에서 싸웠다. 영국은 1919년 해마다 100만 인도 루피를 영구히 주기로 했고, 1920년 카트만두 주재 대표를 사절로 올렸으며, 1923년 영구 평화우호조약으로 네팔의 독립을 확인했다. 군대가 사회의 불만을 빼는 통로가 되는 동안 라나는 내부를 통제했다."
   heritage: []
-  sources: ["미 의회도서관(Library of Congress), 『Nepal: A Country Study』 「The Ranas」(http://countrystudies.us/nepal/15.htm)"]
+  sources: ["미 의회도서관(Library of Congress), 『Nepal: A Country Study』 「The Ranas」(https://www.loc.gov/item/93012226/)"]
 # ── 본 조사 sa-contemporary (2026-12-06) ──
 - id: sa-contemporary-family-purdah-marriage
   unit: region
@@ -35,7 +35,7 @@
   title: 부모가 맺어 준 혼인과 여성의 격리
   text: "남아시아 여러 사회에서 혼인은 두 집안을 잇는 일이어서 대개 부모가 짝을 정했고, 파키스탄과 방글라데시에서는 사촌 사이의 혼인도 흔했다. 인도 북부와 중부 농촌에서는 신부가 혼인한 뒤 시댁 어른 앞에서 얼굴을 가리고 집 안에서 지내는 파르다가 지위가 높은 집안일수록 엄했으나, 일손이 모자란 가난한 집 여성은 얼굴을 가린 채 들일을 했다. 스리랑카에서는 고종·외사촌 혼인이 선호되었고, 몰디브 여성은 얼굴을 가리거나 엄격히 격리되지 않았다. 교육과 바깥 일자리가 늘면서 도시와 상층에서는 파르다가 약해졌다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'Veiling and the Seclusion of Women'(http://countrystudies.us/india/84.htm)", "미 의회도서관, Pakistan: A Country Study, 'Traditional Kinship Patterns'(http://countrystudies.us/pakistan/30.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(http://countrystudies.us/bangladesh/33.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Family'(http://countrystudies.us/sri-lanka/41.htm)", "미 의회도서관, Maldives: A Country Study, 'Social Structure'(http://countrystudies.us/maldives/6.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'Veiling and the Seclusion of Women'(https://www.loc.gov/item/96019266/)", "미 의회도서관, Pakistan: A Country Study, 'Traditional Kinship Patterns'(https://www.loc.gov/item/95017247/)", "미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(https://www.loc.gov/item/89600298/)", "미 의회도서관, Sri Lanka: A Country Study, 'Family'(https://www.loc.gov/item/89600372/)", "미 의회도서관, Maldives: A Country Study, 'Social Structure'(https://www.loc.gov/item/95016570/)"]
 
 - id: sa-contemporary-land-reform-ceilings
   unit: region
@@ -46,7 +46,7 @@
   title: 지주를 줄이고 땅 상한을 정한 토지 개혁
   text: "독립 뒤 남아시아 나라들은 대토지 소유를 줄이는 개혁을 했지만 결과는 들쭉날쭉했다. 인도는 1970년대 초까지 자민다르를 사실상 없애 2천만 명이 넘는 옛 소작인이 점유권을 얻었으나, 소유 상한은 토지를 쪼개거나 가족에게 넘기는 방식으로 피해 가기 일쑤였다. 파키스탄은 1959년과 1972~1973년에 상한을 낮추어 재분배했고, 스리랑카는 1972년 개인 소유를 20헥타르로 묶었으나 넘겨받은 땅은 대부분 정부 기관과 협동조합으로 갔다. 그 뒤에도 인도에서는 땅 없는 농업 노동자가 1981년 5,540만 명에서 1990년대 초 7,370만 명으로 늘었다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'Agriculture'(http://countrystudies.us/india/102.htm)", "미 의회도서관, Pakistan: A Country Study, 'Agriculture'(http://countrystudies.us/pakistan/49.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Agriculture'(http://countrystudies.us/sri-lanka/51.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'Agriculture'(https://www.loc.gov/item/96019266/)", "미 의회도서관, Pakistan: A Country Study, 'Agriculture'(https://www.loc.gov/item/95017247/)", "미 의회도서관, Sri Lanka: A Country Study, 'Agriculture'(https://www.loc.gov/item/89600372/)"]
 
 - id: sa-contemporary-shared-shrines-faith
   unit: region
@@ -57,7 +57,7 @@
   title: 종교의 경계를 넘나드는 순례와 축제
   text: "남아시아의 신앙 생활은 교리의 경계보다 느슨하게 이어졌다. 인도 북부 마을에서는 무슬림도 홀리 잔치에 어울렸고, 파키스탄에서는 라호르의 다타 간지 박시나 신드의 세완 샤흐바즈 칼란다르 같은 수피 성자 묘가 널리 찾는 곳이었다. 스리랑카의 카타라가마 축제에는 불교도뿐 아니라 힌두교도가 무루간으로 모시며 찾았고 무슬림도 근처 모스크를 다녔다. 네팔에서는 힌두교도가 불교 사원에서, 불교도가 힌두 사원에서 예배했으며 1991년 인구의 89.5%가 힌두교도, 5.3%가 불교도로 응답했다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)", "미 의회도서관, Pakistan: A Country Study, 'Islam in Pakistani Society'(http://countrystudies.us/pakistan/39.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Buddhism'(http://countrystudies.us/sri-lanka/42.htm)", "미 의회도서관, Nepal: A Country Study, 'Religion'(http://countrystudies.us/nepal/33.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'The Village Community'(https://www.loc.gov/item/96019266/)", "미 의회도서관, Pakistan: A Country Study, 'Islam in Pakistani Society'(https://www.loc.gov/item/95017247/)", "미 의회도서관, Sri Lanka: A Country Study, 'Buddhism'(https://www.loc.gov/item/89600372/)", "미 의회도서관, Nepal: A Country Study, 'Religion'(https://www.loc.gov/item/93012226/)"]
 
 - id: sa-contemporary-village-houses
   unit: region
@@ -68,7 +68,7 @@
   title: 지형 따라 달라진 마을과 살림집
   text: "인도의 마을은 대개 집이 한데 모여 골목을 이루고 들이 걸어서 닿는 곳에 있었으나, 서벵골과 케랄라는 집이 흩어져 있고 케랄라 일부는 길을 따라 늘어섰다. 집은 초가에서 기와 얹은 돌·벽돌집까지 다양했고 벽에는 흙을 바르는 일이 많았으며, 달리트의 집은 마을 변두리나 따로 떨어진 구역에 있었다. 방글라데시에서는 바리(집터)가 모여 파라를 이루었고 20세기 후반 대나무와 초가 사이로 벽돌집이 들어서기 시작했다. 부탄 산지에서는 가파른 땅 때문에 집을 줄지어 짓지 않고 무리지어 지었다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(http://countrystudies.us/bangladesh/31.htm)", "미 의회도서관, Bhutan: A Country Study, 'Housing'(http://countrystudies.us/bhutan/24.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'The Village Community'(https://www.loc.gov/item/96019266/)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(https://www.loc.gov/item/89600298/)", "미 의회도서관, Bhutan: A Country Study, 'Housing'(https://www.loc.gov/item/93012226/)"]
 
 - id: sa-india-caste-reservations-dalit
   unit: country
@@ -81,7 +81,7 @@
   title: 불가촉천민 금지와 지정 카스트의 현실
   text: "헌법은 카스트 차별과 불가촉천민 제도를 금지했고, 달리트 지도자 암베드카르가 헌법 기초를 주도했다. 지정 카스트는 1991년 인구 조사에서 약 1억 3,800만 명(약 16%)이었으며 의회 의석, 공무원 일자리, 학비 지원에서 할당을 받았다. 그래도 1990년대 중반 달리트의 약 90%가 농촌에 살았고 그 절반 넘게가 땅 없는 농업 노동자여서 마을의 차별은 일상이었다. 도시에서는 군중 속에서 카스트가 잘 드러나지 않았지만 혼인은 여전히 같은 집단 안에서 이루어졌다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'Caste and Class'(http://countrystudies.us/india/89.htm)", "미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'Caste and Class'(https://www.loc.gov/item/96019266/)", "미 의회도서관, India: A Country Study, 'The Village Community'(https://www.loc.gov/item/96019266/)"]
 
 - id: sa-india-life-cycle-rites
   unit: country
@@ -94,7 +94,7 @@
   title: 태어남에서 죽음까지 힌두 가정의 통과 의례
   text: "정통 힌두 집안에서는 아이가 태어나면 아버지가 꿀과 응유, 정제 버터를 묻힌 금 숟가락을 아기 입술에 대는 의례를 하고, 이후 첫 쌀밥과 귀뚫기, 첫 머리 깎기가 이어졌다. 상위 카스트 소년은 여섯~열두 살 무렵 성스러운 끈을 두르는 의식으로 '두 번 태어난' 이가 되었고 낮은 신분 집단이 지위를 높이려 따라 하기도 했다. 혼인은 부모와 점성가가 날짜를 정했고 신랑 행렬과 성화 둘레의 일곱 걸음이 중심이었다. 죽으면 화장이 이상이어서 맏아들이 장작에 불을 놓고 유골은 성스러운 강에 뿌렸으며, 지역과 카스트에 따라 의례는 크게 달랐다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'Life-Cycle Rituals'(http://countrystudies.us/india/51.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'Life-Cycle Rituals'(https://www.loc.gov/item/96019266/)"]
 
 - id: sa-india-cities-slums-middle-class
   unit: country
@@ -107,7 +107,7 @@
   title: 커지는 도시와 판자촌, 늘어난 중산층
   text: "1991년 인도는 인구의 26%가량이 도시에 살았고 100만 명이 넘는 도시가 24곳이었으며, 뭄바이는 1,260만 명, 콜카타는 거의 1,100만 명이었다. 도시 성장의 절반쯤은 농촌에서 온 이주민 몫이어서 모든 큰 도시의 주택이 모자랐고, 가난한 이들은 흙·양철·마대로 지은 집이나 보도 위에서 살았다. 그런 판자촌에도 나름의 경제와 사회 조직이 있었다. 사무실·병원·법원에서 일하는 중산층은 1992년 추정으로 1억 5천만~1억 7,500만 명에 이르렀고 버스와 스쿠터로 출퇴근했다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'Urban Life'(http://countrystudies.us/india/91.htm)", "미 의회도서관, India: A Country Study, 'Caste and Class'(http://countrystudies.us/india/89.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'Urban Life'(https://www.loc.gov/item/96019266/)", "미 의회도서관, India: A Country Study, 'Caste and Class'(https://www.loc.gov/item/96019266/)"]
 
 - id: sa-pakistan-indus-canals-tenants
   unit: country
@@ -120,7 +120,7 @@
   title: 인더스 수로와 소작농의 밀 농사
   text: "파키스탄 농사는 세계에서 가장 큰 연속 관개망인 인더스 수로에 기댔고, 1990년대 초 1,600만 헥타르 넘는 땅에 물을 댈 수 있었다. 1960년 인더스 강물 조약으로 인더스·젤룸·체납은 파키스탄이, 라비·베아스·수틀레지는 인도가 쓰게 되었고 이어 망글라(1967)와 타르벨라 댐이 세워졌다. 독립 무렵 농장의 절반쯤은 소작이었고, 1994년 초에도 농민의 약 3분의 1(신드는 절반 가까이)이 소작인으로 수확의 거의 절반을 지주에게 냈다. 주식 밀은 1961~1990년 재배 면적이 70% 가까이, 단위 면적 수확이 221% 늘었다."
   heritage: []
-  sources: ["미 의회도서관, Pakistan: A Country Study, 'Agriculture'(http://countrystudies.us/pakistan/49.htm)"]
+  sources: ["미 의회도서관, Pakistan: A Country Study, 'Agriculture'(https://www.loc.gov/item/95017247/)"]
 
 - id: sa-bangladesh-bari-chula-samaj
   unit: country
@@ -133,7 +133,7 @@
   title: 바리와 촐라, 사마지로 이어진 농촌 살림
   text: "방글라데시 농촌의 기본 단위는 한 집터 바리에 모여 사는 부계 확대 가족이었고, 그 안에서 부엌을 함께 쓰며 재산을 나누는 살림이 촐라였다. 아들은 결혼해도 아버지 밑에서 따로 집을 지어 살다가 아버지가 죽으면 형제가 살림을 갈랐다. 마을 분쟁은 마타브다르라는 원로들이 가려 주었고 이들 사이의 파벌 다툼이 사회·정치의 큰 힘이었다. 얼굴을 가리고 집에 머무는 완전한 파르다는 여성의 들일을 포기할 수 있는 집만 지킬 수 있어 대부분의 농가에는 어려웠고, 1980년대 후반 땅 없는 농촌 노동자는 40%에 이르렀다."
   heritage: []
-  sources: ["미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(http://countrystudies.us/bangladesh/33.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(http://countrystudies.us/bangladesh/31.htm)"]
+  sources: ["미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(https://www.loc.gov/item/89600298/)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(https://www.loc.gov/item/89600298/)"]
 
 - id: sa-bangladesh-1971-war-refugees
   unit: country
@@ -146,7 +146,7 @@
   title: 1971년 전쟁과 인도로 간 피난민
   text: "1971년 3월 25일 파키스탄군이 다카를 공격하면서 아홉 달 동안 전쟁이 이어졌고, 많은 벵골 사람이 집을 떠났다. 800만~1,000만 명이 이웃 인도 서벵골로 피난한 것으로 추정된다. 사망자는 연구마다 크게 갈려 여름 무렵까지 약 30만 명이라는 추정에서 전쟁 전체에 100만 명이 넘는다는 추정까지 있고 확정된 수치는 없다. 12월 인도군이 개입한 지 12일 만에 다카의 파키스탄군 약 9만 명이 항복하며 전쟁이 끝났다."
   heritage: []
-  sources: ["미 의회도서관, Bangladesh: A Country Study, 'The War for Bangladeshi Independence, 1971'(http://countrystudies.us/bangladesh/17.htm)"]
+  sources: ["미 의회도서관, Bangladesh: A Country Study, 'The War for Bangladeshi Independence, 1971'(https://www.loc.gov/item/89600298/)"]
 
 - id: sa-sri-lanka-tea-estates-tamil-labor
   unit: country
@@ -159,7 +159,7 @@
   title: 차 농장의 인도계 타밀 일꾼과 논농사
   text: "차·고무·코코넛은 19~20세기에 영국인이 산림을 사들여 세운 대농장에서 길렀고, 상시 노동은 남인도에서 건너온 타밀 이주민이 맡았으며 신할라 농민은 개간과 계절 일에 쓰였다. 1972년과 1975년 토지 개혁법으로 개인 소유를 20헥타르로 묶고 회사 농장을 국유화하자 차밭의 약 3분의 2가 국가 몫이 되었다. 쌀은 마하(8~10월 파종)와 얄라(4~5월) 두 철에 심었고 생산은 1970년대 초 약 140만 톤에서 1985년 270만 톤으로 늘었다. 1978년 시작한 마하웰리 사업은 건조 지대 약 59만 헥타르에 물을 대려 했다."
   heritage: []
-  sources: ["미 의회도서관, Sri Lanka: A Country Study, 'Agriculture'(http://countrystudies.us/sri-lanka/51.htm)", "미 의회도서관, Sri Lanka: A Country Study, 'Ethnic Group Relations'(http://countrystudies.us/sri-lanka/39.htm)"]
+  sources: ["미 의회도서관, Sri Lanka: A Country Study, 'Agriculture'(https://www.loc.gov/item/89600372/)", "미 의회도서관, Sri Lanka: A Country Study, 'Ethnic Group Relations'(https://www.loc.gov/item/89600372/)"]
 
 - id: sa-sri-lanka-buddhist-merit-gods
   unit: country
@@ -172,7 +172,7 @@
   title: 공덕을 쌓는 불교와 신들에게 비는 일상
   text: "스리랑카 불교도는 승려에게 음식과 물품을 바치고 사리탑을 참배하며 순례하는 일로 공덕을 쌓았고, 1980년대에는 세 교단에 승려 약 2만 명이 속해 있었다. 부처가 세속사에 직접 나서지 않는다고 여겨 일상의 소원은 비슈누·사만·파티니 같은 신에게 빌었다. 캔디의 불치(佛齒) 사원에서는 부처에게 음식을 올리고 옷을 입히는 의례가 힌두 사원 예배를 닮았다. 신할라 불교도·타밀 힌두교도·무슬림이 같은 순례지를 함께 찾는 일도 있었다."
   heritage: [wh-450]
-  sources: ["미 의회도서관, Sri Lanka: A Country Study, 'Buddhism'(http://countrystudies.us/sri-lanka/42.htm)"]
+  sources: ["미 의회도서관, Sri Lanka: A Country Study, 'Buddhism'(https://www.loc.gov/item/89600372/)"]
 
 - id: sa-nepal-caste-ethnic-hills-terai
   unit: country
@@ -185,7 +185,7 @@
   title: 언덕의 브라만·체트리, 구릉의 여러 민족과 타라이
   text: "네팔 사회는 카스트와 민족이 겹쳐 있었다. 힌두 브라만과 체트리는 인구의 절반 넘게를 차지하며 왕실과 관료 사회의 윗자리에 있었고, 1991년 보고서는 이들이 공무원·군·경찰 자리의 약 80%를 쥐었다고 적는다. 카트만두 계곡에는 상인과 장인으로 알려진 네와르가 살았고, 구릉 지대의 구룽·마가르·타망은 농사와 목축을 하며 구룽·마가르·라이는 영국·인도군 구르카 병사의 주된 공급처였다. 셰르파는 에베레스트 쪽에서 목축과 계절 교역을 했고, 남부 타라이의 타루족과 인도에서 건너온 마데시는 농업에 종사했다."
   heritage: []
-  sources: ["미 의회도서관, Nepal: A Country Study, 'Caste and Ethnicity'(http://countrystudies.us/nepal/31.htm)"]
+  sources: ["미 의회도서관, Nepal: A Country Study, 'Caste and Ethnicity'(https://www.loc.gov/item/93012226/)"]
 
 - id: sa-bhutan-three-storey-house
   unit: country
@@ -198,7 +198,7 @@
   title: 소를 아래층에 두는 3층 나무집
   text: "부탄 고지 응갈롭 지역의 가족 주택은 흔히 3층이어서 1층에는 가축을 두고 2층에 살림방, 3층에 더 많은 거처와 창고를 두었으며 3층과 지붕 사이에는 트인 보관 공간이 있었다. 목재·돌·진흙·벽돌로 짓고 히말라야 폭풍을 견디도록 나무 지붕을 큰 돌로 눌렀으며 벽·문·창틀은 불교 문양과 상징색으로 꾸몄다. 집짓기는 마을이 함께하는 일이었고 1980년대에도 유리가 귀해 나무 덧창을 썼다. 남부의 네팔계 주민 마을은 대나무와 초가가 더 흔했다."
   heritage: []
-  sources: ["미 의회도서관, Bhutan: A Country Study, 'Housing'(http://countrystudies.us/bhutan/24.htm)"]
+  sources: ["미 의회도서관, Bhutan: A Country Study, 'Housing'(https://www.loc.gov/item/93012226/)"]
 
 - id: sa-bhutan-marriage-weaving-women
   unit: country
@@ -211,7 +211,7 @@
   title: 짝을 스스로 고르고 베를 짜는 집안 살림
   text: "20세기 후반 부탄에서는 집안끼리 정하던 혼인이 서로 마음에 드는 사람끼리 맺는 혼인으로 바뀌었고 어린이 혼인은 거의 사라졌다. 신혼부부는 양쪽 부모 집 가운데 일손이 더 필요한 쪽에서 살았고, 일손이 넉넉하면 따로 살림을 차렸다. 여성은 집에서 양모를 주로 하고 비단과 면도 써 옷감을 짰으며, 가족은 옷과 침구, 장식품을 대부분 스스로 마련했다. 한 여성이 여러 남편을 두는 풍습은 20세기 중반 금지되었고 남성의 중혼은 첫 아내의 허락을 받을 때만 최대 세 아내까지 허용되었다."
   heritage: []
-  sources: ["미 의회도서관, Bhutan: A Country Study, 'Marriage and Family Life'(http://countrystudies.us/bhutan/22.htm)"]
+  sources: ["미 의회도서관, Bhutan: A Country Study, 'Marriage and Family Life'(https://www.loc.gov/item/93012226/)"]
 
 - id: sa-contemporary-gulf-migrant-work
   unit: region
@@ -222,7 +222,7 @@
   title: 집을 떠나 걸프로 일하러 간 사람들
   text: "농촌에서 일자리가 모자라자 사람들은 가족을 두고 몇 달씩 도시나 먼 곳으로 일하러 나갔다. 인도에서는 1983년 약 90만 명이 중동에 임시 거주자로 등록했고 1990년에는 100만 명이 넘는 것으로 추정되었으며, 케랄라 사람들이 송금을 보내오는 일이 두드러졌다. 방글라데시 농촌에서는 1980년대 자녀를 붐비는 시골에서 도시의 안정된 일자리로 보내려 했고 중동의 좋은 일자리는 혼처를 구할 때 높이 쳤다."
   heritage: []
-  sources: ["미 의회도서관, India: A Country Study, 'Labor'(http://countrystudies.us/india/95.htm)", "미 의회도서관, India: A Country Study, 'The Village Community'(http://countrystudies.us/india/90.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(http://countrystudies.us/bangladesh/33.htm)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(http://countrystudies.us/bangladesh/31.htm)"]
+  sources: ["미 의회도서관, India: A Country Study, 'Labor'(https://www.loc.gov/item/96019266/)", "미 의회도서관, India: A Country Study, 'The Village Community'(https://www.loc.gov/item/96019266/)", "미 의회도서관, Bangladesh: A Country Study, 'Family, Household, and Kinship'(https://www.loc.gov/item/89600298/)", "미 의회도서관, Bangladesh: A Country Study, 'Rural Society'(https://www.loc.gov/item/89600298/)"]
 # ── 본 조사 sa-early-medieval (2026-12-06) ──
 # 중세 전기(550~1206) 생활상 블럭 — 남아시아
 # ── 본 조사 sa-indus-vedic (2026-12-06) ──
@@ -241,7 +241,7 @@
   title: 건조 지대를 떠나 서남쪽 계피 해안으로
   text: "1255년 무렵 칼링가 마가가 죽은 뒤 불안정기가 이어지며 싱할라 사람들은 북쪽 건조 지대의 폴론나루와를 떠나 남서쪽 습한 지대로 옮겨 갔다. 많은 노동과 조직이 필요하던 건조 지대 관개망이 무너지고 버려진 저수지에 말라리아 모기가 번식한 것이 재정착을 막았다. 쌀농사는 이어졌으나 이제는 거대한 관개망에 기대지 않았고, 대신 외국과의 교역, 특히 계피 수출이 중요해져 15세기 중엽 서해안 코테가 명목상 수도가 되었다. 북쪽 자프나 반도에서는 타밀 사람들이 진주 어장을 장악하고 힌두 전통에 기댄 독자 문화를 키웠다."
   heritage: []
-  sources: ["미국 의회도서관, 『Sri Lanka: A Country Study』(1988) 「Sinhalese Migration to the South」·「A Weakened State」 (https://countrystudies.us/sri-lanka/7.htm)"]
+  sources: ["미국 의회도서관, 『Sri Lanka: A Country Study』(1988) 「Sinhalese Migration to the South」·「A Weakened State」 (https://www.loc.gov/item/89600372/)"]
 - id: sa-classical-anuradhapura-tooth-festival
   unit: country
   entity: anuradhapura-kingdom

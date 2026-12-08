@@ -11,7 +11,7 @@
   title: 자바 마을에 매겨진 강제 재배
   text: "1830년 총독 판 덴 보스가 도입한 재배 제도에서 자바 마을은 토지세 대신 커피·사탕수수·쪽 같은 수출 작물을 심어 정부에 정해진 값으로 넘기게 되었다. 서류상으로는 마을이 토지세를 내기 위해 재배하는 형식이었지만 실제로는 재배가 의무였고, 농민은 쌀농사에 쓸 시간과 힘이 모자랄 만큼 일을 맡았고 1840년대에는 쌀 부족과 기근, 전염병이 나타났다. 이 수익은 1830년대~1860년 네덜란드 국가 수입의 19~32%에 이르렀고, 1860년 소설 『막스 하벌라르』가 농민의 억압을 알려 자유주의 여론을 움직였고 정부 독점은 1860년대 초부터 걷히기 시작했으나 커피 강제 재배는 1917년까지 남았다."
   heritage: []
-  sources: ["미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)", "미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.countrystudies.us/indonesia/13.htm)"]
+  sources: ["미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.loc.gov/item/2011038834/)", "미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.loc.gov/item/2011038834/)"]
 - id: sea-dutch-east-indies-export-plantations
   unit: country
   entity: dutch-east-indies
@@ -23,7 +23,7 @@
   title: 수마트라의 농장과 유전
   text: "1870년 토지법으로 외국인이 땅을 최대 75년 빌릴 수 있게 되면서 자바에 민간 기업이 들어왔다. 자바의 제도가 풀리고 수에즈 운하(1869)가 열리자 팜유·설탕·키나·카카오·차·커피·담배가 수출을 이끌었고, 20세기 초에는 메단·팔렘방·잠비 일대 대규모 고무 농장과 석유가 이를 넘어섰다. 수마트라와 동부 군도가 자바보다 수출품을 많이 내게 되었고, 소농의 고무 재배도 따로 자랐다. 주석은 방카와 빌리퉁에서 났고, 석유는 1884년 이후 수마트라에서 캐기 시작해 로열 더치 쉘이 전쟁 전 생산의 약 85%를 쥐었다."
   heritage: []
-  sources: ["미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.countrystudies.us/indonesia/13.htm)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)"]
+  sources: ["미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.loc.gov/item/2011038834/)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.loc.gov/item/2011038834/)"]
 - id: sea-dutch-east-indies-chinese-middlemen
   unit: country
   entity: dutch-east-indies
@@ -35,7 +35,7 @@
   title: 중개인 화교와 토박이·신참의 구분
   text: "네덜란드령 동인도의 화교는 1870년 무렵 약 25만 명에서 1930년 약 125만 명으로 늘어 군도 인구의 2% 안팎을 차지했다. 이민 1세대인 토톡과 현지에서 태어나 현지인과 혈통이 섞인 프라나칸으로 나뉘었다. 화교 중개인은 재배 제도 시기에 이익을 본 집단에 들었고, 20세기 초에는 바틱 거래에서 화교 상인과 겨루던 이슬람 상인들이 1909년 상인 단체를 세워 1912년 사레캇 이슬람이 되었다. 이 단체는 반(反)화교 정서를 호소의 큰 축으로 삼았고 1914년 초 회원이 36만 명에 이르렀다."
   heritage: []
-  sources: ["미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.countrystudies.us/indonesia/13.htm)", "미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.countrystudies.us/indonesia/14.htm)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)"]
+  sources: ["미 의회도서관, Indonesia: A Country Study, 경제·인구 장 (https://www.loc.gov/item/2011038834/)", "미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.loc.gov/item/2011038834/)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.loc.gov/item/2011038834/)"]
 - id: sea-dutch-east-indies-colonial-schools
   unit: country
   entity: dutch-east-indies
@@ -47,7 +47,7 @@
   title: 좁은 학교 문과 딸들의 교육
   text: "1900년 3600만 명이 넘는 군도 인구에 초등학교는 1500곳뿐이었고, 정부 마을 학교는 1906년에 시작해 1913년 3500곳, 1940년 1만 8000곳으로 늘었다. 네덜란드어로 가르치는 현지인 학교는 1915년 2만 명, 전쟁 직전 4만 5000명이 다녔다. 1920년 반둥에 기술 대학, 1924년 바타비아에 법학부가 열렸다. 자바 귀족 딸 카르티니(1879~1905)는 네덜란드어 교육을 받은 몇 안 되는 여성이었고, 그의 편지(1911 출간)에 힘입어 1913년 자바에 사립 기금으로 여학교가 세워졌다."
   heritage: []
-  sources: ["미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.countrystudies.us/indonesia/14.htm)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.countrystudies.us/indonesia/11.htm)"]
+  sources: ["미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.loc.gov/item/2011038834/)", "미 의회도서관, Indonesia: A Country Study, 식민지 시기 장 (https://www.loc.gov/item/2011038834/)"]
 - id: sea-dutch-east-indies-islam-organizations
   unit: country
   entity: dutch-east-indies
@@ -59,7 +59,7 @@
   title: 이슬람 정책과 새 신앙 단체
   text: "1891~1904년 정부 자문관 스눅 후르흐로녀는 이슬람과 맞서지 말고 기존 종교 권위와 지방 관습(아닷) 수장들과 손잡자고 권했다. 이런 틀 안에서 이슬람 조직이 나와 1912년 무함마디야가 근대주의 흐름을, 1926년 나흐다툴 울라마가 보수 흐름을 대표했다. 학교는 수마트라의 이슬람 마을 학교와 기독교 지역(암본·바탁·마나도)이 평균보다 잘 갖춰져 있었다."
   heritage: []
-  sources: ["미 의회도서관, Indonesia: A Country Study, 외도 팽창·이슬람 정책 장 (https://www.countrystudies.us/indonesia/12.htm)", "미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.countrystudies.us/indonesia/14.htm)"]
+  sources: ["미 의회도서관, Indonesia: A Country Study, 외도 팽창·이슬람 정책 장 (https://www.loc.gov/item/2011038834/)", "미 의회도서관, Indonesia: A Country Study, 민족의식 성장 장 (https://www.loc.gov/item/2011038834/)"]
 - id: sea-dutch-east-indies-japanese-occupation-life
   unit: country
   entity: dutch-east-indies
@@ -71,7 +71,7 @@
   title: 점령기의 징발과 로무샤
   text: "일본군은 식량과 필수품을 징발했고, 점령 말기에는 널리 굶주림이 퍼졌다. 로무샤라는 강제 노동에 동원된 사람은 개설서에 400만~1000만 명으로 추정되며 대부분 자바의 건설 공사에 투입되고 약 27만 명이 외도와 다른 점령지로 보내졌으며 이 가운데 전쟁이 끝났을 때 자바로 돌아온 사람은 약 5만 2000명이었다. 행정에서는 네덜란드어 대신 말레이어와 일본어가 쓰여 인도네시아어 표준화 논의가 이어졌고, 약 17만 명의 유럽인이 억류되어 남자 군 수용소의 사망률이 높았다."
   heritage: []
-  sources: ["미 의회도서관, Indonesia: A Country Study, 일본 점령기 장 (https://www.countrystudies.us/indonesia/15.htm)"]
+  sources: ["미 의회도서관, Indonesia: A Country Study, 일본 점령기 장 (https://www.loc.gov/item/2011038834/)"]
 - id: sea-cochinchina-rice-land-concentration
   unit: country
   entity: cochinchina
@@ -83,7 +83,7 @@
   title: 메콩 삼각주의 쌀과 소작
   text: "프랑스 지배 아래 코친차이나의 쌀 수출은 1870년 연 22만 9000톤에 이르렀고, 첫 십 년 동안 이곳 세수가 열 배로 늘었다. 식민 정부는 메콩 삼각주의 큰 땅을 투기꾼에게 싼값에 팔아 베트남인 지주층을 키웠고, 일부 프랑스 이주민은 4000헥타르가 넘는 땅을 받았다. 1930년에는 지주의 25%가 쌀농사 땅의 80% 넘게 쥐었고 농촌 인구의 57%가 큰 농장에서 일하는 무토지 농민이었다. 화교는 쌀 거래와 소매를 중개하며 이 구조의 한 축이 되었다."
   heritage: []
-  sources: ["미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.countrystudies.us/vietnam/16.htm)", "미 의회도서관, Vietnam: A Country Study, 민족주의 초기 장 (https://www.countrystudies.us/vietnam/17.htm)"]
+  sources: ["미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.loc.gov/item/88600482/)", "미 의회도서관, Vietnam: A Country Study, 민족주의 초기 장 (https://www.loc.gov/item/88600482/)"]
 - id: sea-vietnam-french-school-quoc-ngu
   unit: area
   area: "베트남(코친차이나·안남·통킹)"
@@ -95,7 +95,7 @@
   title: 과거 시험의 끝과 프랑스식 학교
   text: "1900년대 초 하노이·후에·사이공에 프랑스어로 가르치는 리세가 열렸지만 1925년에도 학령 아동의 10분의 1 이하만 학교에 다녔다. 한자 중심의 전통 과거 시험은 통킹에서 1915년, 안남에서 1918년 폐지되었다. 로마자 표기인 쿼옥응으로 쓴 출판물은 1865년 코친차이나에서 시작되었고 1913년 『동양잡지』, 1917년 『남풍』 같은 잡지가 나왔다. 1907년 민족 운동가를 길러 낸 동경의숙은 1년이 안 되어 폐쇄되었다."
   heritage: []
-  sources: ["미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.countrystudies.us/vietnam/16.htm)", "미 의회도서관, Vietnam: A Country Study, 민족주의 초기 장 (https://www.countrystudies.us/vietnam/17.htm)"]
+  sources: ["미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.loc.gov/item/88600482/)", "미 의회도서관, Vietnam: A Country Study, 민족주의 초기 장 (https://www.loc.gov/item/88600482/)"]
 - id: sea-vietnam-depression-peasants-workers
   unit: area
   area: "베트남(코친차이나·안남·통킹)"
@@ -107,7 +107,7 @@
   title: 대공황이 덮친 농민과 노동자
   text: "1928~32년 세계 쌀값이 절반 넘게 떨어져 농민은 같은 세금과 빚을 갚으려면 쌀을 두 배 이상 팔아야 했고, 홍수와 기근, 식량 폭동이 농촌에 번졌다. 쌀 수출은 1928년 200만 톤 가까이에서 1931년 100만 톤 아래로 줄었고, 1930년 고무값은 1928년의 4분의 1 아래였다. 20세기 들어 네 배로 는 도시 노동자는 약 20만 명으로, 불황 동안 임금이 30~50% 깎이고 고용이 3분의 1쯤 줄었다. 파업은 1927년 7건에서 1930년 98건으로 늘었다."
   heritage: []
-  sources: ["미 의회도서관, Vietnam: A Country Study, 대공황기 장 (https://www.countrystudies.us/vietnam/18.htm)", "미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.countrystudies.us/vietnam/16.htm)"]
+  sources: ["미 의회도서관, Vietnam: A Country Study, 대공황기 장 (https://www.loc.gov/item/88600482/)", "미 의회도서관, Vietnam: A Country Study, 프랑스 지배 장 (https://www.loc.gov/item/88600482/)"]
 - id: sea-cambodia-protectorate-clerks-slavery
   unit: country
   entity: cambodia
@@ -119,7 +119,7 @@
   title: 보호령 아래의 노예제 폐지 요구와 관료
   text: "1863년 노로돔 왕이 프랑스 보호를 받아들였고, 1884년 조약은 노예제와 토지 사유 제도의 폐지를 요구했다. 노로돔은 포함의 압박 아래 서명했지만 지방 엘리트가 1885년 반란으로 맞서 개혁은 그의 사후로 미뤄졌다. 1887년 인도차이나 연방에 편입된 뒤 식민 관료제는 빠르게 커졌고 높은 자리는 프랑스인이 맡았으며 하급직에는 베트남인을 쓰는 일이 많아 캄보디아인의 자리는 좁았다. 1897년 이후 왕은 불교의 후원자라는 형식적 역할만 남았다."
   heritage: []
-  sources: ["미 의회도서관, Cambodia: A Country Study, 프랑스 개입 장 (https://www.countrystudies.us/cambodia/10.htm)", "미 의회도서관, Cambodia: A Country Study, 보호령 행정 장 (https://www.countrystudies.us/cambodia/11.htm)"]
+  sources: ["미 의회도서관, Cambodia: A Country Study, 프랑스 개입 장 (https://www.loc.gov/item/89600150/)", "미 의회도서관, Cambodia: A Country Study, 보호령 행정 장 (https://www.loc.gov/item/89600150/)"]
 - id: sea-siam-bowring-slavery-corvee
   unit: country
   entity: thailand
@@ -131,7 +131,7 @@
   title: 부역과 노예에서 임금과 봉급으로
   text: "1855년 몽꿋 왕이 영국과 보링 조약을 맺어 왕실 무역 독점이 끝나고 외국 상인이 중개인 없이 거래하게 되면서 시암 경제가 세계 화폐 질서에 엮였다. 몽꿋 시기에도 노예제는 거의 그대로였지만 쭐랄롱꼰(1868~1910) 때 점차 없어져 1905년에는 완전히 사라졌다. 현금 인두세와 징병제로 평민의 부역(프라이)이 쓸모를 잃었고, 공공 공사에는 흔히 화교가 맡은 임금 노동이 더 효율적이었다. 관리에게 봉급을 주면서 사람 수로 지위를 가르던 싹디나 제도도 필요가 없어졌다."
   heritage: []
-  sources: ["미 의회도서관, Thailand: A Country Study, 몽꿋 시기 장 (https://www.countrystudies.us/thailand/15.htm)", "미 의회도서관, Thailand: A Country Study, 쭐랄롱꼰 시기 장 (https://www.countrystudies.us/thailand/16.htm)", "미 의회도서관, Thailand: A Country Study, 아유타야 사회 장 (https://www.countrystudies.us/thailand/9.htm)"]
+  sources: ["미 의회도서관, Thailand: A Country Study, 몽꿋 시기 장 (https://www.loc.gov/item/88600485/)", "미 의회도서관, Thailand: A Country Study, 쭐랄롱꼰 시기 장 (https://www.loc.gov/item/88600485/)", "미 의회도서관, Thailand: A Country Study, 아유타야 사회 장 (https://www.loc.gov/item/88600485/)"]
 - id: sea-siam-chinese-immigrants-surnames
   unit: country
   entity: thailand
@@ -143,7 +143,7 @@
   title: 늘어난 화교와 성씨법
   text: "중국에서 오는 이민이 빠르게 늘어 1910년에는 타이 인구의 10%에 가까워졌고, 새로 온 사람들은 가족을 데리고 와 동화를 꺼렸으며 자체 학교를 운영했다. 화교는 오래전부터 국내 상업을 쥐었고, 아유타야 시기에도 부역 등록 의무가 없어 자유롭게 오가며 장사했다. 쌀 거래의 화교 제분업자와 중개인은 1905년 뒤 거의 십 년 간 이어진 불황의 원인으로 비난받았다. 1909년 성씨 의무화 법은 주로 화교를 겨냥해, 중국인 정체성을 버리거나 외국인 지위를 받아들이라는 선택을 사실상 요구했고 많은 사람이 이름만 타이식으로 바꾸었다."
   heritage: []
-  sources: ["미 의회도서관, Thailand: A Country Study, 20세기 초 장 (https://www.countrystudies.us/thailand/17.htm)", "미 의회도서관, Thailand: A Country Study, 아유타야 사회 장 (https://www.countrystudies.us/thailand/9.htm)"]
+  sources: ["미 의회도서관, Thailand: A Country Study, 20세기 초 장 (https://www.loc.gov/item/88600485/)", "미 의회도서관, Thailand: A Country Study, 아유타야 사회 장 (https://www.loc.gov/item/88600485/)"]
 - id: sea-siam-reformed-sangha-schools
   unit: country
   entity: thailand
@@ -155,7 +155,7 @@
   title: 개혁된 승가와 새 학교
   text: "몽꿋은 왕이 되기 전 27년을 승려로 지내며 개혁 승단의 수장이 되어 불교에서 쌓인 미신을 걷어내고 부처의 본래 가르침을 되살리려 했다. 그의 시대에는 평민이 왕의 얼굴을 볼 수 있게 되고 왕실 관보에 법이 공포되었다. 쭐랄롱꼰은 왕실 자녀와 관리를 위한 유럽식 학교 셋(여학교 하나 포함)을 열고, 1891년 유럽 교육을 살핀 담롱 왕자를 공교육부 수장에 앉혔다. 철도가 1897년 방콕~아유타야부터 놓이기 시작했다."
   heritage: []
-  sources: ["미 의회도서관, Thailand: A Country Study, 몽꿋 시기 장 (https://www.countrystudies.us/thailand/15.htm)", "미 의회도서관, Thailand: A Country Study, 쭐랄롱꼰 시기 장 (https://www.countrystudies.us/thailand/16.htm)"]
+  sources: ["미 의회도서관, Thailand: A Country Study, 몽꿋 시기 장 (https://www.loc.gov/item/88600485/)", "미 의회도서관, Thailand: A Country Study, 쭐랄롱꼰 시기 장 (https://www.loc.gov/item/88600485/)"]
 - id: sea-american-philippines-friar-estates-tenancy
   unit: country
   entity: american-philippines
@@ -167,7 +167,7 @@
   title: 소작과 은혜의 관계
   text: "1904년 식민 정부는 수도사 단체의 영지 대부분을 720만 달러에 사들였다. 면적은 약 16만 6000헥타르였고 절반쯤이 마닐라 부근이었으며, 뒤에 필리핀인에게 되팔렸는데 산 사람은 대개 지주였고 소작인도 일부 있었다. 소작농과 분익농은 대지주와 빚 갚음(우탕 나 로오브)이나 친족에 기댄 후견 관계로 묶였고, 민족당 지도부는 토지 소유와 소작, 부의 불균형을 대체로 다루지 않았다. 선거권은 1916년 글을 아는 남자에게, 1938년 여성에게 넓어졌다."
   heritage: []
-  sources: ["미 의회도서관, Philippines: A Country Study, 미국 통치 초기 장 (https://www.countrystudies.us/philippines/16.htm)", "미 의회도서관, Philippines: A Country Study, 정당과 엘리트 장 (https://www.countrystudies.us/philippines/17.htm)"]
+  sources: ["미 의회도서관, Philippines: A Country Study, 미국 통치 초기 장 (https://www.loc.gov/item/92039812/)", "미 의회도서관, Philippines: A Country Study, 정당과 엘리트 장 (https://www.loc.gov/item/92039812/)"]
 # ── 본 조사 sea-contemporary (2026-12-06) ──
 - id: sea-vietnam-collective-farms
   unit: country
@@ -180,7 +180,7 @@
   title: 북부의 합작사와 남부의 집단화 저항
   text: "북부에서는 1959~1960년부터 농가가 합작사로 묶이기 시작해 1965년에는 농가의 약 90%가 들어갔고, 1975년에는 대부분이 땅·농기구·가축·노동을 내놓는 고급 합작사에 속했다. 1976~1980년에는 계획 통제가 세져 노동 생산성이 떨어지고 일부 합작사에서는 수확이 줄었다. 남부에서는 1977년 중반 집단화를 시작했으나 자작농의 반발과 식량난 때문에 1978~1979년 말에 늦춰졌다. 고구마·카사바·옥수수 같은 부식 작물이 곡물 생산에서 차지하는 비중이 1975년 10% 아래에서 1970년대 말 20% 넘게 올랐고, 1986년에도 농업이 국민소득의 약 44%, 노동력의 약 3분의 2를 차지했다."
   heritage: []
-  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Agriculture' (http://countrystudies.us/vietnam/49.htm)"]
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Agriculture' (https://www.loc.gov/item/88600482/)"]
 - id: sea-vietnam-family-law
   unit: country
   entity: vietnam
@@ -192,7 +192,7 @@
   title: 3~4대 가족과 혼인법의 변화
   text: "베트남의 전통 가족은 유교의 영향 아래 가부장적이어서, 아들을 통해 조상 제사를 잇는 일이 중요했고 3~4대가 한 지붕 아래 가장 연장자 남성의 권위로 살기도 했다. 여성은 논일과 장사에 나서고 가계 수입을 관리했으나 북부와 중부에서는 일부다처와 첩 제도가 널리 퍼져 있었다. 1959년 북쪽의 혼인가정법(1960년 시행)과 같은 해 남쪽 응오딘지엠 정권의 가족법은 모두 일부다처를 금지했고, 북쪽은 강제 혼인 금지와 혼인 연령(남 20, 여 18)을 정했다. 1977년 이 법이 남쪽에도 적용되었고 1986년 12월 새 법은 부부 평등과 가족계획 의무를 넣었으며, 1975년 무렵 북쪽 노동력의 60% 넘게를 여성이 차지했다."
   heritage: []
-  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'The Family' (http://countrystudies.us/vietnam/41.htm)"]
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'The Family' (https://www.loc.gov/item/88600482/)"]
 - id: sea-vietnam-religion-state
   unit: country
   entity: vietnam
@@ -204,7 +204,7 @@
   title: 불교·가톨릭·까오다이와 국가의 통제
   text: "대승 불교가 다수의 신앙이었고, 가톨릭은 프랑스 지배기에 성장했으며 남부 지엠 정권 아래 더 퍼졌다. 1954~1955년에 약 65만 명의 가톨릭 신자가 남쪽으로 내려가고 약 60만 명이 북쪽에 남았다. 메콩 델타에서 20세기에 생긴 까오다이교(1~2백만 신자 주장)와 호아하오교(백만 명 넘는 신자)도 있었다. 1975년 이후 정부는 애국불교연락위원회(1981년 관변 베트남불교회)·애국가톨릭연대 같은 기구로 종교를 묶었고, 점성술·풍수·조상 제사 같은 민간 신앙은 1980년대에도 농촌과 고지에 남았다."
   heritage: []
-  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Religion' (http://countrystudies.us/vietnam/42.htm)", "미 의회도서관, 『Vietnam: A Country Study』, 'The Family' (http://countrystudies.us/vietnam/41.htm)"]
+  sources: ["미 의회도서관, 『Vietnam: A Country Study』, 'Religion' (https://www.loc.gov/item/88600482/)", "미 의회도서관, 『Vietnam: A Country Study』, 'The Family' (https://www.loc.gov/item/88600482/)"]
 - id: sea-indonesia-green-revolution
   unit: country
   entity: indonesia
@@ -216,7 +216,7 @@
   title: 비마스와 쌀 자급
   text: "쌀은 칼로리의 절반 넘게를 차지하는 주식이었고 1980년대 말 약 2천만 농가가 벼농사에 기댔다. 정부는 개량 품종 종자에 값싼 비료·농약·융자·기술 지도를 묶은 비마스 사업으로 보급에 나서, 개량 품종을 심는 농가가 1975년 50%에서 1980년대 중반 85%로 늘었다. 벼 생산량은 1968년 1,200만 톤에서 1989년 2,900만 톤으로, 헥타르당 수확은 2.14톤에서 4.23톤으로 늘어 1985년 무렵 쌀 자급에 이르렀다. 농약을 지나치게 쓰며 갈색멸구 피해가 커지자 1988년 병충해 종합 관리로 방향을 돌렸고 1989년 농약 보조가 없어졌다."
   heritage: []
-  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Food Crops' (http://countrystudies.us/indonesia/66.htm)"]
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Food Crops' (https://www.loc.gov/item/2011038834/)"]
 - id: sea-indonesia-transmigration
   unit: country
   entity: indonesia
@@ -228,7 +228,7 @@
   title: 자바에서 바깥 섬으로, 이주 정책과 통근 생활
   text: "인구가 몰린 자바·발리·마두라에서 사람이 적은 섬으로 옮기는 이주 사업(트란스미그라시)이 1969~1989년에 약 73만 가구를 보냈고, 절반 가까이가 수마트라, 나머지는 칼리만탄·술라웨시·말루쿠·이리안자야로 갔다. 자바의 과밀을 크게 덜지는 못했고 토지 분쟁과 삼림 훼손이 따랐다. 한편 1971~1980년 자바 밖으로 나간 자바인이 73% 늘었고, 농촌 가구의 약 4분의 1은 한 명쯤이 일 년 중 일부를 도시에서 일했으며 버스로 50km 넘게 통근하는 사람도 많았다."
   heritage: []
-  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Migration' (http://countrystudies.us/indonesia/34.htm)"]
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Migration' (https://www.loc.gov/item/2011038834/)"]
 - id: sea-indonesia-1965-killings
   unit: country
   entity: indonesia
@@ -240,7 +240,7 @@
   title: 1965~66년 마을에서 일어난 학살
   text: "1965년 9월 30일 군 장교 일부의 쿠데타 시도가 실패한 뒤, 같은 해 12월까지 동자바·발리·수마트라 일부에서 공산당(PKI) 당원과 지지자로 몰린 사람들에 대한 집단 살해가 번졌다. 이슬람 단체 나흘라툴 울라마의 청년 조직 안소르가 마을 단위에서 앞장섰고 화인도 폭력의 표적이 되었다. 희생자 추정은 7만 8천 명에서 2백만 명까지 넓게 갈리며, 개설서는 약 30만 명을 가장 개연성 있는 수치로 든다. PKI가 얼마나 관여했는지는 지금도 논쟁이며, 이 사건 뒤 수하르토가 권력을 쥐었다."
   heritage: []
-  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'The Coup' (http://countrystudies.us/indonesia/21.htm)"]
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'The Coup' (https://www.loc.gov/item/2011038834/)"]
 - id: sea-indonesia-islam-santri-abangan
   unit: country
   entity: indonesia
@@ -252,7 +252,7 @@
   title: 산트리와 아방안, 인구 87%의 이슬람
   text: "1985년 인구의 86.9%(약 1억 4,300만 명)가 무슬림으로, 아체는 97.8%였고 칼리만탄 바랏·말루쿠는 50%를 조금 넘었다. 자바에서는 이슬람 학교(페산트렌)에서 공부하며 이슬람을 뚜렷이 따르는 산트리와, 토착·힌두·불교 신앙이 섞인 이슬람을 행하는 아방안(크자웬)을 나누는 말이 쓰였으나 그 구분의 뜻은 학계에서도 논쟁 중이었다. 전통주의 단체 나흘라툴 울라마와 근대주의 흐름은 도시 마드라사의 세속 과목 도입을 두고 갈렸고, 신비주의 크바틴난은 1973년 종교로 인정되었다."
   heritage: []
-  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Islam' (http://countrystudies.us/indonesia/37.htm)"]
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Islam' (https://www.loc.gov/item/2011038834/)"]
 - id: sea-indonesia-food-clothing
   unit: country
   entity: indonesia
@@ -264,7 +264,7 @@
   title: 밥, 사롱, 바틱 셔츠와 텔레비전
   text: "쌀은 전국의 주식이었고 동부 섬에서는 옥수수·카사바·타로·사고가 주된 전분이었다. 식사는 상온의 음식을 뷔페처럼 차려 놓고 접시 가운데 밥, 가장자리에 고기와 양념을 놓아 손이나 숟가락·포크로 말없이 빨리 먹었다. 남성은 1990년대 초 공식 행사에 넥타이 없이 바틱 셔츠를 입었고, 여성은 사롱에 케바야 블라우스를 입었다. 1980년대에는 텔레비전이 퍼져 어른들도 영화보다 텔레비전을 즐겼고, 정부가 관리한 방송에서는 뉴스와 축구·복싱이 인기였다."
   heritage: []
-  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Food, Clothing, and Popular Culture' (http://countrystudies.us/indonesia/43.htm)"]
+  sources: ["미 의회도서관, 『Indonesia: A Country Study』, 'Food, Clothing, and Popular Culture' (https://www.loc.gov/item/2011038834/)"]
 - id: sea-philippines-miracle-rice
   unit: country
   entity: philippines
@@ -276,7 +276,7 @@
   title: 기적의 쌀과 빚진 농가
   text: "필리핀에 있는 국제미작연구소가 1960년대 중반 개발한 다수확 품종이 1965~66년 생산의 0%에서 1981~82년 81%로 퍼졌다. 관개 면적은 1960년대 중반 50만 헥타르 아래에서 1988년 150만 헥타르로 늘었고, 1970년대 말에는 쌀 순수입국에서 소규모 수출국이 되었다. 그러나 1980~85년 쌀 생산 증가율이 연 0.9%로 떨어졌다. 융자가 줄고 비료 값은 올랐으며 벼 값은 내려 농가 빚이 늘었고, 특히 관개가 안 되는 한계 농지가 줄어 1985년에는 53만 8천 톤을 수입했다."
   heritage: []
-  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Rice and the Green Revolution' (http://countrystudies.us/philippines/62.htm)"]
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Rice and the Green Revolution' (https://www.loc.gov/item/92039812/)"]
 - id: sea-philippines-overseas-workers
   unit: country
   entity: philippines
@@ -288,7 +288,7 @@
   title: 해외로 나가는 계약 노동자
   text: "육상 해외 고용 허가는 1975년 1만 2,500건에서 1988년 38만 5천 건으로 연 30%쯤 늘었고, 선원은 같은 기간 2만 3,500명에서 약 8만 6천 명이 되었다. 1980~1988년 파견은 모두 320만 건으로 이 시기 노동력 증가의 절반쯤에 해당했다. 1970~80년대에는 중동 행이 중심이었고 건설·운송·서비스 직종이 많았으며 평균 체류는 육상 3.1년, 선원 6.3년이었다. 1983~1988년 은행으로 들어온 송금은 약 46억 달러로 상품 수출의 14%에 맞먹었고, 1982년 해외고용청이 모집을 관리했다."
   heritage: []
-  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Employment and Labor Relations' (http://countrystudies.us/philippines/73.htm)"]
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Employment and Labor Relations' (https://www.loc.gov/item/92039812/)"]
 - id: sea-philippines-women-family
   unit: country
   entity: philippines
@@ -300,7 +300,7 @@
   title: 양계 친족과 일하는 여성
   text: "필리핀은 스페인 이전부터 친족을 부계·모계 양쪽으로 따지는 사회였고, 에스파냐 지배기 이후 아내가 집안 돈을 맡는 일이 흔했다. 1990년 전후 여성은 가사 노동의 91%, 전문·기술직의 59.4%, 판매직의 57.9%를 차지했고, 시골에서 도시로 나가는 이주자의 3분의 2가 여성이었다. 대학원생의 64%가 여성이었지만 고위 공무원은 982명 가운데 159명뿐이어서 직장과 집안일을 함께 하는 이중 부담이 이야기된다. 이혼은 법으로 금지되고 1988년 가족법은 심리적 무능력·반복된 폭력 등을 혼인 무효 사유로 열었다."
   heritage: []
-  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'The Role and Status of Women' (http://countrystudies.us/philippines/44.htm)"]
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'The Role and Status of Women' (https://www.loc.gov/item/92039812/)"]
 - id: sea-philippines-manila-squatters
   unit: country
   entity: philippines
@@ -312,7 +312,7 @@
   title: 마닐라의 무허가 주거지
   text: "1980년대 중반 메트로마닐라는 국민총생산의 절반쯤을 만들었고, 주민의 절반 넘게가 일자리를 찾아 들어온 이주민이었다. 무허가 정착민은 물이나 하수 시설 없이 임시 가옥에 살며 쓰레기장 재활용, 행상, 임시 일로 생계를 이었고 대부분은 오래 살아온 가구였다. 1980년대 후반 도시 미화 사업으로 강제 철거가 잦았고, 일부 지역에서는 민간 조직이 땅 배분·도로·치안을 사실상 맡았다. 도시 가구는 시골보다 대가족이면서 하숙인이나 비친족이 함께 사는 경우가 많았다."
   heritage: []
-  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Urban Social Patterns' (http://countrystudies.us/philippines/43.htm)", "미 의회도서관, 『Philippines: A Country Study』, 'Employment and Labor Relations' (http://countrystudies.us/philippines/73.htm)"]
+  sources: ["미 의회도서관, 『Philippines: A Country Study』, 'Urban Social Patterns' (https://www.loc.gov/item/92039812/)", "미 의회도서관, 『Philippines: A Country Study』, 'Employment and Labor Relations' (https://www.loc.gov/item/92039812/)"]
 - id: sea-thailand-village-matrilocal
   unit: area
   area: "시암 중부·북부 농촌(태국)"
@@ -324,7 +324,7 @@
   title: 막내딸 집을 잇는 농촌 가족과 품앗이
   text: "태국 농촌에서는 결혼한 남자가 보통 처가에서 살았고, 막내딸 부부가 부모를 모시며 집을 물려받는 줄기형 확대 가족이 흔했다. 논이 모자라고 땅이 몇 사람에게 몰리면서 이 방식은 점차 줄었다. 농사철에는 가구끼리 같은 양의 노동을 맞바꾸는 품앗이가 있어 잔치와 어울림의 자리가 되었으나, 상업화와 무토지 농가 증가로 부유한 집은 임금 노동을 쓰게 되었다. 소작인은 풍작·흉작과 상관없는 고정 소작료를 내서 흉년에 빚이 쌓였고, 절(왓)은 마을의 모임·기금·노인 거처를 맡는 중심이었다."
   heritage: []
-  sources: ["미 의회도서관, 『Thailand: A Country Study』, 'Rural Social Patterns' (http://countrystudies.us/thailand/51.htm)", "미 의회도서관, 『Thailand: A Country Study』, 'Employment and Wages' (http://countrystudies.us/thailand/65.htm)"]
+  sources: ["미 의회도서관, 『Thailand: A Country Study』, 'Rural Social Patterns' (https://www.loc.gov/item/88600485/)", "미 의회도서관, 『Thailand: A Country Study』, 'Employment and Wages' (https://www.loc.gov/item/88600485/)"]
 - id: sea-thailand-merit-spirits
   unit: area
   area: "시암(태국)"
@@ -336,7 +336,7 @@
   title: 공덕 쌓기와 집의 정령
   text: "태국 사람 대부분은 열반보다 이승이나 내세의 처지를 낫게 하려는 공덕(분)을 쌓는 데 마음을 쓰고, 스님에게 음식을 올리고 절을 짓거나 가꾸며 의식을 후원하는 것이 주된 길이었다. 불교와 함께 집터를 지키는 정령을 모시는 작은 집을 기둥 위에 올리는 풍습이 중부에 널리 퍼져 있었고, 새해와 설치 기념일에 음식을 바쳤다. 논의 정령과 쌀의 여신에게도 파종·수확 때 제물을 올렸으며, 승려는 출생·혼례·장례 집안 의식에서 경을 읽고 성수를 주었다. 아들의 출가는 큰 공덕으로 여겨 부모도 함께 공덕을 얻는다고 보았다."
   heritage: []
-  sources: ["미 의회도서관, 『Thailand: A Country Study』, 'Buddhist Doctrine and Popular Religion' (http://countrystudies.us/thailand/55.htm)", "미 의회도서관, 『Thailand: A Country Study』, 'Rural Social Patterns' (http://countrystudies.us/thailand/51.htm)"]
+  sources: ["미 의회도서관, 『Thailand: A Country Study』, 'Buddhist Doctrine and Popular Religion' (https://www.loc.gov/item/88600485/)", "미 의회도서관, 『Thailand: A Country Study』, 'Rural Social Patterns' (https://www.loc.gov/item/88600485/)"]
 - id: sea-cambodia-khmer-rouge-daily-life
   unit: country
   entity: cambodia
@@ -348,7 +348,7 @@
   title: 도시 소개와 협동 공동체의 하루
   text: "1975년 크메르 루주는 도시 주민을 농촌으로 내보내 '신인민'이라 부르며 정치적으로 의심했고, 이들은 가장 적은 쌀 배급을 받으며 숲과 늪지의 가장 힘든 일과 관개 공사에 동원되었다. 화폐는 폐지되어 쌀이 거래 수단이 되었고, 가구는 10~15가구 단위로 묶여 출신 성분을 기록당했으며 1976년 초부터는 공동 식사 체제가 퍼졌다. 사람들은 나이와 성별로 노동 조에 나뉘어 가족이 흩어졌고 의사들이 처형되거나 일을 못 해 의료가 거의 없었다. 불교는 반동 종교로 금지되어 승려가 환속·강제 노동을 당했고 약 5만 명이 숨졌다고 관찰자들은 추정하며, 전체 사망자 규모는 개설서마다 추정이 다르다."
   heritage: []
-  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 'Society under the Angkar' (http://countrystudies.us/cambodia/29.htm)", "미 의회도서관, 『Cambodia: A Country Study』, 'Buddhism' (http://countrystudies.us/cambodia/48.htm)"]
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 'Society under the Angkar' (https://www.loc.gov/item/89600150/)", "미 의회도서관, 『Cambodia: A Country Study』, 'Buddhism' (https://www.loc.gov/item/89600150/)"]
 - id: sea-cambodia-wat-monks
   unit: country
   entity: cambodia
@@ -360,7 +360,7 @@
   title: 마을 절과 임시 출가, 절의 복구
   text: "1970년 전후 캄보디아에는 3천 곳이 넘는 절에 승려 약 5만 3천 명과 사미 약 4만 명이 있었고, 마을 절은 승려들이 시골 마을의 유일한 글 아는 사람으로서 아이를 가르치는 곳이었다. 16세가 넘은 남자는 보통 한 해 안쪽으로 임시 출가했고, 이는 부모에게 큰 공덕이 되며 우기(4월 중순~7월 중순)에 많이 치렀다. 1979년 이후 절이 복구되었으나 1981년 승려 약 4,930명, 1987년에는 절마다 승려가 두세 명뿐이었다. 쫄츠남(새해)은 크메르 루주 시기에도 허용된 몇 안 되는 명절이었다."
   heritage: []
-  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 'Buddhism' (http://countrystudies.us/cambodia/48.htm)"]
+  sources: ["미 의회도서관, 『Cambodia: A Country Study』, 'Buddhism' (https://www.loc.gov/item/89600150/)"]
 - id: sea-laos-farming-seasons
   unit: country
   entity: laos
@@ -372,7 +372,7 @@
   title: 화전과 논농사의 한 해
   text: "라오스 농촌의 한 해는 계절과 농사에 맞춰 돌았다. 산지 화전 농가는 1~2월 밭을 트고 3월쯤 태워 5~6월 비 오기 직전에 심고 8월까지 김을 맸으며 11월 초에 늦벼를 거뒀다. 저지대 논농사는 첫 비에 못자리를 만들고 모내기에는 모든 일손이 필요해 품앗이가 모였으며 수확은 11월 중순쯤 끝났다. 길이 나빠 우기에는 멀리 가기 어려웠으며 1980년대 말부터는 일부 마을 사람이 건설 등의 임시 임금 노동을 하러 도시로 나갔다. "
   heritage: []
-  sources: ["미 의회도서관, 『Laos: A Country Study』, 'The Pattern of Rural Life' (http://countrystudies.us/laos/56.htm)"]
+  sources: ["미 의회도서관, 『Laos: A Country Study』, 'The Pattern of Rural Life' (https://www.loc.gov/item/95017235/)"]
 - id: sea-singapore-hdb
   unit: country
   entity: singapore
@@ -384,7 +384,7 @@
   title: 고층 공공주택에 사는 사람들
   text: "1960년 세운 주택개발청(HDB)은 1985년까지 고층 공공 아파트 50만 호 넘게 지었는데, 식민지 시기 싱가포르개선신탁이 1927~1959년에 지은 것은 2만 3천 호였다. 1988년에는 싱가포르인의 88%(약 230만 명)가 HDB 주택에 살았다. 정부는 이주 보상과 주거 개선, 지역 공동체 형성과 인종 통합, 전통 아시아 가족 구조 유지를 목표로 삼았고, 주민이 중앙적립기금(CPF) 저축으로 집을 사게 해 '싱가포르에 대한 지분'을 갖게 했다. 매립으로 1965~1987년 땅이 약 50㎢ 늘었다."
   heritage: []
-  sources: ["미 의회도서관, 『Singapore: A Country Study』, 'Land Management and Development' (http://countrystudies.us/singapore/31.htm)"]
+  sources: ["미 의회도서관, 『Singapore: A Country Study』, 'Land Management and Development' (https://www.loc.gov/item/90025755/)"]
 # ── 본 조사 sea-early (2026-12-06) ──
 # ── 본 조사 sea-early-modern (2026-12-06) ──
 # ── 본 조사 sea-indianized (2026-12-06) ──
