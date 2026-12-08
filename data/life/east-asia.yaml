@@ -83,50 +83,6 @@
 
 # ── 송·요·금 시기(10~12세기) 시험 묶음 20개: 2026-12-06 Sonnet 조사(인계 폴더 life-blocks/trial/east-asia.yaml, 연 문서·판단은 east-asia-notes.md), 운영자 확인 뒤 넣음 ──
 
-- id: ea-region-printing-books
-  unit: region
-  era: 송·요·금 시기
-  from: 960
-  to: 1250
-  topic: 생업·경제
-  title: 목판에서 활자로, 값싸진 책
-  text: "한 쪽을 통째로 새긴 목판으로 책을 대량으로 찍는 일은 9세기부터 있었고, 송에서는 필승(990~1051)이 점토 활자를 만들었다고 전한다. 점토 활자는 깨지기 쉬웠고 목판이 더 싸서 중국에서는 활자가 널리 쓰이지 못했다. 한반도에서는 13세기 초, 1230년대 무렵에 금속 활자를 처음 주조한 것으로 본다. 책값이 내려가면서 글을 읽는 사람이 늘고 이야기꾼의 대본 같은 대중 문화도 자랐다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Song Dynasty China: Printing & Movable Type」(https://afe.easia.columbia.edu/songdynasty-module/tech-printing.html), 시바 요시노부 「Paper」, Commerce and Society in Sung China(1970)를 참고문헌으로 밝힘"]
-
-- id: ea-region-buddhist-festivals-and-schools
-  unit: region
-  era: 송·요·금 시기
-  from: 900
-  to: 1200
-  topic: 신앙·풍습
-  title: 나라마다 다르게 뿌리내린 불교
-  text: "고려는 918년부터 해마다 연등회와 팔관회를 열어 불교 의례에 토속 신앙을 섞은 나라 잔치를 치렀다. 일본에서는 헤이안 시대 초에 사이초(767~822)의 천태종과 구카이(774~835)의 진언종이 자리 잡아 궁정과 산사의 신앙이 되었다. 송의 항저우에서는 1235년의 기록에 시 모임·골동 모임과 나란히 불교 차 모임이 올라 있어, 사원 밖 시민의 모임에서도 불교가 이어졌음을 보여 준다."
-  heritage: []
-  sources: ["한국민족문화대백과, 「팔관회」(https://encykorea.aks.ac.kr/Article/E0059704)", "컬럼비아 대학 Asia for Educators, 「Buddhism in Japan」(https://afe.easia.columbia.edu/tps/600ce_jp.htm)", "컬럼비아 대학 Asia for Educators, 「Hangzhou and the Urban Elite」(https://afe.easia.columbia.edu/songdynasty-module/cities-hangzhou.html)"]
-
-- id: ea-region-song-merchants-sea-trade
-  unit: region
-  era: 송·요·금 시기
-  from: 1034
-  to: 1279
-  topic: 생업·경제
-  title: 송 상인과 바닷길 교역
-  text: "고려 개경의 팔관회에는 송의 상인이 토산물을 바치고 의식을 지켜보았으며, 1034년에는 외국인이 참관하는 절차가 다듬어졌다. 송의 도자기 파편은 아시아 곳곳에서 발견되어, 도자기가 중요한 수출품이었음을 알려 준다. 남송 때는 교역의 무게가 남쪽 항구와 먼 바다를 건너는 큰 배로 옮겨 갔다."
-  heritage: []
-  sources: ["한국민족문화대백과, 「팔관회」(https://encykorea.aks.ac.kr/Article/E0059704)", "컬럼비아 대학 Asia for Educators, 「Ceramics」(https://afe.easia.columbia.edu/songdynasty-module/econ-rev-ceramics.html)", "아시아 미술관(샌프란시스코) 교육 자료, 「An Introduction to the Song Dynasty」(https://education.asianart.org/resources/an-introduction-to-the-song-dynasty/)"]
-
-- id: ea-region-women-property-and-letters
-  unit: region
-  era: 송·요·금 시기
-  from: 1000
-  to: 1200
-  topic: 신분·가족
-  title: 여성의 재산·글쓰기·몸가짐, 세 나라의 차이
-  text: "고려에서는 딸도 아들과 똑같이 재산을 나누어 받았고 재혼도 비교적 자유로웠다. 일본 헤이안 궁정의 여성들은 가나 문자로 일기·수필·소설을 써서 시대의 고전을 남겼다. 송에서는 여성의 재산권이 비교적 안정되었고 나이든 여성이 집안에서 힘을 가졌지만, 과부의 재혼을 반대하는 유학자가 있었고 전족이 이 시기에 시작되었다. 같은 동아시아라도 여성이 놓인 자리는 나라마다 달랐다."
-  heritage: []
-  sources: ["국사편찬위원회 우리역사넷, 「고려도경에 나타난 민생」(https://contents.history.go.kr/front/hm/view.do?levelId=hm_062_0010), 서긍 『선화봉사고려도경』을 근거로 밝힘", "국사편찬위원회 우리역사넷, 「2) 재산의 상속」(https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_015_0020_0020_0020)", "컬럼비아 대학 Asia for Educators, 「Asia for Educators」 헤이안 쪽(https://afe.easia.columbia.edu/special/japan_600ce_heian.htm)", "컬럼비아 대학 Asia for Educators, 「Neo-Confucianism and Family」(https://afe.easia.columbia.edu/songdynasty-module/confucian-neo.html)"]
-
 # ---------- 국가 단위: 고려 ----------
 - id: ea-goryeo-gaegyeong-sijeon
   unit: country
@@ -189,7 +145,7 @@
   to: 1200
   topic: 신앙·풍습
   title: 개경의 팔관회
-  text: "팔관회는 토속 신앙과 불교의 팔관재계가 합쳐진 행사로, 개경에서는 11월 15일에 열리고 서경에서는 10월에 열렸으며 앞뒤 3일은 휴가였다. 왕이 법왕사에 행차해 신하의 하례를 받고, 연등과 향등을 켜고 가무 공연이 이어졌으며 대사면이 내려지기도 했다. 송나라 상인과 탐라 사람들이 토산물을 바치고 구경했고, 백성은 구경꾼으로 모여 밤낮으로 즐겼다. 982년에 폐단을 이유로 없어졌다가 1010년에 되살아났고 밤늦게까지 이어지는 흥청거림을 막으려는 사치 금지령(1120)이 내려졌다."
+  text: "토속 신앙에 불교의 팔관재계를 더한 팔관회는 서경에서 10월에, 개경에서 11월 15일에 치렀고, 행사 날을 끼고 앞뒤 사흘씩은 일을 쉬었다. 왕이 법왕사에 행차해 신하의 하례를 받고, 연등과 향등을 켜고 가무 공연이 이어졌으며 대사면이 내려지기도 했다. 송나라 상인과 탐라 사람들이 토산물을 바치고 구경했고, 백성은 구경꾼으로 모여 밤낮으로 즐겼다. 982년에 폐단을 이유로 없어졌다가 1010년에 되살아났고 밤늦게까지 이어지는 흥청거림을 막으려는 사치 금지령(1120)이 내려졌다."
   heritage: []
   sources: ["한국민족문화대백과, 「팔관회」(https://encykorea.aks.ac.kr/Article/E0059704)"]
 
@@ -207,165 +163,10 @@
   sources: ["국사편찬위원회 우리역사넷, 「Ⅱ. 가족제도와 의식주 생활」(https://contents.history.go.kr/front/nh/print.do?levelId=nh_025_0030)"]
 
 # ---------- 국가 단위: 송·요·금 ----------
-- id: ea-song-hangzhou-market-food
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 남송
-  from: 1127
-  to: 1279
-  topic: 의식주
-  title: 항저우의 시장과 먹거리
-  text: "남송의 수도 항저우에는 큰 시장 열 곳이 있었다고 마르코 폴로가 전한다(13세기 후반 여행자의 기록이라 수치는 조심해서 읽는다). 시장에는 채소·과일·고기·물고기가 쌓이고 쌀과 향신료로 빚은 술을 값싸게 파는 가게가 따로 있었으며, 호수와 강에서 난 물고기를 고기와 함께 먹었다. 샘물을 끌어 쓰는 공중 목욕탕이 3,000곳쯤 되어 시민이 한 달에도 몇 번씩 찾았다. 운하 가의 돌 창고에는 먼 나라 상인의 물건이 쌓였다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Hangzhou and the Urban Elite」(https://afe.easia.columbia.edu/songdynasty-module/cities-hangzhou.html)"]
-
-- id: ea-song-tea-and-kilns
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 송
-  from: 960
-  to: 1279
-  topic: 의식주
-  title: 차와 그릇, 대량 생산의 도자기
-  text: "송대에는 차가 쌀과 함께 주식 음료로 자리 잡아 당대의 술과 다른 음료를 밀어냈다. 가마에서는 잔·사발·접시·상자·벼루·베개 같은 생활 그릇을 빚었고, 그림·조각·찍기·틀 뜨기로 무늬를 넣었다. 큰 가마 하나가 하루에 2만 점까지 만들어 나라 안팎에 팔았다고 한다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Song Dynasty China」 개요(https://afe.easia.columbia.edu/songdynasty-module/)", "컬럼비아 대학 Asia for Educators, 「Ceramics」(https://afe.easia.columbia.edu/songdynasty-module/econ-rev-ceramics.html)"]
-
-- id: ea-song-neo-confucian-family
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 남송
-  from: 1130
-  to: 1279
-  topic: 신분·가족
-  title: 주희의 가례와 송대 여성
-  text: "송에서는 가족이 사회의 기본 단위였고, 아들이 조상에게 음식과 술을 바치는 제사를 이어 가문의 대가 끊기지 않게 하는 일이 중요했다. 남송의 주희(1130~1200)는 가정 의례를 정리한 실용 지침서를 엮었다. 딸은 혼인하면 친정을 떠나 아들을 낳은 뒤에야 시집에서 존중받는 자리를 얻었고, 나이든 여성은 집안에서 큰 힘을 가졌으며 재산권도 비교적 안정되었다. 반면 유학자들은 과부의 재혼을 반대했고 전족이 시작되어 당대보다 여성의 바깥 활동이 줄었다고 평가된다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Neo-Confucianism and Family」(https://afe.easia.columbia.edu/songdynasty-module/confucian-neo.html)"]
-
-- id: ea-song-hangzhou-elite-clubs
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 남송
-  from: 1200
-  to: 1279
-  topic: 신앙·풍습
-  title: 항저우 사대부의 모임
-  text: "1235년의 기록에는 항저우의 엘리트 모임이 열한 개 올라 있다. 서호 시 모임, 불교 차 모임, 낚시꾼 모임, 별미 모임, 골동 수집가 모임, 말 애호가 모임, 우아한 음악 모임 등 취미와 신앙이 어우러진 모임이었다. 회원들은 모여 담소하며 사귐을 쌓았다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Hangzhou and the Urban Elite」(https://afe.easia.columbia.edu/songdynasty-module/cities-hangzhou.html)"]
-
-- id: ea-liao-pastoral-state-and-silk-silver
-  unit: country
-  entity: liao
-  modern: [중화인민공화국]
-  era: 요
-  from: 1005
-  to: 1125
-  topic: 생업·경제
-  title: 초원의 나라와 송이 보낸 은·비단
-  text: "요(거란)는 건조하고 추운 초원 가까이에서 가축을 기르는 목축 중심의 나라였고, 10세기에 오늘날의 베이징을 포함한 띠 모양의 땅을 얻었다. 1005년 전연의 맹약으로 송은 해마다 은 10만 냥과 비단 20만 필을 보내기로 했고, 1042년에는 비단이 30만 필로 늘었다. 이 은과 비단은 요 사회에 들어와 쓰이는 물자가 되었다. 린시현 다잉쯔에서 나온 은 정은(11세기~12세기 초)이 그 예로 거론된다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Northern Rivals: Liao, Jin, Xi Xia, and the Mongols」(https://afe.easia.columbia.edu/songdynasty-module/outside-rivals.html)"]
-
-- id: ea-jin-jurchen-identity-and-subjects
-  unit: country
-  entity: jin
-  modern: [중화인민공화국]
-  era: 금
-  from: 1115
-  to: 1234
-  topic: 신분·가족
-  title: 여진의 정체성과 한인 신민
-  text: "여진은 12세기 초에 거란을 무너뜨리고 송을 화북에서 밀어내 금을 세웠다. 사회의 바탕은 부족 구조였고 중국식 통치 요소를 받아들였다. 한인 신민은 중국의 전통대로 다스리되 다른 북방 집단과 구별했다. 수가 훨씬 많은 한인에게 흡수되지 않도록 자기 민족의 정체성을 지키려 애썼다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Northern Rivals: Liao, Jin, Xi Xia, and the Mongols」(https://afe.easia.columbia.edu/songdynasty-module/outside-rivals.html)"]
-
 # ---------- 국가 단위: 일본 헤이안 ----------
-- id: ea-japan-heian-shinden-mansion
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 헤이안 시대
-  from: 950
-  to: 1185
-  topic: 의식주
-  title: 신덴즈쿠리 귀족 저택
-  text: "10세기 중엽까지 헤이안쿄(오늘날의 교토)에 한 변이 120미터쯤 되는 터에 지은 귀족 저택 양식이 자리 잡았다. 남북 중심축에 본채 신덴을 두고 동서의 부속채와 지붕 달린 복도로 이었으며, 남쪽 마당에는 섬과 다리가 있는 연못을 파고 북쪽에서 물을 끌어 왔다. 바깥쪽은 벽 대신 덧문을 달아 낮에는 올려 안팎이 한 공간이 되었고, 닫힌 방은 침실 겸 창고 하나뿐이었다. 병풍·발·이동식 칸막이로 공간을 나누고, 의식과 잔치에 맞게 자주 다시 꾸몄다."
-  heritage: [wh-688]
-  sources: ["컬럼비아 대학 JAANUS, 「shinden-zukuri 寝殿造」(https://projects.mcah.columbia.edu/jaanus/record/shindenzukuri)"]
-
-- id: ea-japan-heian-courtship-screens
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 헤이안 시대
-  from: 950
-  to: 1100
-  topic: 신분·가족
-  title: 시와 병풍 사이의 구애
-  text: "헤이안 궁정 사회는 신분 등급이 엄격했지만, 비슷한 신분끼리의 구애는 비교적 열려 있었다. 남자가 소문을 들은 여성에게 시를 보내 답을 기다렸고, 답시의 솜씨가 좋으면 방문이 이어졌다. 여성은 병풍 뒤에서 시녀를 곁에 두고 시를 주고받았으며, 병풍 안으로 들어가도록 허락받은 뒤에야 연인으로 인정되었다. 구애의 성패는 시의 감수성과 글씨의 아름다움이 가름했고, 향을 섞는 솜씨도 교양이었다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「The Tale of Genji」(https://afe.easia.columbia.edu/special/japan_600ce_genji.htm), Donald Keene, Anthology of Japanese Literature(Grove Press, 1955)를 참고문헌으로 밝힘", "컬럼비아 대학 Asia for Educators, 헤이안 시대 쪽(https://afe.easia.columbia.edu/special/japan_600ce_heian.htm)"]
-
-- id: ea-japan-heian-tendai-shingon
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 헤이안 시대
-  from: 900
-  to: 1185
-  topic: 신앙·풍습
-  title: 천태종과 진언종의 시대
-  text: "헤이안 시대의 불교는 사이초(767~822)가 연 천태종과 구카이(774~835)가 들여온 밀교 진언종이 이끌었다. 구카이는 고야산 사찰 터를 설계했고 고향 시코쿠에 만든 관개 시설은 지금도 쓰인다. 시코쿠 순례는 그를 기리는 풍습으로 이어진다. 궁정 문화는 불교와 신도의 영향 아래 무상함을 아름답게 여기는 감각을 키웠다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Buddhism in Japan」(https://afe.easia.columbia.edu/tps/600ce_jp.htm)"]
-
 # ---------- 지역 단위 ----------
-- id: ea-area-lower-yangzi-champa-rice
-  unit: area
-  area: "강남(장쑤·저장 일대)"
-  modern: [중화인민공화국]
-  era: 송
-  from: 1012
-  to: 1279
-  topic: 생업·경제
-  title: 양쯔강 하류의 벼농사
-  text: "참파에서 들여온 이른 벼는 가뭄에 강하고 일찍 여물어, 다른 품종이 안 되던 높은 땅과 다락논에서도 자랐고 1012년에는 양쯔강 하류와 화이허 일대까지 퍼졌다. 온화한 남쪽에서는 이모작이, 곳에 따라 삼모작까지 가능했다. 논을 고르고 도랑을 파고 모를 옮겨 심고 김매고 타작하고 도정하는 일이 모두 사람 손에 달린 고된 농사였다. 강과 개울 덕에 운송비가 낮아 지방마다 특산이 갈렸고, 양쯔강 유역이 송의 경제 중심이 되었다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Rice Cultivation」(https://afe.easia.columbia.edu/songdynasty-module/tech-rice.html)"]
 # ── 본 조사 ko-gojoseon (2026-12-06) ──
 # ko-gojoseon 묶음 (한국 국가·지역 단위, 고조선·부여·삼한·옥저·동예). 권역 키 east-asia
-- id: ea-hanbando-bronze-settlement-dwelling
-  unit: area
-  area: 한반도
-  modern: [대한민국, 조선민주주의인민공화국]
-  era: 청동기 시대
-  from: -1200
-  to: -400
-  topic: 의식주
-  title: 청동기 마을과 집의 변화
-  text: "청동기 사람들은 강변 충적지와 구릉에 마을을 이루었다. 이른 시기에는 한 채에 여러 가구가 함께 쓰는 긴 장방형 집이 있었고, 기원전 8세기 이후에는 둥글거나 네모난 작은 집에 소가족이 사는 모습이 중심이 되었다. 울산 검단리, 진주 대평리, 춘천 중도 같은 큰 마을은 둘레에 도랑(환호)을 둘러 마을 경계를 삼았고, 큰 마을 곁에 작은 마을이 딸린 구조도 보인다."
-  heritage: []
-  sources: ["한국민족문화대백과사전, 「청동기시대」, 이청규 집필(https://encykorea.aks.ac.kr/Article/E0056357)", "고등학교 국사(7차 교육과정) Ⅱ. 선사 시대의 문화와 국가의 형성(위키문헌 게재본, https://ko.wikisource.org/wiki/고등학교_국사_(7차_교육과정)/Ⅱ._선사_시대의_문화와_국가의_형성)"]
-
-- id: ea-hanbando-bronze-rice-dryfield
-  unit: area
-  area: 한반도
-  modern: [대한민국, 조선민주주의인민공화국]
-  era: 청동기 시대
-  from: -1000
-  to: -400
-  topic: 생업·경제
-  title: 논과 밭을 일군 농사
-  text: "조·피·수수 같은 잡곡 농사는 신석기부터 있었고, 청동기 시대에 벼농사가 본격화되었다. 논산 마전리와 울산 무거동 등에서 기원전 8~6세기 무렵의 논 흔적이 확인되고, 진주 대평리에서는 이랑과 고랑을 갖춘 넓은 밭이 드러났다. 이삭은 반달돌칼 같은 석도로 땄고, 그물추와 석촉·함정 시설은 고기잡이와 사냥이 여전히 생계의 한 축이었음을 보여 준다."
-  heritage: []
-  sources: ["한국민족문화대백과사전, 「청동기시대」, 이청규 집필(https://encykorea.aks.ac.kr/Article/E0056357)", "고등학교 국사(7차 교육과정) Ⅱ. 선사 시대의 문화와 국가의 형성(위키문헌 게재본)"]
-
 - id: ea-hanbando-bronze-dolmen-society
   unit: area
   area: 한반도
@@ -404,19 +205,6 @@
   text: "고조선에는 여덟 조목의 금지법이 있었다고 하나 『한서』 지리지에 세 조목만 전한다. 사람을 죽이면 사형, 남을 다치게 하면 곡식으로 갚고, 도둑질하면 노비로 삼는다는 것이다. 이를 통해 노비와 사유 재산을 지키는 법이 있었고 사회가 귀족·촌락의 일반민·노비로 나뉘어 있었음을 알 수 있다. 다만 노비를 대규모로 부리는 경영은 발달하지 않았고, 속전 50만 전 같은 대목은 한나라 법의 영향으로 덧붙은 것이라는 견해가 있다."
   heritage: []
   sources: ["한국민족문화대백과사전, 「고조선」, 노태돈 집필(https://encykorea.aks.ac.kr/Contents/Item/E0003937)", "한국민족문화대백과사전, 「팔조법금」(https://encykorea.aks.ac.kr/Article/E0059778)"]
-
-- id: ea-gojoseon-wiman-relay-trade
-  unit: country
-  entity: gojoseon
-  modern: [대한민국, 조선민주주의인민공화국]
-  era: 고조선
-  from: -194
-  to: -108
-  topic: 생업·경제
-  title: 위만 조선의 철기와 중계 무역
-  text: "기원전 3세기 말 이후 중국 북부에서 유이민이 들어오면서 철제 공구와 무기가 퍼졌고, 위만이 천여 명을 이끌고 와 기원전 194년 무렵 왕이 되었다. 위만 조선은 한반도 남부의 여러 정치체와 한나라 사이의 교역을 통제해 이익을 얻었고, 이를 바탕으로 임둔·진번을 복속시켰다. 농사는 여전히 일반 촌락민이 맡았으며, 상품 화폐 경제나 도시의 발달은 확인되지 않는다."
-  heritage: []
-  sources: ["한국민족문화대백과사전, 「고조선」, 노태돈 집필(https://encykorea.aks.ac.kr/Contents/Item/E0003937)", "고등학교 국사(7차 교육과정) Ⅱ. 선사 시대의 문화와 국가의 형성(위키문헌 게재본)"]
 
 - id: ea-gojoseon-dangun-myth-ideology
   unit: country
@@ -785,19 +573,6 @@
 # ── 본 조사 ko-nambuk (2026-12-06) ──
 # 남북국 시대(통일 신라·발해) 생활상 블럭 — ko-nambuk 묶음
 
-- id: ea-silla-golpum-status
-  unit: country
-  entity: silla
-  modern: [대한민국, 조선민주주의인민공화국]
-  era: 통일 신라
-  from: 676
-  to: 935
-  topic: 신분·가족
-  title: 골품제와 두품의 삶
-  text: "신라 사람은 태어난 혈통에 따라 진골과 6두품에서 1두품까지 신분이 갈렸고, 오를 수 있는 관등의 끝이 신분마다 정해져 있었다. 진골은 최고 관등인 이벌찬까지, 6두품은 아찬까지, 5두품은 대나마까지, 4두품은 대사까지 오를 수 있었으며, 혼인도 원칙적으로 같은 신분 안에서 했다. 6두품은 높은 관직에 한계가 있어 학문과 종교의 길로 나아간 사람이 많았고 원효와 최치원이 대표로 꼽힌다. 통일 뒤에는 3두품 이하의 구별이 흐려져 평민과 같이 다뤄졌다."
-  heritage: []
-  sources: ["한국학중앙연구원, 『한국민족문화대백과사전』 「골품제도」(https://encykorea.aks.ac.kr/Article/E0004196)", "국사편찬위원회 우리역사넷, 고등학교 국사 「사회 구조와 사회 생활」(위키문헌 전재, https://ko.wikisource.org/wiki/고등학교_국사_(7차_교육과정)/Ⅴ._사회_구조와_사회_생활)"]
-
 - id: ea-silla-golpum-housing-dress
   unit: country
   entity: silla
@@ -863,19 +638,6 @@
   heritage: []
   sources: ["국사편찬위원회, 『신편 한국사』 「촌락과 농민의 지위」(https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_009_0040_0030_0020)"]
 
-- id: ea-silla-farmer-status
-  unit: country
-  entity: silla
-  modern: [대한민국]
-  era: 통일 신라
-  from: 722
-  to: 935
-  topic: 신분·가족
-  title: 평인 농민과 촌주, 노비
-  text: "관직에 나갈 수 없던 4두품 아래 백성은 평인이라 불렸고 대다수가 농민이었으며, 촌주는 4~5두품 대우를 받았다. 722년 성덕왕은 처음으로 백성에게 정전을 주었는데, 국가는 집마다 땅의 많고 적음을 따라 9등으로 나눠 조·용·조와 군역을 매겼다. 농민이 땅을 버리고 떠나면 남은 이웃이 그 몫까지 져야 했고, 노비는 땅과 재물을 가질 수 없었다. 가난한 농민은 땅을 팔고 소작인이나 품팔이가 되었으며, 889년 진성여왕 때 세금 독촉 끝에 농민 봉기가 일어났다."
-  heritage: []
-  sources: ["국사편찬위원회, 『신편 한국사』 「촌락과 농민의 지위」(https://contents.history.go.kr/mobile/nh/view.do?levelId=nh_009_0040_0030_0020)", "국사편찬위원회 우리역사넷, 고등학교 국사 「사회 구조와 사회 생활」(위키문헌 전재, https://ko.wikisource.org/wiki/고등학교_국사_(7차_교육과정)/Ⅴ._사회_구조와_사회_생활)"]
-
 - id: ea-silla-late-estates
   unit: country
   entity: silla
@@ -940,19 +702,6 @@
   text: "9세기 전반 당에 유학한 승려들이 돌아와 선종을 전하자, 경전 공부가 중심이던 교종 대신 문자를 넘어 곧바로 깨닫는다는 가르침이 주목받았다. 도의는 교종의 반발로 설악산에 은거했고 홍척은 흥덕왕의 귀의를 받았으며, 9산 선문 대부분은 지방 호족의 후원으로 세워졌다. 지방 촌주층이 중심이 된 신앙 공동체 향도도 처음에는 경주 귀족과 대사찰의 통제를 받다가 점차 독립적인 모임이 되었다."
   heritage: []
   sources: ["국사편찬위원회 우리역사넷, 「통일신라의 불교, 불교 사상의 정립과 신앙의 보편화」(https://contents.history.go.kr/front/km/print.do?levelId=km_011_0020_0020)"]
-
-- id: ea-balhae-ruling-and-commoners
-  unit: country
-  entity: balhae
-  modern: [중화인민공화국, 러시아, 조선민주주의인민공화국]
-  era: 발해
-  from: 698
-  to: 926
-  topic: 신분·가족
-  title: 대씨·고씨 지배층과 성 없는 평민
-  text: "발해 왕족은 대씨였고 고씨·장씨·양씨 등 몇몇 성씨가 귀족을 이루었으며, 고씨는 성씨가 알려진 인물의 절반 가까이를 차지한다. 평민은 대부분 성이 없이 호적에 올라 조세·요역·병역을 졌고, 그 아래에 귀족과 지방 유력자에게 딸린 부곡민과 노비가 있었다. 주민은 고구려계와 말갈계가 중심이었는데, 한국 학계는 지배층이 고구려계이고 다수 주민이 말갈인이었다고 보는 설명이 널리 쓰이며, 일부 말갈인은 지배층이 되거나 촌락의 우두머리로 행정을 거들었다."
-  heritage: []
-  sources: ["한국학중앙연구원, 『한국민족문화대백과사전』 「발해」(https://encykorea.aks.ac.kr/Article/E0021626)", "국사편찬위원회 우리역사넷, 고등학교 국사 「사회 구조와 사회 생활」(위키문헌 전재, https://ko.wikisource.org/wiki/고등학교_국사_(7차_교육과정)/Ⅴ._사회_구조와_사회_생활)"]
 
 - id: ea-balhae-ondol-dwellings
   unit: country
@@ -1480,7 +1229,7 @@
   to: 1876
   topic: 생업·경제
   title: 엽전 상평통보와 돈의 생활
-  text: "상평통보는 1678년(숙종 4)에 주조가 시작되어 1892년까지 만들어졌고, 10푼이 1전, 10전이 1냥, 10냥이 1관이었다. 숙종 때 400푼은 은 1냥, 쌀 10두와 바꿀 수 있었다. 나라가 세금을 돈으로 거두게 하자 소작료와 물건값도 점차 동전으로 치르게 되었고, 계산 기준이 쌀과 포목에서 돈으로 옮겨 갔다. 동전을 쌓아 두는 사람이 많아 실제 유통량은 주조량보다 적었으며, 구리 확보를 위해 1731년 이후 동광 개발이 허용되었다."
+  text: "상평통보는 1678년(숙종 4)에 주조가 시작되어 1892년까지 만들어졌고, 10푼이 1전, 10전이 1냥, 10냥이 1관이었다. 숙종 대의 시세로는 동전 400푼이면 쌀 10두나 은 1냥을 얻을 수 있었다. 나라가 세금을 돈으로 거두게 하자 소작료와 물건값도 점차 동전으로 치르게 되었고, 계산 기준이 쌀과 포목에서 돈으로 옮겨 갔다. 동전을 쌓아 두는 사람이 많아 실제 유통량은 주조량보다 적었으며, 구리 확보를 위해 1731년 이후 동광 개발이 허용되었다."
   heritage: []
   sources: ["우리역사넷, 상평통보 주조(https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_i303400&code=kc_age_30)"]
 - id: ea-joseon-late-craft-mining
@@ -2016,924 +1765,18 @@
 # ── 본 조사 ea-shang-zhou (2026-12-06) ──
 # ea-shang-zhou 묶음 (상·주 시기) — 2026-12-06 Sonnet 조사
 
-- id: ea-shang-oracle-bone-divination
-  unit: country
-  entity: shang
-  modern: [중화인민공화국]
-  era: 상
-  from: -1299
-  to: -1045
-  topic: 신앙·풍습
-  title: 거북 껍데기에 물은 점
-  text: "상의 점치는 사람들은 거북 껍데기나 소 어깨뼈를 달군 뒤 갈라진 금을 읽었고, 날짜·점친 사람의 이름·서로 반대되는 두 가지 예측을 뼈에 새겼다. 사냥이 성공할지 빈손일지 같은 일을 물었고, 왕은 비가 올지, 싸움에 이길지도 조상에게 물었다. 은허(殷墟)에서 나온 이 점복문은 상에서 지금까지 남은 유일한 글이며, 대나무에 쓴 궁정 기록은 전하지 않는다. 1899년 겨울 은허의 뼈가 알려질 때까지 농민들은 이를 용뼈로 여겨 약으로 갈아 먹기도 했다."
-  heritage: [wh-1114]
-  sources: ["EBSCO Research Starters, 「Shang Dynasty Develops Writing and Bronzework」(https://www.ebsco.com/research-starters/history/shang-dynasty-develops-writing-and-bronzework)", "Stanford SPICE, 「The Shang Dynasty, 1600 to 1050 BCE」(https://fsi.stanford.edu/docs/the_shang_dynasty_1600_to_1050_bce)"]
-
-- id: ea-shang-ancestors-and-shangdi-sacrifice
-  unit: country
-  entity: shang
-  modern: [중화인민공화국]
-  era: 상
-  from: -1599
-  to: -1045
-  topic: 신앙·풍습
-  title: 상제와 조상에게 바친 제사
-  text: "상 사람들은 해·달·바람·비 같은 자연의 신들을 거느린 최고신 상제(上帝)를 섬기고, 하늘에 있는 조상이 후손의 일에 힘을 미친다고 믿었다. 왕은 조상과 자연신에게 짐승을 바쳐 도움을 청하고 먹였으며, 제사를 잘못 지내면 집안과 나라에 재앙이 온다고 보았다. 제사에는 많은 의례 그릇과 제물이 필요했고, 이 제사 체계가 사회·종교 질서를 정했다. 조상 제사는 뒤의 왕조에도 이어졌다."
-  heritage: []
-  sources: ["Stanford SPICE, 「The Shang Dynasty, 1600 to 1050 BCE」(https://fsi.stanford.edu/docs/the_shang_dynasty_1600_to_1050_bce)", "EBSCO Research Starters, 「Shang Dynasty Develops Writing and Bronzework」(https://www.ebsco.com/research-starters/history/shang-dynasty-develops-writing-and-bronzework)"]
-
-- id: ea-shang-ritual-bronze-vessels
-  unit: country
-  entity: shang
-  modern: [중화인민공화국]
-  era: 상
-  from: -1599
-  to: -1045
-  topic: 생업·경제
-  title: 도구가 아니라 제사 그릇이 된 청동
-  text: "상의 청동기는 대부분 음식과 술을 담는 의례 그릇이었고, 흔한 연장은 아니었다. 거푸집을 조각으로 맞추는 방식으로 무게 900킬로그램 가까운 것도 만들었으며, 이 일을 위해 나라가 구리 광석 채굴을 조직했다. 청동기를 쓸 수 있는 사람은 권력을 가진 이들에 한정되었다. 은허에서 나온 큰 그릇에는 짐승 얼굴을 정면으로 새긴 무늬와 글자가 있고, 낙(鐃)이라는 종은 군대 집결·제사·잔치에 쓰였다."
-  heritage: [wh-1114]
-  sources: ["Stanford SPICE, 「The Shang Dynasty, 1600 to 1050 BCE」(https://fsi.stanford.edu/docs/the_shang_dynasty_1600_to_1050_bce) — 최대 2,000파운드(약 900kg)", "EBSCO Research Starters, 「Shang Dynasty Develops Writing and Bronzework」(https://www.ebsco.com/research-starters/history/shang-dynasty-develops-writing-and-bronzework)"]
-
-- id: ea-shang-hierarchy-and-royal-tombs
-  unit: country
-  entity: shang
-  modern: [중화인민공화국]
-  era: 상
-  from: -1599
-  to: -1045
-  topic: 신분·가족
-  title: 신분의 층과 왕을 따라 묻힌 사람들
-  text: "상 사회는 여러 계층으로 나뉘었고, 관리는 대개 왕과 친족인 세습 귀족 가운데서 나왔다. 전쟁 포로는 노동에 부려지거나 제물이 되었으며, 군대는 최대 1만 3천 명에 이르렀고 전차가 핵심 무기였다. 왕의 무덤은 크고 호화로워 보물과 함께 포로·친척·낮은 신분의 딸린 사람들이 묻혔는데, 살아서 왕에게 매였던 사람은 죽어서도 그 관계가 이어진다고 여겼기 때문이다."
-  heritage: []
-  sources: ["Stanford SPICE, 「The Shang Dynasty, 1600 to 1050 BCE」(https://fsi.stanford.edu/docs/the_shang_dynasty_1600_to_1050_bce)"]
-
-- id: ea-western-zhou-lords-and-ancestral-order
-  unit: country
-  entity: western-zhou
-  modern: [중화인민공화국]
-  era: 서주
-  from: -1045
-  to: -770
-  topic: 신분·가족
-  title: 영주와 조상 제사로 묶인 서주의 질서
-  text: "서주는 왕실을 맨 위에 두고, 귀족 가문이 각 영지의 제후로서 권력을 나누어 가진 계층 사회였다. 이 질서를 묶은 것은 유럽식 봉건 계약이 아니라 조상 제사의 위계였다고 설명된다. 수도는 오늘날 시안 가까운 하오(鎬)에 있었고, 기원전 770년 무렵 동쪽 뤄양으로 옮겼다. 시간이 흐르며 제후국들이 저마다 반자립 세력으로 맞서는 쪽으로 질서가 무너졌다."
-  heritage: []
-  sources: ["컬럼비아대 AFE, 「East Asia Timeline: China」(https://afe.easia.columbia.edu/timelines/china_timeline.htm)"]
-
-- id: ea-east-zhou-iron-weapons-peasant-armies
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -474
-  to: -220
-  topic: 생업·경제
-  title: 철제 무기와 징집된 농민 보병
-  text: "철을 녹이는 기술이 퍼지면서 값싸고 살상력 높은 무기가 늘어, 권력이 중앙에서 지방으로 옮겨 가고 전쟁이 이어졌다. 전국시대에는 일곱 큰 나라가 맞섰고, 군대는 징집한 농민 보병에 철 갑옷 입은 정예, 쇠뇌병, 기병이 더해져 커졌다. 싸움은 한 해 넘게 이어지기도 했고, 성벽 밑을 파거나 평형추 달린 사다리로 성을 공격하는 기술도 나아갔다. 한과 초 같은 나라는 일찍부터 철과 강철을 썼다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)"]
-
-- id: ea-qin-household-registers-and-land
-  unit: country
-  entity: qin-state
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -359
-  to: -220
-  topic: 생업·경제
-  title: 호구를 적어 세금과 병역을 매긴 나라
-  text: "전국시대 여러 나라는 영토를 행정 구역으로 나누고 농민 가구를 호적에 올려 세금과 징병에 썼으며, 세습 관직은 곡식 등으로 녹봉을 받는 임명 관리로 바뀌어 갔다. 진에서는 상앙(기원전 338년 무렵 사망)의 개혁으로 인두세, 구역 단위 통제, 가구별 토지 지급, 군공에 대한 상이 자리 잡았다. 사유 토지가 허용되면서 자기 땅을 가진 소농이 늘어 나라 재정의 바탕이 되었다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)", "EBSCO Research Starters, 「Early Chinese Agricultural Technology」(https://ebsco.com/research-starters/history/early-chinese-agricultural-technology) — 상앙 사망 연도 기원전 337년 무렵으로 적음, 338/337년 사이로 '무렵' 처리"]
-
-- id: ea-east-zhou-iron-plow-and-famine
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -474
-  to: -220
-  topic: 생업·경제
-  title: 철 쟁기와 늘어난 인구, 반복된 흉년
-  text: "화북 평원과 남쪽의 농업 성장이 약 2천만 명을 먹였고, 소가 끄는 철 보습과 돌려짓기가 퍼졌다. 철 농기구는 거칠었지만 돌·나무 도구보다 땅을 일구고 가는 데 훨씬 나았다. 통치자 가운데는 농민에게 토지 소유를 인정하고 세금과 병역을 맡긴 이도 있었고, 이것이 생산을 늘렸다. 그러나 인구가 늘며 숲이 줄고 흙이 쓸려 나갔으며, 흉년이 되풀이되고 많은 농민의 살림은 시간이 갈수록 어려워졌다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)", "EBSCO Research Starters, 「Early Chinese Agricultural Technology」(https://ebsco.com/research-starters/history/early-chinese-agricultural-technology)"]
-
-- id: ea-east-zhou-millet-wheat-rice-diet
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -474
-  to: -220
-  topic: 의식주
-  title: 북쪽의 기장과 밀, 남쪽의 벼
-  text: "동주 시대 농사는 지역마다 곡식이 달랐다. 북쪽에서는 기장과 밀을, 남쪽에서는 벼와 기장을 돌려 가며 심었다. 벼는 물이 저절로 차는 남쪽 논에서만 길렀고, 작물은 땅과 계절에 맞추어 골랐다. 큰 물길 공사는 진에서 가장 컸으나 널리 퍼진 것은 진·한 시기에 들어서였다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)", "EBSCO Research Starters, 「Early Chinese Agricultural Technology」(https://ebsco.com/research-starters/history/early-chinese-agricultural-technology)"]
-
-- id: ea-east-zhou-markets-coins-canals
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -474
-  to: -220
-  topic: 생업·경제
-  title: 길과 물길을 오간 곡식·도자기·주화
-  text: "남는 곡식·도기·의례 용품이 길·강·운하를 따라 거래되었고, 관리들이 물을 다스리는 공사를 조직했다. 농민은 여전히 물건을 맞바꾸었으나 지배층은 주조한 동전을 썼다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)"]
-
-- id: ea-east-zhou-class-mobility
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -474
-  to: -220
-  topic: 신분·가족
-  title: 군공으로 오르는 평민
-  text: "전국시대에는 신분이 오가기 쉬워졌다. 평민도 군공으로 땅과 지위, 심지어 부릴 사람까지 얻을 수 있었고, 일부는 예전에 귀족만 쓰던 청동 물건을 살 수 있게 되었다. 공자(기원전 551~479년)는 태어난 신분만이 아니라 교육이 사람을 다스릴 자격을 주어야 한다고 주장했다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)"]
-
-- id: ea-east-zhou-male-kin-groups-and-women
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -721
-  to: -220
-  topic: 신분·가족
-  title: 아버지 쪽 혈통이 굳어지고 좁아진 여성의 자리
-  text: "동주 시기에는 엘리트와 평민 모두에서 남성 중심의 친족 집단이 커졌고, 일부일처 혹은 본처의 우위가 강조되었다. 여성의 역할은 의례와 법의 규범으로 더 좁혀졌다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)"]
-
-- id: ea-east-zhou-divination-almanacs-ghost-tales
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -721
-  to: -220
-  topic: 신앙·풍습
-  title: 점·약방문과 일력, 귀신 이야기
-  text: "엘리트는 점과 의학 처방을 곁들여 삶과 죽음을 이해했고, 평민은 귀신 이야기와 별점을 곁들인 일력에 의지했다. 학자는 통치자의 후원에 기대어 법·의례·천문·의학·점을 자문하는 관리가 되어 갔다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)"]
-
-- id: ea-east-zhou-confucian-daoist-legalist-thought
-  unit: country
-  entity: eastern-zhou
-  modern: [중화인민공화국]
-  era: 동주(춘추전국)
-  from: -550
-  to: -220
-  topic: 신앙·풍습
-  title: 효와 예, 무위, 법
-  text: "공자는 어짊·예·효를 강조했고, 노자와 장자로 이어진 도가는 엄격한 의례와 위계를 거부하며 무위와 자연의 질서에 맞는 삶을 말했다. 순자와 한비자로 이어진 법가는 사람이 악으로 기울기 쉬워 엄한 법과 형벌이 필요하다고 보았고, 뒤에 진이 이를 채택했다. 여러 제후는 학자들을 후원하며 이 사상들이 겨루게 했다."
-  heritage: []
-  sources: ["W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)", "컬럼비아대 AFE, 「East Asia Timeline: China」(https://afe.easia.columbia.edu/timelines/china_timeline.htm)"]
-
-- id: ea-area-central-plain-script-and-bamboo
-  unit: area
-  area: "중원(황허 중하류, 중화인민공화국)"
-  modern: [중화인민공화국]
-  era: 상·주 시기
-  from: -1299
-  to: -220
-  topic: 신앙·풍습
-  title: 뼈에서 대나무와 비단으로 옮겨 간 글
-  text: "상의 가장 오래된 글자 체계는 3천~4천 자였고 그 가운데 절반쯤이 풀렸다. 글자를 익히기가 어려워 글을 읽는 사람이 드물었다. 동주 시기에 이르면 9천~1만 자가 쓰였고 글은 대나무 조각과 비단에 적혔다. 복잡한 글자는 훗날 서예의 바탕이 되었고, 뒤 왕조는 이 글로 행정을 이어 갔다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Shang Dynasty Develops Writing and Bronzework」(https://www.ebsco.com/research-starters/history/shang-dynasty-develops-writing-and-bronzework)", "W. W. Norton 교재 전자책 5장 「Eastern Zhou China」(https://nerd.wwnorton.com/ebooks/epub/worldscon3v1/EPUB/content/5.2-chapter05.xhtml)"]
 # ── 본 조사 ea-qin-han (2026-12-06) ──
-- id: ea-qin-standardization-writing-money
-  unit: country
-  entity: qin
-  modern: [중화인민공화국]
-  era: 진
-  from: -220
-  to: -207
-  topic: 생업·경제
-  title: 글자·돈·저울의 통일
-  text: "진은 천하를 합친 뒤 서로 다르던 글자꼴을 하나로 맞추고 화폐와 도량형도 통일했다. 지방마다 다른 돈과 저울을 쓰던 상인과 농민은 먼 지방과도 같은 기준으로 거래할 수 있게 되었다. 이와 함께 호구를 파악하는 조사가 실시되어 국가가 백성의 수를 직접 헤아렸다."
-  heritage: []
-  sources: ["Lumen Learning, 'The Qin Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-qin-dynasty/)"]
-- id: ea-qin-forced-labor-roads-wall
-  unit: country
-  entity: qin
-  modern: [중화인민공화국]
-  era: 진
-  from: -220
-  to: -207
-  topic: 생업·경제
-  title: 장성과 운하를 쌓은 징발 노동
-  text: "진은 북쪽 변경의 장성을 쌓으며 약 70만 명으로 전해지는 인력을 동원했고, 징발된 농민 가운데 많은 사람이 공사 중에 죽었다고 한다. 양쯔강 유역과 광둥 지방을 잇는 영거 운하, 간선 도로, 관개 시설, 역참 같은 공사에도 농민의 노동이 쓰였다. 이런 부담에 대한 원성이 진 말의 반란을 키운 배경으로 꼽힌다."
-  heritage: []
-  sources: ["Lumen Learning, 'The Qin Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-qin-dynasty/)"]
-- id: ea-qin-nobles-lose-power
-  unit: country
-  entity: qin
-  modern: [중화인민공화국]
-  era: 진
-  from: -220
-  to: -207
-  topic: 신분·가족
-  title: 귀족의 힘을 뺏은 군현 관료제
-  text: "진은 옛 주나라식 귀족이 지방에서 힘을 쥐지 못하도록 권한을 거두고, 전국을 지방 행정 구역으로 나누어 등급이 있는 문관과 무관이 다스리게 했다. 관직과 신분이 혈통보다 국가 조직에 매이게 된 것이다. 법가 사상이 통치 이념이 되면서 유가 같은 다른 학파는 억눌렸고, 일부 경전과 역사서는 불태워졌다."
-  heritage: []
-  sources: ["Lumen Learning, 'The Qin Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-qin-dynasty/)"]
-- id: ea-qin-first-emperor-tomb-army
-  unit: country
-  entity: qin
-  modern: [중화인민공화국]
-  era: 진
-  from: -220
-  to: -207
-  topic: 신앙·풍습
-  title: 황제의 무덤을 지키는 흙병사
-  text: "진시황의 무덤에는 시안 가까운 리산 아래에 실물 크기 이상의 도기 병사 수천 점이 함께 묻혔다. 병사마다 얼굴이 다르고, 무장한 병사들은 실제 무기를 들고 있었다. 죽은 뒤에도 군대를 거느린다는 믿음이 무덤 조성에 반영된 것으로 해석된다."
-  heritage: [wh-441]
-  sources: ["Lumen Learning, 'The Qin Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-qin-dynasty/)"]
-- id: ea-han-free-peasants-and-tenants
-  unit: country
-  entity: western-han
-  modern: [중화인민공화국]
-  era: 전한
-  from: -201
-  to: 8
-  topic: 생업·경제
-  title: 자기 땅을 일구는 농민과 국가의 부담
-  text: "전한 경제의 바탕은 자기 땅을 직접 갈던 자영 농민으로, 곡물로 세금을 내고 아들을 군역에 보내며 공공 공사에 노동력을 댔다. 토지세는 수확량이 아니라 보유한 땅의 크기를 기준으로 매겼다. 숲을 베어 농지를 늘린 결과 황허로 흙이 쓸려 내려가, 기원전 66년부터 기원후 34년 사이에는 대략 9년에 한 번꼴로 범람이 났다."
-  heritage: []
-  sources: ["Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)"]
-- id: ea-han-salt-iron-monopolies
-  unit: country
-  entity: western-han
-  modern: [중화인민공화국]
-  era: 전한
-  from: -141
-  to: 8
-  topic: 생업·경제
-  title: 소금·철·술과 동전의 국가 관리
-  text: "무제는 전쟁 비용을 대려고 소금, 철, 술을 나라가 관리하게 했고, 물가를 조절하며 표준 구리 동전을 주조했다. 위조에는 무거운 벌을 매겼다. 철제 무기와 농기구, 비단 생산이 크게 늘어 농민의 일상 도구도 국가 산업과 이어져 있었다."
-  heritage: []
-  sources: ["Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)", "Lumen Learning, 'The Han Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-han-dynasty/)"]
-- id: ea-han-four-occupations-hierarchy
-  unit: country
-  entity: western-han
-  modern: [중화인민공화국]
-  era: 전한
-  from: -201
-  to: 8
-  topic: 신분·가족
-  title: 사농공상의 서열과 상인 억제
-  text: "한은 사대부, 농민, 장인, 상인의 순으로 직업의 서열을 매겼고, 농민을 천하의 근본으로 치켜세웠다. 상인은 사치품 소비 제한 같은 통제를 받았지만 실제로는 큰 상인과 지방 호족이 재력과 영향력을 계속 지녔다. 맨 아래에는 범죄자와 사노비가 있었고, 가난해진 사람은 관청에 매인 노비가 되기도 했다."
-  heritage: []
-  sources: ["Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)", "Lumen Learning, 'The Han Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-han-dynasty/)"]
-- id: ea-han-small-patrilineal-families
-  unit: country
-  entity: western-han
-  modern: [중화인민공화국]
-  era: 전한
-  from: -201
-  to: 8
-  topic: 신분·가족
-  title: 작은 부계 가족과 혼인
-  text: "한나라 가족은 대개 부부와 자녀로 이루어진 작은 부계 가족이었고, 혼인은 대부분 부모가 정한 일부일처였다. 아들들은 재산을 똑같이 나누어 받았으며, 결혼하면 집을 떠나 따로 살림을 차리는 경우가 많았다. 가장은 법적으로 아내와 자식을 다스리는 권한을 지녔다."
-  heritage: []
-  sources: ["Lumen Learning, 'The Han Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-han-dynasty/)", "OER Project, 'Women and Families in Classical Society' (https://www.oerproject.com/OER-Materials/OER-Media/HTML-Articles/Origins/Unit4/Women-and-Families-in-Classical-Society/1120L)"]
-- id: ea-han-women-inner-quarters-ban-zhao
-  unit: country
-  entity: eastern-han
-  modern: [중화인민공화국]
-  era: 후한
-  from: 25
-  to: 220
-  topic: 신분·가족
-  title: 안채의 여성과 반소
-  text: "한대 상류층 여성은 대체로 집 안의 여성 공간에 머물렀고, 유교의 '삼종' 가르침은 여성이 아버지, 남편, 아들을 차례로 따르라고 했다. 그래도 나이 든 여성이 재산을 물려받거나 사업을 꾸린 경우가 유언장에서 확인되며, 며느리보다 장성한 아들의 어머니가 집안일을 더 크게 좌우했다. 후한의 반소는 오빠의 『한서』 편찬을 마무리하고 여성 교훈서를 썼고, 평민 여성은 흔히 들일을 하거나 연희 일을 했다."
-  heritage: []
-  sources: ["OER Project, 'Women and Families in Classical Society' (https://www.oerproject.com/OER-Materials/OER-Media/HTML-Articles/Origins/Unit4/Women-and-Families-in-Classical-Society/1120L)", "Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)"]
-- id: ea-han-grid-cities-silk-fur
-  unit: country
-  entity: western-han
-  modern: [중화인민공화국]
-  era: 전한
-  from: -141
-  to: 8
-  topic: 의식주
-  title: 바둑판 도시와 비단 옷
-  text: "한의 도시는 바둑판처럼 구획되어 넓은 길과 붐비는 시장을 갖췄고, 궁궐은 일반인에게 닫혀 있었다. 비단은 신분을 가리지 않고 입을 수 있었지만, 겨울에 모피를 두르는 것은 부유층의 몫이었다. 부유층은 도박, 맹수 싸움, 외국 무희, 사설 악단 같은 오락을 즐겼다."
-  heritage: []
-  sources: ["Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)"]
-- id: ea-han-ancestors-two-souls
-  unit: country
-  entity: western-han
-  modern: [중화인민공화국]
-  era: 전한
-  from: -201
-  to: 8
-  topic: 신앙·풍습
-  title: 조상 제사와 두 개의 혼
-  text: "한나라 사람들은 조상을 모시고 사후 세계에 관심이 깊어, 사당과 신당에서 신령과 조상에게 동물과 음식을 바쳤다. 사람에게는 두 혼이 있어, 하나는 신선의 낙원으로 떠나고 다른 하나는 무덤 속 몸에 머문다고 믿었다. 유교는 진에서 금지되었다가 한에서 국가 이념으로 되살아났다."
-  heritage: []
-  sources: ["Lumen Learning, 'The Han Dynasty' (Boundless World History) (https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-han-dynasty/)"]
-- id: ea-region-silk-road-frontier-garrisons
-  unit: region
-  era: 진·한 시기
-  from: -139
-  to: 220
-  topic: 생업·경제
-  title: 변경의 관문, 시장, 둔전 주둔 도시
-  text: "무제가 기원전 139년 장건을 서쪽으로 보낸 뒤, 한은 기원전 100년 무렵까지 북쪽 방어선을 톈산에서 고비 사막까지 이었다. 성벽의 관문은 정해진 때에 열려 교역장이 되었고, 서쪽 끝 옥문관에서는 타클라마칸의 옥이 들어왔다. 오아시스의 주둔 도시에는 군인과 그 가족이 정착했으며, 중국의 비단은 아우구스투스 시기에 지중해까지 닿았다."
-  heritage: [wh-438]
-  sources: ["Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)"]
-- id: ea-xiongnu-herds-diet-felt-craft
-  unit: country
-  entity: xiongnu
-  modern: [몽골]
-  era: 흉노
-  from: -200
-  to: 90
-  topic: 의식주
-  title: 가축에 기댄 식생활과 이동 생활
-  text: "흉노는 말, 소, 양 떼를 키운 유목민으로 농사를 짓지 않았고, 먹을거리도 가축에 바탕을 두었다. 큰 도시나 성벽 건물을 짓지 않았으며, 이동 생활 때문에 일상의 쓰레기가 땅에 거의 남지 않았다. 무덤에서 나온 청동솥은 손잡이 크기와 표시로 발효 젖, 삶은 고기, 의식용 음료를 나누어 담았음이 짐작되고, 남자들은 머리를 길게 땋았다."
-  heritage: []
-  sources: ["Gustlin, 『Asian Art History』 5.6 'Xiongnu' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.6%3A_Xiongnu__3rdcentury_BCE__1stcentury_CE)", "Harvard Gazette, 'DNA shows poorly understood empire was multiethnic with strong female leadership' (2023) (https://news.harvard.edu/gazette/story/2023/04/dna-shows-poorly-understood-empire-was-multiethnic-with-strong-female-leadership/)"]
-- id: ea-xiongnu-trade-and-han-gifts
-  unit: country
-  entity: xiongnu
-  modern: [몽골]
-  era: 흉노
-  from: -200
-  to: 90
-  topic: 생업·경제
-  title: 가축과 비단을 맞바꾼 교역과 공납
-  text: "한 상인은 비단 천과 실, 청동 거울, 옻칠 그릇을 주고 흉노의 가축과 모피를 사 갔고, 흉노는 중간 상인으로 서역 교역에도 끼었다. 한이 패배한 뒤에는 해마다 쌀, 비단, 술을 보내야 했다. 흉노 무덤에서는 로마 유리, 페르시아 직물, 중국 비단과 옻칠 그릇이 나와 교역 범위를 보여 준다."
-  heritage: []
-  sources: ["Norton, 『Worlds Together, Worlds Apart』 4판 7장 'Contact Between China and Rome' (https://nerd.wwnorton.com/ebooks/epub/worldscon4/EPUB/content/7.2-chapter07.xhtml)", "Gustlin, 『Asian Art History』 5.6 'Xiongnu' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.6%3A_Xiongnu__3rdcentury_BCE__1stcentury_CE)"]
-- id: ea-xiongnu-elite-women-multiethnic
-  unit: country
-  entity: xiongnu
-  modern: [몽골]
-  era: 흉노
-  from: -200
-  to: 90
-  topic: 신분·가족
-  title: 여성이 묻힌 엘리트 무덤과 섞인 공동체
-  text: "흉노의 상류 무덤에는 도금한 철제 허리띠 장식, 말갖춤, 수레를 갖춘 여성이 묻힌 경우가 많아, 여성이 높은 권위를 지녔음을 보여 준다. 유전자 분석에서 공동체는 여러 계통이 섞여 있었고, 하급 엘리트는 혼인으로 새로 편입한 집단을 제국에 묶은 것으로 해석된다. 소년이 장난감 활과 화살과 함께 묻힌 무덤도 확인되었다."
-  heritage: []
-  sources: ["Harvard Gazette, 'DNA shows poorly understood empire was multiethnic with strong female leadership' (2023) (https://news.harvard.edu/gazette/story/2023/04/dna-shows-poorly-understood-empire-was-multiethnic-with-strong-female-leadership/)"]
-- id: ea-yayoi-rice-pit-houses-storehouses
-  unit: area
-  area: "일본 열도 서부(규슈 북부 등)"
-  modern: [일본]
-  era: 야요이 시대
-  from: -300
-  to: 250
-  topic: 의식주
-  title: 벼농사 마을의 움집과 고상 창고
-  text: "야요이 사람들은 대륙에서 온 이주민과 조몬 계통이 섞여 논농사를 짓기 시작했고, 돌낫과 나무 괭이로 일했으며 점차 금속 도구가 돌 도구를 대신했다. 마을은 조몬 시대처럼 흙바닥에 초가지붕을 얹은 움집으로 이루어졌고, 쥐 막이를 단 기둥 위의 높은 창고가 곡식을 지켰다. 연대는 문서마다 갈려 대체로 기원전 300년 무렵부터 기원후 250년 무렵으로 본다."
-  heritage: []
-  sources: ["Gustlin, 『Asian Art History』 5.7 'Yayoi Period' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.7%3A_Yayoi_Period_300_BCE__250_CE)"]
-- id: ea-yayoi-moats-and-stratification
-  unit: area
-  area: "일본 열도 서부(규슈 북부 등)"
-  modern: [일본]
-  era: 야요이 시대
-  from: -200
-  to: 250
-  topic: 신분·가족
-  title: 해자 두른 마을과 벌어지는 신분
-  text: "야요이 마을은 대개 해자나 도랑으로 둘러싸였고, 사방을 지키는 망루가 있었다. 요시노가리 유적에는 지도자의 집을 평민 집들이 에워싼 구역이 여럿 있었으며, 각 구역은 해자나 울타리로 보호되었다. 중국 기록은 노예를 맨 아래에 둔 뚜렷한 신분 사회를 전하고, 일부 무덤에서 검, 구슬, 중국 거울이 나와 곡식과 금속을 쥔 상층의 존재를 보여 준다."
-  heritage: []
-  sources: ["Gustlin, 『Asian Art History』 5.7 'Yayoi Period' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.7%3A_Yayoi_Period_300_BCE__250_CE)"]
-- id: ea-yayoi-jar-burials
-  unit: area
-  area: "일본 열도 서부(규슈 북부 등)"
-  modern: [일본]
-  era: 야요이 시대
-  from: -200
-  to: 250
-  topic: 신앙·풍습
-  title: 항아리에 묻은 사람들
-  text: "요시노가리 유적에서는 2,000기가 넘는 옹관이 발견되었고, 구덩이를 파 항아리를 넣은 뒤 점토와 흙을 다져 봉분을 쌓았다. 옹관은 두 짝을 맞붙인 것과 납작한 돌뚜껑을 덮은 것이 있었고, 대부분 시신만 담았으나 일부에는 거울, 조개, 무기가 함께 들어 있었다. 300명이 넘는 유해 가운데 화살촉이 박히거나 목이 잘린 사람이 있어 전쟁이 잦았음을 보여 준다."
-  heritage: []
-  sources: ["Gustlin, 『Asian Art History』 5.7 'Yayoi Period' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.7%3A_Yayoi_Period_300_BCE__250_CE)"]
-- id: ea-yayoi-weaving-pottery-clothes
-  unit: area
-  area: "일본 열도 서부(규슈 북부 등)"
-  modern: [일본]
-  era: 야요이 시대
-  from: -200
-  to: 250
-  topic: 의식주
-  title: 모시·삼으로 짠 옷과 여성의 토기
-  text: "야요이 사람들은 모시, 삼, 칡 섬유로 실을 자아 허리 베틀이나 땅 베틀로 천을 짰고, 누에도 쳐서 옹관에서 마와 비단 조각이 나왔다. 옷은 소박해서 남자는 몸에 두르는 천을, 여성은 그 위에 덧옷을 입었고, 신분이 높으면 물들인 천이나 장식 띠를 둘렀다. 토기는 코일 쌓기로 빚었으며 주로 여성이 만든 것으로 추정된다."
-  heritage: []
-  sources: ["Gustlin, 『Asian Art History』 5.7 'Yayoi Period' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.7%3A_Yayoi_Period_300_BCE__250_CE)"]
-- id: ea-yayoi-bronze-bells-ritual
-  unit: area
-  area: "일본 열도 서부(규슈 북부 등)"
-  modern: [일본]
-  era: 야요이 시대
-  from: -200
-  to: 250
-  topic: 신앙·풍습
-  title: 묻어 둔 청동 종, 동탁
-  text: "야요이 사람들은 청동으로 추가 없는 종인 동탁을 만들었는데, 사람, 동물, 기하 무늬가 새겨져 있고 망치로 쳐서 울렸다. 동탁은 한 개씩 또는 큰 무더기로 땅에 묻혔고, 후대 것은 벽이 너무 얇아 울리지 않아 악기보다 제의용이었을 것으로 보인다. 청동과 철은 수입에 의존했고 철은 무기, 공구, 의례 용구가 되었다."
-  heritage: []
-  sources: ["Gustlin, 『Asian Art History』 5.7 'Yayoi Period' (LibreTexts) (https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/05%3A_The_Maritime_and_Overland_Silk_Road_(400_BCE__50_BCE)/5.7%3A_Yayoi_Period_300_BCE__250_CE)"]
 # ── 본 조사 ea-division (2026-12-06) ──
 # ea-division 묶음 (위진남북조 시기) — 2026-12-06 Sonnet 조사
 
-- id: ea-region-northern-refugees-south
-  unit: region
-  era: 위진남북조 시기
-  from: 311
-  to: 464
-  topic: 생업·경제
-  title: 화북에서 강남으로 옮겨 간 사람들
-  text: "311년 영가의 난으로 뤄양이 함락되고 316년 서진이 무너지자, 화북의 명문 가문 대부분이 양쯔강 이남으로 내려갔다. 이들이 317년 건강(건업)에 세운 동진을 시작으로 양쯔강 유역이 문화의 중심으로 자랐다. 한 개설서는 이주민이 일손이 모자라던 강남의 노동력이 되어 280~464년 사이 인구가 다섯 배로 늘었다는 추산을 소개한다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)", "EBSCO Research Starters, 「Southern Dynasties period begins in China」(https://www.ebsco.com/research-starters/history/southern-dynasties-period-begins-china)"]
-
-- id: ea-region-nine-rank-aristocracy
-  unit: region
-  era: 위진남북조 시기
-  from: 220
-  to: 589
-  topic: 신분·가족
-  title: 구품중정제와 문벌 귀족
-  text: "220년대 위에서 시작된 구품중정제는 중정이 인재를 아홉 품으로 매겨 관직을 정하는 제도로, 처음에는 가문을 따지지 않는 것이 뜻이었다. 그러나 청탁과 세습적 평가가 이어지면서 이름난 가문이 높은 벼슬을 자기 친족 안에서 이어 갔고, 이 가문들은 세금도 면제받았다. 남조에서는 이런 귀족 가문 사이의 다툼으로 황제가 자주 바뀌었다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)", "EBSCO Research Starters, 「Southern Dynasties period begins in China」(https://www.ebsco.com/research-starters/history/southern-dynasties-period-begins-china)"]
-
-- id: ea-region-monks-translating-sutras
-  unit: region
-  era: 위진남북조 시기
-  from: 310
-  to: 409
-  topic: 신앙·풍습
-  title: 절을 세우고 경전을 옮긴 승려들
-  text: "서역 출신 승려 불도징은 310년 뤄양에 와 후조의 석륵·석호에게 신임을 얻었고, 약 30년 동안 사찰 800여 곳을 세워 북방 불교의 바탕을 닦았다고 전한다. 구자 출신 구마라습은 후진의 초청으로 장안에서 불전 300여 권을 한문으로 옮겼고, 406년의 『법화경』 번역이 가장 널리 읽혔다. 이렇게 번역된 경전이 불교가 한자 문화권에 뿌리내리는 길을 열었다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)", "Columbia University, Asia for Educators, 「300 to 600 CE: Expanding Zones of Exchange and Encounter」(https://afe.easia.columbia.edu/tps/300ce_cn.htm)"]
-
-- id: ea-region-cave-temples-donors
-  unit: region
-  era: 위진남북조 시기
-  from: 366
-  to: 534
-  topic: 신앙·풍습
-  title: 바위를 파서 만든 절과 시주
-  text: "366년 승려 낙준이 둔황 막고굴을 파기 시작한 뒤, 북위는 산시성 다퉁 서쪽의 윈강에 40여 개 굴을 남향으로 냈다. 446년 태무제의 폐불이 풀린 뒤 승려 담요가 대불을 모신 굴 다섯 개를 이끌었고, 수도가 뤄양으로 옮긴 뒤에는 룽먼에서 500년 무렵의 굴부터 새기기 시작했다. 룽먼에는 왕실이 부모를 위해 굴을 판 일도 있고, 시주한 사람이 이름과 바람을 새긴 조상기가 많이 남아 있다."
-  heritage: [wh-1039, wh-1003, wh-440]
-  sources: ["글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)"]
-
-- id: ea-region-daoist-churches
-  unit: region
-  era: 위진남북조 시기
-  from: 220
-  to: 534
-  topic: 신앙·풍습
-  title: 오두미도에서 국가 종교가 된 도교
-  text: "후한 말 장릉이 촉에서 세운 오두미도는 병을 기도로 고치고 쌀 다섯 말쯤을 사례로 받아 이런 이름이 붙었고, 뒤에 태평도를 흡수해 천사도로 불렸다. 동진의 갈홍은 『포박자』로 신선술을 이론으로 다듬었다. 북위의 구겸지는 불교의 의례를 들여와 도교를 정비했고, 재상 최호와 함께 태무제를 움직여 446년 폐불을 일으켰다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)"]
-
-- id: ea-region-pure-talk-calligraphy-landscape
-  unit: region
-  era: 위진남북조 시기
-  from: 220
-  to: 420
-  topic: 신앙·풍습
-  title: 청담, 서예, 산수와 전원의 시
-  text: "위·진 무렵 지식인들은 예교와 이익 다툼을 멀리하고 노장과 불교를 이야기하는 청담을 즐겼고, 동진 귀족 사이에서는 이런 교양이 필수가 되었다. 죽림칠현이 대숲에서 모였다는 이야기는 전설에 가깝고 실제 모임의 증거는 희박하다. 왕희지는 해서·행서·초서를 예술로 다듬었고, 사영운은 산수시를, 도연명은 전원생활을 노래했다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)"]
-
-- id: ea-jiangnan-tenants-estates
-  unit: area
-  area: "강남(양쯔강 이남, 장쑤·저장·안후이 일대)"
-  modern: [중화인민공화국]
-  era: 남조
-  from: 317
-  to: 589
-  topic: 신분·가족
-  title: 대토지 아래의 소작농
-  text: "중앙 정부가 약했던 남조에서는 시골을 땅을 가진 귀족 가문이 장악했다. 땅과 자유를 잃은 농민은 소작농이 되었고, 지주가 팔거나 넘길 수 있는 처지에 놓이기도 했다. 남제에서 평민을 관리로 올려 귀족을 누르려 했으나, 진(陳) 시기에는 귀족 대부분이 사라지고 지방 지주가 힘을 얻었다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Southern Dynasties period begins in China」(https://www.ebsco.com/research-starters/history/southern-dynasties-period-begins-china)"]
-
-- id: ea-jiangnan-jiankang-trade-reclamation
-  unit: area
-  area: "건강과 강남(난징·양쯔강 하류)"
-  modern: [중화인민공화국]
-  era: 남조
-  from: 420
-  to: 589
-  topic: 생업·경제
-  title: 건강의 물길 교역과 늪지 개간
-  text: "남조 시기 양쯔강을 따라 상업이 늘었고 건강은 동남아시아·남해·인도양과 닿는 물길 교역의 중심이 되었다. 늪지를 논밭으로 바꾸는 개간과 농사 개량이 큰 장원의 재산을 불렸다. 양쯔강 이남의 개발은 뒷날 수·당이 번영하는 바탕이 되었다. 548~549년 후경이 건강을 다섯 달 동안 포위하면서 도시는 큰 타격을 입었다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Southern Dynasties period begins in China」(https://www.ebsco.com/research-starters/history/southern-dynasties-period-begins-china)", "글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)"]
-
-- id: ea-eastern-jin-registers-land-census
-  unit: country
-  entity: eastern-jin
-  modern: [중화인민공화국]
-  era: 동진
-  from: 317
-  to: 420
-  topic: 신분·가족
-  title: 백적과 황적, 호적으로 갈린 신분
-  text: "동진에서는 북쪽에서 내려온 귀족이 세금과 부역을 면제받는 백적에 올랐고, 원래 강남 사람들은 의무를 지는 황적에 올랐다. 황적 농민의 불만이 쌓이자, 임시로 사는 사람을 지금 사는 곳의 호적에 올리는 토단법이 364년 환온 때와 413년 유유 때 시행되었다. 이 조치로 호족의 탈세를 막고 정부 재정을 채우려 했다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)"]
-
-- id: ea-liang-emperor-wu-buddhism-jiankang
-  unit: country
-  entity: liang
-  modern: [중화인민공화국]
-  era: 양
-  from: 502
-  to: 557
-  topic: 신앙·풍습
-  title: 양 무제와 불교의 도시 건강
-  text: "양 무제는 열렬한 불교 신자로 스스로 승려가 되려고 세 번이나 절로 들어가려 했고, 그 덕에 건강은 불교를 중심으로 번영했다. 남조의 불교는 정치권력과 거리를 둔 채 승단과 철학 전통을 키웠다. 548~549년 후경의 난에서 다섯 달 포위가 이어지며 굶주림 속에 명문 귀족이 많이 쓰러졌고, 귀족 문화는 큰 타격을 입었다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Southern Dynasties period begins in China」(https://www.ebsco.com/research-starters/history/southern-dynasties-period-begins-china)", "글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)"]
-
-- id: ea-northern-wei-equal-field-allotment
-  unit: country
-  entity: northern-wei
-  modern: [중화인민공화국]
-  era: 북위
-  from: 485
-  to: 534
-  topic: 생업·경제
-  title: 균전제, 나라가 나누어 준 밭
-  text: "485년 이안세의 건의로 시작된 균전제는 땅을 나라 것으로 보고 농민에게 나누어 경작시키며, 토지 겸병을 누르고 농민을 땅에 묶어 세금을 확보하려는 제도였다. 곡식을 심는 노전 80묘(상속 불가)와 뽕나무 따위를 심는 상전 20묘(상속 가능)를 합쳐 한 사람에게 100묘를 주었고 집터도 따로 주었다. 북위에서는 여자와 노비, 소도 지급 대상이었으나 당대에 폐지되었다. 땅을 거두고 다시 나누는 일이 실제로 얼마나 행해졌는지는 분명하지 않다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)"]
-
-- id: ea-northern-wei-sinicization-tuoba
-  unit: country
-  entity: northern-wei
-  modern: [중화인민공화국]
-  era: 북위
-  from: 490
-  to: 534
-  topic: 신분·가족
-  title: 탁발 선비의 한화와 북변의 반발
-  text: "490년 풍태후가 죽은 뒤 친정에 나선 효문제는 한화 정책을 밀고 나가 부족 제도를 없애고 494년 수도를 평성에서 뤄양으로 옮겼다. 이 정책은 선비 귀족층의 삶을 바꾸었으나, 지나친 한화에 반발한 북쪽 변경 여섯 진에서 폭동이 일어났다. 534년 북위는 동위와 서위로 갈라졌다. 뤄양에서는 선비 왕족과 한인 관료가 거주 구역을 달리해 살았다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)", "PLoS One(2025) 북위 뤄양의 공간 배치와 사회 계층 연구, 『낙양가람기』 분석(https://pmc.ncbi.nlm.nih.gov/articles/PMC12064038)"]
-
-- id: ea-northern-wei-qimin-yaoshu-kitchen
-  unit: country
-  entity: northern-wei
-  modern: [중화인민공화국]
-  era: 북위
-  from: 500
-  to: 549
-  topic: 의식주
-  title: 『제민요술』에 담긴 화북 농가의 살림
-  text: "고양 태수 가사협이 532~549년경 완성한 『제민요술』은 현존하는 중국 최고의 종합 농서로, 약 160종의 앞선 책을 인용한다. 곡물·채소·과수를 가꾸는 법과 가축 기르는 법에 더해, 술과 장(된장)을 빚는 방법, 가공·판매·조리까지 다루어 화북 농가의 먹을거리와 살림을 보여 준다. 북위의 농경 문화는 건지 농법의 틀을 이루어 뒷날 동아시아 농경 문화의 기준이 되었다."
-  heritage: []
-  sources: ["글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)"]
-
-- id: ea-northern-wei-luoyang-wards
-  unit: country
-  entity: northern-wei
-  modern: [중화인민공화국]
-  era: 북위
-  from: 494
-  to: 534
-  topic: 의식주
-  title: 뤄양의 리와 거주 구역
-  text: "494년 이후의 뤄양은 궁성·안쪽 성·바깥 성의 세 겹으로 짜였고, 주거는 리(里)라는 구역 단위로 나뉘었다. 『낙양가람기』를 분석한 연구는 관료가 동쪽에, 선비 왕족이 서쪽에, 외국 사절이 남쪽에 모여 살았다고 정리한다. 가장 큰 건양리에는 2,000여 호가 살았고, 사절 숙소 구역에는 115개 나라의 사절이 머물렀다고 기록되었다. 다만 이 책은 귀족의 거처 위주여서 평민의 집은 거의 전하지 않는다."
-  heritage: []
-  sources: ["PLoS One(2025) 북위 뤄양의 공간 배치와 사회 계층 연구, 『낙양가람기』(양현지, 547년) 분석(https://pmc.ncbi.nlm.nih.gov/articles/PMC12064038)"]
-
-- id: ea-northern-wei-luoyang-monasteries
-  unit: country
-  entity: northern-wei
-  modern: [중화인민공화국]
-  era: 북위
-  from: 494
-  to: 534
-  topic: 신앙·풍습
-  title: 뤄양 도성 안의 절
-  text: "양현지는 북위가 무너진 뒤인 547년 『낙양가람기』를 써 뤄양의 절들의 위치와 건축, 얽힌 사건을 기록했다. 황실 사찰은 도성의 중심축을 따라 자리 잡았고, 평민이 세운 절은 바깥 성에 동서로 고르게 있었다. 516년 호 태후 때 세워진 영녕사 같은 큰 절은 도시 사람들이 날마다 드나드는 생활 공간이기도 했다."
-  heritage: []
-  sources: ["PLoS One(2025) 북위 뤄양의 공간 배치와 사회 계층 연구, 『낙양가람기』(양현지, 547년) 분석(https://pmc.ncbi.nlm.nih.gov/articles/PMC12064038)"]
-
-- id: ea-yamato-pit-houses-kamado
-  unit: area
-  area: "야마토 정권 지역(일본 긴키 일대)"
-  modern: [일본]
-  era: 고분 시대
-  from: 300
-  to: 600
-  topic: 의식주
-  title: 수혈 주거와 한반도에서 온 부뚜막
-  text: "고분 시대 사람들은 한 변 3~10m쯤 되는 네모난 구덩이 위에 굵은 기둥을 세우고 풀지붕을 얹은 집에서 무리 지어 살았다. 집 가운데 있던 화덕은 5세기에 한반도 기술로 알려진 진흙 부뚜막으로 바뀌었다. 유적에서는 토착 하지키 토기와 철 칼·낫, 베틀추로 보이는 돌이 나왔고, 중기(400~500년 무렵) 무덤에는 한반도에서 기술이 들어온 스에키가 묻혔다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Kofun period」(https://www.ebsco.com/research-starters/anthropology/kofun-period/)"]
-
-- id: ea-yamato-paddies-irrigation
-  unit: area
-  area: "야마토 정권 지역(일본 긴키 일대)"
-  modern: [일본]
-  era: 고분 시대
-  from: 300
-  to: 600
-  topic: 생업·경제
-  title: 저수지와 물길로 넓힌 논농사
-  text: "야요이 시대에 시작된 논벼농사는 고분 시대에 활짝 피었다. 한반도에서 들어온 물 관리 기술로 저수지와 용수로를 만들었고, 이런 공사는 많은 사람을 모아 움직이는 조직이 있어야 가능했다. 철 낫 같은 쇠 연장도 농사에 쓰였다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Kofun period」(https://www.ebsco.com/research-starters/anthropology/kofun-period/)"]
-
-- id: ea-yamato-keyhole-tombs-haniwa
-  unit: area
-  area: "야마토 정권 지역(일본 긴키 일대)"
-  modern: [일본]
-  era: 고분 시대
-  from: 300
-  to: 600
-  topic: 신앙·풍습
-  title: 열쇠구멍 무덤과 하니와
-  text: "3세기 말부터 1만 기가 넘는 무덤이 지어졌고, 가장 큰 닌토쿠 천황의 것으로 전하는 무덤은 길이 약 486m에 이른다. 초기 부장품은 청동 거울·무기·장신구·철제 농기구였고, 중기에는 말갖춤과 스에키가 들어갔다. 5세기쯤부터 무덤 위에 흙으로 빚은 하니와가 세워졌는데 그 기원과 쓰임은 알려져 있지 않다. 6세기 이후 무덤 크기는 줄어들었다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Kofun period」(https://www.ebsco.com/research-starters/anthropology/kofun-period/)"]
-
-- id: ea-yamato-buddhism-end-of-tombs
-  unit: area
-  area: "야마토 정권 지역(일본 긴키 일대)"
-  modern: [일본]
-  era: 고분 시대
-  from: 538
-  to: 600
-  topic: 신앙·풍습
-  title: 불교의 전래와 무덤 짓기의 끝
-  text: "6세기 중반 불교가 전해졌고(552년으로 전하는 설이 있다), 불교가 화장을 좋아한 영향으로 큰 무덤 짓기는 줄었다. 천황가는 무덤 대신 절을 세우기 시작했고, 무덤 짓기는 7세기에 끝났다. 소가 씨는 이 무렵 권력을 쥔 유력 씨족으로 쇼토쿠 태자도 그 일원이었다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Kofun period」(https://www.ebsco.com/research-starters/anthropology/kofun-period/)"]
 # ── 본 조사 ea-sui-tang (2026-12-06) ──
 # 동아시아 수·당 시기(589~907) 생활상 블럭 본 조사 — ea-sui-tang
 
 # ---------- 권역 단위 ----------
-- id: ea-region-sui-tang-silk-road-sea-trade
-  unit: region
-  era: 수·당 시기
-  from: 618
-  to: 907
-  topic: 생업·경제
-  title: 장안에서 나라까지 이어진 교역망
-  text: "당은 중앙아시아에서 말을 들여오는 대신 비단·차·칠기·철기를 내주었고, 비단은 곡식과 함께 당 초기에 돈 구실을 했다. 광저우·양저우 같은 항구에는 외국 상인이 모였고, 714~715년 광저우에 해상무역 관리관이 임명되어 수입품에 세를 매겼는데 화물의 3분의 1에 이를 수 있었다. 이 교역망의 동쪽 끝인 나라 쇼소인에는 756~759년에 모인 중국·인도·사산 페르시아·중앙아시아·서아시아의 물건이 남아 있다. 수마트라 앞바다에서 건져 낸 아랍·페르시아 배 한 척에는 중국 도자기 5만 6천여 점이 실려 있었다."
-  heritage: [wh-1442, wh-870]
-  sources: ["『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "LibreTexts(Lumen), 「Trade Under the Tang Dynasty」(https://human.libretexts.org/Bookshelves/History/World_History/Early_World_Civilizations_(Lumen)/10%3A_Chinese_Dynasties/10.11%3A_Trade_Under_the_Tang_Dynasty)"]
-
-- id: ea-region-sui-tang-envoys-and-learning
-  unit: region
-  era: 수·당 시기
-  from: 630
-  to: 894
-  topic: 신앙·풍습
-  title: 장안으로 배우러 간 한반도와 일본의 사람들
-  text: "일본은 630년부터 894년까지 공식 사절인 견당사를 19차례 보냈고 그 가운데 14차례가 목적지에 닿았다. 한반도·일본·베트남의 학생, 승려, 관리는 장안에서 법과 제도, 한자와 경전을 배워 돌아갔고, 당의 통치 조직은 이들 나라에도 기본 틀로 들어갔다. 대승 불교가 한반도와 일본의 불교가 되었으며, 한자를 빌려 자기 말을 적던 데서 일본의 가나와 한반도의 한글이 나왔다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「China: 600 to 1000」(https://afe.easia.columbia.edu/tps/600ce_cn.htm)", "우리역사넷, 「당의 통치 제도」(https://contents.history.go.kr/mobile/ta/view.do?levelId=ta_h32_0050_0020_0010_0030)", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
 # ---------- 당·수 (국가 단위) ----------
-- id: ea-tang-grand-canal-grain
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 610
-  to: 907
-  topic: 생업·경제
-  title: 대운하로 올라오는 남쪽의 곡식
-  text: "수가 파 놓은 운하망은 황허와 양쯔강 하류를 이었고, 610년에는 양쯔강에서 장안·뤄양까지 곡물을 나르는 물길이 열려 두 도시 근처에 큰 곡창이 지어졌다. 당은 이 물길로 쌀이 넉넉한 남쪽의 물자를 북쪽 수도와 변경으로 옮겼다. 양쯔강 유역에서는 세금을 내는 인구가 600년 무렵 300만에서 742년 1천만으로 늘어, 중국의 곡창이 마른 북쪽의 조·밀 지대에서 물 댄 남쪽 논으로 기울어 갔다."
-  heritage: [wh-1443]
-  sources: ["『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "Encyclopedia.com, 「Tang Dynasty (618-907): Equal Field System and Taxes」(https://www.encyclopedia.com/history/news-wires-white-papers-and-books/tang-dynasty-618-907-equal-field-system-and-taxes)"]
-
-- id: ea-tang-equal-field-taxes
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 763
-  topic: 생업·경제
-  title: 땅을 받고 곡식·비단·노역을 내는 농민
-  text: "당은 호적과 토지 대장을 만들어 성인 남성에게 땅을 나누어 주었다. 죽은 뒤 나라에 돌려주는 땅(구분전)과 자손에게 물려주는 땅(영업전)으로 나뉘었다. 그 대가로 해마다 곡식, 비단이나 삼베 20자 안팎, 20~30일의 노역을 냈고(개설마다 곡식·노역 수치가 갈린다), 노역은 직물이나 돈으로 갈음할 수 있었으며 군인으로 뽑힌 이는 다른 부담을 면했다. 땅이 실제로 고르게 돌아갔는지는 의심스럽고, 안녹산의 난(755~763) 뒤 이 제도는 무너졌다."
-  heritage: []
-  sources: ["우리역사넷, 「당의 통치 제도」(https://contents.history.go.kr/mobile/ta/view.do?levelId=ta_h32_0050_0020_0010_0030)", "Encyclopedia.com, 「Tang Dynasty (618-907): Equal Field System and Taxes」(https://www.encyclopedia.com/history/news-wires-white-papers-and-books/tang-dynasty-618-907-equal-field-system-and-taxes)", "Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022, https://video.afe.easia.columbia.edu/wp-content/uploads/2023/08/The-Tang-Dynasty-in-China-Presentation-PDF.pdf)", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
-- id: ea-tang-changan-wards-markets
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 755
-  topic: 의식주
-  title: 바둑판 도시 장안의 방과 시장
-  text: "장안은 수가 세운 다싱청을 이은 계획 도시로, 길이 직각으로 만나고 가장 넓은 길은 155미터에 이르렀다. 인구는 600년 무렵 60만 명 추산에서 당 전성기 100만 명 안팎으로 보지만, 주변 농촌을 포함해 200만까지 적는 개설도 있어 자료마다 갈린다. 사람들은 구획된 방에 살았고, 장사는 관이 단속하는 시장에서 했다. 나라는 도량형·물가·품질을 단속하고 상인·장인 조합을 통해 관리했으며, 807년 후난 랑저우의 한 소도시 시장도 수도 시장의 줄과 구획을 본떠 열렸다."
-  heritage: [wh-1442]
-  sources: ["『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022, https://video.afe.easia.columbia.edu/wp-content/uploads/2023/08/The-Tang-Dynasty-in-China-Presentation-PDF.pdf), 유우석의 시장 묘사는 Heng Chye Kiang, Cities of Aristocrats and Bureaucrats(1999) 35-36쪽 인용으로 밝힘", "LibreTexts, 「Tang Dynasty (618 CE-906 CE)」(Gustlin and Gustlin, Asian Art History, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07%3A_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.4%3A_Tang_Dynasty_(618_CE__906_CE))"]
-
-- id: ea-tang-foreign-fashion-furniture
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 845
-  topic: 의식주
-  title: 서역풍 옷차림과 앉는 가구
-  text: "당 전기 수도에서는 서역풍이 신분을 가리지 않고 퍼졌다. 사서는 궁녀들이 낯선 모자를 쓰고 얼굴을 가리개로 가리지 않은 채 말을 달리며 남자 옷을 입기도 했다고 적고, 시인 위안전은 여성들이 서역풍 화장과 음악을 따른다고 한탄했다. 귀족은 이란에서 온 피스타치오와 자바의 정향을 먹고 서아시아·인도차이나의 염료로 옷감을 물들였다. 페르시아에서 들어온 폴로는 여성도 즐겼고, 의자·걸상 같은 앉는 가구와 침대 생활도 이 시기에 자리 잡았다고 한다."
-  heritage: []
-  sources: ["『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "LibreTexts(Lumen), 「Trade Under the Tang Dynasty」(https://human.libretexts.org/Bookshelves/History/World_History/Early_World_Civilizations_(Lumen)/10%3A_Chinese_Dynasties/10.11%3A_Trade_Under_the_Tang_Dynasty)", "우리역사넷, 「국제적인 당 문화」(https://contents.history.go.kr/mobile/ta/view.do?levelId=ta_m21_0030_0020_0030)", "LibreTexts, 「Tang Dynasty (618 CE-906 CE)」(Gustlin and Gustlin, Asian Art History)", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
-- id: ea-tang-north-millet-south-rice
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 907
-  topic: 의식주
-  title: 북쪽의 조·밀, 남쪽의 쌀과 시장 음식
-  text: "당의 인구는 6천만 명쯤이었고 그 60%가 사는 북쪽의 식탁은 조와 밀이 중심이었다. 양쯔강 유역과 남쪽에서는 8세기에 모내기가 퍼지고 물을 퍼 올리는 기계가 널리 쓰여 논이 늘었으며, 농서도 쓰였다. 807년 소도시 시장 묘사에는 따뜻한 요리와 떡·만두를 펴 놓은 가게, 술집 깃발, 돼지·양을 잡는 백정이 나란히 나온다. 차 마시는 일이 즐기는 예술로 자리 잡기 시작한 것도 이 무렵으로 본다."
-  heritage: []
-  sources: ["Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022, https://video.afe.easia.columbia.edu/wp-content/uploads/2023/08/The-Tang-Dynasty-in-China-Presentation-PDF.pdf)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "LibreTexts, 「Tang Dynasty (618 CE-906 CE)」(Gustlin and Gustlin, Asian Art History)"]
-
-- id: ea-tang-monasteries-clergy-economy
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 589
-  to: 845
-  topic: 신앙·풍습
-  title: 땅과 돈을 가진 절, 스님 200만
-  text: "수가 통일한 589년 무렵 정부가 헤아린 승려와 비구니는 200만 명, 사원은 3만 곳에 이른다는 추산이 있다. 절은 나라와 지방 가문이 준 땅과 세금을 면제받는 가호를 두었고, 곡식·돈을 빌려주고 물레방아·기름틀 사용료를 받는 상업 활동으로도 수입을 얻었으며 병원 같은 구호 시설도 운영했다. 룽먼 석굴과 둔황 같은 석굴은 외국에서 온 승려와 왕족·상인·지주의 시주로 조성되었다. 재정이 급해진 840년대에 무종은 불교를 억눌러 절을 헐게 했다."
-  heritage: [wh-1003, wh-440]
-  sources: ["Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "LibreTexts, 「Tang Dynasty (618 CE-906 CE)」(Gustlin and Gustlin, Asian Art History)", "컬럼비아 대학 Asia for Educators, 「China: 600 to 1000」(https://afe.easia.columbia.edu/tps/600ce_cn.htm)", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
-- id: ea-tang-foreign-faiths-port-communities
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 845
-  topic: 신앙·풍습
-  title: 장안의 마니교·경교와 항구의 무슬림 마을
-  text: "당 사람들은 불교·도교·유교 어느 쪽도 평신도에게 한 가지만 믿으라고 요구하지 않았고, 장안에는 이란에서 온 마니교와 조로아스터교, 시리아에서 온 경교 신자도 있었다. 781년에 세운 경교 비석은 1625년 산시성에서 발견되었다. 바닷길의 항구에서는 8세기에 광저우에 모스크가 있었고, 무슬림과 중국인의 혼인으로 혼혈 공동체(후이)가 생겼으며, 광저우에는 무슬림 한 사람이 같은 신자들 사이의 다툼을 맡았다는 기록이 있다. 외국인 공동체가 늘 평화로웠던 것은 아니어서 760년 양저우에서는 아랍·페르시아 공동체가 습격당했다."
-  heritage: []
-  sources: ["Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)", "LibreTexts(Lumen), 「Trade Under the Tang Dynasty」(https://human.libretexts.org/Bookshelves/History/World_History/Early_World_Civilizations_(Lumen)/10%3A_Chinese_Dynasties/10.11%3A_Trade_Under_the_Tang_Dynasty)", "우리역사넷, 「국제적인 당 문화」(https://contents.history.go.kr/mobile/ta/view.do?levelId=ta_m21_0030_0020_0030)"]
-
-- id: ea-tang-household-silk-weaving
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 907
-  topic: 신분·가족
-  title: 세금으로 바치는 비단을 짜는 집
-  text: "당에서는 성인 남성이 곡식을 내고 집마다 짠 직물도 세금으로 냈으며, 비단은 곡식과 함께 돈 구실을 했다. 비단·삼베 20자는 적지 않은 양이어서 마을 사람들이 힘을 모아 큰 필로 짜기도 했다. 시장이 커지면서 한 집안이 작은 규모로 직물을 짜 파는 방식이 퍼졌고, 그 일손은 주로 여성이었다고 본다. 큰 공방도 생겨, 10세기 기록은 푸젠의 부유한 상인이 직기 500대를 가졌다고 하지만 과장으로 여긴다."
-  heritage: []
-  sources: ["『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002), 각주에서 Schafer·Norel·Gates를 근거로 밝힘", "Encyclopedia.com, 「Tang Dynasty (618-907): Equal Field System and Taxes」(https://www.encyclopedia.com/history/news-wires-white-papers-and-books/tang-dynasty-618-907-equal-field-system-and-taxes)", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
-- id: ea-tang-women-and-wu-zetian
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 581
-  to: 907
-  topic: 신분·가족
-  title: 북서쪽 여성의 활동 폭과 여황제 측천무후
-  text: "수·당을 세운 북서쪽 가문에서는 여성의 활동 폭이 집 안에 머물러야 한다고 여긴 남쪽보다 넓었다고 설명한다. 수 문제의 부인 독고씨는 남편이 다른 여성과 자식을 두지 못하게 하고 함께 정치를 했다. 측천무후(624~705)는 690~705년 스스로 황제가 되어 나라 이름을 주로 바꾸었고, 중국사에서 유일한 여황제로 남았다. 그 뒤로 여성은 황제가 아니라 섭정으로만 나섰으며, 고종과 함께 묻힌 건릉에는 글자를 새기지 않은 비석이 서 있다."
-  heritage: []
-  sources: ["HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)", "컬럼비아 대학 Asia for Educators, 「China: 600 to 1000」(https://afe.easia.columbia.edu/tps/600ce_cn.htm)", "Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022)", "LibreTexts, 「Tang Dynasty (618 CE-906 CE)」(Gustlin and Gustlin, Asian Art History)"]
-
-- id: ea-tang-ranks-exams-slaves
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 907
-  topic: 신분·가족
-  title: 귀족 가문, 시험으로 뽑힌 관리, 천민
-  text: "당은 귀족 가문을 나라에 한 공으로 등급 매겨 가문이 황실에 기대게 했고, 친척이 있는 곳에서는 벼슬하지 못하게 하는 회피 제도로 지방 세력을 눌렀다. 시험으로 뽑힌 관리는 전체의 5% 정도였지만 높은 자리는 급제자 몫이 컸다. 평민 아래에는 장례 일꾼·기생 같은 천시받는 집단이 있었고 노비도 거래되었는데, 노비가 농업에서 상당 규모로 쓰였다는 연구도 있다. 795년에 쓰인 소설 「이와전」은 시험 준비생과 기생이 얽히는 장안 사회를 그린다."
-  heritage: []
-  sources: ["HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)", "Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022)", "컬럼비아 대학 Asia for Educators, 「China: 600 to 1000」(https://afe.easia.columbia.edu/tps/600ce_cn.htm)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002), 각주 7"]
-
-- id: ea-tang-buddhist-woodblock-printing
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 700
-  to: 907
-  topic: 신앙·풍습
-  title: 불경을 찍어 낸 목판
-  text: "목판 인쇄는 불교 신앙과 함께 자랐다. 700년 무렵으로 추정되는 다라니(주문) 인쇄물이 가장 이른 사례일 수 있다고 하며, 현존하는 연대가 분명한 가장 이른 책은 868년 둔황에서 나온 『금강경』이다. 인쇄술은 9세기에 한반도와 일본으로 퍼져 불경이 찍혔고, 종교·사상 서적이 널리 읽히면서 과거 준비에도 쓰였다."
-  heritage: [wh-440]
-  sources: ["Valerie Hansen, 「The Tang Dynasty, 618-906」(컬럼비아 Asia for Educators 강의 슬라이드, 2022)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)"]
-
-- id: ea-tang-tomb-figures-rank
-  unit: country
-  entity: tang
-  modern: [중화인민공화국]
-  era: 당
-  from: 618
-  to: 800
-  topic: 신앙·풍습
-  title: 무덤에 묻은 인형과 석상의 행렬
-  text: "당의 무덤에는 신분이 높을수록 많은 인형(명기)을 넣었고, 어느 공주의 무덤에는 170점이 넘게 들어 있었다. 관리·악사·여성 연주자·말·낙타와 낙타를 모는 서역 사람이 틀로 빚어져 삼채 유약(호박색·크림색·녹색)을 입었다. 장안에서 80킬로미터 떨어진 건릉(고종과 측천무후의 합장묘)의 길에는 석상 124점과 장례에 온 외국 사절의 석상 61점이 늘어서고, 딸린 무덤 벽화에는 옷차림이 저마다 다른 궁녀들이 그려졌다."
-  heritage: []
-  sources: ["LibreTexts, 「Tang Dynasty (618 CE-906 CE)」(Gustlin and Gustlin, Asian Art History, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Asian_Art_History_(Gustlin_and_Gustlin)/07%3A_Kingdoms_and_Dynasties_(500_CE__1000_CE)/7.4%3A_Tang_Dynasty_(618_CE__906_CE))", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
 # ---------- 일본 (국가 단위) ----------
-- id: ea-japan-nara-heijokyo-city
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 나라 시대
-  from: 710
-  to: 784
-  topic: 의식주
-  title: 장안을 본뜬 도시 헤이조쿄
-  text: "710년 세운 헤이조쿄(나라)는 당의 장안을 본뜬 도시로, 일본에서 처음 나타난 본격 도시였다. 인구는 약 20만 명으로 전국의 4% 가까이 되었고 관직을 가진 사람이 1만 명쯤이었다. 길이 지방 관청과 이어져 세금이 더 규칙적으로 걷혔다. 동전이 만들어졌지만 널리 쓰이지 못해, 수도 밖의 상업은 제한적이었고 벼와 물품이 여전히 값을 치르는 수단이었다."
-  heritage: [wh-870]
-  sources: ["미국 의회도서관 Country Studies, 「Japan: Nara and Heian Japan」(https://countrystudies.us/japan/7.htm)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002), 각주 43"]
-
-- id: ea-japan-nara-state-buddhism
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 나라 시대
-  from: 710
-  to: 794
-  topic: 신앙·풍습
-  title: 나라에서 세운 절과 대불
-  text: "741년 쇼무 천황은 당을 본떠 나라가 세우는 사원과 니사원을 두라는 칙령을 내렸고, 747~752년에는 거대한 비로자나불이 조성되었다. 8세기에는 대륙과의 교류가 늘면서 전염병이 퍼져 인구가 줄었다고 한다. 세금을 면제받던 절이 땅과 재산을 쌓자 794년 헤이안으로 수도를 옮긴 데에는 승려 세력에게서 벗어나려는 뜻도 있었다고 본다."
-  heritage: []
-  sources: ["『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002), 각주 44", "HarvardX ChinaX 강의 노트 제3부(https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/ChinaX_Notes_Part_3.pdf)"]
-
-- id: ea-japan-nara-land-estates
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 나라 시대
-  from: 710
-  to: 794
-  topic: 생업·경제
-  title: 땅을 버리는 농민과 늘어나는 장원
-  text: "나라 시대에 나라가 땅을 나눠 주던 방식이 흔들리고 세금이 오르자 땅을 잃거나 버리는 사람이 늘었다. 이들 가운데 일부는 대토지 소유자의 사적인 일꾼이 되었고, 공유지는 점점 장원으로 바뀌었다. 8세기 중엽부터 왕족에게 세금이 면제된 큰 땅이 주어진 일도 장원의 바탕이 되었다. 재정이 나빠지자 불필요한 관리가 쫓겨났고, 792년에는 일반 징병이 폐지되어 군 단위 책임자가 사병으로 치안을 맡았다."
-  heritage: []
-  sources: ["미국 의회도서관 Country Studies, 「Japan: Nara and Heian Japan」(https://countrystudies.us/japan/7.htm)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002)"]
-
-- id: ea-japan-heian-court-nobles
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 헤이안 시대
-  from: 794
-  to: 907
-  topic: 신분·가족
-  title: 헤이안 천도와 궁정 귀족의 시대
-  text: "794년 일본은 나라에서 북쪽으로 약 26킬로미터 떨어진 헤이안쿄로 수도를 옮겼고, 이 도시는 11세기 말 무렵 '수도'라는 뜻의 교토로 불리게 되었다. 이 무렵 후지와라 같은 귀족 가문이 두드러졌고, 권력은 황실과 궁정 귀족, 이름난 절이 나누어 쥐었다. 중앙의 통제가 점점 약해지는 가운데 상층 사회의 중심은 이들 궁정 귀족이었다."
-  heritage: []
-  sources: ["미국 의회도서관 Country Studies, 「Japan: Nara and Heian Japan」(https://countrystudies.us/japan/7.htm)", "『Tang China and the Rise of the Silk Roads』, Cambridge University Press 수록 제1장(DOI 10.1017/9781108341219.002), 각주 44"]
 # ── 본 조사 ea-liao-jin (2026-12-06) ──
 # ea-liao-jin 묶음 (송·요·금 시기 보강) — 2026-12-06 Sonnet 조사
-
-- id: ea-region-tripitaka-and-sutra-printing
-  unit: region
-  era: 송·요·금 시기
-  from: 1042
-  to: 1182
-  topic: 신앙·풍습
-  title: 국경을 넘어 오간 대장경
-  text: "요는 1042년부터 1110년까지 방산(房山)의 돌에 새기는 경전 사업을 왕실 사업으로 이끌었고, 거란 대장경은 1063년·1099년·1107년에 고려로 전해졌다. 이 거란 대장경은 훗날 고려가 1236~1251년에 새긴 재조대장경의 바탕 가운데 하나가 되었다. 금도 1132년부터 1182년까지 방산 석경 새기기를 이어 갔고, 관청이 사업을 맡아 돌의 크기와 경전 차례를 일정하게 맞추었다. 금이 따로 만든 여진 대장경은 탁본만 산시(陝西)에서 발견되었다."
-  heritage: []
-  sources: ["한국민족문화대백과, 「거란」(https://encykorea.aks.ac.kr/Article/E0001805), 『고려사』의 대장경 전달 기록을 근거로 밝힘", "Encyclopedia.com, 「Buddhist Books and Texts: Canon and Canonization」(https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/buddhist-books-and-texts-canon-and-canonization)", "위키백과 「Liao dynasty」·「Jin dynasty (1115–1234)」 (대조용)"]
 
 - id: ea-jurchen-border-trade-raw-and-settled
   unit: country
@@ -2948,1036 +1791,14 @@
   heritage: []
   sources: ["한국민족문화대백과, 「여진」(http://encykorea.aks.ac.kr/Contents/Item/E0036518)"]
 
-- id: ea-liao-dual-administration-north-south
-  unit: country
-  entity: liao
-  modern: [중화인민공화국]
-  era: 요
-  from: 916
-  to: 1125
-  topic: 신분·가족
-  title: 유목민과 농경민을 따로 다스린 북면관·남면관
-  text: "요는 초원의 거란과 유목민은 북면관이, 장성 남쪽의 한인과 발해인 같은 농경민은 남면관이 맡아 다스렸다. 북면에서는 거란 고유의 부족법을, 남면에서는 주현제와 한인의 법을 썼으며, 거란 문자와 한자가 나란히 쓰였다. 이렇게 신민의 생활 방식에 맞춰 나눈 덕에 거란 사람들은 목축 생활을 이어 갔다."
-  heritage: []
-  sources: ["한국민족문화대백과, 「거란」(https://encykorea.aks.ac.kr/Article/E0001805)", "컬럼비아 대학 Asia for Educators, 「Northern Rivals」(https://afe.easia.columbia.edu/songdynasty-module/outside-rivals.html)", "우리역사넷, 「몽고 제국 이전의 만몽 민족」(https://contents.history.go.kr/mobile/ta/view.do?levelId=ta_h32_0050_0030_0010_0010)", "위키백과 「Liao dynasty」 (대조용)"]
-
-- id: ea-liao-funeral-exposure-and-silver-shrouds
-  unit: country
-  entity: liao
-  modern: [중화인민공화국]
-  era: 요
-  from: 916
-  to: 1125
-  topic: 신앙·풍습
-  title: 은실 수의와 금 가면, 집처럼 꾸민 무덤
-  text: "요의 무덤은 산 사람의 집처럼 꾸며 벽에 시종과 일상 물건을 그리고 음식을 채워 넣었으며, 죽은 뒤에 쓸 글을 남기기도 했다. 1018년에 묻힌 진국공주와 남편의 무덤에서는 두 사람 모두 머리에서 발끝까지 은실 그물 수의를 입고 금 가면을 썼으며 도금한 은장화를 신고 있었다. 가면과 장화에는 유목 거란의 전통이 이어진 것으로 보는 해석이 있다. 불교식 화장과 몸을 보존하려는 중국식 관념을 아우르려고, 관절이 움직이는 나무 인형을 만들어 화장한 재를 넣은 예도 11세기에서 12세기 초 것으로 전한다."
-  heritage: []
-  sources: ["Archaeology Magazine, 「Barbarians or a Civilized Dynasty?」(2006, https://archive.archaeology.org/online/reviews/liao/)", "China Culture, 「Tomb of Princess of Chen State in Liao Dynasty」(https://en.chinaculture.org/library/2008-01/15/content_39499.htm)", "위키백과 「Khitan people」·「Liao dynasty」 (대조용)"]
-
-- id: ea-liao-buddhism-pagodas-patrons
-  unit: country
-  entity: liao
-  modern: [중화인민공화국]
-  era: 요
-  from: 984
-  to: 1110
-  topic: 신앙·풍습
-  title: 지배층이 후원한 불교와 탑·절
-  text: "요에서는 유교·도교·거란의 무속 신앙·불교가 함께 행해졌고, 지배층은 그중 불교를 높이 받들어 퍼뜨렸다. 984년의 독락사(獨樂寺)를 비롯해 다퉁의 화엄사 같은 큰 절이 남았고, 11세기 중엽에는 잉셴의 목탑을 세웠으며 벽돌탑도 여러 곳에 세웠다. 발린우기의 백탑에서는 1049년 이전에 넣은 것으로 보이는 탑 모양 용기 109점과 『법화경』이 나왔다. 왕실은 방산의 돌 경전 새기기도 1042년부터 1110년까지 이끌었다."
-  heritage: []
-  sources: ["Archaeology Magazine, 「Barbarians or a Civilized Dynasty?」(2006, https://archive.archaeology.org/online/reviews/liao/)", "Encyclopedia.com, 「China, Buddhist Art in」(https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/china-buddhist-art)", "Encyclopedia.com, 「Buddhist Books and Texts: Canon and Canonization」(https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/buddhist-books-and-texts-canon-and-canonization)", "위키백과 「Liao dynasty」 (대조용)"]
-
-- id: ea-liao-walled-towns-and-farmers
-  unit: country
-  entity: liao
-  modern: [중화인민공화국]
-  era: 요
-  from: 916
-  to: 1125
-  topic: 생업·경제
-  title: 초원 곁에 세운 성곽 도시와 한인 농민
-  text: "요는 말과 소를 기르는 목축을 바탕으로 한 나라였지만, 한인 정착민을 위해 918년 상경을 세운 뒤 한인식 성곽 도시를 서른 곳 넘게 더 지었다. 이런 도시와 주변 농촌의 한인은 남면관 아래에서 세금을 내고 한인의 법으로 재판을 받았다. 거란 유목민은 군사 중심의 북면관에 속해 말과 소를 쳤으므로, 같은 나라 안에서 농경과 목축 생활이 갈라져 있었다. 송이 보낸 은과 비단도 이 경제에 흘러 들어갔다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Khitans Settle Near Beijing」(https://www.ebsco.com/research-starters/history/khitans-settle-near-beijing), Barfield 『The Perilous Frontier』(1992), Mote 『Imperial China, 900–1800』(1999)를 참고문헌으로 밝힘", "컬럼비아 대학 Asia for Educators, 「Northern Rivals」(https://afe.easia.columbia.edu/songdynasty-module/outside-rivals.html)"]
-
-- id: ea-jin-quanzhen-daoism
-  unit: country
-  entity: jin
-  modern: [중화인민공화국]
-  era: 금
-  from: 1167
-  to: 1234
-  topic: 신앙·풍습
-  title: 화북에서 일어난 전진교
-  text: "관직 시험에 거듭 실패한 한인 왕철(1113~1170)은 1167년 산둥반도에서 시와 노래로 전진교를 가르치기 시작해 1169년까지 수행 단체 다섯 곳을 세웠다. 부유하거나 학식 있는 집안 출신의 제자 일곱이 운동의 중심이 되었다. 신자들은 마음을 맑게 하는 수행과 호흡법으로 신선이 되기를 바랐고, 가족에 대한 집착을 버리되 효도와 충성 같은 유교 윤리는 지켰다. 1187년 금 황제가 제자 한 명을 궁정으로 불러 교단이 공식 인정을 받았다."
-  heritage: []
-  sources: ["EBSCO Research Starters, 「Quanzhen Daoism」(https://www.ebsco.com/research-starters/history/quanzhen-daoism/), Kohn 편 『Taoist Meditation and Longevity Techniques』(1989), Ren Jiyu 편 『A History of Chinese Daoism』(2001)을 참고문헌으로 밝힘"]
-
-- id: ea-song-iron-coal-output
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 북송
-  from: 960
-  to: 1127
-  topic: 생업·경제
-  title: 석탄으로 달군 철
-  text: "송의 철 생산은 1078년 무렵 연간 12만 5천 톤쯤으로, 800년 무렵의 6배였다고 추정한다. 처음에는 숯을 써서 화북의 큰 숲이 사라졌고, 11세기 말부터는 석탄이 숯을 대신했다. 철은 못·도구·쇠사슬 다리와 불상, 화살촉·갑옷·칼 같은 무기에 쓰였고, 물레방아로 돌리는 큰 풀무가 가마의 온도를 높였다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Iron & Steel」(https://afe.easia.columbia.edu/songdynasty-module/econ-rev-iron-steel.html), Yule 역 Marco Polo 책(1903)을 근거로 밝힘"]
-
-- id: ea-song-coins-and-paper-money
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 북송
-  from: 1020
-  to: 1127
-  topic: 생업·경제
-  title: 동전 꾸러미에서 정부 발행 지폐로
-  text: "동전은 무거워서 먼 거래에 불편했기에, 당 말기부터 상인들이 예치 증서를 주고받았다. 송 초에는 소수 상점이 증서 발행을 독점했고, 1020년대에는 정부가 이를 넘겨받아 세계 최초의 정부 발행 지폐를 만들었다. 한편 1085년의 동전 생산은 당대의 10배로 연간 60억 개를 넘었다. 750~1100년 사이 화폐 공급은 10배로 늘었다고 한다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Paper Money」(https://afe.easia.columbia.edu/songdynasty-module/econ-rev-money.html)", "컬럼비아 대학 Asia for Educators, 「Population Boom」(https://afe.easia.columbia.edu/songdynasty-module/econ-rev-intro-pop.html)"]
-
-- id: ea-song-examination-candidates
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 송
-  from: 960
-  to: 1279
-  topic: 신분·가족
-  title: 40만 명이 몰린 과거 시험
-  text: "송에서는 과거가 벼슬길의 정규 통로로 자리 잡아, 응시자가 초기의 3만 명 미만에서 왕조 말에는 약 40만 명으로 늘었다. 관직 수는 그대로여서 일부 부에서는 합격률이 333명 중 1명꼴로 떨어졌고, 합격자 평균 나이는 서른 살을 조금 넘었다. 부정을 막으려고 답안에 이름 대신 번호를 쓰게 하고 서기가 다시 베껴 필적을 숨겼다. 합격하지 못한 채 여러 해 준비하는 사람이 대다수였다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Scholar-Officials and the Examination System」(https://afe.easia.columbia.edu/songdynasty-module/confucian-scholar.html)"]
-
-- id: ea-song-wardless-cities-and-relief
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 북송
-  from: 960
-  to: 1127
-  topic: 의식주
-  title: 담 없는 거리와 불 끄는 병사
-  text: "송에서는 인구 5만 명이 넘는 도시가 수십 곳이었고, 카이펑과 항저우는 100만 명 안팎이 산 것으로 여겨진다. 당의 장안과 달리 수도에는 담으로 나뉜 구역(방)이 없어 시장·가게·식당·집이 한 거리에 붙어 있었다. 카이펑에는 소방서 14곳에 병사 2,000명을 두었고, 정부는 가난한 사람에게 구호품을 나누고 공공 진료소·양로 시설·빈민 공동묘지를 운영했다. 카이펑에는 낙타 상단과 외국인, 수백 명의 유대인도 살았다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「A New Kind of City Emerges」(https://afe.easia.columbia.edu/songdynasty-module/cities-new.html), West 역 「Recollections of the Northern Song Capital」(Hawai'i Reader in Traditional Chinese Culture, 2005)을 근거로 밝힘"]
-
-- id: ea-song-silk-and-farm-women
-  unit: country
-  entity: song
-  modern: [중화인민공화국]
-  era: 송
-  from: 960
-  to: 1279
-  topic: 의식주
-  title: 삼·모시 옷과 농가 여성의 비단 노동
-  text: "일반 백성은 주로 삼과 모시로 옷을 지어 입었고 송 말에 면이 더해졌지만, 가장 귀한 옷감은 비단이었다. 누에 치기, 고치에서 실 뽑기, 실 잣기, 간단한 베틀로 평직 짜기는 농가 여성의 일이었다. 엘리트가 좋아한 무늬 비단은 관청이나 민간 공방의 남성 직공이 복잡한 베틀로 짰다."
-  heritage: []
-  sources: ["컬럼비아 대학 Asia for Educators, 「Textiles & Silk」(https://afe.easia.columbia.edu/songdynasty-module/econ-rev-silk.html)"]
 # ── 본 조사 ea-mongol (2026-12-06) ──
 # ea-mongol 묶음 (몽골 제국·원 시기, 가마쿠라) — 2026-12-06 Sonnet 조사
 
-- id: ea-mongol-steppe-herding-ger
-  unit: country
-  entity: mongol-empire
-  modern: [몽골, 중화인민공화국]
-  era: 몽골 제국
-  from: 1206
-  to: 1270
-  topic: 의식주
-  title: 초원의 가축과 이동식 천막
-  text: "몽골 초원의 유목민은 말·소·낙타·양·염소를 치며 목초지를 따라 옮겨 다녔고, 나무 격자 뼈대에 펠트를 씌운 이동식 천막(게르)에서 살았다. 13세기 초 칭기즈 칸이 메르키트 같은 초원 부족들을 제국으로 묶은 뒤에도 이 생활 방식은 이어졌다. 음식은 유제품과 양고기, 발효한 말젖인 마유주가 중심이었다."
-  heritage: []
-  sources: ["Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 각주 7 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)", "Encyclopedia.com, 「Mongols」 (https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mongols)"]
-
-- id: ea-mongol-steppe-shaman-belief
-  unit: country
-  entity: mongol-empire
-  modern: [몽골, 중화인민공화국]
-  era: 몽골 제국
-  from: 1206
-  to: 1270
-  topic: 신앙·풍습
-  title: 무당의 신앙과 여러 종교에 열린 칸들
-  text: "초원의 오랜 신앙은 샤머니즘과 애니미즘이었고, 무당은 이승과 저승을 오가며 병을 고친다고 여겨졌다. 몽골 궁정은 다른 종교에도 열려 있었는데, 쿠빌라이의 어머니 소르칵타니 베키는 아들에게 여러 종교를 존중하고 한인과 좋은 관계를 맺어야 정복지의 신뢰를 얻는다고 가르쳤다고 한다."
-  heritage: []
-  sources: ["Encyclopedia.com, 「Mongols」 (https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mongols)", "Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 48쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)"]
-
-- id: ea-mongol-steppe-kin-ail-inheritance
-  unit: country
-  entity: mongol-empire
-  modern: [몽골, 중화인민공화국]
-  era: 몽골 제국
-  from: 1206
-  to: 1270
-  topic: 신분·가족
-  title: 아일 무리와 막내가 잇는 재산
-  text: "초원의 친족은 아버지 쪽으로 이어졌고, 목축민은 친족과 남남인 가구가 함께 옮겨 다니며 서로 돕는 아일이라는 무리를 이루었다. 전해 오는 상속 관행은 맏아들이 혼인할 때 재산의 일부를 받고, 부모가 모두 죽은 뒤 나머지를 막내아들이 잇는 것이다."
-  heritage: []
-  sources: ["Encyclopedia.com, 「Mongols」 (https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/mongols)"]
-
-- id: ea-mongol-yuan-four-class-population
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1271
-  to: 1368
-  topic: 신분·가족
-  title: 네 등급으로 나뉜 사람들
-  text: "원은 사람을 몽골인, 색목인(중앙·서아시아 출신), 화북의 한인, 남송 땅의 남인 순으로 나누었다. 한 통계로는 몽골·색목인 약 40만 호가 전체의 3%, 한인 약 200만 호가 15%, 남인 약 1100만 호가 82%였다. 색목인에는 위구르·튀르크·킵차크, 페르시아·아랍, 티베트 출신이 있었고 재정·행정·천문·의학·공학 실무를 맡았다. 중요한 관직은 대체로 한족에게 닫혀 있었다."
-  heritage: []
-  sources: ["Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 45–76쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf), 각주 4는 Endicott-West 1989: 86의 통계를 인용", "Encyclopedia.com, 「Yuan Dynasty (1279-1368): Society Under Mongol Rule」 (https://www.encyclopedia.com/history/news-wires-white-papers-and-books/yuan-dynasty-1279-1368-society-under-mongol-rule)"]
-
-- id: ea-mongol-yuan-unequal-law
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1268
-  to: 1368
-  topic: 신분·가족
-  title: 신분에 따라 달랐던 처벌과 무기 금지
-  text: "원의 법은 같은 죄도 신분에 따라 달리 다루었다. 한인이 몽골인을 죽이면 사형이었으나 몽골인이 한인을 죽이면 장례비를 내고 대개 정벌군에 보내졌고, 절도·강도로 얼굴에 먹물을 새기는 형은 한인에게만 내려졌다. 한인은 몽골인에게 맞아도 맞받아칠 수 없었고, 1268년에는 백성의 무기 소지가 금지되었다. 이런 차별 속에서 1282년 강남에서만 200건이 넘는 봉기가 있었다고 한다."
-  heritage: []
-  sources: ["Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 68~69쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf), 『통지조격』 등 『원사』 계통 기록을 근거로 듦"]
-
-- id: ea-mongol-yuan-scholars-exams-clerks
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1271
-  to: 1368
-  topic: 신분·가족
-  title: 과거가 끊긴 선비와 서리의 길
-  text: "쿠빌라이는 공자 사당을 보호하고 유학자에게 세금을 면제해 주었지만, 대부분의 한인 선비는 서리로 일했고 높은 자리에 오르는 이는 드물었다. 과거는 폐지되었다가 1315년 무렵 부활했으나, 바얀이 1335년과 1339년에 다시 중단시켰다. 몽골 문자를 가르치는 학교를 나오면 통역·서기로 임용되어 품계를 얻는 길이 있었는데, 입학은 몽골인·색목인·화북 한인과 황제 호위병 쪽에 먼저 열렸다."
-  heritage: []
-  sources: ["Encyclopedia.com, 「Yuan Dynasty (1279-1368): Society Under Mongol Rule」 (https://www.encyclopedia.com/history/news-wires-white-papers-and-books/yuan-dynasty-1279-1368-society-under-mongol-rule)", "Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 61~69쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)"]
-
-- id: ea-mongol-yuan-farm-relief-she
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1260
-  to: 1294
-  topic: 생업·경제
-  title: 농사를 일으키고 흉년을 구제한 쿠빌라이
-  text: "쿠빌라이는 1261년 농업 진흥을 맡은 관청을 세우고 관리 여덟 명을 임명했으며, 농가 쉰 호를 한 마을 조직(사)으로 묶어 개간과 생산을 이끌게 했다. 유목민의 가축이 농경지를 돌아다니지 못하게 금하기도 했다. 『원사』에는 1262년 산둥 지난의 굶주린 백성에게 곡식 30만 석을 나눈 일, 1263년 가뭄이 든 지역의 토지세를 절반에서 60%까지 면제한 일이 실려 있다."
-  heritage: []
-  sources: ["Encyclopedia.com, 「Yuan Dynasty (1279-1368): The Economy」 (https://www.encyclopedia.com/history/news-wires-white-papers-and-books/yuan-dynasty-1279-1368-economy)", "Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 50~52쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)"]
-
-- id: ea-mongol-yuan-paper-money-merchants
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1260
-  to: 1368
-  topic: 생업·경제
-  title: 지폐와 상인의 지위
-  text: "쿠빌라이는 세 종류의 지폐를 만들어 전국에서 쓰게 했고, 외국 상인은 쇠돈을 지폐로 바꿔야 했다. 전통적으로 신분 질서의 맨 아래였던 상인의 지위는 올라갔다. 육로 교역은 무슬림 상인이 주도해 말·낙타·양탄자·약재·향료를 들여오고 비단·도자기·칠기를 내보냈으며, 바닷길에서는 취안저우와 푸저우 같은 항구가 비단·도자기·구리돈을 보석·코뿔소 뿔·향료와 맞바꾸는 창구였다. 마르코 폴로는 1271년 베네치아를 떠나 쿠빌라이 궁정에서 17년 일하고 1295년 돌아왔다고 전해진다."
-  heritage: [wh-1561]
-  sources: ["Encyclopedia.com, 「Yuan Dynasty (1279-1368): The Economy」 (https://www.encyclopedia.com/history/news-wires-white-papers-and-books/yuan-dynasty-1279-1368-economy)"]
-
-- id: ea-mongol-yuan-post-stations-burden
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1271
-  to: 1368
-  topic: 생업·경제
-  title: 역참과 역참을 떠받친 백성
-  text: "원은 중국을 통일한 뒤 역참(참치) 제도를 전국에 갖추었고, 길이 닦이고 역참이 상인의 숙소 구실도 하면서 대상의 왕래가 늘었다. 가까운 중급 이상 민가 100호를 역호로 정해 말과 물자를 대게 했고, 각 포에 상주한 포정 다섯 명은 방울을 달고 야간에는 횃불을 든 채 공문서를 달려 날랐다. 역호의 부담이 지나쳐 제도는 점차 쇠퇴했다."
-  heritage: []
-  sources: ["『글로벌 세계 대백과사전』 「원대의 문화」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/원대의_문화)", "Encyclopedia.com, 「Yuan Dynasty (1279-1368): The Economy」 (https://www.encyclopedia.com/history/news-wires-white-papers-and-books/yuan-dynasty-1279-1368-economy)"]
-
-- id: ea-mongol-yuan-religions-tax-exempt
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1260
-  to: 1368
-  topic: 신앙·풍습
-  title: 세금을 면제받은 여러 종교와 티베트 불교
-  text: "원은 네스토리우스교 교회, 이슬람 사원, 불교·도교·유교 사원에 세금을 면제해 주어 여러 종교가 한꺼번에 퍼졌다. 티베트 불교의 승려 파스파는 쿠빌라이의 제사(帝師)로서 몽골 왕자들의 교육을 맡았고, 1269년 공용 문자로 반포된 파스파 문자를 만들었으나 쓰기가 번거로워 널리 통용되지 못했다. 유학자들은 외래 종교에 대한 후원에 불만이 있었고, 라마교 우대가 나라 재정의 낭비와 승려의 횡포를 불렀다는 평가도 있다."
-  heritage: []
-  sources: ["Encyclopedia.com, 「Yuan Dynasty (1279-1368): Society Under Mongol Rule」 (https://www.encyclopedia.com/history/news-wires-white-papers-and-books/yuan-dynasty-1279-1368-society-under-mongol-rule)", "『글로벌 세계 대백과사전』 「원대의 문화」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/원대의_문화)", "Tatiana Frank, Journal of East Asian Cultures 17/1 (2025), 49쪽 각주 20 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)"]
-
-- id: ea-mongol-yuan-zaju-theatre
-  unit: country
-  entity: yuan
-  modern: [중화인민공화국, 몽골]
-  era: 원
-  from: 1271
-  to: 1368
-  topic: 신앙·풍습
-  title: 대도의 잡극과 서민의 오락
-  text: "수도가 대도(오늘날 베이징)로 옮겨진 뒤 연극이 크게 꽃피었다. 원잡극은 4막 구성에 배우가 노래·대사·동작을 함께 보여 주는 중국식 가극으로, 대도에서 유행한 북곡과 원 중엽 이후 강남에서 일어난 남곡으로 나뉜다. 왕실보의 『서상기』가 북곡의 대표작이고, 같은 시기 조맹부(1254~1322)는 문인화의 부흥을 꾀했다."
-  heritage: []
-  sources: ["『글로벌 세계 대백과사전』 「원대의 문화」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/원대의_문화)", "컬럼비아 대학 Asia for Educators, China timeline (https://afe.easia.columbia.edu/timelines/china_timeline.htm)"]
-
-- id: ea-mongol-region-eurasian-exchange
-  unit: region
-  era: 몽골 제국·원 시기
-  from: 1260
-  to: 1368
-  topic: 생업·경제
-  title: 동서를 오간 사람과 기술
-  text: "역참이 정비되자 실크로드를 오가는 대상이 늘었고 유럽의 선교사·상인·여행가가 동방을 찾았다. 원 조정에서는 위구르·페르시아·아랍 출신이 재정·천문·의학·공학을 맡았고, 부하라 출신 사이이드 아잘은 윈난의 장관이 되었다. 곽수경 등이 5년 만에 만든 수시력은 1280년 이름을 얻어 이듬해 반포되었으며 1년 길이가 그레고리오력과 같았다. 이슬람 출신 기술자가 만든 투석기(회회포)는 양양 공격에 쓰였고, 이븐 바투타는 30년간 약 12만 km를 여행했다고 전해진다."
-  heritage: []
-  sources: ["『글로벌 세계 대백과사전』 「원대의 문화」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/원대의_문화)", "Tatiana Frank, Journal of East Asian Cultures 17/1 (2025), 61~62쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)"]
-
-- id: ea-mongol-area-north-china-conquest-pasture
-  unit: area
-  area: "화북(허베이·산시·산둥 일대)"
-  modern: [중화인민공화국]
-  era: 몽골 제국·원 시기
-  from: 1211
-  to: 1260
-  topic: 생업·경제
-  title: 정복기 화북의 파괴와 방침 전환
-  text: "몽골의 화북 정복(1211~1234)은 도시 파괴, 농지의 목초지 전환, 주민 강제 이주를 동반했으나 몽골에도 얻는 것이 적었다. 칭기즈 칸과 오고타이의 참모 야율초재(1189~1243)의 건의로 정복자들은 방침을 다시 생각했고, 쿠빌라이는 1261년 5월 관리들에게 농사와 양잠을 권하고 백성의 고충을 살피라고 명했다."
-  heritage: []
-  sources: ["Tatiana Frank, 「The Four-Class System of Administration During the Yuan Dynasty (1271–1368) in China」, Journal of East Asian Cultures 17/1 (2025), 초록·49~51쪽 (https://real.mtak.hu/212945/1/03-Frank_TKT_2025-1_web.pdf)"]
-
-- id: ea-japan-kamakura-bakufu-gokenin-jito
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 가마쿠라 시대
-  from: 1185
-  to: 1333
-  topic: 신분·가족
-  title: 고케닌과 지토, 무사의 새 질서
-  text: "1185년 슈고(치안 담당)와 지토(토지 관리인)가 설치되며 가마쿠라 바쿠후의 틀이 잡혔다. 바쿠후는 고케닌이라 불리는 가신에게 재판과 치안의 보호를 주었고, 중앙에는 사무라이도코로·만도코로·몬추조 세 기관을 두었다. 1199년 요리토모가 죽은 뒤 약 60년간 호조씨가 실권을 쥐었다. 무사들은 일족을 중심으로 총령이 이끄는 무사단을 이루었다."
-  heritage: []
-  sources: ["『글로벌 세계 대백과사전』 「일본의 무가 정권 성립과 가마쿠라 시대」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/일본의_무가_정권_성립과_가마쿠라_시대)", "컬럼비아 대학 Asia for Educators, 「Nara and Heian Japan」 (https://afe.easia.columbia.edu/tps/1000ce_jp.htm)"]
-
-- id: ea-japan-kamakura-jito-estate-house
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 가마쿠라 시대
-  from: 1185
-  to: 1333
-  topic: 의식주
-  title: 농촌에 자리 잡은 지토 무사의 저택
-  text: "지토가 된 무사는 농촌에 방비를 갖춘 큰 저택(성)을 짓고 살았다. 그는 하인과 종자를 예속시켜 자기 직영지를 경작하게 하면서 일족의 힘으로 영토를 넓히려 했다."
-  heritage: []
-  sources: ["『글로벌 세계 대백과사전』 「일본의 무가 정권 성립과 가마쿠라 시대」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/일본의_무가_정권_성립과_가마쿠라_시대)"]
-
-- id: ea-japan-kamakura-farming-markets-song-coins
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 가마쿠라 시대
-  from: 1200
-  to: 1333
-  topic: 생업·경제
-  title: 이모작과 정기 시장, 송나라 동전
-  text: "서일본에서는 한 해에 두 번 거두는 이모작과 소·말을 이용한 경작이 퍼졌다. 농가의 부업으로 비단·솜·기름 등을 만들었고, 대장장이·건축·제도 일을 하는 이들은 전문 기술자로 자랐다. 교통의 요지나 절·신사의 문 앞에서는 한 달에 세 번 정기 시장이 열렸고, 거래에는 송나라 동전이 쓰였으며 어음도 쓰이기 시작했다."
-  heritage: []
-  sources: ["『글로벌 세계 대백과사전』 「일본의 무가 정권 성립과 가마쿠라 시대」 (https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세도시의_발달/일본의_무가_정권_성립과_가마쿠라_시대)"]
-
-- id: ea-japan-kamakura-warrior-women-inheritance
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 가마쿠라 시대
-  from: 1185
-  to: 1333
-  topic: 신분·가족
-  title: 땅을 물려받던 무사 가문의 여성
-  text: "무사 집안의 여성도 땅을 물려받을 수 있었고, 미망인이 지토 같은 직을 맡은 예가 있었다. 가마쿠라 시대 후반에는 엘리트 무사 가문이 재산을 자식들에게 나누던 방식에서 한 사람의 총령에게 한 덩어리로 물려주는 방식으로 옮겨 갔고, 형제자매의 몫은 줄었다. 어성패식목에서 이혼한 아내의 재산 청구권은 이혼 사유에 따라 달랐다."
-  heritage: []
-  sources: ["Hitomi Tonomura, 「Women and Inheritance in Japan's Early Warrior Society」, Comparative Studies in Society and History 32-3 (1990), 592–623쪽 (https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/abs/women-and-inheritance-in-japans-early-warrior-society/4BAB828ACCCAC2C9F0E7CF4B2480CA91), 초록과 주석 쪽"]
-
-- id: ea-japan-kamakura-new-buddhism
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 가마쿠라 시대
-  from: 1185
-  to: 1333
-  topic: 신앙·풍습
-  title: 염불·좌선·제목, 쉬워진 불교
-  text: "기존 대사원의 번거로운 의례와 어려운 교리에 비해, 호넨(1133~1212)의 정토종은 아미타불의 이름을 외는 염불만을 권했고 신란(1173~1262 무렵)은 아미타불의 힘에 맡기는 믿음을 강조했다. 니치렌(1222~1282)은 『법화경』의 제목을 외우라고 했으며 가마쿠라 정부에 두 번 유배되었으나 여성을 포함한 많은 신자를 얻었다. 에이사이(1141~1215)의 임제선과 도겐(1200~1253)의 조동선은 중국에서 들여온 좌선 불교로, 무사 계층의 관심을 끌었다. 다만 학자들은 이 시기에도 천태·진언 같은 기존 불교가 여전히 큰 세력이었다고 본다."
-  heritage: []
-  sources: ["Bruce Maltz 정리·Mark Unno 편집, 「Kazuo Osumi, Kamakura Buddhism」 요약 (https://pages.uoregon.edu/munno/OregonCourses/REL444S05/summaries/Maltz-Osumi-summary.htm)", "Encyclopedia.com, 「Kamakura Buddhism, Japan」 (https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kamakura-buddhism-japan)", "컬럼비아 대학 Asia for Educators, 「Nara and Heian Japan」 (https://afe.easia.columbia.edu/tps/1000ce_jp.htm)"]
 # ── 본 조사 ea-ming (2026-12-06) ──
-- id: ea-ming-paper-money-to-silver
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1368
-  to: 1581
-  topic: 생업·경제
-  title: 지폐의 몰락과 은 화폐의 확산
-  text: "명 초기 조정은 사사로운 금은 사용을 막고 지폐를 대량으로 찍어 냈지만, 남발로 지폐 값이 크게 떨어져 15세기에는 장기 불황과 물물교환 확대를 낳았다. 상인들은 은괴(은 덩이)를 쓰기 시작했고, 15세기 중반 이후 지방 세금(1465)·소금세(1475)·부역 면제(1485)에 은이 요구되었다. 1561년에는 부역 상당 부분이 은 납부로 바뀌었고, 1581년 장거정이 이를 전국으로 넓힌 일조편법으로 세금 은납이 정착했다."
-  heritage: []
-  sources: ["Boundless World History, 'The Economy under the Ming Dynasty', Lumen Learning (https://courses.lumenlearning.com/atd-herkimer-worldcivilization/chapter/the-economy-under-the-ming-dynasty/)", "HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "University of Oregon, 'Ming Dynasty Society, Economy, and Culture' (https://pages.uoregon.edu/inaasim/qinglong/MingQing/Ming3.htm)"]
-- id: ea-ming-household-registers-corvee
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1368
-  to: 1560
-  topic: 신분·가족
-  title: 호적·토지 대장과 부역
-  text: "명의 백성은 직업별로 호적(황책)에 오르고, 땅은 어린도책이라는 토지 대장에 기록되어 세금과 부역이 매겨졌다. 15~60세 성인 남성은 건설·운하·역참 일이나 관영 공방 노역을 졌고, 장인 호는 신발·먹 같은 물품을 관청에 바쳤다. 관료 집안은 세금과 부역이 면제되어 농민을 소작인으로 받아 큰 땅을 모으는 일이 흔했고, 이주민은 16세기 가정제 때가 되어서야 체계적으로 등록되었다."
-  heritage: []
-  sources: ["University of Oregon, 'Ming Dynasty Society, Economy, and Culture' (https://pages.uoregon.edu/inaasim/qinglong/MingQing/Ming3.htm)", "HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "Boundless World History, 'The Economy under the Ming Dynasty', Lumen Learning (https://courses.lumenlearning.com/atd-herkimer-worldcivilization/chapter/the-economy-under-the-ming-dynasty/)"]
-- id: ea-ming-lower-yangzi-household-production
-  unit: area
-  area: "강남(장쑤·저장)"
-  modern: [중화인민공화국]
-  era: 명
-  from: 1500
-  to: 1630
-  topic: 생업·경제
-  title: 강남의 가내 상품 생산과 환금 작물
-  text: "16세기 장강 하류에서는 뽕잎 재배, 누에치기, 실 뽑기, 베 짜기가 여러 집에 나뉘어 상인의 손을 거치는 분업 생산이 퍼졌고, 농가는 땅을 떠나지 않은 채 가족 노동으로 시장용 물건을 만들었다. 강과 운하를 이용한 수운은 북쪽 육로 운송의 약 10분의 1 비용이라 이런 거래를 뒷받침했다. 담배 같은 환금 작물이 논을 차지하면서 장강 중류가 쌀을 내려보내는 곡창으로 이득을 보는 지역 분업도 생겼다."
-  heritage: []
-  sources: ["HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "Boundless World History, 'The Economy under the Ming Dynasty', Lumen Learning (https://courses.lumenlearning.com/atd-herkimer-worldcivilization/chapter/the-economy-under-the-ming-dynasty/)"]
-- id: ea-ming-gentry-merchants
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1450
-  to: 1644
-  topic: 신분·가족
-  title: 신사와 상인의 경계가 흐려짐
-  text: "홍무제는 농민을 높이고 상인을 낮추는 신분 질서를 내세웠지만, 명 중기 이후 상인에 대한 멸시는 약해져 귀유광(1507~1571)처럼 상인을 신사층에서 배제할 이유가 없다고 쓰는 문인도 나왔다. 부유한 상인은 자식을 교육하고 낮은 학위를 사서 신사층 연결망에 들어갔으며, 소금 전매 상인 가운데는 예술 후원자가 된 이도 있다. 과거에 합격한 관료 집안도 가족 차원에서는 땅과 상업에 투자해, 학위 소지자(생원) 수는 명 말에 80만 명 안팎으로 추정된다."
-  heritage: []
-  sources: ["University of Oregon, 'Ming Dynasty Society, Economy, and Culture' (https://pages.uoregon.edu/inaasim/qinglong/MingQing/Ming3.htm)", "HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)"]
-- id: ea-ming-consumption-books-gardens
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1500
-  to: 1644
-  topic: 의식주
-  title: 유행하는 물건과 책 시장
-  text: "명 후기에는 출신보다 옷·집·가구·도자기·서화·진귀한 화초와 돌 같은 '유행하는 물건'을 얼마나 갖추었는가가 지위를 가르는 잣대가 되었다. 도토기 대신 자기를 쓰고 집을 가꾸고 정원을 꾸미려는 소비가 늘어 정원 설계 전문가와 조원서가 나타났다. 경전·과거 수험서·소설·희곡·의서·달력·여행 안내서·가훈서가 널리 인쇄되어 글을 읽는 사람이 늘었다."
-  heritage: []
-  sources: ["University of Oregon, 'Ming Dynasty Society, Economy, and Culture' (https://pages.uoregon.edu/inaasim/qinglong/MingQing/Ming3.htm)", "HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)"]
-- id: ea-ming-women-work
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1368
-  to: 1644
-  topic: 신분·가족
-  title: 남경여직의 이상과 여성의 노동
-  text: "'남자는 밭 갈고 여자는 길쌈한다'는 이상이 교훈서와 그림으로 널리 퍼졌지만, 실제로는 여성과 아이도 들일을 했고 직조에는 남성도 늘어났다. 혼인한 여성이 친정 호적에 남아 세금을 친정이 내는 경우가 있었고, 여성이 서명한 표준 계약서도 전해져 여성이 법적으로 거래에 참여했음을 보여 준다. 다만 호적 기록의 한계 때문에 남성 공방이 늘면서 여성의 직조 역할이 줄었다는 해석은 확인하기 어렵다."
-  heritage: []
-  sources: ["University of Oregon, 'Ming Dynasty Society, Economy, and Culture' (https://pages.uoregon.edu/inaasim/qinglong/MingQing/Ming3.htm)", "LibreTexts, '3.05: Ming and Qing Chinese Society and Culture' (https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_(OERI)/03%3A_Expansive_Cultures_-_1500-1650/3.05%3A_Ming_and_Qing_Chinese_Society_and_Culture)"]
-- id: ea-ming-widow-chastity
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1368
-  to: 1644
-  topic: 신앙·풍습
-  title: 과부의 재혼을 막는 정절 풍습
-  text: "과부의 재혼을 말리는 분위기는 원에서 시작해 명에 더 강해졌고, 수절한 과부와 강간에 저항하다 죽은 여성을 기리는 풍습이 퍼졌다. 재능과 기예가 있는 여성은 덕이 없다고 보는 시각이 소설 속에도 반영되었다. 여성은 재산을 가질 수 없고 '누구의 아내'로 불렸으며, 며느리가 시어머니 집에 들어가는 대가족이 조상 숭배와 맞물려 이어졌다."
-  heritage: []
-  sources: ["LibreTexts, '3.05: Ming and Qing Chinese Society and Culture' (https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_(OERI)/03%3A_Expansive_Cultures_-_1500-1650/3.05%3A_Ming_and_Qing_Chinese_Society_and_Culture)"]
-- id: ea-ming-new-world-crops
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1570
-  to: 1644
-  topic: 의식주
-  title: 신대륙 작물과 고추
-  text: "16세기 후반부터 고구마·옥수수·땅콩·호박·고추 같은 신대륙 작물이 들어왔다. 이런 작물은 쌀을 심기 어려운 한계지에서도 재배할 수 있어 인구 증가를 뒷받침했다. 고추는 16세기 말 이전 중국에는 없던 재료로, 쓰촨 요리처럼 매운 음식이 자리 잡는 계기가 되었다."
-  heritage: []
-  sources: ["HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "Boundless World History, 'The Economy under the Ming Dynasty', Lumen Learning (https://courses.lumenlearning.com/atd-herkimer-worldcivilization/chapter/the-economy-under-the-ming-dynasty/)"]
-- id: ea-ming-sea-ban-smuggling
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1500
-  to: 1567
-  topic: 생업·경제
-  title: 해금과 밀무역·왜구
-  text: "명 조정은 상인이 배를 타고 바다에서 무역하는 것을 금했기에 바다 상인은 곧 밀수업자였고, 지방 관리·유력자에게 대가를 치르는 방식으로 밀무역이 이어졌다. 단속이 심해지자 무장해 스스로를 지키다 해적이 되는 이들도 생겨 1520~40년대에는 해안 습격이 해마다 일어났고, 1530~50년대의 해적은 일본인보다 중국인이 많았다. 1557년 포르투갈에 마카오 무역 거점이 허용되었고 1567년 해상 무역이 일본을 뺀 채 부분적으로 열렸다. 1542년에는 일본에서 들여오던 은 약 3,000kg을 실은 밀수선 세 척이 압수된 일이 있었다."
-  heritage: []
-  sources: ["HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "University of Oregon, 'Ming Dynasty Society, Economy, and Culture' (https://pages.uoregon.edu/inaasim/qinglong/MingQing/Ming3.htm)"]
-- id: ea-ming-silver-crisis-late
-  unit: country
-  entity: ming
-  modern: [중화인민공화국]
-  era: 명
-  from: 1620
-  to: 1644
-  topic: 생업·경제
-  title: 은 부족과 명 말의 민생 불안
-  text: "농민은 곡식과 구리 동전을 팔아 얻은 돈을 다시 은으로 바꿔 세금을 내야 했기에, 은 값이 오르면 체납이 늘고 지방 관청은 서리와 병사를 줄였다. 일본이 1630년 무렵 유럽 상인 출입을 제한하고 1630년대 중반 에스파냐가 마닐라로 보내는 은을 줄이자 은 유입이 끊겨 부담이 커졌다. 1620년대부터 북서에서 반란이 번졌고, 조정이 쑤저우에서 직기마다 세금을 매기자 직조공들이 봉기했다."
-  heritage: []
-  sources: ["HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "Boundless World History, 'The Economy under the Ming Dynasty', Lumen Learning (https://courses.lumenlearning.com/atd-herkimer-worldcivilization/chapter/the-economy-under-the-ming-dynasty/)"]
-- id: ea-region-silver-trade-network
-  unit: region
-  era: 명 시기
-  from: 1540
-  to: 1640
-  topic: 생업·경제
-  title: 일본·마닐라에서 명으로 흘러든 은
-  text: "16세기 중반 일본 서쪽 해안의 새 은광에서 나온 은이 명으로 들어갔고, 일본에서는 중국 생사가 중국보다 2~3배, 면사와 자기는 약 2배 값에 팔렸다. 1571년 에스파냐가 마닐라를 세운 뒤에는 멕시코·페루의 은이 마닐라 갤리언선과 중국 상인을 거쳐 명으로 흘렀고, 중국은 마닐라에서 유럽인이 내는 값의 약 두 배를 받았다. 17세기 초 일본에서 명으로 가는 은은 연간 약 50톤, 1630년 무렵에는 일본·마닐라 합쳐 약 100톤에 이른 것으로 추정된다."
-  heritage: []
-  sources: ["HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)", "Boundless World History, 'The Economy under the Ming Dynasty', Lumen Learning (https://courses.lumenlearning.com/atd-herkimer-worldcivilization/chapter/the-economy-under-the-ming-dynasty/)"]
-- id: ea-japan-muromachi-za-markets
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 무로마치 시대
-  from: 1336
-  to: 1573
-  topic: 생업·경제
-  title: 좌(座)와 시장이 자란 무로마치 경제
-  text: "무로마치 시기에는 벼 생산이 크게 늘고 시장이 생겼으며, 11세기부터 있던 동업 조직 '좌(座)'가 특산물 수요에 맞춰 커졌다. 좌는 권력자의 보호를 받았고, 술 양조업자와 술 창고는 돈놀이도 겸했으며 여성에게도 새 직종이 열렸다. 기존 좌에 맞서 새 좌와 독립 제조·거래가 나타났고, 전쟁이 늘수록 운송과 통행세 수입이 커져 상업은 교토 중심의 중앙과 세토 내해 쪽으로 옮겨 갔다."
-  heritage: []
-  sources: ["MIT OpenCourseWare 21H.154 'Inventing the Samurai', Session 9 강의 슬라이드 (https://www.ocw.mit.edu/courses/21h-154-inventing-the-samurai-fall-2022/mit21h_154_f22_lec09.pdf)", "Wikibooks, 'Japanese History/The Muromachi Period' (https://en.wikibooks.org/wiki/Japanese_History/The_Muromachi_Period)"]
-- id: ea-japan-ming-tribute-trade
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 무로마치 시대
-  from: 1401
-  to: 1573
-  topic: 생업·경제
-  title: 명과 오간 물품
-  text: "아시카가 요시미쓰는 1401년 명과의 조공 관계를 다시 열어 스스로를 '일본 국왕'의 신하로 칭했다. 일본은 목재·유황·구리 원석·칼·접부채를 내보내고 중국에서는 비단·자기·책·동전을 들여왔다. 명이 왜구 문제로 도움을 구한 것이 교류를 다시 여는 배경이었다."
-  heritage: []
-  sources: ["Wikibooks, 'Japanese History/The Muromachi Period' (https://en.wikibooks.org/wiki/Japanese_History/The_Muromachi_Period)", "HarvardX SW12.5x, 'Week 22: Silver and Social Change in Late Ming' 강의 녹취록 (https://courses.edx.org/c4x/HarvardX/SW12.5x/asset/Week_22_Transcript__Silver_and_Social_Change_in_Late_Ming_.pdf)"]
-- id: ea-japan-muromachi-villages-ikki
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 무로마치 시대
-  from: 1336
-  to: 1573
-  topic: 신분·가족
-  title: 마을의 계층과 잇키
-  text: "무로마치 시기 농촌은 내부가 명주(名主) 위에 소작인과 일꾼이 놓인 계층 구조였고, 농민의 부담이 커지면서 '잇키(一揆, 맹약 결사)'라 불린 봉기가 일어났다. 신분이 낮은 이가 윗사람을 뒤엎는 하극상의 흐름 속에서 상인 사이에서도 새 좌와 옛 좌가 경쟁했다. 사회 가장자리에는 에타·히닌이라 불린 차별받는 사람들이 있었다."
-  heritage: []
-  sources: ["MIT OpenCourseWare 21H.154 'Inventing the Samurai', Session 9 강의 슬라이드 (https://www.ocw.mit.edu/courses/21h-154-inventing-the-samurai-fall-2022/mit21h_154_f22_lec09.pdf)", "Wikibooks, 'Japanese History/The Muromachi Period' (https://en.wikibooks.org/wiki/Japanese_History/The_Muromachi_Period)"]
-- id: ea-japan-muromachi-tea-shoin
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 무로마치 시대
-  from: 1336
-  to: 1573
-  topic: 의식주
-  title: 서원 방에서 초암 다실로, 차의 변화
-  text: "아시카가 쇼군은 중국 미술을 사랑해 서재를 본뜬 서원(書院)식 방에 차 도구를 장식했고, 처음에는 소장품을 관리하는 이들이 차를 내었다. 15세기 무라타 슈코는 소박한 일본 도기와 중국 찻잔을 짝지어 쓰며 작은 초암(草庵) 다실의 흐름을 열었다. 16세기에는 교토·나라·사카이의 상인이 흩어진 쇼군가 소장품을 구해 차를 직접 내었고, 다케노 조오(1502~1555)와 센노 리큐(1522~1591)로 이어졌다."
-  heritage: []
-  sources: ["Asian Art Museum, 'Muromachi period tea' (https://education.asianart.org/resources/muromachi-period-tea/)"]
-- id: ea-japan-sengoku-daimyo-domains
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 센고쿠 시대
-  from: 1467
-  to: 1573
-  topic: 신분·가족
-  title: 센고쿠 다이묘의 영국과 성하마을
-  text: "오닌의 난(1467~1477) 뒤 지방에서는 작은 다이묘 영국과 성하마을(성 주변 시장 마을)이 생기고, 가훈(가법)과 토지 조사로 영내를 다스렸다. 전쟁은 개인 무사의 싸움에서 대규모 군대 중심으로 바뀌었고 무사는 전문 지휘관 성격을 띠었으며, 1543년 포르투갈인이 전한 화기로 싸움이 더 치명적이 되었다. 장원 제도는 무너졌고 농민은 보호를 대가로 영주에게 묶였다."
-  heritage: []
-  sources: ["MIT OpenCourseWare 21H.154 'Inventing the Samurai', Session 9 강의 슬라이드 (https://www.ocw.mit.edu/courses/21h-154-inventing-the-samurai-fall-2022/mit21h_154_f22_lec09.pdf)", "Wikibooks, 'Japanese History/The Muromachi Period' (https://en.wikibooks.org/wiki/Japanese_History/The_Muromachi_Period)"]
-- id: ea-japan-muromachi-shinto-christian
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 센고쿠 시대
-  from: 1339
-  to: 1582
-  topic: 신앙·풍습
-  title: 신도의 재정비와 그리스도교 전래
-  text: "14~17세기에 신도가 독자적인 신앙 체계로 다시 부각되었고 기타바타케 지카후사의 『신노쇼토키』(1339~1343)가 흐름을 이끌었다. 1549년 프란시스코 사비에르가 가고시마에 들어온 뒤 그리스도교가 퍼져 1582년에는 신자 약 15만 명, 교회 약 200곳이라는 기록이 있다."
-  heritage: []
-  sources: ["Wikibooks, 'Japanese History/The Muromachi Period' (https://en.wikibooks.org/wiki/Japanese_History/The_Muromachi_Period)"]
 # ── 본 조사 ea-qing-edo (2026-12-06) ──
 # ea-qing-edo 묶음 (청·에도 시기) — 2026-12-06 Sonnet 조사
 
-- id: ea-region-population-and-big-cities
-  unit: region
-  era: 청·에도 시기
-  from: 1700
-  to: 1820
-  topic: 생업·경제
-  title: 청의 인구 급증과 일본의 정체, 100만 도시 에도
-  text: "청의 인구는 18세기에 1억 5천만 명 안팎에서 3억 명 안팎으로 늘었다(1741년 약 1억 4300만, 1812년 약 3억 6천만이라는 추계도 있다). 반면 일본은 1720년대부터 1820년대까지 인구가 거의 늘지 않았는데, 흉년 때 출생이 줄었다거나 영아 살해가 있었다는 설명이 나오지만 원인은 확정되지 않았다. 도시는 컸다. 에도는 18세기 중엽 100만 명을 넘었고 오사카와 교토도 각각 40만 명을 넘었다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)", "Univ. of Oregon, 「Qing Dynasty」(https://pages.uoregon.edu/inaasim/Hist%20487/Spring%2006/Qing%20Dynasty.htm)", "SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)"]
-
-- id: ea-region-limited-ports-and-trade
-  unit: region
-  era: 청·에도 시기
-  from: 1680
-  to: 1840
-  topic: 생업·경제
-  title: 좁은 창구로 이어진 바깥 교역
-  text: "청은 17세기 말 남동 해안을 다시 열어 대외 무역을 되살렸고, 18세기 후반 무역량은 해마다 4퍼센트가량 늘었다. 차·비단·공산품을 수출하고 은을 들여왔으며, 상인 조합이 도시마다 퍼졌다. 일본은 에도 막부가 해외 왕래를 제한하는 쇄국 정책을 펴서 유럽 상인으로는 네덜란드인만 나가사키 데지마의 상관에서 교역하게 했고, 중국·조선과도 교역했다. 두 나라 모두 바깥과의 교역을 정해진 창구로 관리했다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)", "SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)"]
-
-- id: ea-qing-closed-estates-and-servile-status
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1644
-  to: 1840
-  topic: 신분·가족
-  title: 다섯 신분과 양민·천민의 구분
-  text: "청의 사회는 비교적 닫힌 다섯 신분으로 나뉘었다. 관리·소수의 귀족·지식인이 상층이었고, 일반 사람은 법으로 양민(사·농·공·상)과 천민으로 갈렸다. 천민은 노비·예속민, 연예 종사자, 관아의 하급 고용인으로 법적으로 평민보다 아래였다. 옹정제 때(1723~1735) 세습적인 예속 신분이 폐지되어 그런 처지의 사람들에게 신분이 오를 길이 열렸다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)", "Univ. of Oregon, 「Qing Dynasty」(https://pages.uoregon.edu/inaasim/Hist%20487/Spring%2006/Qing%20Dynasty.htm)"]
-
-- id: ea-qing-eight-banners-households
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1644
-  to: 1800
-  topic: 신분·가족
-  title: 팔기에 속한 사람들
-  text: "팔기는 누르하치가 여진 사회를 씨족 단위 너머로 묶으려고 만든 제도로, 1601년 네 기에서 1615년 여덟 기로 늘었다. 황제가 직접 거느리는 상삼기와 만주 왕공이 거느리는 하오기로 나뉘었고, 홍타이지가 몽골·한인의 기를 더했다. 기인에게는 주인의 호적에 올린 예속민도 딸려 있었다. 1644년 이후에는 항복한 명군으로 이루어진 녹영이 기병보다 세 배가량 많아졌고, 1754년 건륭제 때 한군 기인을 대거 내보내 만주 중심으로 바뀌었다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)"]
-
-- id: ea-qing-new-crops-and-migration
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1700
-  to: 1800
-  topic: 의식주
-  title: 땅콩·고구마·옥수수와 움직이는 사람들
-  text: "18세기 청에서는 땅콩·고구마·옥수수 같은 아메리카 작물이 퍼졌고, 동남아에서 들어온 새 벼 품종으로 쌀 생산도 크게 늘었다. 관청이 곡물값을 살피는 제도를 운영해 쌀값은 심한 급등 없이 천천히 올랐다. 이런 식량 덕에 1775년 무렵까지는 늘어난 인구를 먹일 수 있었으나 19세기에는 부양이 어려워졌다. 사람들의 이동도 전례 없이 많아, 일꾼과 상인이 제국 곳곳으로 퍼지고 일부는 동남아로 건너갔다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)", "Univ. of Oregon, 「Qing Dynasty」(https://pages.uoregon.edu/inaasim/Hist%20487/Spring%2006/Qing%20Dynasty.htm)"]
-
-- id: ea-qing-merchants-and-state
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1680
-  to: 1800
-  topic: 생업·경제
-  title: 상인 조합의 성장과 국가의 경계
-  text: "청의 도시에서는 상인 조합이 널리 퍼져 사회적·정치적 영향력도 갖게 되었다. 관청과 줄이 닿은 부유한 상인은 큰 재산을 모으고 문학·연극·예술을 후원했다. 청 조정은 큰 상인을 경계해 장사 허가를 제한하고 가난한 지역을 빼고는 새 광산을 대체로 금했다. 한편 세 부담은 낮추고 부역을 인두세로 바꾸어 그 돈으로 인부를 고용하게 했다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)"]
-
-- id: ea-qing-print-opera-and-book-purge
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1700
-  to: 1800
-  topic: 신앙·풍습
-  title: 책·연극·요리책, 그리고 금서
-  text: "청의 도시는 글을 읽는 사람이 많고 출판업이 번성해 문화 활동이 활발했다. 베이징 경극이 가장 권위 있는 연극이 되었고 지방극과 민간극도 사랑받았다. 요리책이 나와 요리가 예술로 대접받았고 여성이 시를 짓는 일도 늘었다. 한편 조정은 1774~1789년에 만주 통치를 비판하거나 풍속을 해친다고 본 책을 거두어 중국 책 2천 종가량이 사라졌다."
-  heritage: []
-  sources: ["SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)", "Univ. of Oregon, 「Qing Dynasty」(https://pages.uoregon.edu/inaasim/Hist%20487/Spring%2006/Qing%20Dynasty.htm)"]
-
-- id: ea-qing-sacred-edict-moral-teaching
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1681
-  to: 1800
-  topic: 신앙·풍습
-  title: 성유 열여섯 조목으로 가르친 도덕
-  text: "1681년 강희제 때 윤리 규범 열여섯 조목을 담은 『성유(聖諭)』를 반포해 모든 사람이 공부하게 했다. 건륭제 때(1736~1796)에는 한문·만주어·몽골어로 간행했다. 강희제는 중국 문화와 티베트 불교를 후원해 지식인층과 만주 지배층의 지지를 얻으려 했고, 만주인과 한인이 어울려 사는 것을 이상으로 삼았지만 이는 때로 심하게 흔들렸다."
-  heritage: []
-  sources: ["Univ. of Oregon, 「Qing Dynasty」(https://pages.uoregon.edu/inaasim/Hist%20487/Spring%2006/Qing%20Dynasty.htm)"]
-
-- id: ea-qing-tea-silver-and-opium
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청
-  from: 1700
-  to: 1840
-  topic: 생업·경제
-  title: 차를 팔고 은을 받던 무역
-  text: "청은 차·비단·도자기를 수출했고 서양과의 무역에서 큰 흑자를 거두어 은이 흘러들었다. 1800년 무렵 차는 다른 수출품을 크게 앞질렀고, 영국은 차 약 2300만 파운드를 은으로 사 갔다. 건륭제는 영국의 통상 요구를 물리치며 영국산 모직이 필요 없다고 했다. 그러나 아편 밀수가 늘어 은이 거꾸로 빠져나갔고, 1800년에 아편 수입을 금했지만 밀수는 그치지 않았다."
-  heritage: []
-  sources: ["Univ. of Oregon, 「Qing Dynasty」(https://pages.uoregon.edu/inaasim/Hist%20487/Spring%2006/Qing%20Dynasty.htm)", "SUNY World History, 「27.1.2 Society Under the Qing」(https://courses.lumenlearning.com/suny-worldhistory/chapter/27-1-2-society-under-the-qing/)"]
-
-- id: ea-japan-edo-four-divisions-and-farmers
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1640
-  to: 1840
-  topic: 신분·가족
-  title: 사농공상의 틀과 인구 대부분인 농민
-  text: "에도 막부는 유교의 영향을 받아 무사·농민·장인·상인의 사농공상 순서로 사회를 나누었다. 무사가 맨 위이고 상인이 맨 아래인 것은 재산이 아니라 도덕적 깨끗함을 기준으로 삼은 때문이다. 이 틀에 들지 않는 병사·성직자·서비스 직종도 많았고, 법적 최소 단위는 개인이 아니라 집(가족)이었다. 농민은 인구의 80퍼센트 안팎(80~85퍼센트)을 차지했다."
-  heritage: []
-  sources: ["SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)", "History Skills, 「What was life like in Edo Period Japan?」(https://www.historyskills.com/classroom/year-8/edo-period-daily-life/)"]
-
-- id: ea-japan-edo-outcaste-communities
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1640
-  to: 1840
-  topic: 신분·가족
-  title: 에타·히닌, 사농공상 바깥의 사람들
-  text: "에도 막부는 17세기에 에타와 히닌에 대한 차별을 법으로 굳혔다. 에타는 신분이 세습되어 가죽 일, 사찰 관리, 화장, 도축 등을 맡았고, 히닌은 보통 벌로 신분이 떨어진 사람으로 불안정한 노동이나 연예에 종사했다. 이들은 정해진 구역에서 따로 살며 복장 규제를 받았고, 직접 보수 대신 주민에게서 구걸하거나 거두어 갈 '권리'를 받았다. 인구의 2퍼센트가량이었고 후기에는 부유해진 이도 나왔다."
-  heritage: []
-  sources: ["Burakumin: History and Cultural Relations, everyculture.com(https://www.everyculture.com/East-Southeast-Asia/Burakumin-History-and-Cultural-Relations.html)", "History Skills, 「What was life like in Edo Period Japan?」(https://www.historyskills.com/classroom/year-8/edo-period-daily-life/)"]
-
-- id: ea-japan-edo-sankin-kotai-consumer-city
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1640
-  to: 1840
-  topic: 생업·경제
-  title: 참근교대가 만든 소비 도시 에도
-  text: "에도 막부는 다이묘가 격년으로 에도에 머물도록 하는 참근교대를 법으로 정했고, 번은 에도와 영지 두 곳의 살림을 꾸려야 했다. 다이묘와 가신이 에도로 모이면서 에도는 거대한 소비 도시가 되어 18세기에는 인구가 100만 명 안팎에 이르렀다. 다이묘에게 군사 지원이나 공사 부담을 지우는 일도 잦아 번의 재력이 빠지고 막부를 위협하기 어려워졌다."
-  heritage: []
-  sources: ["SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)", "「江戸」, spaceshipearth.jp(https://spaceshipearth.jp/edo/)"]
-
-- id: ea-japan-edo-rice-economy-and-credit
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1640
-  to: 1840
-  topic: 생업·경제
-  title: 쌀을 바탕으로 한 경제와 상인의 신용
-  text: "에도 시대에는 인구의 80퍼센트가량이 쌀농사로 살았고, 다이묘는 수확의 40퍼센트가량을 쌀로 거두었다. 거둔 쌀은 에도와 오사카의 큰 쌀 시장에서 팔렸다. 쌀 생산은 꾸준히 늘었는데 인구는 안정되어 살림이 나아졌고, 상인 조합과 어음 같은 신용 수단, 공통 화폐, 커지는 신용 시장이 거래를 뒷받침했다."
-  heritage: []
-  sources: ["SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)"]
-
-- id: ea-japan-edo-nagaya-tenements
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1700
-  to: 1840
-  topic: 의식주
-  title: 에도 서민의 나가야
-  text: "에도 서민 대부분은 여러 집이 이어진 나가야에 살았다. 뒷골목 나가야의 한 칸은 너비 약 2.7미터, 깊이 약 3.6미터로, 흙바닥을 빼면 다다미 4.5장 남짓이었고 2~4명이 살았다. 우물과 변소는 이웃과 함께 썼고, 인분은 근처 농가에 팔려 그 수입이 집주인에게 돌아갔다. 목조 건물이 많아 불이 잦았고(에도의 꽃이라 불림) 서민은 집을 사려 하지 않았다."
-  heritage: []
-  sources: ["「江戸」, spaceshipearth.jp(https://spaceshipearth.jp/edo/)", "History Skills, 「What was life like in Edo Period Japan?」(https://www.historyskills.com/classroom/year-8/edo-period-daily-life/)"]
-
-- id: ea-japan-edo-white-rice-and-street-food
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1700
-  to: 1840
-  topic: 의식주
-  title: 흰쌀밥의 도시와 길거리 음식
-  text: "기본 밥상은 밥·된장국·반찬 하나(일즙일채)였다. 에도는 정미한 흰쌀을 먹는 '쌀 먹는 도시'로, 끼니는 에도 시대 중기에 하루 두 끼에서 세 끼로 바뀌었다. 정미한 쌀에는 비타민 B1이 적어 각기병이 퍼져 '에도 병'이라 불렸지만 잡곡을 먹는 농촌에서는 드물었다. 독신 남성이 많은 도시에는 초밥·튀김·메밀국수·장어구이를 파는 노점이 번성했다."
-  heritage: []
-  sources: ["「江戸」, spaceshipearth.jp(https://spaceshipearth.jp/edo/)"]
-
-- id: ea-japan-edo-temple-certification-danka
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1640
-  to: 1840
-  topic: 신앙·풍습
-  title: 절에 매인 가구, 데라우케와 단가
-  text: "모든 가구는 소속 사찰을 정하고 그 절에서 그리스도교 신자가 아니라는 증명서(데라우케)를 받아야 했다. 시마바라의 난 뒤 금교령이 강화되며 자리 잡았고, 1640년 종교 감찰 기관이 세워졌으며 1665년에는 모든 종파의 절에 적용되는 규정이 나왔다. 해마다 장부로 종교와 인구를 확인했고 여행·이사·혼인·고용에도 이 증명서가 필요했다. 장례와 추선 법회는 소속 절에서 치렀고 절을 바꾸기는 사실상 어려웠다."
-  heritage: []
-  sources: ["「Tokugawa Household Registration: The Terauke System」, ehipassa.com(https://ehipassa.com/Volume-3-A-History-of-Buddhist-Transformation/13-Japans-Simplifying-Revolution/02-Tokugawa-Household-Registration-The-Terauke-System)"]
-
-- id: ea-japan-edo-festivals-and-townsman-culture
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1700
-  to: 1840
-  topic: 신앙·풍습
-  title: 마을 축제와 조닌 문화
-  text: "촌락에서는 해마다 음악과 춤, 종교 행사가 있는 축제를 열었고, 봄에는 벚꽃놀이로 농사철의 짬을 즐겼다. 에도에서는 계절마다 꽃수레와 노점, 행렬이 거리를 메웠다. 경제력이 커진 도시 상공인(조닌)이 가부키·우키요에·하이카이·라쿠고 같은 대중문화를 이끌었다."
-  heritage: []
-  sources: ["History Skills, 「What was life like in Edo Period Japan?」(https://www.historyskills.com/classroom/year-8/edo-period-daily-life/)", "「江戸」, spaceshipearth.jp(https://spaceshipearth.jp/edo/)"]
-
-- id: ea-japan-edo-terakoya-literacy
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1700
-  to: 1840
-  topic: 신분·가족
-  title: 데라코야와 글을 읽는 서민
-  text: "무사의 자제는 번의 학교(한코)에서 유교 경전·서예·무예를 익혔다. 서민의 아이들은 절의 서당격인 데라코야에서 읽기·쓰기·셈을 배웠고, 교재로 농사 안내서나 상인의 장부를 쓰기도 했다. 데라코야는 17세기 초에 시작해 상인 계층이 커지며 인기를 얻었고 에도·오사카는 물론 농어촌에도 있었다. 에도 후기에는 남자의 40~50퍼센트, 여자의 15~20퍼센트가 대체로 기초적인 수준에서 읽고 쓸 수 있었다고 추정한다."
-  heritage: []
-  sources: ["History Skills, 「What was life like in Edo Period Japan?」(https://www.historyskills.com/classroom/year-8/edo-period-daily-life/)", "SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)"]
-
-- id: ea-japan-edo-forest-protection
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 에도 시대
-  from: 1650
-  to: 1840
-  topic: 생업·경제
-  title: 숲을 지키고 가꾼 막부
-  text: "건축·조선·땔감 수요로 숲이 줄어 화재·홍수·토양 침식이 늘었다. 1666년 무렵부터 막부는 벌목을 제한하고 나무 심기를 장려했으며, 숲의 목재는 쇼군과 다이묘만 쓰도록 허가할 수 있었다. 18세기에 이르면 일본에는 조림과 인공림에 관한 자세한 지식이 쌓여 있었다."
-  heritage: []
-  sources: ["SUNY World History, 「From the Edo Period to Meiji Restoration」(https://courses.lumenlearning.com/suny-worldhistory/wp-json/pressbooks/v2/chapters/2738)"]
 # ── 본 조사 ea-modern (2026-12-06) ──
-- id: ea-modern-new-women-treaty-cities
-  unit: region
-  era: 근대
-  from: 1920
-  to: 1937
-  topic: 신분·가족
-  title: 도시의 새 여성, 상하이의 치파오와 도쿄의 모가
-  text: "1920~30년대 동아시아 대도시에서는 짧은 머리를 하고 거리에 나서는 젊은 여성이 눈에 띄는 새 도시 풍속이 되었다. 일본에서는 짧은 머리·짧은 치마로 외출과 사교를 즐기는 이들을 '모가(모던 걸)'라 불렀고, 상하이에서는 치파오를 입고 단발을 한 여성이 늘어 유교의 효 규범과 부딪쳤다. 두 자료가 보여 주는 것은 모두 대도시의 모습이다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 12.5절(https://openstax.org/books/world-history-volume-2/pages/12-5-resistance-civil-rights-and-democracy)", "National Geographic 편집부, 'How the Opium Wars Shaped Old Shanghai'(https://www.nationalgeographic.com/history/article/old-shanghai-opium-wars)"]
-
-- id: ea-qing-opium-trade
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청 말
-  from: 1820
-  to: 1860
-  topic: 생업·경제
-  title: 아편 중독과 은의 유출
-  text: "청은 1729년 아편 수입을 금했지만 영국 동인도회사가 인도에서 생산을 늘려 몰래 들여와, 19세기 초 해마다 약 4,500상자이던 밀수는 1839년에 4만 상자를 넘었다. 1838년 중독자는 400만~1,200만 명으로 추정된다. 1839년 임칙서가 광저우에서 약 2만 상자를 몰수해 바다에 버린 일이 제1차 아편전쟁(1839~1842)의 계기가 되었고, 제2차 아편전쟁 뒤의 베이징 조약(1860)으로 아편 무역은 합법화되었다."
-  heritage: []
-  sources: ["ASCCC OERI, 『Modern World History: New Perspectives』 6.3 China and Japan(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History:_New_Perspectives_(OERI)/06:_Imperialism_-_1800-1900/6.03:_China_and_Japan)", "Lumen Learning, 'The Last Chinese Dynasty'(https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-last-chinese-dynasty/)"]
-
-- id: ea-qing-treaty-ports
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청 말
-  from: 1842
-  to: 1911
-  topic: 생업·경제
-  title: 조약항과 외국인 거류지
-  text: "1842년 난징 조약으로 광저우·상하이·닝보·푸저우·샤먼이 열리고 홍콩이 영국에 넘어갔으며, 1844년 프랑스·미국과의 조약으로 이 항구에서 교회를 세우고 선교사를 보낼 권리도 인정되었다. 1900년 무렵 개방 항구는 90여 곳, 드나드는 서양 상인·외교관·선교사는 30만 명이 넘었다. 어촌이던 상하이는 영국·프랑스·미국과 뒤에 일본이 자치 조계를 세우면서 대도시로 커졌다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 9.1절(https://openstax.org/books/world-history-volume-2/pages/9-1-the-second-industrial-revolution)", "ASCCC OERI, 『Modern World History: New Perspectives』 6.3(Humanities LibreTexts)", "National Geographic 편집부, 'How the Opium Wars Shaped Old Shanghai'(https://www.nationalgeographic.com/history/article/old-shanghai-opium-wars)"]
-
-- id: ea-qing-footbinding-reform
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청 말
-  from: 1874
-  to: 1911
-  topic: 신분·가족
-  title: 전족과 반전족 운동
-  text: "전족은 어머니가 대개 네 살에서 여덟 살 무렵의 딸 발을 천으로 감아 엄지발가락 말고는 발바닥 안쪽으로 꺾어 두는 풍습으로, 송대 이후 상류층에서 명대에 대중화되어 농민층까지 퍼졌고 좋은 혼인의 조건처럼 여겨졌다. 19세기 말 선교사와 개혁가들이 비판했고, 1894년 캉유웨이가 광저우에서 불전족회를 시작했으며, 1902년 서태후가 반전족 칙령을 내렸지만 자발에 맡긴 것이었다. 1911년 중화민국이 전면 금지했으나 일부 지역에서는 1949년 무렵까지 이어졌다."
-  heritage: []
-  sources: ["Alice Myers, 'Footbinding Develops in Chinese Society'(EBSCO Research Starters, 2022, https://ebsco.com/research-starters/history/footbinding-develops-chinese-society)"]
-
-- id: ea-qing-exam-abolition-new-schools
-  unit: country
-  entity: qing
-  modern: [중화인민공화국]
-  era: 청 말
-  from: 1901
-  to: 1911
-  topic: 신분·가족
-  title: 과거제 폐지와 신식 교육
-  text: "1898년 백일유신이 서태후의 정변으로 뒤집힌 뒤에도, 의화단 사건 끝의 1901년부터 청 조정은 신정(新政)이라는 개혁을 밀고 나갔다. 신정은 서구식 교육과 군·경찰 개편, 세제 개혁을 아울렀고, 1905년에는 과거제가 폐지되었다."
-  heritage: []
-  sources: ["Lumen Learning, 'The Last Chinese Dynasty'(https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-last-chinese-dynasty/)"]
-
-- id: ea-roc-may-fourth-women-magazine
-  unit: country
-  entity: roc
-  modern: [중화인민공화국, 중화민국]
-  era: 중화민국
-  from: 1919
-  to: 1937
-  topic: 신분·가족
-  title: 5·4 이후의 여성과 여성 잡지
-  text: "1919년 5·4 운동과 이어진 중국 페미니즘은 여성이 개인 재산을 법적으로 가질 권리를 얻는 데 힘을 보탰다. 1930년대의 주간 여성 잡지 『영롱(玲瓏)』은 서양 문화의 영향이 드러나는 지면으로 큰 인기를 끌었다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 12.5절(https://openstax.org/books/world-history-volume-2/pages/12-5-resistance-civil-rights-and-democracy)", "Ann Kordas 외, 같은 책 12.1절(https://openstax.org/books/world-history-volume-2/pages/12-1-recovering-from-world-war-i)"]
-
-- id: ea-roc-war-farms-women
-  unit: country
-  entity: roc
-  modern: [중화인민공화국, 중화민국]
-  era: 중화민국
-  from: 1937
-  to: 1945
-  topic: 신분·가족
-  title: 전쟁에 무너진 농촌과 여성 피해
-  text: "1930년대 일본의 침략으로 중국의 농업 경제는 심하게 무너졌고 전쟁 동안에도 나아지지 않았다. 일본군이 주둔한 곳에서는 강제 매춘과 성노예 제도가 퍼져 중국·한국 등에서 최대 40만 명의 여성이 피해를 입은 것으로 추정되며, 이 경험이 중국공산당이 장려한 항일 활동에 많은 중국 여성이 뛰어든 계기가 되었다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 13.3절(https://openstax.org/books/world-history-volume-2/pages/13-3-keeping-the-home-fires-burning)"]
-
-- id: ea-japan-meiji-status-schools
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 메이지 시대
-  from: 1869
-  to: 1900
-  topic: 신분·가족
-  title: 신분제 폐지와 공교육
-  text: "1869년 다이묘가 영지를 천황에게 돌려주고 사무라이는 국가에 고용된 신분이 되었으며, 1870년대에 정부가 신분 차별을 공식 폐지하자 사무라이는 칼을 차는 특권을 잃고 녹봉에도 1873년부터 세금이 매겨졌다. 봉건제가 없어져 농민은 토지를 소유하고 팔 수 있게 되었고, 도시로 나가 공장에서 일할 길이 열렸다. 1872년 공교육 체계가 도입되어 1900년 무렵 남자아이는 거의 모두, 여자아이도 그에 가깝게 학교에 다녔다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 9.1절(https://openstax.org/books/world-history-volume-2/pages/9-1-the-second-industrial-revolution)"]
-
-- id: ea-japan-meiji-land-tax
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 메이지 시대
-  from: 1873
-  to: 1890
-  topic: 생업·경제
-  title: 지조 개정과 농촌의 빚
-  text: "1873년 지조 개정으로 정부 재정 수입은 안정되었지만, 세금 부담이 농촌에 무겁게 얹혀 광범한 부채와 불만을 낳았다. 같은 시기 농민은 토지 소유권을 얻어 땅을 사고팔 수 있게 되었다."
-  heritage: []
-  sources: ["Russel Tarr, 'Meiji Japan > Peasant Unrest and Economic Hardship'(ActiveHistory, https://www.activehistory.co.uk/updates/key-stage/ib-history/meiji-japan-peasant-unrest-and-economic-hardship/)", "Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 9.1절"]
-
-- id: ea-japan-meiji-bunmei-kaika
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 메이지 시대
-  from: 1870
-  to: 1890
-  topic: 의식주
-  title: 문명개화의 도시 풍경
-  text: "1870년 철도 공사가 시작되어 1872년 도쿄와 요코하마를 잇는 철도가 열렸고, 도쿄·요코하마에는 석조·벽돌 서양식 건물과 가로등, 전신선이 들어섰다. 1880년대 중반부터 천황은 서양식 군복을, 황후는 1886년부터 유럽식 드레스를 입고 나서 상류층의 '높은 사회'는 서구화된 생활과 거의 같은 뜻이 되었다. 이런 모습은 우키요에에 많이 그려졌지만 주로 도시와 상류층 이야기였다."
-  heritage: []
-  sources: ["MIT Visualizing Cultures, 'Throwing Off Asia I', 'Civilization & Enlightenment'(https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html)", "Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 9.1절"]
-
-- id: ea-japan-meiji-mill-women
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 메이지 시대
-  from: 1872
-  to: 1912
-  topic: 생업·경제
-  title: 방적·제사 공장의 젊은 여성들
-  text: "집에서 실을 잣고 천을 짜던 젊은 여성들이 서양식 방적·직조 기계를 쓰는 대규모 공장에 동원되었다. 일본 방직 노동자는 대부분 미혼 여성과 십 대 소녀였고, 오사카 같은 곳에서 공장이 소유한 기숙사에 살았으며, 오사카 학생들은 석탄 연기 때문에 자기 도시를 '연기의 도시'라고 배웠다. 정부 지원이 두터웠던 광업·조선과 달리 방적업의 기계는 주로 수입했다."
-  heritage: []
-  sources: ["MIT Visualizing Cultures, 'Throwing Off Asia I', 'Civilization & Enlightenment'(https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html)", "Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 10.2절(https://openstax.org/books/world-history-volume-2/pages/10-2-life-in-the-industrial-city) 및 9.1절"]
-
-- id: ea-japan-meiji-tokyo-tenement
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 메이지 시대
-  from: 1890
-  to: 1912
-  topic: 의식주
-  title: 도쿄의 좁은 셋방과 백화점
-  text: "1901년 도쿄의 비숙련 노동자인 심부름꾼은 아내와 십 대 자녀 둘과 함께 약 9제곱미터 방 하나에서 살았고, 더 가난한 이들은 공동 숙소에서 바닥 한 칸을 하룻밤씩 빌렸으며 침구는 따로 돈을 내야 했고 빈대와 이가 들끓었다. 한편 미쓰코시·마쓰자카야 같은 도쿄 백화점은 집 안에서 신을 벗는 일본의 관습과 달리 신을 신은 채 들어가게 해 새 소비 풍속을 열었다. 도쿄와 교토에는 무료 도서관도 있었다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 10.2절(https://openstax.org/books/world-history-volume-2/pages/10-2-life-in-the-industrial-city)"]
-
-- id: ea-japan-taisho-unions-rice-riots
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 다이쇼 시대
-  from: 1912
-  to: 1926
-  topic: 생업·경제
-  title: 노동조합의 성장과 쌀 소동
-  text: "다이쇼 시대(1912~1926)에는 자유주의와 민주적 분위기 속에서 1910년대 노동조합 수가 세 배 넘게 늘었고, 여성도 처음으로 노동조합과 정치 활동에 참여했다. 1918년에는 쌀값 문제로 수만 명이 정부가 시장가에 쌀을 내놓지 못하는 데 항의하는 쌀 소동이 일어났다. 1923년 관동 대지진 이후에는 계엄령 아래 급진주의자 탄압이 강해졌다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 12.5절(https://openstax.org/books/world-history-volume-2/pages/12-5-resistance-civil-rights-and-democracy)"]
-
-- id: ea-japan-taisho-moga
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 다이쇼 시대
-  from: 1920
-  to: 1935
-  topic: 의식주
-  title: 모가의 단발과 짧은 치마
-  text: "다이쇼 말에서 쇼와 초에 걸쳐 도시의 '신여성'을 일본에서는 '모가(모던 걸)'라 불렀다. 모가는 짧은 머리와 짧은 치마, 외출과 사교로 새 생활 방식을 보였다. 여성 단체들은 정치 참여를 주장했고 여성이 정치 집회에 참석하는 것은 법적으로 허용되었지만, 여성 참정권은 제2차 세계 대전 뒤에야 실현되었다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 12.5절(https://openstax.org/books/world-history-volume-2/pages/12-5-resistance-civil-rights-and-democracy)"]
-
-- id: ea-japan-showa-radio-film
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 쇼와 시대 전기
-  from: 1925
-  to: 1937
-  topic: 신앙·풍습
-  title: 라디오와 영화로 모이는 대중문화
-  text: "1920년대 중반 라디오 방송이 시작되어 연속극·추리극·서부극과 뉴스, 스포츠 중계가 인기를 끌었다. 영화는 1920년대에 제작 방식이 바뀌어 노동조합의 성장을 비추는 좌파적 작품과 사무라이 영화가 함께 만들어졌다. 1930년대에는 영화와 라디오를 통해 여러 지역 사람들이 같은 이야기를 함께 즐기는 대중문화가 자리 잡았다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 12.5절(https://openstax.org/books/world-history-volume-2/pages/12-5-resistance-civil-rights-and-democracy)"]
-
-- id: ea-japan-showa-wartime-food-bombing
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 쇼와 시대 전기
-  from: 1941
-  to: 1945
-  topic: 의식주
-  title: 전시의 식량난과 공습
-  text: "전쟁 말기 일본에서는 식량 부족이 극심해 1944년에는 하루 쌀 약 8온스(약 227그램)로 버텼다. 술집 영업시간은 줄었지만 영화관은 계속 열렸고, 대중국 전쟁을 다룬 선전 영화가 1937년부터 나왔다. 미군 폭격이 일본 도시 69곳을 파괴했고, 1945년 3월 도쿄 공습으로 8만~10만 명이 숨지고 100만 명이 집을 잃었다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 13.3절(https://openstax.org/books/world-history-volume-2/pages/13-3-keeping-the-home-fires-burning)"]
-
-- id: ea-japan-showa-wartime-family
-  unit: country
-  entity: japan
-  modern: [일본]
-  era: 쇼와 시대 전기
-  from: 1940
-  to: 1945
-  topic: 신분·가족
-  title: 전시의 출산 장려와 여성 동원
-  text: "1940년 국민우생법은 우생학적 목적 밖의 낙태와 불임 시술을 금지했고, 여성은 일찍 결혼해 자녀를 많이 낳도록 권장받고 보상을 받았다. 1943년부터는 18~25세 여성이 노동력으로 징집되었다."
-  heritage: []
-  sources: ["Ann Kordas 외, 『World History Volume 2, from 1400』(OpenStax, 2022), 13.3절(https://openstax.org/books/world-history-volume-2/pages/13-3-keeping-the-home-fires-burning)"]
 # ── 본 조사 ea-contemporary (2026-12-06) ──
 - id: ea-contemporary-land-reform-class
   unit: country
@@ -4001,16 +1822,6 @@
   text: "일본에서는 3세대 가구 비율이 1970년 19%에서 1983년 15%로 줄고 부부만 사는 가구와 노인 1인 가구가 늘었다. 그래도 1986년 조사에서 60% 넘는 사람이 노부모는 자녀 가운데 한 명과 함께 살아야 한다고 답했다. 중국 도시에서는 집이 모자라 신혼부부가 부모와 함께 사는 일이 흔했고, 건강한 조부모가 어린 아이를 돌보는 일이 직장 탁아소 못지않게 큰 몫을 했다."
   heritage: []
   sources: ["Library of Congress, Japan: A Country Study (1994), 'Family' (https://countrystudies.us/japan/69.htm)", "Library of Congress, China: A Country Study (1987), 'Families and Marriage' (https://countrystudies.us/china/56.htm)"]
-- id: ea-contemporary-state-and-religion
-  unit: region
-  era: 현대
-  from: 1945
-  to: 1989
-  topic: 신앙·풍습
-  title: 국가의 종교 통제와 1980년대의 완화
-  text: "사회주의 체제의 몽골과 중국에서는 사원과 의례가 크게 위축되었다. 몽골은 1938년 남은 사원을 해산해 1970년대 초에는 울란바토르의 간단 사원만 기능했고, 중국은 1966~67년 홍위병이 사원·신상·가정의 조상 위패까지 부수어 공적 의례가 10년가량 멈추었다. 대만에서도 국민당 정부가 1968년 '민간 제사 절약' 지침을 내리는 등 1960~70년대에 사묘 신앙을 억제하다가 1980년대에 정책이 바뀌었다. 중국도 1978년 뒤 일정한 한도 안에서 종교 활동을 허용했다."
-  heritage: []
-  sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Buddhism' (https://countrystudies.us/mongolia/47.htm)", "Library of Congress, China: A Country Study (1987), 'Religion' (https://countrystudies.us/china/61.htm)", "Encyclopedia.com, 'Taiwanese Religions' (https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/taiwanese-religions)"]
 - id: ea-contemporary-japan-lifetime-employment
   unit: country
   entity: japan
@@ -4179,27 +1990,551 @@
   text: "20세기 초 외몽골에는 583개 사원이 있었고 1920년대에는 승려가 남성 인구의 약 3분의 1이었다. 1930년대 중반 탄압을 거쳐 1938년 남은 사원이 해산되어 건물은 관청이나 학교가 되었다. 1970년대 초에는 울란바토르의 간단 사원(승려 약 100명)만 기능했지만, 노인들의 참배와 집 안의 불상, 일상 언어의 불교 표현 속에 신앙은 이어졌다. 1979·1982년 달라이 라마가 방문했다."
   heritage: []
   sources: ["Library of Congress, Mongolia: A Country Study (1989), 'Buddhism' (https://countrystudies.us/mongolia/47.htm)"]
-- id: ea-contemporary-mongolia-privatization
-  unit: country
-  entity: mongolia
-  modern: [몽골]
-  era: 현대 몽골
-  from: 1991
-  to: 2003
-  topic: 생업·경제
-  title: 가축 사유화와 드주드
-  text: "1991년 네그델이 사유화되면서 가축은 다시 가족 중심의 이동 목축으로 돌아가 1998년 12월에는 가축의 95% 넘게 개인 소유였다. 그때 목축 가구는 83,600가구, 가구당 평균 약 170마리였고, 50마리가 빈곤선이라는 보고도 있다. 목초지 이용권은 정식으로 나뉘지 않아 겨울·봄 야영지가 다툼거리가 되었다. 1999~2001년 가뭄과 혹한(드주드)으로 해마다 수백만 마리가 죽었다."
+- id: ea-hanbando-bronze-settlement-dwelling
+  unit: area
+  modern:
+    - 대한민국
+    - 조선민주주의인민공화국
+  area: 한반도
+  era: 청동기 시대
+  from: -1200
+  to: -400
+  topic: 의식주
+  title: 청동기 마을과 집의 변화
+  text: 청동기 시대 마을과 집은 시기에 따라 크게 달랐다. 이른 시기(기원전 12~9세기 무렵)에는 강변 충적대지에 마을이 서고, 길이 15m·면적 150㎡ 넘는 긴 장방형 집에서 여러 세대가 화덕을 함께 쓰며 20명 넘게 살 수 있었다. 기원전 9~8세기 무렵 이후에는 원형·방형의 작은 집에 소가족이 사는 형태가 중심이 되었다. 울산 검단리·진주 대평리·춘천 중도 같은 큰 마을은 수백 채 규모에 환호를 둘렀고, 후기에는 갈등이 늘어 언덕 위에 깊은 고리 도랑을 두른 방어 마을이 생겼다.
   heritage: []
-  sources: ["FAO, 'Mongolia' country pasture/forage profile, 'Livestock sector' (http://www.fao.org/4/y8344e/y8344e0e.htm)"]
+  sources:
+    - 한국민족문화대백과사전, 「청동기시대」, 이청규 집필(https://encykorea.aks.ac.kr/Article/E0056357)
+    - 위키백과(영어), Mumun pottery period(https://en.wikipedia.org/wiki/Mumun_pottery_period)
+- id: ea-hanbando-bronze-rice-dryfield
+  unit: area
+  modern:
+    - 대한민국
+    - 조선민주주의인민공화국
+  area: 한반도
+  era: 청동기 시대
+  from: -1000
+  to: -400
+  topic: 생업·경제
+  title: 논과 밭을 일군 농사
+  text: 청동기 시대 한반도 사람들은 논보다 밭을 넓게 일구었다. 진주 대평리·평거동에서는 이랑과 고랑을 낸 넓은 밭터가 드러났고, 대평리 밭은 수천 ㎡에서 3만 ㎡ 남짓으로 짐작된다. 벼는 이때 본격적으로 자리 잡았지만 조·피·수수나 밀·보리·콩과 나란히 기르던 작물의 하나였고, 논의 흔적은 기원전 8~6세기 무렵인 중기에 분명해져 논산 마전리·울산 무거동 등에서 둑과 물 모으는 시설을 갖춘 작은 논이 나왔다. 그물추와 석촉, 함정 시설은 물고기와 짐승을 잡는 일도 생계의 한 축이었음을 일러 준다.
+  heritage: []
+  sources:
+    - 한국민족문화대백과사전, 「청동기시대」, 이청규 집필(https://encykorea.aks.ac.kr/Article/E0056357)
+    - 위키백과(영어), Mumun pottery period(https://en.wikipedia.org/wiki/Mumun_pottery_period)
+- id: ea-silla-golpum-status
+  unit: country
+  entity: silla
+  modern:
+    - 대한민국
+    - 조선민주주의인민공화국
+  era: 통일 신라
+  from: 676
+  to: 935
+  topic: 신분·가족
+  title: 골품제와 두품의 삶
+  text: 통일 신라에서 골품은 관등 승진의 상한만이 아니라 집 크기·옷 색·수레까지 제한했다. 진평왕 무렵 성골·진골과 6~1두품, 모두 8등급으로 자리 잡았고 7세기 중반 성골이 사라졌다. 승진 상한은 진골 이벌찬, 6두품 아찬, 5두품 대나마, 4두품 대사였으며, 통일 뒤 3~1두품의 구분은 흐려져 평민과 같게 취급되었다. 부모 둘 다 진골이어야 진골이었기에 설총은 어머니가 진골 공주였어도 아버지 원효의 낮은 신분을 물려받았다.
+  heritage: []
+  sources:
+    - 국사편찬위원회 우리역사넷, 고등학교 국사 「사회 구조와 사회 생활」(위키문헌 전재, https://ko.wikisource.org/wiki/%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90_%EA%B5%AD%EC%82%AC_(7%EC%B0%A8_%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95)/%E2%85%A4._%EC%82%AC%ED%9A%8C_%EA%B5%AC%EC%A1%B0%EC%99%80_%EC%82%AC%ED%9A%8C_%EC%83%9D%ED%99%9C)
+    - 위키백과(영어), Bone-rank system(https://en.wikipedia.org/wiki/Bone-rank_system)
+- id: ea-silla-farmer-status
+  unit: country
+  entity: silla
+  modern:
+    - 대한민국
+  era: 통일 신라
+  from: 722
+  to: 935
+  topic: 신분·가족
+  title: 평민 농민과 마을 우두머리, 노비
+  text: 통일 신라는 마을 크기·인구·소와 말·특산물을 조사해 민정문서에 적었고 보고는 마을 우두머리가 맡았다. 평민은 대부분 자유민인 농민이었으나 조세와 징발 노동에 시달렸는데, 신라 말에는 귀족·사원의 대토지가 늘고 세금을 안 내는 그 땅 탓에 농민이 더 많은 조세를 졌다. 땅을 잃은 농민은 소작농이 되거나 떠돌고, 화전을 일구거나 노비로 떨어졌다. 9세기 말 진성여왕 때 조세 독촉이 심해지자 상주 원종·애노의 난을 시작으로 봉기가 전국으로 번졌다.
+  heritage: []
+  sources:
+    - 국사편찬위원회 우리역사넷, 고등학교 국사 「사회 구조와 사회 생활」(위키문헌 전재, https://ko.wikisource.org/wiki/%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90_%EA%B5%AD%EC%82%AC_(7%EC%B0%A8_%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95)/%E2%85%A4._%EC%82%AC%ED%9A%8C_%EA%B5%AC%EC%A1%B0%EC%99%80_%EC%82%AC%ED%9A%8C_%EC%83%9D%ED%99%9C)
+    - 위키백과(영어), Unified Silla(https://en.wikipedia.org/wiki/Unified_Silla)
+- id: ea-balhae-ruling-and-commoners
+  unit: country
+  entity: balhae
+  modern:
+    - 중화인민공화국
+    - 러시아
+    - 조선민주주의인민공화국
+  era: 발해
+  from: 698
+  to: 926
+  topic: 신분·가족
+  title: 대씨·고씨 지배층과 말갈 주민
+  text: 발해는 698년 대조영이 진으로 세웠다가 713년 당이 발해군왕에 책봉한 뒤 발해로 불렸다. 지배층은 왕족 대씨와 귀족 고씨 등 대부분 고구려계로 주요 관직을 차지하고 노비와 예속민을 거느렸으며, 727~728년 일본에 간 사신은 고구려 옛 땅을 되찾고 부여의 전통을 이었다고 말했다. 주민 다수는 말갈인이었고 일부는 지배층이 되거나 자기 촌락 우두머리로 행정을 도왔다. 9세기 중엽 5경 15부 62주로 행정을 갖췄으나 926년 거란에 멸망했고, 지배층 상당수는 고려로 갔다.
+  heritage: []
+  sources:
+    - 국사편찬위원회 우리역사넷 고등학교 국사 「사회 구조와 사회 생활」(위키문헌, https://ko.wikisource.org/wiki/%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90_%EA%B5%AD%EC%82%AC_(7%EC%B0%A8_%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95)/%E2%85%A4._%EC%82%AC%ED%9A%8C_%EA%B5%AC%EC%A1%B0%EC%99%80_%EC%82%AC%ED%9A%8C_%EC%83%9D%ED%99%9C)
+    - 위키백과(영어), Parhae(https://en.wikipedia.org/wiki/Parhae)
+- id: ea-qin-forced-labor-roads-wall
+  unit: country
+  entity: qin
+  modern:
+    - 중화인민공화국
+  era: 진
+  from: -220
+  to: -207
+  topic: 생업·경제
+  title: 장성과 능 공사에 끌려간 징발 노동
+  text: 진의 징발 노동은 장성과 능 공사에 두루 쓰였는데, 장성은 기원전 214년께 북쪽 국경의 기존 성벽들을 고쳐 하나의 체계로 이은 것으로 수많은 노동자가 동원되었다. 시황제 능 공사에는 사마천이 전국에서 약 70만 명이라 적었고(전승), 기술자와 죄수, 세금 대신 일하는 빚진 사람이 39년 동안 일했다. 샨런 유적에서는 죄수들이 집단 무덤에 아무렇게나 묻혔고 일부는 쇠 발고랑을 찬 채였으며 식단 분석으로 옛 초나라 지역 출신으로 추정된다. 먼 곳까지 끌려가는 부역의 고통이 시황제 사후 반란의 배경이 되어 기원전 206년 유방이 수도에 입성했다.
+  heritage: []
+  sources:
+    - Eberhard, A History of China, 1950, 5장 The Ch'in Dynasty(구텐베르크)(https://www.gutenberg.org/files/17695/17695-h/17695-h.htm)
+    - Ma 외, Tracing the locality of prisoners and workers at the Mausoleum of Qin Shi Huang, Scientific Reports 2016(CC BY)(https://pmc.ncbi.nlm.nih.gov/articles/PMC4890548/)
+- id: ea-yayoi-weaving-pottery-clothes
+  unit: area
+  modern:
+    - 일본
+  area: 일본 열도 서부(규슈 북부 등)
+  era: 야요이 시대
+  from: -200
+  to: 250
+  topic: 의식주
+  title: 모시·삼·명주로 짠 천과 가락바퀴
+  text: 야요이 사람들은 천을 짜고 사는 정착 농촌 마을을 이뤘고, 일본 직물은 야요이 초기에 한반도에서 방적·직조 기술이 벼·기장 농사와 함께 들어온 뒤 나타났다. 삼은 조몬 초기부터 작게 재배했고 모시풀과 명주도 야요이 유적에서 알려진다. 가락바퀴는 흙·돌·나무·뼈로 만든 대부분 장식 없는 납작한 원반이었고, 카라코카기·토로 등에서 나무 베틀 부품이, 요시노가리에서 가락바퀴 6점 이상과 삼과 명주로 짠 천 조각 11점이 나왔다.
+  heritage: []
+  sources:
+    - Whitman 외, Tracing population movements in ancient East Asia through the linguistics and archaeology of textile production, Evolutionary Human Sciences 2020(CC BY)(https://pmc.ncbi.nlm.nih.gov/articles/PMC10427276/)
+    - "미 의회도서관, Japan: A Country Study, 1992(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ja/japancountrystud00dola/japancountrystud00dola_djvu.txt)"
+- id: ea-region-monks-translating-sutras
+  unit: region
+  era: 위진남북조 시기
+  from: 310
+  to: 409
+  topic: 신앙·풍습
+  title: 절을 세우고 경전을 옮긴 승려들
+  text: 경전을 한문으로 옮기는 일은 구마라습이 가장 크게 이뤘는데, 구자 출신인 그는 후진 요흥의 청으로 장안에 머물며 불전 300여 권을 번역했다. 제자가 3천에 이르렀고 그중 도생·승조·도융·승예를 습문 4철이라 불렀다. 그에 앞서 같은 구자 출신 불도징이 310년 뤄양에 와 후조 석륵의 군사·민정 고문이 되었고 석호에게도 스승으로 섬겨졌다. 불도징은 약 30년 동안 절 853곳을 세웠고 문하생이 1만에 가까웠다고 전하며, 348~349년 세상을 떠난 뒤 제자 도안이 중국 불교를 세우는 데 큰 역할을 했다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)
+    - 위키백과(영어), Fotu Cheng(https://en.wikipedia.org/wiki/Fotu_Cheng)
+- id: ea-region-cave-temples-donors
+  unit: region
+  era: 위진남북조 시기
+  from: 366
+  to: 534
+  topic: 신앙·풍습
+  title: 바위를 파서 만든 절과 시주
+  text: 사람들은 절벽의 바위를 파서 부처를 모시는 굴을 만들었고, 굴마다 시주한 이들의 이름이 남았다. 둔황 막고굴은 366년 승려 낙준이 파기 시작했다고 전하며 이후 약 천 년 동안 굴이 늘었다. 윈강은 평성 서쪽 사암 절벽에 460년대부터 굴을 열었으나 494년 천도로 황실 후원이 끝나 525년경 멈추었고, 이어 뤄양 룽먼에서 493년경부터 굴을 열어 선무제는 부모를 위해 굴을 팠다. 룽먼에는 시주자가 이름과 소원을 새긴 조상기 같은 비석·명문이 약 2,500점 전한다.
+  heritage:
+    - wh-1039
+    - wh-1003
+    - wh-440
+  sources:
+    - 글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)
+    - 위키백과(영어), Yungang Grottoes(https://en.wikipedia.org/wiki/Yungang_Grottoes)
+    - 위키백과(영어), Longmen Grottoes(https://en.wikipedia.org/wiki/Longmen_Grottoes)
+    - 위키백과(영어), Mogao Caves(https://en.wikipedia.org/wiki/Mogao_Caves)
+- id: ea-region-daoist-churches
+  unit: region
+  era: 위진남북조 시기
+  from: 220
+  to: 534
+  topic: 신앙·풍습
+  title: 오두미도에서 국가 종교가 된 도교
+  text: 도교는 병을 기도로 고치던 민간 신앙 집단에서 출발해 나라의 종교로 올라섰다. 후한의 장릉이 촉에서 세운 오두미도는 신도에게 쌀 다섯 말가량을 받아 그렇게 불렸고, 한중의 신도 국가는 24구역으로 나눠 호적까지 갖췄으나 215년 조조에게 병합되어 신도가 각지로 흩어졌다. 동진의 갈홍은 『포박자』로 신선술을 이론화했고, 북위의 구겸지는 423년 천사 칭호를 받아 태무제 아래 도교를 국교로 정비했다. 그가 재상 최호와 446년 폐불을 이끌었지만 문성제가 즉위하자 불교는 되살아났다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)
+    - 위키백과(영어), Way of the Five Pecks of Rice(https://en.wikipedia.org/wiki/Way_of_the_Five_Pecks_of_Rice)
+    - 위키백과(영어), Kou Qianzhi(https://en.wikipedia.org/wiki/Kou_Qianzhi)
+- id: ea-region-pure-talk-calligraphy-landscape
+  unit: region
+  era: 위진남북조 시기
+  from: 220
+  to: 420
+  topic: 신앙·풍습
+  title: 청담, 서예, 산수와 전원의 시
+  text: 혼란한 시대의 지식인들은 세상의 명분과 예법을 멀리하고 말과 글, 자연으로 마음을 달랬다. 위·진의 지식인은 명리와 예교를 멀리한 채 노장과 불교를 논하는 청담을 즐겼고 동진 귀족에게 이는 필수 교양이었으며, 죽림칠현의 대숲 모임은 전설에 가까워 실제로 모였다는 증거가 희박하다. 도연명(365~427)은 405년 현령을 그만두며 「귀거래사」를 짓고 농사를 지으며 은거해 전원시의 대표가 되었고, 줄 없는 거문고를 두고 즐겼다고 전한다. 사영운(385~433)은 산수시의 길을 열었고 왕희지는 해서·행서·초서를 예술 경지로 완성했다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)
+    - 위키백과(영어), Tao Yuanming(https://en.wikipedia.org/wiki/Tao_Yuanming)
+- id: ea-eastern-jin-registers-land-census
+  unit: country
+  entity: eastern-jin
+  modern:
+    - 중화인민공화국
+  era: 동진
+  from: 317
+  to: 420
+  topic: 신분·가족
+  title: 백적과 황적, 호적으로 갈린 신분
+  text: 동진에서는 호적이 곧 신분이어서, 남하한 북방 명족은 세금·부역이 면제되는 백적에, 원래 강남 주민은 의무를 지는 황적에 올랐다. 311년 영가의 난으로 뤄양이 함락되고 317년 사마예가 건업에서 즉위하며 동진이 시작되었고, 정치는 왕·사·환·유씨 같은 이주 명문이 좌우해 '왕과 마가 천하를 함께한다'는 말이 돌았다. 호족의 탈세를 막고 정부 수입을 늘리려 토단법으로 임시 거주자를 현 거주지 호적에 편입했는데, 364년 환온(경술 토단)과 413년 유유(의희 토단)가 시행했다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)
+    - 위키백과(영어), Jin dynasty (266–420)(https://en.wikipedia.org/wiki/Jin_dynasty_(266%E2%80%93420))
+- id: ea-liang-emperor-wu-buddhism-jiankang
+  unit: country
+  entity: liang
+  modern:
+    - 중화인민공화국
+  era: 양
+  from: 502
+  to: 557
+  topic: 신앙·풍습
+  title: 양 무제와 불교의 도시 건강
+  text: 양 무제는 재위 502~549년 동안 학술을 장려한 열렬한 불교 신자였고, 그의 수도 건강은 불교를 중심으로 크게 번영했다. 무제는 짐승 도살을 금하고 조상 제사를 채식으로 바꾸려 했으며, 그가 절에 몸을 바치면 신하들이 거액을 시주해 '속량'하는 일이 되풀이되었다. 그러나 후경의 난(548~549년경)으로 명문 귀족이 많이 멸족하고 수도는 황야로 변했으며, 포위 속 약탈로 시민이 대량으로 굶어 죽었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Emperor Wu of Liang(https://en.wikipedia.org/wiki/Emperor_Wu_of_Liang)
+    - 위키백과(영어), Hou Jing(https://en.wikipedia.org/wiki/Hou_Jing)
+    - 위키문헌, 글로벌 세계 대백과사전 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)
+- id: ea-northern-wei-equal-field-allotment
+  unit: country
+  entity: northern-wei
+  modern:
+    - 중화인민공화국
+  era: 북위
+  from: 485
+  to: 534
+  topic: 생업·경제
+  title: 균전제, 나라가 나누어 준 밭
+  text: 북위의 농민은 나라가 나누어 준 밭을 부쳤다. 485년(태화 9년) 효문제가 풍태후의 후원 아래 삼장제와 함께 균전제를 시행했는데, 땅을 국가 소유로 보고 나눠 겸병을 막으며 농민을 땅에 묶어 세수를 확보하려는 뜻이었다. 여자·노비·소도 급전 대상이었고 소를 가진 집은 땅을 더 받았으며, 노전 80묘(상속 불가)와 상전 20묘(상속 가능)를 합쳐 100묘라는 설명이 있으나 몫은 자료마다 다르다. 제도는 780년 당 덕종 때 공식 폐지되었고 환수·재분배가 실제로 얼마나 이뤄졌는지는 불분명하다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)
+    - 위키백과(영어), Equal-field system(https://en.wikipedia.org/wiki/Equal-field_system)
+- id: ea-northern-wei-sinicization-tuoba
+  unit: country
+  entity: northern-wei
+  modern:
+    - 중화인민공화국
+  era: 북위
+  from: 490
+  to: 534
+  topic: 신분·가족
+  title: 중국식으로 바뀐 선비 사회와 북변 여섯 진의 폭동
+  text: 효문제는 490년 풍태후가 죽자 친정을 시작해 494년 평성에서 뤄양으로 천도하며 선비 사회를 중국식으로 바꾸었다. 탁발씨 성을 원씨로 고치고 부족 제도를 없앴으며 언어와 복장도 중국식으로 하게 했고 종실과 한인 명족의 혼인을 권했다. 뤄양에서는 서쪽에 선비 왕족, 동쪽에 한인 관료, 남쪽에 외국 사절이 모여 살았다. 그러나 선비 고유의 기풍이 약해지고 북변에 남은 이들이 황실과 멀어져 북변 여섯 진에서 폭동이 일어났고, 534년 북위는 동위와 서위로 갈라졌다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)
+    - PLoS One(2025) 북위 뤄양의 공간 배치와 사회 계층 연구, 『낙양가람기』 분석(https://pmc.ncbi.nlm.nih.gov/articles/PMC12064038)
+    - 위키백과(영어), Northern Wei(https://en.wikipedia.org/wiki/Northern_Wei)
+- id: ea-northern-wei-qimin-yaoshu-kitchen
+  unit: country
+  entity: northern-wei
+  modern:
+    - 중화인민공화국
+  era: 북위
+  from: 500
+  to: 549
+  topic: 의식주
+  title: 『제민요술』에 담긴 화북 농가의 살림
+  text: 화북 농가의 살림은 가사협의 『제민요술』에 자세히 남았다. 북위 고양 태수였던 그가 532~549년경(533~544년으로 좁혀 보기도 함) 완성한 이 책은 10권 92장에 앞선 책을 약 160~200종 인용한 현존 최고(最古)의 온전한 중국 종합 농서다. 곡물·채소·과수 재배와 가축 사육은 물론 술·장 양조와 가공을 거쳐 280가지 조리법까지 다룬다. 『범승지서』『사민월령』 같은 한·진 시대 농서는 사라졌지만 이 책의 인용으로 그 농사 모습을 알 수 있고, 건지 농법의 틀은 동아시아 농경 문화의 기준이 되었다.
+  heritage: []
+  sources:
+    - 글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)
+    - 위키백과(영어), Qimin yaoshu(https://en.wikipedia.org/wiki/Qimin_yaoshu)
+- id: ea-northern-wei-luoyang-wards
+  unit: country
+  entity: northern-wei
+  modern:
+    - 중화인민공화국
+  era: 북위
+  from: 494
+  to: 534
+  topic: 의식주
+  title: 뤄양의 리와 거주 구역
+  text: 494년 천도 뒤 뤄양은 궁성·안쪽 성·바깥 성의 3단 구조로 자랐고, 사는 곳은 신분에 따라 나뉘었다. 서쪽 바깥 성에는 선비 왕족, 동쪽에는 한인 관료가 살았고 평민은 동서에 고루 흩어졌으며, 남쪽에는 사절 숙소와 외국인 구역이 있었다. 사절 숙소 구역에는 115개국 사절이 머물렀다고 기록되고, 가장 큰 리인 건양리에는 2,000여 호가 모여 살았다. 중심축을 따라 황제, 관료, 평민, 외국인 순으로 공간이 이어진다는 해석도 있으나, 『낙양가람기』가 왕족·관료의 거처 위주라 평민 주택은 거의 전하지 않는다.
+  heritage: []
+  sources:
+    - PLoS One(2025) 북위 뤄양의 공간 배치와 사회 계층 연구, 『낙양가람기』(양현지, 547년) 분석(https://pmc.ncbi.nlm.nih.gov/articles/PMC12064038)
+    - 글로벌 세계 대백과사전, 「북아시아 민족의 중국 침입과 남북조 대립」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/북아시아_민족의_중국_침입과_남북조_대립)
+    - 위키백과(영어), Northern Wei(https://en.wikipedia.org/wiki/Northern_Wei)
+- id: ea-northern-wei-luoyang-monasteries
+  unit: country
+  entity: northern-wei
+  modern:
+    - 중화인민공화국
+  era: 북위
+  from: 494
+  to: 534
+  topic: 신앙·풍습
+  title: 뤄양 도성 안의 절
+  text: 뤄양의 절은 신분에 따라 자리가 달랐다. 도성 중심축 주변과 성문 가까이에 모인 절은 선비 왕족과 한인 관료가 세운 것이 많았고 평민이 세운 절은 중심에서 먼 바깥 성 동서에 흩어졌는데, 516년 호 태후의 명으로 세운 영녕사는 왕궁 앞 길가에 있어 황제와 태후가 찾았다. 양현지는 북위가 망한 뒤 547년 『낙양가람기』를 지어 사찰의 위치와 사건을 적었다. 천도 뒤에는 남쪽 룽먼에도 석굴이 열렸고 선무제는 부모를 위한 굴을 팠다.
+  heritage: []
+  sources:
+    - PLoS One(2025) 북위 뤄양의 공간 배치와 사회 계층 연구, 『낙양가람기』(양현지, 547년) 분석(https://pmc.ncbi.nlm.nih.gov/articles/PMC12064038)
+    - 글로벌 세계 대백과사전, 「육조시대의 문화」(https://ko.wikisource.org/wiki/글로벌_세계_대백과사전/세계사/중세_유럽과_아시아/중세_유럽의_성립/육조시대의_문화)
+    - 위키백과(영어), Longmen Grottoes(https://en.wikipedia.org/wiki/Longmen_Grottoes)
+- id: ea-yamato-paddies-irrigation
+  unit: area
+  modern:
+    - 일본
+  area: 야마토 정권 지역(일본 긴키 일대)
+  era: 고분 시대
+  from: 300
+  to: 600
+  topic: 생업·경제
+  title: 논벼농사와 직업 집단으로 조직된 고분 시대 사람들
+  text: 고분 시대 일본 사람 대부분은 농민이었고, 어부·직조공·도공·장인·무기 제작자·제사 전문가는 직업 집단으로 조직되었다. 물을 대는 논벼농사는 앞 시대 야요이부터 있었고 일본은 물이 넉넉해 대규모 치수 공사 없이도 지방 정치가 자랐다. 관개·양잠·직조 기술은 옛 기록에 이주민이 들여온 것으로 나오며, 하타 씨가 양잠과 일부 직조를 도입했다. 야마토 조정은 씨족을 눌러 가며 농경지를 차지해 커 갔고, 7세기 중엽에는 농경지가 중앙 정책을 따르는 상당한 공공 영역으로 불어났다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Kofun period(https://en.wikipedia.org/wiki/Kofun_period)
+    - 미국 의회도서관, Japan Country Studies ‘Kofun and Asuka Periods’(https://www.loc.gov/item/91029874/)
+    - 미국 의회도서관, Japan Country Studies ‘Ancient Cultures’(https://www.loc.gov/item/91029874/)
+- id: ea-yamato-keyhole-tombs-haniwa
+  unit: area
+  modern:
+    - 일본
+  area: 야마토 정권 지역(일본 긴키 일대)
+  era: 고분 시대
+  from: 300
+  to: 600
+  topic: 신앙·풍습
+  title: 열쇠구멍 무덤과 하니와
+  text: 고분 시대(약 250~600년) 일본 곳곳에는 앞은 네모 뒤는 둥근 일본 고유의 열쇠구멍 무덤이 솟았고, 해자를 두른 것도 있었다. 무덤에는 말·닭·새·부채·물고기·집·무기·방패·양산·베개와 남녀 인물을 흙으로 빚은 하니와를 늘어놓았으며, 하니와가 나온 무덤만도 수천 기에 이른다. 처음에는 지배층의 무덤이었으나 후기에는 평민용 무덤으로도 퍼졌다. 600년 무렵 야마토 엘리트의 대형 고분은 쓰이지 않게 되었는데 불교가 삶의 덧없음을 강조한 탓이라는 설명이 있고, 지방과 평민은 7세기 말까지 무덤을 이어 썼다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Kofun period(https://en.wikipedia.org/wiki/Kofun_period)
+    - 위키백과(영어), Haniwa(https://en.wikipedia.org/wiki/Haniwa)
+    - 미국 의회도서관, Japan Country Studies ‘Kofun and Asuka Periods’(https://www.loc.gov/item/91029874/)
+- id: ea-yamato-buddhism-end-of-tombs
+  unit: area
+  modern:
+    - 일본
+  area: 야마토 정권 지역(일본 긴키 일대)
+  era: 고분 시대
+  from: 538
+  to: 600
+  topic: 신앙·풍습
+  title: 불교의 전래와 무덤 짓기의 끝
+  text: 538년께 한반도에서 불교가 전해지면서(『일본서기』는 백제) 고분 시대는 아스카 시대로 넘어갔다. 킨메이 즉위(531년께) 무렵 뜨기 시작한 소가 씨는 불교와 중국식 통치·문화 모델 도입을 지지했고 나카토미·모노노베 씨는 반대했다. 정권을 쥔 소가노 우마코 아래 쇼토쿠 태자가 사찰을 짓고 유학생을 중국에 보내는 등 불교·유교식 개혁이 이어졌다. 큰 열쇠구멍 무덤이 사라진 까닭은 불교의 무상관 때문이라는 설명과 정치 체제의 큰 개편 때문이라는 추정이 함께 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Kofun period(https://en.wikipedia.org/wiki/Kofun_period)
+    - 미국 의회도서관, Japan Country Studies ‘Kofun and Asuka Periods’(https://www.loc.gov/item/91029874/)
+- id: ea-japan-nara-heijokyo-city
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 나라 시대
+  from: 710
+  to: 784
+  topic: 의식주
+  title: 장안을 본뜬 도시 헤이조쿄
+  text: 710년 천도한 헤이조쿄는 장안을 본떴으나 성벽은 없었다. 남북 약 3.7km, 폭 70여 m의 주작대로는 외국 사절이 지나도록 웅장하게 설계되었다. 중국·한반도·인도 상인이 드나들어 일본 최초의 국제 도시로 번성했지만, 인구는 최대 5만~10만에서 20만까지 자료마다 갈린다. 도로가 지방 관청과 이어져 징세는 규칙적이었고 동전은 만들었으나 수도 밖의 상업은 미미했다.
+  heritage:
+    - wh-870
+  sources:
+    - "미국 의회도서관 Country Studies, 「Japan: Nara and Heian Periods」(원문 loc.gov, 열람 사본 https://www.loc.gov/item/91029874/)"
+    - 위키백과(영어), Heijō-kyō(https://en.wikipedia.org/wiki/Heij%C5%8D-ky%C5%8D)
+    - 위키백과(영어), Nara period(https://en.wikipedia.org/wiki/Nara_period)
+- id: ea-japan-nara-state-buddhism
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 나라 시대
+  from: 710
+  to: 794
+  topic: 신앙·풍습
+  title: 나라에서 세운 절과 대불
+  text: 나라 시대 조정은 불교를 나라를 지키는 힘으로 삼아 절과 대불을 세웠다. 쇼무 천황은 스스로 '삼보(부처·법·승단)의 종'이라 칭하고 도다이지에 높이 16m 금동 대불(비로자나불)을 모셨는데, 이를 태양신과 같은 존재로 여겨 불교와 신토가 섞이기 시작했다. 710년 세운 수도 나라는 당 장안을 본뜬 일본 첫 도시로 인구가 약 20만 명(전국의 4~7%)이었다. 불교는 국교까지는 아니었으나 조정 영향이 커졌고, 쇼토쿠 여제와 승려 도쿄 사건 뒤 승려는 정치 직책에서, 여성은 황위에서 배제되었으며 수도는 784년 나가오카를 거쳐 794년 헤이안으로 옮겨 갔다.
+  heritage: []
+  sources:
+    - 위키백과, Nara period(https://en.wikipedia.org/wiki/Nara_period)
+    - 미국 의회도서관, Japan Country Studies ‘The Establishment of Buddhism’(https://www.loc.gov/item/91029874/)
+    - 미국 의회도서관, Japan Country Studies ‘Nara and Heian Periods’(https://www.loc.gov/item/91029874/)
+- id: ea-japan-nara-land-estates
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 나라 시대
+  from: 710
+  to: 794
+  topic: 생업·경제
+  title: 땅을 버리는 농민과 늘어나는 장원
+  text: 나라 시대 농민은 개간해도 땅을 지키기 어려워 떠돌았고 그 빈자리에 장원이 자랐다. 반전수수법에서는 개간한 땅이 국가에 몰수되어 새 땅을 일굴 유인이 없었고, 723년 삼세일신법과 743년 간전영년사재법이 개간지를 영구 사유로 인정했다. 세금이 오르고 분급 체제가 무너지자 땅을 잃거나 버린 이들이 떠돌았으며, 일부는 대토지 소유자의 사적 일꾼이 되어 공유지가 점차 장원으로 바뀌었다. 헤이안 시대 말에는 거의 모든 땅이 장원이 되었다.
+  heritage: []
+  sources:
+    - "미국 의회도서관 Country Studies, 「Japan: Nara and Heian Periods」(원문 loc.gov, 열람 사본 https://www.loc.gov/item/91029874/)"
+    - 위키백과(영어), Shōen(https://en.wikipedia.org/wiki/Sh%C5%8Den)
+    - 위키백과(영어), Nara period(https://en.wikipedia.org/wiki/Nara_period)
+- id: ea-japan-heian-court-nobles
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 헤이안 시대
+  from: 794
+  to: 907
+  topic: 신분·가족
+  title: 헤이안 천도와 궁정 귀족의 시대
+  text: 794년 간무 천황은 나라 북쪽 약 26km의 헤이안쿄로 도읍을 옮겼는데, 784년 먼저 옮겼던 나가오카에서 재난이 잇따랐기 때문이다. 헤이안쿄는 나라처럼 장안을 본뜨되 더 큰 규모였다. 9세기에는 후지와라 가문이 황실과 혼인으로 얽혀 섭정과 관백 자리를 차지하며 궁정 귀족의 시대를 열었다. 838년 견당사가 끊기자 중국 영향이 줄고 일본 고유 문화가 자랐다.
+  heritage: []
+  sources:
+    - "미국 의회도서관 Country Studies, 「Japan: Nara and Heian Periods」(원문 loc.gov, 열람 사본 https://www.loc.gov/item/91029874/)"
+    - 위키백과(영어), Heian period(https://en.wikipedia.org/wiki/Heian_period)
+- id: ea-mongol-steppe-herding-ger
+  unit: country
+  entity: mongol-empire
+  modern:
+    - 몽골
+    - 중화인민공화국
+  era: 몽골 제국
+  from: 1206
+  to: 1270
+  topic: 의식주
+  title: 초원의 가축과 이동식 천막
+  text: 몽골 초원 사람들은 가축을 따라 옮겨 다니며 둥근 이동 천막에서 살았다. 스텝과 산지 유목민의 전통 주거인 게르(유르트)는 가죽이나 펠트로 덮어 단열했고, 혼인하면 신랑 쪽 야영지가 신부 부부에게 새 게르를 마련해 주었다. 양은 젖·고기·털·가죽(옷과 천막감)·땔감 똥을 주는 대표 가축이었고 아이락(말젖 발효주)은 건강을 지키는 음료로 여겼으며, 겨울을 넘기기 어려운 가축은 늦가을에 잡아 말리거나 얼려 두었다. 몽골인은 전통적으로 고기보다 젖 음식을 많이 먹고 말고기는 먹지 않았으며, 수가 한정된 겨울 야영지는 물이 가깝고 폭풍을 피하되 바람이 눈을 쓸어 가는 곳이어야 해 소유가 분명했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Yurt(https://en.wikipedia.org/wiki/Yurt)
+    - 위키백과(영어), Airag(https://en.wikipedia.org/wiki/Airag)
+    - 미국 의회도서관, Mongolia Country Study ‘Pastoral Nomadism’(https://www.loc.gov/item/90006289/)
+    - 미국 의회도서관, Mongolia Country Study ‘Kinship, Family, and Marriage’(https://www.loc.gov/item/90006289/)
+- id: ea-mongol-steppe-shaman-belief
+  unit: country
+  entity: mongol-empire
+  modern:
+    - 몽골
+    - 중화인민공화국
+  era: 몽골 제국
+  from: 1206
+  to: 1270
+  topic: 신앙·풍습
+  title: 샤먼의 신앙과 종교의 자유를 준 칸
+  text: 11~12세기 몽골 초원 사람들은 대체로 정령 숭배자였고 샤먼이 일반 사람과 부족장에게 영적 인도를 해 주었다. 전통 몽골인은 '푸른 하늘'과 조상을 섬겼으며, 샤먼은 접신 상태에서 무수한 정령과 말을 주고받는 북아시아 샤머니즘을 따랐다. 칭기즈 칸은 자신은 샤머니즘을 믿었으나 신민에게 종교의 자유를 주었고 도교 도사 구처기를 아프가니스탄으로 불러 만났다. 불교는 신장 쪽에서 스며들었으나 영향이 아직 크지 않았고 네스토리우스파 기독교도 내륙 아시아에 들어와 있었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mongols(https://en.wikipedia.org/wiki/Mongols)
+    - 위키백과(영어), Mongol Empire(https://en.wikipedia.org/wiki/Mongol_Empire)
+    - 미국 의회도서관, Mongolia Country Study ‘Buddhism’(https://www.loc.gov/item/90006289/)
+    - 미국 의회도서관, Mongolia Country Study ‘Kitan and Jurchen’(https://www.loc.gov/item/90006289/)
+- id: ea-mongol-steppe-kin-ail-inheritance
+  unit: country
+  entity: mongol-empire
+  modern:
+    - 몽골
+    - 중화인민공화국
+  era: 몽골 제국
+  from: 1206
+  to: 1270
+  topic: 신분·가족
+  title: 천막을 따로 쓴 부부와 막내가 이은 가축·천막
+  text: 몽골 초원에서는 혼인한 부부마다 천막 하나를 따로 썼고, 아들은 혼인할 때 가축 무리의 몫을 받아 나갔으며 대개 아들 하나(흔히 막내)가 부모의 천막과 가축 무리를 이어받았다. 전통 몽골인은 아버지에서 아들로 혈통을 잇는 부계 집안이었고 딸은 다른 집안으로 시집갔다. 어른이 된 아들과 형제는 같은 야영지에서 가까이 지내며 협력했고 원하면 다른 야영지로 옮길 수 있었다. 혼례는 두 집안의 계약이어서 신랑 집은 가축으로 신부값을 내고 신부 집은 장신구·옷·살림 혼수를 마련해 많은 친척을 먹였다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mongols(https://en.wikipedia.org/wiki/Mongols)
+    - 미국 의회도서관, Mongolia Country Study ‘Kinship, Family, and Marriage’(https://www.loc.gov/item/90006289/)
+- id: ea-japan-kamakura-warrior-women-inheritance
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 가마쿠라 시대
+  from: 1185
+  to: 1333
+  topic: 신분·가족
+  title: 땅을 물려받던 무사 가문의 여성
+  text: 가마쿠라 초기 무사 가문에서는 딸도 아들만큼 재산을 물려받았다고 도노무라 히토미는 설명한다. 다만 정해진 비율은 없어서 후계자가 아닌 아들보다 적게 받는 예도 있었다. 와키타 하루코에 따르면 총령(소료) 제도는 본령 대부분을 총령에게 주면서도 아들딸에게 재산을 고르게 나눴다. 1232년 어성패식목(조에이 식목)은 무사의 첫 법전으로 가신과 수호·지두의 의무, 땅 다툼 해결, 상속 규칙을 간결하게 밝혔고 이 법은 600년 넘게 효력을 유지했다.
+  heritage: []
+  sources:
+    - 위키백과, Goseibai Shikimoku(https://en.wikipedia.org/wiki/Goseibai_Shikimoku)
+    - 위키백과, Kamakura period(https://en.wikipedia.org/wiki/Kamakura_period)
+    - 미국 의회도서관, Japan Country Studies ‘Kamakura and Muromachi Periods’(https://www.loc.gov/item/91029874/)
+- id: ea-japan-muromachi-za-markets
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 무로마치 시대
+  from: 1336
+  to: 1573
+  topic: 생업·경제
+  title: 동업 조직 좌와 옮겨 간 상업
+  text: 경제가 발달하고 교역 이익을 지키려는 욕구가 커지자 상인과 장인이 동업 조직인 좌를 만들었는데, 이들은 신사·절·귀족 가문의 보호를 받았다. 교토에서 누룩 양조는 기타노 신사, 기름 상인은 엔랴쿠지, 금박공은 고노에 가문 산하에 있었다. 농촌 좌는 지역 부농의 연합이었고 대도시 좌는 업종별 조직이었으며, 긴자는 은 좌에서 유래했다. 군대 이동이 잦아 운송과 세관 통행세 수입이 늘자 이를 피해 상업이 교토 일대와 세토 내해로 옮겨 갔고, 무로마치 말에는 좌가 독립해 가격 조작과 독점으로 기울었다.
+  heritage: []
+  sources:
+    - Wikipedia, Za (guilds)(https://en.wikipedia.org/wiki/Za_(guilds))
+    - Wikipedia, Muromachi period(https://en.wikipedia.org/wiki/Muromachi_period)
+    - "Library of Congress(Federal Research Division), Japan: A Country Study(https://www.loc.gov/item/91029874/)"
+- id: ea-japan-ming-tribute-trade
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 무로마치 시대
+  from: 1401
+  to: 1573
+  topic: 생업·경제
+  title: 명과 오간 물품
+  text: 무로마치의 요시미쓰는 왜구를 없애고 관계를 개선하길 바라 명과 조공 관계를 맺었고, 이 관계는 약 반세기 이어졌다. 명이 왜구 진압에 협조해 달라며 먼저 교류를 다시 열자고 했던 터였다. 일본은 서한에서 스스로를 '일본 국왕'의 신하라 칭했지만, 명은 이를 조공으로, 일본은 이익 나는 교역으로 받아들여 서로 보는 눈이 달랐다. 배에는 중국에서 들여오는 비단·자기·책·동전과, 일본이 내보내는 목재·유황·구리 원석·칼·접부채가 실렸다.
+  heritage: []
+  sources:
+    - Wikipedia, Muromachi period(https://en.wikipedia.org/wiki/Muromachi_period)
+    - "Library of Congress(Federal Research Division), Japan: A Country Study(https://www.loc.gov/item/91029874/)"
+- id: ea-japan-muromachi-villages-ikki
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 무로마치 시대
+  from: 1336
+  to: 1573
+  topic: 신분·가족
+  title: 마을의 계층과 잇키
+  text: 오닌의 난 뒤 중앙의 통제가 거의 사라지자 농민은 영주에게, 무사는 상급 영주에게 맞서는 하극상의 풍조가 퍼졌고, 큰 영주를 뒤엎은 무사 출신 새 소영주가 등장했다. 전쟁 피로와 사회 불안 속에서 농민·장인·상인은 마을 전체가 봉기를 조직하는 잇키를 일으켰다. 가가에서는 정토진종 신도의 잇키가 한 지방을 오래 독립 상태로 유지했다. 무로마치 후기에는 좌도 독립해 이득을 좇았고 새 동업 조직이 옛 독점 좌와 경쟁했다.
+  heritage: []
+  sources:
+    - Wikipedia, Sengoku period(https://en.wikipedia.org/wiki/Sengoku_period)
+    - Wikipedia, Za (guilds)(https://en.wikipedia.org/wiki/Za_(guilds))
+    - Wikipedia, Muromachi period(https://en.wikipedia.org/wiki/Muromachi_period)
+    - "Library of Congress(Federal Research Division), Japan: A Country Study(https://www.loc.gov/item/91029874/)"
+- id: ea-japan-sengoku-daimyo-domains
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 센고쿠 시대
+  from: 1467
+  to: 1573
+  topic: 신분·가족
+  title: 센고쿠 다이묘의 영국과 성하마을
+  text: 오닌의 난 뒤 영지는 작고 다스리기 쉬운 지방 영국으로 재편되었고, 장원이 사라지자 새 다이묘가 땅을 직접 지배하며 농민은 보호받는 대가로 종속되었다. 다이묘는 방어를 강화한 성하마을을 세우고 토지 조사·도로 정비·광산 개발을 했다. 가법(가훈)은 실무 행정과 의무·행동 규칙을 강조했고 엄격한 혼인 규칙으로 위협적인 동맹을 막았다. 1543년 포르투갈인이 규슈에 닿아 머스킷 같은 화기가 들어오자 보병 비중이 커져 싸움이 더 치명적으로 변했다.
+  heritage: []
+  sources:
+    - Wikipedia, Muromachi period(https://en.wikipedia.org/wiki/Muromachi_period)
+    - Wikipedia, Sengoku period(https://en.wikipedia.org/wiki/Sengoku_period)
+    - "Library of Congress(Federal Research Division), Japan: A Country Study(https://www.loc.gov/item/91029874/)"
+- id: ea-japan-taisho-unions-rice-riots
+  unit: country
+  entity: japan
+  modern:
+    - 일본
+  era: 다이쇼 시대
+  from: 1912
+  to: 1926
+  topic: 생업·경제
+  title: 쌀 소동과 평민 총리 하라 내각
+  text: 전후 인플레이션과 쌀값 급등, 정부의 무대응이 쌀 소동의 원인이었고, 그 결과 데라우치 내각이 총사퇴하고 1918년 최초의 평민 총리 하라 다카시가 취임했다. 하라 내각은 인플레이션·전후 경제 조정·외래 사상 유입·노동운동 같은 문제에 부딪혔다. 1919~1920년에는 학생·교수·기자가 노조의 뒷받침으로 보통선거를 요구하며 크지만 질서 있는 시위를 벌였다. 1925년 치안유지법은 서구 대중문화 유입과 좌익·선거권 확대에 대한 두려움 속에 정치 체제 변경을 금지했다.
+  heritage: []
+  sources:
+    - Wikipedia, Rice riots of 1918(https://en.wikipedia.org/wiki/Rice_riots_of_1918)
+    - Wikipedia, Taishō era(https://en.wikipedia.org/wiki/Taish%C5%8D_era)
+    - "Library of Congress(Federal Research Division), Japan: A Country Study(https://www.loc.gov/item/91029874/)"
 - id: ea-contemporary-taiwan-temple-religion
   unit: country
   entity: roc
-  modern: [중화민국]
+  modern:
+    - 중화민국
   era: 중화민국 타이완 시기
   from: 1949
   to: 2001
   topic: 신앙·풍습
-  title: 사묘와 마을 축제
-  text: "타이완에서는 사묘를 중심으로 한 공동체 신앙이 가장 널리 퍼져 있어, 입문 의식 없이 태어난 곳에서 이어지므로 신자 수를 정확히 셀 수 없다. 토지공은 거의 모든 마을에 사당이 있고, 마쭈는 바다의 여신에서 강력한 수호신이 되었으며 왕야는 본래 역병신이었다. 도교 도사가 지내는 제의(자오)가 마을 축제에서 열린다. 국민당 정부는 1960~70년대 사묘 신앙을 억제했으나 1980년대에 방침이 바뀌어 사묘가 도서관·복지·문화 사업까지 맡게 되었다."
+  title: 타이완 이주민의 사묘와 신앙
+  text: 혈연 뿌리를 잃은 타이완 이주민에게 사묘는 연대의 구심점이자 갈등의 원인이었고, 본토 출신지와 이어져 있었다. 청대 이주민은 본토에서 모셔 온 신상과 향화로 초가 같은 곳에서 시작해 사묘로 키웠다. 개척지라 도교·불교 교단 세력은 약해, 민간 사묘에서는 정일도 도사·법사·동기가 의례를 맡았고 왕야 신앙이 있었으며 마쭈는 푸젠 메이저우섬 출신 바다 여신이다. 청대에 지어진 룽산쓰(불교 사원)와 바오안궁(도교 사원)은 일본 통치기의 시련을 불교·도교 혼합 꼴로 견뎌 지금도 인기가 높다.
   heritage: []
-  sources: ["Encyclopedia.com, 'Taiwanese Religions' (https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/taiwanese-religions)"]
+  sources:
+    - Wikipedia, Religion in Taiwan(https://en.wikipedia.org/wiki/Religion_in_Taiwan)
+    - Wikipedia, Mazu(https://en.wikipedia.org/wiki/Mazu)
+    - Morris Wu, Cultural Resource Management of Taipei's Indigenous Folk Temples, Bulletin of the Indo-Pacific Prehistory Association(https://journals.lib.washington.edu/index.php/BIPPA/article/view/11991/10616)

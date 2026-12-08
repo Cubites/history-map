@@ -1,579 +1,6 @@
 # ── 본 조사 oc-colonial (2026-12-06) ──
-- id: oc-nsw-convict-assignment
-  unit: country
-  entity: new-south-wales
-  modern: [오스트레일리아]
-  era: 죄수 식민지 시대
-  from: 1788
-  to: 1842
-  topic: 생업·경제
-  title: 관청 작업대와 민간 배정 죄수
-  text: "뉴사우스웨일스에 도착한 죄수는 관청 작업에 쓰이거나 군 장교·정착민에게 배정되었다. 초기에는 관청이 죄수를 부려 땅을 일구고 길·다리·건물을 지었으며, 식민지가 커지자 배정 제도가 퍼졌다. 주인은 일거리가 있음을 보이고 먹을 것과 입을 것을 대야 했고, 일은 대체로 본래 직업에 맞춰졌지만 직조공·재단사는 막일꾼이나 하인이 되기도 했다. 도망 전력이 있는 식민지 출신 죄수는 다리를 쇠사슬로 묶인 채 쇠사슬 작업대에서 일했고, 1828년부터는 기술 있는 죄수가 대북로의 다리 건설대에 배치되었다."
-  heritage: [wh-1306]
-  sources:
-    - "뉴사우스웨일스 주립도서관, Convict work assignments(https://guides.sl.nsw.gov.au/life-in-the-colony/work_assignments)"
-    - "오스트레일리아 국립도서관, Convict assignment(https://www.library.gov.au/research/family-history/family-history-research-guide/convicts-research-guide/convict-assignment)"
-- id: oc-nsw-female-factory
-  unit: country
-  entity: new-south-wales
-  modern: [오스트레일리아]
-  era: 죄수 식민지 시대
-  from: 1804
-  to: 1842
-  topic: 신분·가족
-  title: 여성 죄수와 파라마타 여성 공장
-  text: "도착한 여성 죄수는 주인에게 배정되거나 여성 공장으로 보내졌다. 파라마타의 여성 공장은 1804년에 세워졌고 1821년에 더 큰 병영 건물로 바뀌었는데, 노역장이자 감옥이며 갓 도착한 여성과 아이들이 머무는 수용소였다. 여성들은 실을 잣고 양모를 빗는 일을 했고 돌을 깨는 중노동을 하는 경우도 있었다."
-  heritage: []
-  sources:
-    - "뉴사우스웨일스 주립도서관, Convict work assignments(https://guides.sl.nsw.gov.au/life-in-the-colony/work_assignments)"
-    - "오스트레일리아 국립도서관, Convict assignment(https://www.library.gov.au/research/family-history/family-history-research-guide/convicts-research-guide/convict-assignment)"
-- id: oc-nsw-ticket-of-leave
-  unit: country
-  entity: new-south-wales
-  modern: [오스트레일리아]
-  era: 죄수 식민지 시대
-  from: 1788
-  to: 1842
-  topic: 신분·가족
-  title: 가석방 허가증으로 얻는 제한된 자유
-  text: "품행이 좋은 죄수는 형기를 다 채우지 않고 가석방 허가증을 받아 재산을 모으거나 자기 일로 돈을 벌 수 있었다. 허가증은 예배에 나가지 않는 등 조건을 어기면 취소되었다. 허가증 소지자만 일터·가족·시장에 가기 위한 이동 증서를 받을 수 있었고, 배우자나 가족에게 배정되도록 해 주는 면제증도 있었다."
-  heritage: []
-  sources:
-    - "뉴사우스웨일스 주립도서관, Convict work assignments(https://guides.sl.nsw.gov.au/life-in-the-colony/work_assignments)"
-    - "오스트레일리아 국립도서관, Convict assignment(https://www.library.gov.au/research/family-history/family-history-research-guide/convicts-research-guide/convict-assignment)"
-- id: oc-queensland-native-police
-  unit: area
-  area: "퀸즐랜드 변경(오스트레일리아 북동부)"
-  modern: [오스트레일리아]
-  era: 식민지 시대
-  from: 1849
-  to: 1929
-  topic: 신분·가족
-  title: 목축 변경의 충돌과 원주민 경찰대
-  text: "목장주·정착민이 땅을 넓히면서 퀸즐랜드에서는 원래 땅 주인들과 충돌이 이어졌다. 퀸즐랜드 정부의 주된 무력은 1849년부터 1920년대까지 운영된 원주민 경찰대였는데, 백인 장교 아래 원주민과 토러스 해협 섬 출신 대원으로 짜였고 멀리 떨어진 공동체에서 강제로 모집된 경우가 많았다. 대원은 적은 급여와 배급, 총, 제복, 말을 받았고 달아나는 이도 많았다. 희생자 수는 알려지지 않아 수천에서 수만 명 사이로 추정된다."
-  heritage: []
-  sources:
-    - "퀸즐랜드 주 기록관, Frontier wars(https://www.qld.gov.au/recreation/arts/heritage/archives/collection/war/frontier-wars)"
-- id: oc-nsw-missions-reserves
-  unit: country
-  entity: new-south-wales
-  modern: [오스트레일리아]
-  era: 식민지 시대
-  from: 1883
-  to: 1914
-  topic: 신분·가족
-  title: 선교지·보호구역·스테이션의 선주민 생활
-  text: "선주민은 교회가 운영하는 선교지, 정부가 운영하는 보호구역, 일터에 가까운 스테이션, 그리고 읍내 가장자리의 임시 거주지에서 살았다. 집은 주워 온 재료로 지었고, 1900년대 코너불의 '틴 타운' 보호구역이 한 예이다. 임금은 정부가 맡는 신탁 계좌에 넣는다고 했으나 거의 지급되지 않았고, 구호 식량이 담겨 온 마대는 담요·베개·단열재로 다시 쓰였다. 많은 아이가 부모와 떨어져 백인 가정의 가사·노동에 맞춰 길러졌다."
-  heritage: []
-  sources:
-    - "오스트레일리아 박물관, Missions, reserves and stations(https://australian.museum/learn/first-nations/unsettled/surviving-genocide/missions-reserves-stations/)"
-- id: oc-queensland-pacific-labour
-  unit: country
-  entity: queensland
-  modern: [오스트레일리아, 바누아투]
-  era: 식민지 시대
-  from: 1863
-  to: 1904
-  topic: 생업·경제
-  title: 사탕수수 밭의 태평양 섬 노동자
-  text: "1863년부터 1904년까지 약 6만 2천 명의 섬 사람이 퀸즐랜드로 와 설탕·목축·해운 일을 했다. 이 징모는 '블랙버딩'이라 불렸는데 가족들은 이를 사람을 훔쳐 가는 배로 기억한다. 1868년 법에 따라 계약은 3년이었고 연 6파운드와 식량·숙소·옷이 주어졌으며 임금은 정부 저축은행 계좌에 예치되어야 했다. 계약이 끝난 사람들은 일자리를 찾아 지역을 옮겼고 골드코스트·로건 일대에 정착한 이도 많았으며, 1901년 백호주의 도입과 함께 대규모 추방이 이어졌으나 결혼했거나 20년 이상 산 사람은 남을 수 있었다."
-  heritage: []
-  sources:
-    - "퀸즐랜드 주립도서관, Sugar slaves(https://www.slq.qld.gov.au/blog/sugar-slaves)"
-- id: oc-fiji-indian-indenture
-  unit: country
-  entity: fiji-colony
-  modern: [피지]
-  era: 식민지 시대
-  from: 1879
-  to: 1916
-  topic: 신분·가족
-  title: 피지 사탕수수 농장의 인도인 계약 노동자
-  text: "1879년 '레오니다스'호를 시작으로 1916년까지 약 6만 1천 명의 인도인이 40척의 배, 87번의 항해로 피지에 왔다. 계약 기간은 5년이었고 농장을 떠나면 형사 처벌을 받을 수 있었으며, 5년 뒤 귀국하려면 뱃삯을 스스로 내야 하고 약 10년 일하면 무료로 돌아갈 수 있었다. 여성 모집 할당이 있었지만 실제로는 늘 모자랐다. 숙소는 긴 막사를 약 3미터×2미터 칸으로 나눈 방이었고, 고된 노동과 향수, 인종으로 나뉜 식민 사회 속의 자리 찾기가 이들의 삶이었다."
-  heritage: []
-  sources:
-    - "오스트레일리아 국립도서관, Indian emigration passes to Fiji 1879-1916(https://www.library.gov.au/research/family-history/family-history-research-guide/indian-emigration-passes-fiji-1879-1916)"
-- id: oc-nz-native-land-court
-  unit: country
-  entity: colony-of-new-zealand
-  modern: [뉴질랜드]
-  era: 식민지 시대
-  from: 1865
-  to: 1900
-  topic: 신분·가족
-  title: 원주민토지법원과 열 명 소유자 규칙
-  text: "마오리에게 땅은 세대를 넘어 부족 전체에 속하고 사람은 그 수호자라는 생각이 있었으나, 유럽인은 지도에 적는 개인 소유 개념을 들여왔다. 팔기 전에 먼저 원주민토지법원에 소유를 등록하고 측량해야 했는데, 법원은 한 구획의 소유자를 열 명 안팎의 이름으로 적는 일이 많았다. 이 열 명은 전통적 수호 자격과 무관하게 팔 권리를 얻었고, 나머지 권리자는 땅을 잃었다. 1870년대 이후 정부 구매 대리인은 돈과 선금을 들고 다니며 개인에게 판매를 권했고, 북부 테로로아 사람들은 성지·채집지·마을터를 남기려 했다."
-  heritage: []
-  sources:
-    - "와이탕이 심판소, How the land was lost(Te Roroa)(https://www.waitangitribunal.govt.nz/en/publications/education/te-roroa/new-section-page-3)"
-- id: oc-hawaii-plantation-camps
-  unit: country
-  entity: hawaiian-kingdom
-  modern: [미국]
-  era: 하와이 왕국 후기
-  from: 1852
-  to: 1900
-  topic: 의식주
-  title: 사탕수수 농장의 합숙소와 식사
-  text: "농장의 남자 노동자는 칠하지 않은 긴 목조 건물에서 나무 침상 선반을 쓰며 한 방에 6명에서 40명까지 지냈고, 부부는 따로 방을 받았다. 1866년 와이헤 농장 규칙은 새벽 5시 기상, 저녁 8시 30분 소등을 정했고 하루 쌀 1파운드에 고기나 생선, 타로, 고구마를 주기로 했다. 중국인 노동자들은 채소를 키우고 돼지·닭을 길러 중국식으로 요리했으며, 합숙소의 우두머리가 가게를 열어 통역과 노동 중개를 겸했다. 여성은 드물었고 도박과 아편이 널리 퍼졌다."
-  heritage: []
-  sources:
-    - "Clarence E. Glick, 『Sojourners and Settlers: Chinese Migrants in Hawaii』(University Press of Hawaii, 1980), 2장 On the Sugar Plantations(https://manifold.uhpress.hawaii.edu/read/sojourners-and-settlers-chinese-migrants-in-hawaii/section/6f18c016-4eff-4a64-9774-5a93d04c5291)"
-- id: oc-hawaii-plantation-contracts
-  unit: country
-  entity: hawaiian-kingdom
-  modern: [미국]
-  era: 하와이 왕국 후기
-  from: 1850
-  to: 1900
-  topic: 생업·경제
-  title: 주인·하인법과 중국인 계약 노동
-  text: "1850년의 주인·하인법은 농장주가 노동 계약을 법으로 집행하게 했고, 1852년부터 중국인 계약 노동자가 들어왔다. 1870년 계약은 5년에 한 달 26일 근무로 남자 6달러, 여자 5달러였고 뒤에는 3년으로 줄었으며, 월급은 1852년 3달러에서 1890년대 말 15달러까지 올랐다. 하루 열 시간 노동이 기본이었고 감독인 '루나'는 대개 다른 민족이 맡았다. 1882년 농장 노동자 1만 253명 중 5,007명이 중국인이었다."
-  heritage: []
-  sources:
-    - "Clarence E. Glick, 『Sojourners and Settlers: Chinese Migrants in Hawaii』(University Press of Hawaii, 1980), 2장 On the Sugar Plantations(https://manifold.uhpress.hawaii.edu/read/sojourners-and-settlers-chinese-migrants-in-hawaii/section/6f18c016-4eff-4a64-9774-5a93d04c5291)"
-- id: oc-tahiti-mission-church-law
-  unit: country
-  entity: kingdom-of-tahiti
-  modern: [프랑스령 폴리네시아]
-  era: 선교와 왕국 형성기
-  from: 1811
-  to: 1834
-  topic: 신앙·풍습
-  title: 교회와 법전으로 바뀐 타히티 사회
-  text: "선교사들은 1811~1813년 무렵 모오레아로 돌아와 타히티어 철자책과 복음서 번역을 펴내며 문자 보급에 힘썼고, 포마레는 1819년 5월 세례를 받았다. 같은 해 19개 조의 타히티 법전이 만들어졌고, 판사는 가장과 하급 족장 가운데서 뽑혀 약 서른 곳 구역 법정에서 재판했다. 1825년 개정 법전은 46개 조로 배심 재판을 도입했다. 1834년 이후에는 안식일 예배와 학교 출석이 의무가 되고 술 판매가 금지되었으며, 족장이 교회 출석을 감독했다."
-  heritage: []
-  sources:
-    - "Colin Newbury, 『Tahiti Nui: Change and Survival in French Polynesia, 1767-1945』(University Press of Hawaii, 1980), 2장 The Evangelical Impact(https://manifold.uhpress.hawaii.edu/read/tahiti-nui-change-and-survival-in-french-polynesia-1767-1945/section/570a50f8-3755-4873-8b24-e88f738802b6)"
-- id: oc-tonga-wesleyan-conversion
-  unit: country
-  entity: kingdom-of-tonga
-  modern: [통가 왕국]
-  era: 통가 통일과 선교
-  from: 1826
-  to: 1875
-  topic: 신앙·풍습
-  title: 감리교 선교와 통가 왕국의 통일
-  text: "웨슬리 감리교 선교사가 1826년 영구 선교지를 세웠고, 하아파이의 족장 타우파아하우는 1831년 세례를 받았다. 그는 1826년부터 1852년까지 이어진 전쟁으로 섬들을 통일해 1852년 조지 왕이 되었고, 1839년에는 통가를 하느님께 바친다고 선포했다. 불안한 시기에 많은 사람이 밭 근처 집을 떠나 교회와 학교 둘레의 마을로 모여 살았다. 1862년과 1875년의 헌법이 마련되었고, 인구는 서양인이 오기 전 약 3만 명에서 19세기 내내 약 2만 명 안팎으로 줄었다."
-  heritage: []
-  sources:
-    - "Brigham Young University Religious Studies Center, 『Saints in Tonga』 Setting the Stage(https://rsc.byu.edu/saints-tonga/setting-stage)"
-- id: oc-victoria-goldfield-licence
-  unit: country
-  entity: victoria
-  modern: [오스트레일리아]
-  era: 골드러시 시대
-  from: 1851
-  to: 1855
-  topic: 생업·경제
-  title: 금광 면허료와 광부권
-  text: "빅토리아 금광에서 땅을 파려는 사람은 1851년 9월 1일부터 광부 면허를 사야 했고, 값은 한 달 30실링에서 한 달 1파운드(연 8파운드)로 내려갔다. 면허료는 금광 치안 비용을 대려는 것이었으나 걷히는 돈이 모자라 요금이 오르기도 했고, 징수 방식에 대한 반감이 컸다. 1853년에는 벤디고·밸러랫·캐슬메인 등 여러 금광의 채굴자 12명 중 1명꼴인 5천 명 넘는 사람이 면허료 반대 청원에 서명했다. 항의는 1854년 12월 유레카 반란으로 번졌고, 그 뒤 면허는 연 5실링의 광부권으로 바뀌어 채굴과 투표를 함께 허락했다."
-  heritage: []
-  sources:
-    - "빅토리아 주립도서관, Gold miners and mining(https://guides.slv.vic.gov.au/gold/people)"
-    - "빅토리아 주립도서관, Golden Victoria: Chinese(https://ergo.slv.vic.gov.au/explore-history/golden-victoria/life-fields/Chinese)"
-- id: oc-victoria-chinese-diggers
-  unit: country
-  entity: victoria
-  modern: [오스트레일리아]
-  era: 골드러시 시대
-  from: 1857
-  to: 1865
-  topic: 신분·가족
-  title: 금광의 중국인 광부와 보호구역
-  text: "금광에 온 중국인은 1858년 무렵 약 3만 명으로 정점에 이르렀고, 대부분 젊은 남자였으며 빅토리아 남자 인구의 10퍼센트 안팎에 이르렀다. 약 90퍼센트가 광둥성과 그 둘레에서 왔고, 법이 바뀌어 항구로 바로 들어오기 어려워지자 남오스트레일리아에서 수백 마일을 걸어 온 이도 많았다. 1857년 버클랜드강에서는 백인 광부들이 중국인 천막 750채와 가게 30곳을 불태워 네 명이 숨졌고, 당국은 벤디고 등에 중국인 보호구역을 두어 경찰이 지키고 대표자와 통역·특별 순경을 세웠다. 이 제도는 사람들을 갈라 놓았으나 기본 권리와 법 접근을 보장했고, 1865년 무렵 대부분 폐지되었다."
-  heritage: []
-  sources:
-    - "빅토리아 주립도서관, Golden Victoria: Chinese(https://ergo.slv.vic.gov.au/explore-history/golden-victoria/life-fields/Chinese)"
-    - "빅토리아 주립도서관, Gold miners and mining(https://guides.slv.vic.gov.au/gold/people)"
-- id: oc-southeast-free-selection
-  unit: area
-  area: "뉴사우스웨일스·빅토리아(오스트레일리아 남동부)"
-  modern: [오스트레일리아]
-  era: 식민지 시대
-  from: 1860
-  to: 1869
-  topic: 생업·경제
-  title: 자유 선택 토지법과 셀렉터 소농
-  text: "빅토리아는 1860년·1861년·1865년·1869년의 선택법으로, 뉴사우스웨일스는 1861년 로버트슨 법으로 가난한 이도 국유지를 사서 농사짓게 하려 했다. 뉴사우스웨일스에서는 최대 320에이커를 고를 수 있었고 측량 뒤 값의 4분의 1을 보증금으로 내며 3년 살아야 했다. 빅토리아 1860년 법은 80~640에이커를 1에이커 1파운드에 팔았으나 땅은 대체로 질이 떨어졌고 방목밖에 쓸 길이 없다는 평이 많았다. 양목장주('스쿼터')가 대리인('더미')을 내세워 오히려 땅을 사들이기도 해, 1860년 법으로 판 약 75만 에이커 가운데 대부분을 스쿼터가 샀다."
-  heritage: []
-  sources:
-    - "오스트레일리아 건국 문서, Crown Lands Acts 1861 (NSW)(https://www.foundingdocs.gov.au/item-did-47.html)"
-    - "빅토리아 주립도서관, La Trobe Journal 88, squatters and the Land Acts(https://latrobejournal.slv.vic.gov.au/latrobejournal/issue/latrobe-88/t1-g-t9.html)"
-- id: oc-hawaii-great-mahele
-  unit: country
-  entity: hawaiian-kingdom
-  modern: [미국]
-  era: 하와이 왕국 후기
-  from: 1848
-  to: 1850
-  topic: 생업·경제
-  title: 마헬레와 평민의 쿨레아나 땅
-  text: "카메하메하 3세의 1848년 대 마헬레는 아후푸아아 단위의 옛 땅 체계를 대신해 왕과 알리이(족장)의 땅을 나누고 '마헬레 책' 네 권에 적었다. 땅을 가진 사람은 청구를 내고 수수료를 내야 소유권을 얻었는데, 많은 하와이 사람은 청구해야 한다는 사실조차 몰랐다. 1850년 쿨레아나 법은 평민이 직접 일구고 사는 땅의 소유권을 청구하게 했으나, 하와이 사람이 청구한 땅은 2만 8,658에이커로 전체의 1퍼센트가 안 되었다. 땅 없는 이는 1~50에이커를 에이커당 최소 50센트에 정부에서 살 수 있었고, 이 제도는 결국 하와이 땅을 외국인 사유로 여는 길이 되었다."
-  heritage: []
-  sources:
-    - "미 국립의학도서관, Native Voices: Great Mahele(https://nlm.nih.gov/nativevoices/timeline/310.html)"
-    - "하와이 퍼블릭 라디오, What if the Great Māhele wasn't a foreign imposition(https://www.hawaiipublicradio.org/post/what-if-great-m-hele-wasnt-foreign-imposition)"
-- id: oc-samoa-village-copra
-  unit: area
-  area: "사모아 제도(사모아·미국령 사모아)"
-  modern: [사모아]
-  era: 식민지 시대
-  from: 1857
-  to: 1899
-  topic: 생업·경제
-  title: 해안 마을의 타로 밭과 코프라 교역
-  text: "사모아 사람들은 주로 바닷가 마을에 살았고, 집안이 생산 단위로 타로·코코넛·빵나무·얌·바나나를 섞어 심었으며 마을 일은 마타이(족장) 회의가 맡았다. 땅은 집터·집안 농장·집안 예비지·마을 땅·지구 땅 다섯 가지로 나뉘었고, 땅을 가졌다고 그 위의 작물까지 갖는 것은 아니었다. 1857년 함부르크의 고데프루아 상사가 아피아에 본부를 세우자 1860년대 중반 첫 면화 농장이 생겼고 1868년 상사 땅은 우폴루섬의 1퍼센트가량(약 2,500에이커)에 이르렀다. 1870년대에는 코프라가 주요 수출품이 되었으나 1896년에도 수출 코프라의 약 80퍼센트는 사모아 집안 농장에서 나왔고, 많은 사모아인은 외국 농장에서 일하기를 꺼렸다."
-  heritage: []
-  sources:
-    - "Encyclopedia.com, Samoa(https://www.encyclopedia.com/places/australia-and-oceania/pacific-islands-political-geography/samoa)"
-    - "하와이대 출판부, 『Migrant Ecologies』 6장 Changes on the Plantation: An Environmental History of Colonial Samoa(https://manifold.uhpress.hawaii.edu/read/migrant-ecologies/section/a93fc648-2569-4adc-94fa-f294c26c996e)"
 # ── 본 조사 oc-contemporary (2026-12-06) ──
-- id: oc-aus-aboriginal-soldiers-home
-  unit: country
-  entity: aboriginal-australians
-  modern: [오스트레일리아]
-  era: 양차 대전 사이~전후
-  from: 1914
-  to: 1949
-  topic: 신분·가족
-  title: 전선에 나갔다 돌아온 선주민 군인과 그 가족
-  text: "유럽 혈통이 아닌 사람의 입대를 막는 것으로 방위법이 해석되던 때에도 많은 선주민 남성이 제1차 세계대전에 자원해 주요 전선에서 복무했고, 갈리폴리에만 56명의 기록이 남아 있다. 돌아온 뒤 이들은 '전우애'를 보상받지 못했다. 고향 선교지는 백인 퇴역 군인 정착지로 쪼개졌고, 선주민 보호관과 위원회의 통제를 받으며 살았으며, 자녀를 데려가는 일을 겪은 집도 있었다. 퇴역 군인 단체의 지부들이 선주민 퇴역 군인의 투표권을 요구했고, 이것은 1949년에 법으로 정해졌다."
-  heritage: []
-  sources: ["Philippa Scarlett, 'Aboriginal service in the First World War: Identity, recognition and the problem of mateship', Aboriginal History vol. 39 (2015), ANU Press (https://press-files.anu.edu.au/downloads/press/p332783/pdf/article08.pdf)", "Anna Haebich, ''Between knowing and not knowing': Public knowledge of the Stolen Generations', Aboriginal History vol. 25 (2001), ANU Press (https://press-files.anu.edu.au/downloads/press/p72971/pdf/ch0548.pdf)"]
-- id: oc-aus-suburban-quarter-acre
-  unit: country
-  entity: australia
-  modern: [오스트레일리아]
-  era: 전후 호황기
-  from: 1950
-  to: 1970
-  topic: 의식주
-  title: 4분의 1에이커 땅에 지은 교외 주택
-  text: "1950년대의 '위대한 오스트레일리아의 꿈'은 넓은 터에 방 셋짜리 단독 주택을 갖는 것이었고, 이 '4분의 1에이커' 규모에 실제로 이른 곳은 많지 않았다. 집값은 평균 소득의 3~4배 수준이었고, 연방·주 주택 협정으로 지은 집을 5파운드 보증금만 받고 팔아 가며 자가 소유가 늘었다. 1950년대에 자가 소유율은 절반을 조금 넘는 데서 70퍼센트 안팎으로 올랐고, 1960년대 중반에는 주택 대출의 3분의 1이 정부의 직접 대출이었다. 한 사람 벌이 남성과 핵가족이 표준 가구였고, 젊은 사람들은 셋집에서 지내다 결혼하고 아이를 낳은 뒤 집을 샀다."
-  heritage: []
-  sources: ["Judith Yates, 'Affordability and access to home ownership: past, present and future?', AHURI Research Report No. 10 (2007), 1.1절 (https://www.ahuri.edu.au/sites/default/files/migration/documents/NRV3_Research_Paper_10.pdf)"]
-- id: oc-aus-postwar-immigration
-  unit: country
-  entity: australia
-  modern: [오스트레일리아]
-  era: 전후 호황기
-  from: 1947
-  to: 1973
-  topic: 신분·가족
-  title: 영국 밖 유럽에서 온 이주민과 '동화'의 시대
-  text: "1947년에 대규모 이민 계획이 시작되었고, 1954년까지 전쟁 실향민 약 17만 1천 명이 들어와 1901년 이래 처음으로 지원 이주 혜택을 받은 영국 밖 유럽 사람이 되었다. 1955년부터 1970년까지는 이탈리아·그리스·몰타·유고슬라비아 출신이 빅토리아와 사우스오스트레일리아를 중심으로 자리 잡았다. 정부는 이주민이 기존 사회에 녹아들기를 바라는 동화 정책을 취해 1950년에 '이웃 협의회'를 두었고, 1964년에는 이민부의 동화과를 통합과로 고쳐 불렀고, 백호주의는 1973년까지 이어졌다."
-  heritage: []
-  sources: ["James Jupp, 'Politics, Public Policy and Multiculturalism', Multiculturalism and Integration: A Harmonious Relationship ch. 2, ANU Press (https://press-files.anu.edu.au/downloads/press/p113381/html/ch02.xhtml)", "Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)"]
-- id: oc-aus-multicultural-society
-  unit: country
-  entity: australia
-  modern: [오스트레일리아]
-  era: 현대
-  from: 1973
-  to: 1996
-  topic: 신앙·풍습
-  title: 다문화 정책과 이주민 공동체
-  text: "1970년대 초부터 1996년까지는 '다문화주의'의 시기로 불린다. 1978년 프레이저 총리에게 제출된 갈발리 보고서 「이주민 서비스와 프로그램」은 열 개 언어로 펴냈고, 1979년에는 민족 공동체 협의회 연합(FECCA)이 공식화되었으며, 1989년에는 다문화 오스트레일리아를 위한 국가 의제가 나왔다. 이주민의 출신도 남유럽 노동자에서 교육을 받은 아시아 전문직으로 옮겨 갔고, 태평양 섬 출신 중에서는 피지 출신 인도계 기술 이주민이 가장 많았다. 1996년에는 하워드 정부가 다문화 담당 부서를 이민부로 옮겼다."
-  heritage: []
-  sources: ["James Jupp, 'Politics, Public Policy and Multiculturalism', Multiculturalism and Integration: A Harmonious Relationship ch. 2, ANU Press (https://press-files.anu.edu.au/downloads/press/p113381/html/ch02.xhtml)", "Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)"]
-- id: oc-aus-aboriginal-child-removal
-  unit: country
-  entity: aboriginal-australians
-  modern: [오스트레일리아]
-  era: 현대
-  from: 1910
-  to: 1997
-  topic: 신분·가족
-  title: 아이를 가족에게서 떼어 놓던 시대 ('도둑맞은 세대')
-  text: "1910년부터 1930년대까지 뉴사우스웨일스 선주민 보호위원회는 소녀 570명을 1200곳이 넘는 고용주에게 도제로 보냈고, 서오스트레일리아에서도 '훈련된 젊은이'를 가정 일에 내보내라는 보고가 올라왔다. 혼혈 아이는 시설로 보내고 이른바 순혈 아이는 목장 일꾼으로 남기는 합의가 흔했으며, 1937년 연방·주 관리들의 회의는 흡수를 전국 정책으로 삼았다. 1950년대에 평등한 시민권을 내건 동화 정책이 나왔지만 입양·위탁으로 아이를 떼어 놓는 일은 이어졌고, 1970년대 중반 선주민 단체들이 아이 돌봄 기관망을 통해 선주민 가족에게 양육 결정권을 돌려 달라는 운동을 폈다. 1997년 공식 조사 보고서 'Bringing Them Home'은 이 제도를 1948년 협약상 집단 학살의 한 형태로 판단했고, 이 평가와 규모를 두고 지금도 논쟁이 있다."
-  heritage: []
-  sources: ["Anna Haebich, ''Between knowing and not knowing': Public knowledge of the Stolen Generations', Aboriginal History vol. 25 (2001), ANU Press (https://press-files.anu.edu.au/downloads/press/p72971/pdf/ch0548.pdf)", "Philippa Scarlett, 'Aboriginal service in the First World War: Identity, recognition and the problem of mateship', Aboriginal History vol. 39 (2015), ANU Press (https://press-files.anu.edu.au/downloads/press/p332783/pdf/article08.pdf)"]
-- id: oc-nz-maori-urban-migration
-  unit: country
-  entity: new-zealand
-  modern: [뉴질랜드]
-  era: 현대
-  from: 1945
-  to: 1986
-  topic: 신앙·풍습
-  title: 마오리의 도시 이주와 흩어진 집
-  text: "도시에 사는 마오리 비율은 제2차 세계대전이 끝날 무렵 26퍼센트에서 1956년 35퍼센트, 1966년 62퍼센트, 1986년 약 80퍼센트로 급히 올랐다. 마오리부는 인종 집단이 한 동네에 몰리지 않게 '후추 뿌리듯' 집을 흩어 배정했고, 1961년 헌 보고서는 이를 '통합' 정책으로 이어 갔다. 그러나 도심 철거와 공공 주택 건설로 1960년대부터 마오리가 도시 외곽에 다시 모여 살게 되었다. 친족 의무와 사람의 왕래로 시골과 도시는 이어져 있었고, 오클랜드에서는 원래 땅 주인인 응아티 와투아 오라케이 씨족이 다른 지방에서 온 마오리가 더 많아진 터에서 마라에를 다시 세우는 문제를 안게 되었다."
-  heritage: []
-  sources: ["Dan Morrow, 'Tradition and Modernity in Discourses of Māori Urbanisation', Journal of New Zealand Studies NS18 (2014), 85-105 (https://ojs.victoria.ac.nz/jnzs/article/download/2189/2030)"]
-- id: oc-nz-pacific-migrants-labour
-  unit: country
-  entity: new-zealand
-  modern: [뉴질랜드, 사모아, 통가 왕국, 피지]
-  era: 현대
-  from: 1950
-  to: 1987
-  topic: 생업·경제
-  title: 뉴질랜드로 온 태평양 섬 노동자와 사모아 쿼터
-  text: "1950년대에 뉴질랜드 정부는 빠르게 크던 공업·농업 부문에서 일할 일꾼을 태평양 나라들에서 적극 모집했고, 1960년대 말부터는 피지·통가·서사모아 사람을 농업·임업 일꾼으로 받는 취업 허가 제도가 생겼다. 1970년에는 해마다 사모아인 1100명이 이민할 수 있는 '사모아 쿼터'가 만들어졌다. 쿡 제도·니우에·토켈라우 사람은 이미 뉴질랜드 시민권이 있어 많은 이가 이를 쓰고 건너갔다. 1986년의 비자 면제는 이주가 두 배 넘게 몰려 몇 달 만에 접었고, 취업 허가 제도는 1987년 피지 쿠데타로 끝났으며, 사모아인은 '파시피카' 인구 중 가장 큰 집단이 되었다."
-  heritage: []
-  sources: ["Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)", "'Migration, Dependency and Inequality in the Pacific: Old Wine in Bigger Bottles?' ch. 4, ANU Press (https://press-files.anu.edu.au/downloads/press/p55871/mobile/ch04s06.html)"]
-- id: oc-pacific-remittances-households
-  unit: region
-  era: 현대
-  from: 1970
-  to: 2004
-  topic: 생업·경제
-  title: 섬 가계를 받치는 해외 송금
-  text: "해외로 나간 가족이 보내는 송금은 섬 가계의 주요 소득이 되었다. 2002년 투발루에서는 가구의 약 35퍼센트가 송금을 받았고, 난무메아섬에서는 코프라 값이 떨어지자 1970~80년대 소득의 절반쯤이던 송금 비중이 1990년대에 75퍼센트까지 늘었다. 2000년 인구 조사에서 키리바시 남타라와 가구의 30퍼센트 가까이는 선원이 보내는 돈이 주 소득이었다. 받은 돈은 빚 갚기·집·물탱크·교회 같은 공동체 목표·항공권·교육에 쓰였고, 기본 생활이 채워지면 통가 누쿠알로파의 벼룩시장 노점이나 사모아 아피아 시장 상인의 씨앗·비료 자금 같은 투자로 옮겨 갔다."
-  heritage: []
-  sources: ["'Migration, Dependency and Inequality in the Pacific: Old Wine in Bigger Bottles?' ch. 4, ANU Press (https://press-files.anu.edu.au/downloads/press/p55871/mobile/ch04s06.html)", "Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)"]
-- id: oc-png-highlands-gardens-diet
-  unit: area
-  area: "파푸아뉴기니 고지대"
-  modern: [파푸아뉴기니]
-  era: 현대
-  from: 1930
-  to: 1985
-  topic: 의식주
-  title: 고구마 텃밭과 바뀌는 밥상
-  text: "고지대의 주식은 고구마로, 사람들은 대개 늘 먹어 온 것으로 알지만 실제로는 열 몇 세대 전부터다. 1930년대에 유럽인이 처음 들어왔을 때 엔가·남부·서부 고지대에서는 퇴비 거름을 쓰는 밭이 널리 퍼져 있었고, 옥수수와 강낭콩 같은 외래 작물은 유럽인보다 먼저 안쪽까지 퍼져 있었다. 1980년 동부 고지대 아이유라 분지의 한 마을은 식량·환금 작물 87종을 길렀는데, 그 가운데 51종이 지난 50년 사이에 들어와 자리 잡은 땅콩·커피·강낭콩·중국 토란·옥수수·청경채 등이었다."
-  heritage: []
-  sources: ["R. Michael Bourke, 'History of agriculture in Papua New Guinea', Food and Agriculture in Papua New Guinea, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p53311/pdf/history.pdf)", "John Cox, Grant W. Walton, Joshua Goa and Dunstan Lawihin, 'Uneven development and its effects: Livelihoods and urban and rural spaces in Papua New Guinea', Papua New Guinea: Government, Economy and Society ch. 7, ANU Press (2022) (https://press-files.anu.edu.au/downloads/press/n9594/pdf/ch07.pdf)"]
-- id: oc-png-cash-crops-smallholders
-  unit: area
-  area: "파푸아뉴기니 마을 지대"
-  modern: [파푸아뉴기니]
-  era: 현대
-  from: 1950
-  to: 1985
-  topic: 생업·경제
-  title: 마을 사람들의 환금 작물 농사
-  text: "코프라는 1970년대 초까지 파푸아뉴기니의 가장 중요한 수출 작물이었고, 1950년대부터는 마을 사람들이 직접 짓는 환금 작물 농사가 크게 늘었다. 1960~70년대에는 커피와 카카오의 비중이 커졌고, 1980년 이후 농장 부문은 줄어 오늘날 기름야자를 빼면 모든 환금 작물의 생산을 소농이 지배한다. 정부는 독립(1975년) 직후인 1977년 국내 소비용 설탕을 만드는 라무 설탕 사업을 시작했는데, 외국 자본과 경영은 여전히 중요했다. 비옥한 땅에 사는 사람이 생계를 꾸리기 쉽다는 점이 지역 차를 오래 만들었다는 연구도 있다."
-  heritage: []
-  sources: ["R. Michael Bourke, 'History of agriculture in Papua New Guinea', Food and Agriculture in Papua New Guinea, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p53311/pdf/history.pdf)", "John Cox, Grant W. Walton, Joshua Goa and Dunstan Lawihin, 'Uneven development and its effects: Livelihoods and urban and rural spaces in Papua New Guinea', Papua New Guinea: Government, Economy and Society ch. 7, ANU Press (2022) (https://press-files.anu.edu.au/downloads/press/n9594/pdf/ch07.pdf)"]
-- id: oc-png-towns-settlements-enclaves
-  unit: country
-  entity: papua-new-guinea
-  modern: [파푸아뉴기니]
-  era: 현대
-  from: 1975
-  to: 2010
-  topic: 의식주
-  title: 도시 정착촌과 광산·가스 지대
-  text: "파푸아뉴기니는 세계에서 도시화가 가장 덜 된 나라이며, 도시는 식민 시대에 항구를 중심으로 생긴 작은 읍에서 자랐다. 도시 주민 대부분은 정착촌에 살아서, 2010년 유엔해비타트는 포트모르즈비 주민의 약 45퍼센트가 계획 없이 생긴 정착촌에서 산다고 추정했다. 한편 광산과 액화천연가스 사업 같은 자원 지대는 일자리, 영세 채굴, 사용료 몫을 노린 사람들을 불러 모아 풍경과 사회관계를 바꾸었다. 마을은 식민 정부가 관리하기 쉽게 흩어진 작은 부락에서 큰 마을로 재편된 터 위에 있었다."
-  heritage: []
-  sources: ["John Cox, Grant W. Walton, Joshua Goa and Dunstan Lawihin, 'Uneven development and its effects: Livelihoods and urban and rural spaces in Papua New Guinea', Papua New Guinea: Government, Economy and Society ch. 7, ANU Press (2022) (https://press-files.anu.edu.au/downloads/press/n9594/pdf/ch07.pdf)"]
-- id: oc-samoa-migration-aiga
-  unit: country
-  entity: samoa
-  modern: [사모아]
-  era: 현대
-  from: 1962
-  to: 2005
-  topic: 신분·가족
-  title: 독립 뒤 사모아 가족의 이주와 송금
-  text: "서사모아는 뉴질랜드의 통치를 받다 1962년에 독립한 태평양 첫 나라가 되었지만, 독립 뒤에도 많은 사람이 뉴질랜드로 건너갔다. 통가인·사모아인은 뉴질랜드 말고도 미국령 사모아나 하와이를 거치거나 몰몬교회 연결망을 통해 미국으로도 갔다. 오늘날 미국의 태평양 섬 출신 가운데 가장 큰 집단이 사모아인이다. 해외 가족이 보낸 돈은 아피아 시장 상인 절반이 씨앗·비료·연장 자금으로 썼다고 할 만큼 작은 장사의 밑천이 되었다."
-  heritage: []
-  sources: ["Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)", "'Migration, Dependency and Inequality in the Pacific: Old Wine in Bigger Bottles?' ch. 4, ANU Press (https://press-files.anu.edu.au/downloads/press/p55871/mobile/ch04s06.html)"]
-- id: oc-tonga-migration-kavenga
-  unit: country
-  entity: kingdom-of-tonga
-  modern: [통가 왕국]
-  era: 현대
-  from: 1968
-  to: 2004
-  topic: 신앙·풍습
-  title: 흩어진 통가 가족과 '카벤가' 의무
-  text: "통가는 식민지가 된 적이 없지만 1970년까지 영국 보호국이었고 이주 우대는 없었다. 그럼에도 1960년대 말부터 많은 통가인이 뉴질랜드·미국·오스트레일리아로 나가, 해외에서 태어난 사람까지 합치면 통가 밖에 사는 통가인이 안에 사는 사람보다 많다. 2002년 뉴질랜드는 추첨으로 통가인 250명이 이주하는 '태평양 접근 범주'를 만들었다. 1980년대 중반부터 누쿠알로파 벼룩시장에서는 송금이 노점 밑천이 되었지만, 멜버른의 통가인 가운데는 해외 친족을 돕는 카벤가(의무) 의식이 약해졌다는 연구도 있다."
-  heritage: []
-  sources: ["Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)", "'Migration, Dependency and Inequality in the Pacific: Old Wine in Bigger Bottles?' ch. 4, ANU Press (https://press-files.anu.edu.au/downloads/press/p55871/mobile/ch04s06.html)"]
-- id: oc-fiji-coups-skilled-emigration
-  unit: country
-  entity: fiji
-  modern: [피지]
-  era: 현대
-  from: 1970
-  to: 2006
-  topic: 생업·경제
-  title: 쿠데타와 설탕·의류 불황 속의 피지 이주
-  text: "피지에서는 1987년, 2000년, 2006년의 쿠데타 뒤에 이주가 급히 늘었고, 설탕·의류 산업의 불황도 이주를 부추겼다. 한 정부 기관은 1987년 쿠데타 뒤 10년 동안 중·고급 노동력의 절반이 넘게 빠져나갔다고 주장했다. 간호사 같은 보건 인력이 해외로 나갔고, 피지 군인은 유엔 평화유지군과 영국군으로, 퇴역 뒤에는 이라크의 경비원으로 일했다. 2002년 조사에서 마셜 제도와 키리바시에서 일하던 피지 사람은 대부분 송금을 하고 있었고 돌아갈 뜻을 밝혔다."
-  heritage: []
-  sources: ["Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)", "'Migration, Dependency and Inequality in the Pacific: Old Wine in Bigger Bottles?' ch. 4, ANU Press (https://press-files.anu.edu.au/downloads/press/p55871/mobile/ch04s06.html)"]
-- id: oc-aus-pacific-family-chains
-  unit: country
-  entity: australia
-  modern: [오스트레일리아, 뉴질랜드]
-  era: 현대
-  from: 1973
-  to: 2007
-  topic: 신분·가족
-  title: 태즈먼해를 건너 이어진 가족 초청 이주
-  text: "오스트레일리아는 백호주의(1973년까지)와 기술 이민 중심 정책으로 태평양 섬 사람의 이주를 억제했지만, 뉴질랜드 시민이 된 섬 출신이 두 나라 사이의 자유 왕래 협정으로 건너오는 길이 열려 있었다. 초기 이주자 중에는 학생으로 와 결혼해 눌러앉은 뒤 친척을 초청하는 이들이 있어 가족 초청이 이주의 연쇄를 만들었다. 단기 비자로 와 농촌에서 일하는 사람도 있었다. 오늘날 가장 큰 태평양 출신 집단은 피지(주로 인도계 기술 이주민) 출신이며 사모아·통가·쿡 제도 출신이 뒤를 잇는다."
-  heritage: []
-  sources: ["Helen Lee, 'Pacific Migration and Transnationalism: Historical Perspectives', Migration and Transnationalism: Pacific Perspectives ch. 1, ANU E Press (2009) (https://press-files.anu.edu.au/downloads/press/p32931/pdf/ch0132.pdf)", "James Jupp, 'Politics, Public Policy and Multiculturalism', Multiculturalism and Integration: A Harmonious Relationship ch. 2, ANU Press (https://press-files.anu.edu.au/downloads/press/p113381/html/ch02.xhtml)"]
-- id: oc-nuclear-testing-displaced-communities
-  unit: region
-  era: 현대
-  from: 1946
-  to: 1986
-  topic: 의식주
-  title: 핵실험으로 고향을 떠난 마셜 제도와 남호주 사람들
-  text: "1946년 3월 비키니 사람들은 미국의 크로스로즈 작전을 앞두고 섬에서 옮겨졌고, 1969년부터 돌아왔다가 플루토늄 수치가 높아 1978년에 다시 떠났다. 1954년 3월 브라보 실험의 낙진으로 롱겔라프 등 236명이 대피했고, 롱겔라프 사람들은 1957년 6월 돌아왔으나 1985년에 다시 섬을 떠나 콰잘레인 환초의 마제토섬으로 옮겼다. 매년 받은 건강 검진에는 통역이 없고 잦다는 불만이 따랐고, 1986년 자유연합협정으로 보상 기금 1억 5천만 달러가 마련되었다. 오스트레일리아 남부에서는 1953년 영국의 토템 실험 전에 선주민 대부분이 얄라타 선교지로 보내졌으나 일부는 실험 뒤에도 땅을 가로질러 걸었고, 1985년 왕립조사위원회가 영국 핵실험을 조사했다."
-  heritage: []
-  sources: ["Advisory Committee on Human Radiation Experiments, Final Report, ch. 12 'The Marshallese', 1995 (https://ehss.energy.gov/ohre/roadmap/achre/chap12_3.html)", "Annelise Roberts, 'Totem: Inheriting the disavowed: nuclear testing and its cultural symptoms in Australia', PhD thesis, Australian National University (2021) (https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/4c43b636-ce7c-4a17-8fb8-04286eca9aa1/content)"]
 # ── 본 조사 oc-early (2026-12-06) ──
-- id: oc-sahul-sea-crossing
-  unit: area
-  area: "사훌(오스트레일리아·뉴기니가 이어진 옛 대륙)과 비스마르크 제도"
-  modern: [오스트레일리아, 파푸아뉴기니]
-  era: 선사 시대
-  from: -63000
-  to: -30000
-  topic: 생업·경제
-  title: 바다를 건너 닿은 사훌과 비스마르크 섬들
-  text: "사훌에 처음 사람이 닿은 때는 북부 아넘랜드 발굴이 약 6만 5천 년 전을 가리킨 2017년 이후에도 학계에서 논의가 이어지며, 유전 연구는 5만 년 전쯤을 제시하기도 한다. 순다 쪽에서 사훌로 가려면 바다를 건너야 해서, 연구자들은 '남쪽 호'를 따라 배로 건넜다고 본다. 일부 선주민은 자신들이 '늘 여기 있었다'고 말하기도 한다."
-  heritage: []
-  sources: ["Aboriginal History Journal vol. 42, 'What we were told: Responses to 65,000 years of Aboriginal history', ANU Press (https://press-files.anu.edu.au/downloads/press/n4634/html/article02.xhtml?page=8)", "Long History, Deep Time, 11장, ANU Press (https://press-files.anu.edu.au/downloads/press/p319821/html/ch11.xhtml?page=19)", "'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)"]
-- id: oc-aus-tools-fire
-  unit: area
-  area: "오스트레일리아 북부와 대륙 전역"
-  modern: [오스트레일리아]
-  era: 선사 시대
-  from: -35000
-  to: -5000
-  topic: 의식주
-  title: 날 선 돌도끼와 불을 놓는 일
-  text: "북부 오스트레일리아에서는 약 3만 5천 년 전 연대의 돌도끼에 자루를 묶는 홈이 남아 있어, 갈아 날을 세운 도구가 일찍부터 쓰였음을 알려 준다. 오스트레일리아 사람들은 곡물 농사 없이도 이런 도구와 사냥·채집으로 대륙의 여러 환경에서 살았다. 1968년 리스 존스와 던컨 메릴리스는 선주민이 오랜 세월 불을 놓아 식물과 동물의 분포를 바꿔 왔다고 제안했고, 존스는 이를 '불 막대 농사'라 불렀다. 이 해석은 지역별 증거로 계속 검토되는 가설이다."
-  heritage: []
-  sources: ["Long History, Deep Time, 11장, ANU Press (https://press-files.anu.edu.au/downloads/press/p319821/html/ch11.xhtml?page=19)", "Aboriginal History Journal vol. 42, 'What we were told: Responses to 65,000 years of Aboriginal history', ANU Press (https://press-files.anu.edu.au/downloads/press/n4634/html/article02.xhtml?page=8)"]
-- id: oc-arnhem-rock-art
-  unit: area
-  area: "아넘랜드 서부·카카두(오스트레일리아 북부)"
-  modern: [오스트레일리아]
-  era: 선사 시대
-  from: -25000
-  to: 1000
-  topic: 신앙·풍습
-  title: 바위 그늘에 겹쳐 그린 그림과 조상의 땅
-  text: "서부 아넘랜드 나와를라 가바르응몽에서는 약 2만 7천 년 전의 검은 선 그림이 직접 연대 측정으로 확인되어, 이 지역 바위 그림이 그만큼 오래되었음을 보여 준다. 초기에는 동물을 단순하게 그린 '엑스선' 그림, 이어 사람을 자세히 그린 그림, 밀랍 거북처럼 약 4400~5300년 전으로 헤아려지는 그림이 있고, 학자들은 '미미' 양식을 약 8000년 전 이전으로 분류하지만 그 구분이 주관적이라는 비판도 있다. 장소를 '조상과 영적 존재가 사는 땅'으로 여기는 믿음이 이 그림들과 이어졌다고 해석되나, 가장 오래된 그림의 뜻이 지금과 같다고 단정할 수는 없다. 해석과 연구는 토지 소유자인 선주민 가족과 합의하여 이루어진다."
-  heritage: [wh-147]
-  sources: ["The Archaeology of Rock Art in Western Arnhem Land, Australia, 1장, ANU Press (https://press-files.anu.edu.au/downloads/press/n3991/html/ch01.xhtml)", "The Archaeology of Rock Art in Western Arnhem Land, Australia, 9장, ANU Press (https://press-files.anu.edu.au/downloads/press/n3991/html/ch09.xhtml?page=15)"]
-- id: oc-aus-holocene-population
-  unit: area
-  area: "오스트레일리아 대륙"
-  modern: [오스트레일리아]
-  era: 선사 시대
-  from: -2000
-  to: 1000
-  topic: 신분·가족
-  title: 인구가 늘고 머무는 곳이 길어진 시기
-  text: "방사성탄소 연대 3천여 건을 모은 연구에 따르면 약 4000~2000년 전 건조해지고 엘니뇨가 잦아진 때 사람들은 곳곳에서 흩어졌고, 그 뒤 약 2000년 전 이후에 인구가 크게 늘어 대륙 거의 전부에 사람이 살았다. 씨앗을 가는 맷돌과 나무를 다듬는 투라 도끼, 등을 다듬은 돌날 같은 도구가 널리 쓰였고, 같은 자리를 여러 번 오래 쓴 터가 늘어 이전보다 정착이 길어진 것으로 본다. 최근 2천 년 동안에는 지역마다 미술 양식이 달라지고 교환망이 틀을 갖추었는데, 연구자들은 인구가 차오르며 영역이 뚜렷해진 결과로 해석한다. 곡물 농사로 넘어갔다는 증거는 없다."
-  heritage: []
-  sources: ["'Holocene Demographic Changes and the Emergence of Complex Societies in Prehistoric Australia', PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC4471166/)", "Aboriginal History Journal vol. 42, 'What we were told: Responses to 65,000 years of Aboriginal history', ANU Press (https://press-files.anu.edu.au/downloads/press/n4634/html/article02.xhtml?page=8)"]
-- id: oc-murray-earth-ovens
-  unit: area
-  area: "머레이강 하류 범람원(리버랜드, 사우스오스트레일리아)"
-  modern: [오스트레일리아]
-  era: 선사 시대
-  from: -2000
-  to: 1000
-  topic: 의식주
-  title: 흙 가마를 되풀이해 쓴 머레이강 사람들
-  text: "머레이강 하류 칼페럼 범람원에는 흙 가마를 같은 자리에서 여러 세대 되풀이해 쓰다 쌓인 둔덕이 있다. 여섯 둔덕에서 얻은 시료 약 열세 점의 연대는 기원전 2000년 무렵부터 이어졌고, 가마는 열을 가둔 점토 덩어리로 부들 뿌리 같은 물풀을 익히는 데 쓰였다고 본다. 연구진은 건조해진 기후와 늘어난 인구가 새 먹거리를 찾게 했다고 해석한다. 이 연구는 강 유역 선주민 단체와 함께 이루어졌다."
-  heritage: []
-  sources: ["ANSTO, 'Murray River earth mounds reveal Aboriginal cooking practices spanning 4000 years' (https://ansto.gov.au/news/murray-river-earth-mounds-reveal-aboriginal-cooking-practices-spanning-4000-years)", "'Holocene Demographic Changes and the Emergence of Complex Societies in Prehistoric Australia', PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC4471166/)"]
-- id: oc-budj-bim-eel-aquaculture
-  unit: area
-  area: "부지 빔·콘다호 일대(빅토리아 남서부, 군디트마라 땅)"
-  modern: [오스트레일리아]
-  era: 선사 시대
-  from: -4600
-  to: 1000
-  topic: 생업·경제
-  title: 용암 지대에 돌로 쌓은 장어 양식장
-  text: "부지 빔 화산에서 흘러내린 현무암 지대에 군디트마라 사람들은 수로를 파고 현무암 덩어리로 둑을 쌓아 못을 만들어, 장어를 가두고 자라게 했다. 한 덫의 수로는 적어도 6600년 전으로 측정되어 가장 오래된 돌 어살로 평가되나, 대부분의 시설이 맞는 수위는 최근 2천 년 사이라는 반론이 있다. 장어는 산호해에서 산란해 오므로 못은 한 해 중 오랫동안 장어를 구할 수 있게 해 주었다. 가까이에는 지름 3~4미터쯤의 C 자 현무암 터가 있어, 집터이며 마을을 이루었을 것으로 해석된다."
-  heritage: [wh-1577]
-  sources: ["Ian J. McNiven, 'The detective work behind the Budj Bim eel traps World Heritage bid', The Conversation, 2017 (https://theconversation.com/thedetective-work-behind-the-budj-bim-eel-traps-worldheritage-bid-71800)", "Aboriginal History Journal vol. 42, 'What we were told: Responses to 65,000 years of Aboriginal history', ANU Press (https://press-files.anu.edu.au/downloads/press/n4634/html/article02.xhtml?page=8)", "'Holocene Demographic Changes and the Emergence of Complex Societies in Prehistoric Australia', PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC4471166/)"]
-- id: oc-kuk-early-cultivation
-  unit: area
-  area: "뉴기니 고지대 와기 계곡 쿡 늪(파푸아뉴기니)"
-  modern: [파푸아뉴기니]
-  era: 선사 시대
-  from: -8000
-  to: -500
-  topic: 생업·경제
-  title: 고지대 늪에서 시작된 농사
-  text: "해발 약 1550미터의 와기 계곡 쿡 늪에서는 약 1만 년 전 구덩이와 말뚝 구멍이 남아 있고, 근처에서 토란·마·바나나가 보인다. 기원전 5000년 무렵 이후 흙을 둔덕처럼 쌓아 올린 밭이 나타나, 연구자 데넘은 이를 뉴기니 고지대의 가장 이른 분명한 농경 증거로 본다. 약 4400년 전부터는 늪가에 긴 배수 도랑이 파였다. 처음 시기가 농경인지, 수로가 사람이 판 것인지는 연구자마다 해석이 갈린다."
-  heritage: [wh-887]
-  sources: ["Ten Thousand Years of Cultivation at Kuk Swamp in the Highlands of Papua New Guinea, 1장, ANU Press (https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml)", "Ten Thousand Years of Cultivation at Kuk Swamp, 11장, ANU Press (https://press-files.anu.edu.au/downloads/press/n2540/html/ch11.xhtml)", "'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)"]
-- id: oc-kuk-ditch-grid-big-men
-  unit: area
-  area: "뉴기니 고지대 와기 계곡 쿡 늪(파푸아뉴기니)"
-  modern: [파푸아뉴기니]
-  era: 선사 시대
-  from: 0
-  to: 900
-  topic: 신분·가족
-  title: 격자 도랑 밭과 집단 노동
-  text: "서기 전후부터 쿡 늪에는 큰 배수로와 직각으로 교차하는 좁은 도랑이 늪을 가로질러 규칙적인 격자 밭을 이루었다. 밭 한 칸은 평균 13.5×9미터쯤으로 고르고, 연구자들은 수로 하나를 파는 데 열여섯 명이 다섯 달쯤 걸렸으리라 추정한다. 이런 공동 노동은 '큰 사람'이라 불리는 지도자와 남성들의 협력, 이웃 집단과의 평화가 있어야 가능했으며, 그만큼 깨지기 쉬운 체제였다고 본다. 이 배수는 900년 무렵 올가볼리 화산재가 덮이면서 끝났고, 이후 3세기 넘게 늪은 쓰이지 않았다."
-  heritage: [wh-887]
-  sources: ["Ten Thousand Years of Cultivation at Kuk Swamp in the Highlands of Papua New Guinea, 14장, ANU Press (https://press-files.anu.edu.au/downloads/press/n2540/html/ch14.xhtml)", "Ten Thousand Years of Cultivation at Kuk Swamp, 1장, ANU Press (https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml)"]
-- id: oc-near-oceania-island-foragers
-  unit: area
-  area: "비스마르크 제도·솔로몬 제도 북부(파푸아뉴기니·솔로몬 제도)"
-  modern: [파푸아뉴기니, 솔로몬 제도]
-  era: 선사 시대
-  from: -31000
-  to: -4000
-  topic: 생업·경제
-  title: 라피타 이전 섬의 수렵채집인
-  text: "뉴아일랜드·부카·마누스 같은 가까운 바깥 섬에서는 라피타 토기가 나타나기 훨씬 전인 플라이스토세부터 수렵채집인이 살았다. 뉴아일랜드의 가장 이른 흔적은 약 3만 3천 년 전이고, 부카는 약 2만 9천 년 전, 마누스는 그 뒤에 확인되었다. 비스마르크·솔로몬에는 뉴기니 고지대 같은 농경 증거가 없고, 카나리움 견과 이용 정도가 알려져 있다. 많은 바위 그늘은 기원전 6000~4000년 무렵부터 쓰이지 않게 되었다."
-  heritage: []
-  sources: ["'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)", "'The Lapita Culture and Austronesian Prehistory in Oceania', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06.html)"]
-- id: oc-lapita-dentate-pottery
-  unit: country
-  entity: lapita-culture
-  modern: [파푸아뉴기니, 솔로몬 제도, 바누아투, 누벨칼레도니, 피지, 통가 왕국, 사모아]
-  era: 라피타 시대
-  from: -1600
-  to: -500
-  topic: 의식주
-  title: 이로 찍은 무늬 토기와 돌 자귀 꾸러미
-  text: "라피타는 날카로운 도구로 찍어 낸 기하학적 무늬 토기로 정의되며, 기원전 1600년 무렵 비스마르크 제도에서 가장 정교한 초기 양식이 나왔다. 동쪽 피지·서폴리네시아로 갈수록 그릇 모양과 무늬는 단순해졌고, 무늬 찍기는 지역에 따라 기원전 500년에서 기원후 1년 사이에 사라졌다. 토기와 함께 특유의 돌 자귀 세트, 조개 장신구 같은 물건이 한 묶음으로 나타난다. 라피타 사람들이 오스트로네시아어를 쓴 이주민의 후손이라는 견해와, 비스마르크에서 현지 발달했다는 견해가 있으나 피지·서폴리네시아에서는 이주민이라는 해석에 이견이 적다."
-  heritage: []
-  sources: ["'The Lapita Culture and Austronesian Prehistory in Oceania', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06.html)", "'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)"]
-- id: oc-lapita-voyaging-obsidian
-  unit: country
-  entity: lapita-culture
-  modern: [파푸아뉴기니, 솔로몬 제도, 바누아투, 누벨칼레도니, 피지]
-  era: 라피타 시대
-  from: -1600
-  to: -800
-  topic: 생업·경제
-  title: 흑요석을 실어 나른 먼 바다 항해
-  text: "라피타 사람들은 비스마르크 제도의 흑요석을 약 6500킬로미터에 걸쳐 주고받았다. 이렇게 먼 교환은 먼 바다를 건너는 항해 기술이 있었음을 알려 준다. 기원전 1200년 무렵 바누아투와 누벨칼레도니는 라피타 사람들이 처음 정착한 곳으로, 이렇게 해서 바다 건너 '먼 오세아니아'가 사람의 땅이 되었다. 비스마르크에서 400년쯤 머문 뒤 솔로몬 제도와 먼 오세아니아로 퍼졌고, 돼지·개·닭과 폴리네시아쥐, 재배 식물이 함께 실려 갔다."
-  heritage: []
-  sources: ["'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)", "'The Lapita Culture and Austronesian Prehistory in Oceania', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06.html)"]
-- id: oc-lapita-stilt-villages
-  unit: country
-  entity: lapita-culture
-  modern: [파푸아뉴기니, 솔로몬 제도, 바누아투, 피지, 통가 왕국]
-  era: 라피타 시대
-  from: -1500
-  to: -500
-  topic: 의식주
-  title: 물가에 선 말뚝집 마을
-  text: "라피타 마을은 바닷가 가까이에 기둥을 세워 지은 큰 말뚝집 마을이었다고 한다. 가축으로는 돼지·개·닭이 라피타와 함께 섬 멜라네시아에 처음 나타났다. 동쪽 라피타 유적은 바다에서 얻는 먹거리에 크게 의지했고 약한 농사를 곁들였으며, 서폴리네시아에서는 마른 땅 농사로 옮겨 갔다고 본다."
-  heritage: []
-  sources: ["'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)", "Burley 외, 2018, 통가 라피타·폴리네시아 무문 토기 편년, PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC5825035)"]
-- id: oc-tonga-lapita-settlement
-  unit: area
-  area: "통가 제도(통가타푸·하아파이·바바우)와 사모아로 가는 항로"
-  modern: [통가 왕국, 사모아]
-  era: 서폴리네시아 초기
-  from: -900
-  to: -400
-  topic: 생업·경제
-  title: 통가 제도의 첫 마을과 무문 토기
-  text: "통가타푸 동북 해안 석호 어귀에 라피타 사람들이 처음 내린 때는 기원전 900년 무렵이고, 하아파이와 바바우도 거의 같은 무렵 닿았다. 정착지는 바다 자원에 기댔으며 약한 원예를 했고, 라피타기가 끝난 기원전 750년 무렵 이후 무문 토기 시기에는 거의 모든 사람 살 만한 섬에 터가 생겼다. 무늬 있는 토기는 150년쯤 안에 사라졌고 토기 자체도 늦어도 기원전 400년 무렵 끝났다. 통가에서 사모아까지는 약 1000킬로미터 길이의 순풍 항로가 이어진다."
-  heritage: []
-  sources: ["Burley 외, 2018, 통가 라피타·폴리네시아 무문 토기 편년, PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC5825035)", "'The Lapita Culture and Austronesian Prehistory in Oceania' 중 'An Outline of Archaeological Prehistory', ANU Press (https://press-files.anu.edu.au/downloads/press/p69411/html/ch06s02.html)"]
 # ── 본 조사 oc-polynesian (2026-12-06) ──
 # 폴리네시아 사회(1000~1770) 생활상 블럭 — 열린 문서가 한정되어 일부 지방만 (노트 참고)
 - id: oc-hawaii-ahupuaa-land
@@ -627,166 +54,461 @@
   text: "하와이 사람들은 산 높이에 따라 다른 숲 재료를 썼다. 코아 나무로는 길이 30미터에 이르는 카누와 상어 이빨 곤봉을 만들었고, 마마키 껍질 섬유로는 카파 천을, 올로나 섬유로는 밧줄과 낚싯줄과 그물을 만들었다. 노란 깃털은 끈끈한 수액으로 새를 잡아 뽑은 뒤 놓아 주는 식으로 얻어 알리이의 망토와 왕의 깃발, 레이를 엮었다. 마우나케아 높은 곳의 현무암 채석장에서는 카누와 무기, 신상을 깎는 자귀 돌을 캐 갔다."
   heritage: []
   sources: ["미 의회도서관 지도 블로그, 「From Mauka to Makai: The Ahupuaʻa of Hawaiʻi」(https://blogs.loc.gov/maps/2024/03/from-mauka-to-makai-the-ahupuaa-of-hawaii/)"]
-
+- id: oc-nsw-convict-assignment
+  unit: country
+  entity: new-south-wales
+  modern:
+    - 오스트레일리아
+  era: 죄수 식민지 시대
+  from: 1788
+  to: 1842
+  topic: 생업·경제
+  title: 관청 작업대와 민간 배정 죄수
+  text: 새로 도착한 죄수는 대부분 자유 정착민에게 배정되어 양치기나 농장 일꾼으로 일했다. 반면 가장 질이 나쁘다고 본 죄수는 사슬에 묶인 채 무리 지어 도로 공사와 관영 농장에서 일했는데, 그중 쇠사슬 작업대는 두 발목의 쇠사슬을 허리까지 묶고 일했고 형기를 마치면 프로베이션 작업대로 옮겨졌다. 당대 폐지론자들은 배정제를 사실상 노예제라 불렀고, 1840년대 초 이 제도는 프로베이션 작업대로 바뀌었다.
+  heritage:
+    - wh-1306
+  sources:
+    - Alexander·George Sutherland, The History of Australia and New Zealand from 1606 to 1890(https://www.gutenberg.org/cache/epub/25828/pg25828.txt)
+    - W. Pridden, Australia, Its History and Present Condition(https://www.gutenberg.org/cache/epub/30607/pg30607.txt)
+    - 위키백과(영어), Convict assignment(https://en.wikipedia.org/wiki/Convict_assignment)
+- id: oc-nsw-ticket-of-leave
+  unit: country
+  entity: new-south-wales
+  modern:
+    - 오스트레일리아
+  era: 죄수 식민지 시대
+  from: 1788
+  to: 1842
+  topic: 신분·가족
+  title: 가석방 허가증으로 얻는 제한된 자유
+  text: 처신을 잘한 배정 죄수는 가석방 허가증을 받아 정해진 구역 안에서 사실상 자유인으로 지냈다. 소지자는 일자리를 구하고 결혼하고 재산을 가질 수 있었으나 총기를 지니거나 배를 타는 것은 금지되었다. 허가증은 해마다 갱신해야 했고 점호와 예배에 나와야 했으며, 조건을 어기면 영장 없이 체포되고 재산을 잃을 수 있었다. 마코노키는 사소한 일탈에도 허가가 정지되어 많은 소지자가 정부 노역으로 돌아갔다고 했다.
+  heritage: []
+  sources:
+    - W. Pridden, Australia, Its History and Present Condition(https://www.gutenberg.org/cache/epub/30607/pg30607.txt)
+    - 위키백과(영어), Ticket of leave(https://en.wikipedia.org/wiki/Ticket_of_leave)
+- id: oc-queensland-native-police
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 퀸즐랜드 변경(오스트레일리아 북동부)
+  era: 식민지 시대
+  from: 1849
+  to: 1929
+  topic: 신분·가족
+  title: 목축 변경의 충돌과 원주민 경찰대
+  text: 퀸즐랜드 변경에서는 백인 장교가 지휘하고 원주민 대원이 말을 타고 순찰하는 원주민 경찰대가 1849년부터 정부의 주된 무력이 되었다. 대원은 적은 급여와 배급, 총·제복·말을 받았고, 먼 공동체에서 강제로 모집한 사람이 많았다. 현지 사정에 어둡게 해 탈주를 줄이려는 셈이었으나 탈주자도 많았다. 임무는 측량대·금 수송대·목장주 호위, 그리고 저항을 '해산'이라 부른 습격으로 누르는 일이었고, 희생자는 수천에서 수만 명으로 추정될 뿐 정확한 수를 알 수 없다.
+  heritage: []
+  sources:
+    - 퀸즐랜드 주 기록관, Frontier wars(https://www.qld.gov.au/recreation/arts/heritage/archives/collection/war/frontier-wars)
+    - 위키백과(영어), Australian native police(https://en.wikipedia.org/wiki/Australian_native_police)
+- id: oc-queensland-pacific-labour
+  unit: country
+  entity: queensland
+  modern:
+    - 오스트레일리아
+    - 바누아투
+  era: 식민지 시대
+  from: 1863
+  to: 1904
+  topic: 생업·경제
+  title: 사탕수수 밭의 태평양 섬 노동자
+  text: 1863년부터 1904년까지 퀸즐랜드는 주로 뉴헤브리디스(바누아투)와 솔로몬 제도에서 태평양 섬 사람들을 데려다 썼다. 처음엔 면화밭이었으나 1868년 무렵부터는 사탕수수 농장 일이 중심이었다. 임금이 계약이 끝나서야 지급되고 지정 가게의 비싼 물건을 사게 몰렸다는 기록이 있고, 1868년 법은 노예제를 합법화했다는 비판을 받았다. 1901년 법으로 1904년까지만 들어올 수 있었고 1906년 이후 추방이 시작되었는데, 결혼했거나 땅이 있거나 오래 산 사람은 면제였으나 많은 이가 이를 통보받지 못했다.
+  heritage: []
+  sources:
+    - 퀸즐랜드 정부, Australian South Sea Islanders(https://www.qld.gov.au/recreation/arts/heritage/archives/assi)
+    - Alexander·George Sutherland, The History of Australia and New Zealand from 1606 to 1890(https://www.gutenberg.org/cache/epub/25828/pg25828.txt)
+    - 위키백과(영어), Blackbirding(https://en.wikipedia.org/wiki/Blackbirding)
+    - 위키백과(영어), Australian South Sea Islanders(https://en.wikipedia.org/wiki/Australian_South_Sea_Islanders)
+- id: oc-nz-native-land-court
+  unit: country
+  entity: colony-of-new-zealand
+  modern:
+    - 뉴질랜드
+  era: 식민지 시대
+  from: 1865
+  to: 1900
+  topic: 신분·가족
+  title: 원주민토지법원과 열 명 소유자 규칙
+  text: 유럽인이 오기 전 마오리의 땅 권리는 개인이 아니라 하푸와 이위 구성원 전체가 함께 가졌다. 1865~1866년에 세워진 원주민토지법원은 이 공동 소유를 유럽식 개인 소유로 바꿔 식민자가 땅을 얻고 마오리가 팔 수 있게 하려는 기관이었고, 법은 원주민의 소유 관습을 '소멸시키도록 장려'한다는 뜻을 밝혔다. 권리증에는 소유자를 열 명까지만 적을 수 있어 나머지 다수는 살 땅이 없어졌고, 법정에 나오지 못한 청구자의 땅은 남에게 넘어갔다. 마오리가 위원회로 직접 땅을 다루겠다고 청했으나 정부는 거절했다.
+  heritage: []
+  sources:
+    - T. Lindsay Buick, The Treaty of Waitangi(https://www.gutenberg.org/cache/epub/41800/pg41800.txt)
+    - 뉴질랜드 보존부(DOC), Otatara Pa Historic Reserve – Assessment of Heritage Significance(https://www.doc.govt.nz/documents/conservation/historic/by-region/echb/otatara-pa-assessment-of-heritage-significance.pdf)
+    - 위키백과(영어), Native Land Court(https://en.wikipedia.org/wiki/Native_Land_Court)
+- id: oc-tahiti-mission-church-law
+  unit: country
+  entity: kingdom-of-tahiti
+  modern:
+    - 프랑스령 폴리네시아
+  era: 선교와 왕국 형성기
+  from: 1811
+  to: 1834
+  topic: 신앙·풍습
+  title: 교회와 법전으로 바뀐 타히티 사회
+  text: 런던 선교회 선교사들은 1797년 3월 더프호로 타히티에 닿아 마타베이 선교관에 자리 잡았다. 이들은 글을 모르던 사회에 문자를 들여와 포마레 2세에게 글과 복음서를 가르쳤고, 개종 활동만이 아니라 섬 정치에도 깊이 관여했다. 세례를 받은 포마레 2세는 선교사 조언으로 포마레 법전을 만들었는데, 법전은 몸 전체를 가리는 옷을 요구하고 춤·노래·문신·꽃 장식을 금했다. 주민 대부분이 기독교로 개종했고 타히티 입법회의가 열렸다.
+  heritage: []
+  sources:
+    - Tahiti the Island Paradise(https://www.gutenberg.org/files/69945/69945-h/69945-h.htm)
+    - 위키백과(영어), History of Tahiti(https://en.wikipedia.org/wiki/History_of_Tahiti)
+    - 위키백과(영어), Pōmare II(https://en.wikipedia.org/wiki/Pōmare_II)
+- id: oc-tonga-wesleyan-conversion
+  unit: country
+  entity: kingdom-of-tonga
+  modern:
+    - 통가 왕국
+  era: 통가 통일과 선교
+  from: 1826
+  to: 1875
+  topic: 신앙·풍습
+  title: 감리교 선교와 통가 왕국의 통일
+  text: 런던 선교회가 1796년 선교사 열 명을 보냈으나 1799년 내전으로 세 명이 살해되고 나머지는 도망쳐 통가 선교는 한동안 접혔다. 그 뒤 웨슬리 감리교가 다시 들어왔고 통가인 개종자들은 피지 전도에 큰 몫을 했다. 타우파아하우는 조지 투푸 1세로 통가를 통일해 왕에 올라 통가 자유교회의 수장이 되었고, 누쿠알로파에 자리 잡은 셜리 베이커가 입헌군주제 헌법을 만들도록 도왔다. 헌법은 농노를 풀고 족장 권한을 제한했으며, 1879년 7월 백성 대표가 참석한 첫 의회에서 옷 착용을 강제하던 법이 폐지되었다.
+  heritage: []
+  sources:
+    - Constance F. Gordon Cumming, A Lady's Cruise in a French Man-of-War(https://www.gutenberg.org/cache/epub/77356/pg77356-images.html)
+    - 위키백과(영어), George Tupou I(https://en.wikipedia.org/wiki/George_Tupou_I)
+    - 위키백과(영어), History of Tonga(https://en.wikipedia.org/wiki/History_of_Tonga)
+- id: oc-victoria-goldfield-licence
+  unit: country
+  entity: victoria
+  modern:
+    - 오스트레일리아
+  era: 골드러시 시대
+  from: 1851
+  to: 1855
+  topic: 생업·경제
+  title: 금광 면허료와 광부권
+  text: 광부들을 가장 괴롭힌 것은 금이 나오든 안 나오든 달마다 30실링을 내야 하는 면허료였고, 단속 경찰은 총검을 들고 '면허 있나' 물으며 두 번씩 보여 달라고 하기도 했다는 증언이 있다. 경찰 상당수가 옛 태즈메이니아 죄수 출신이라 분노가 더했고, 광부들은 입법회의에 대표가 없는 점과 땅 문제에도 불만이 컸다. 1853년 벤디고와 밸러랫 광부들이 인하를 청원했고, 1854년 11월 말 면허를 불태우기로 가결한 뒤 12월 3일 밸러랫 유레카 방책이 공격받았다. 이후 면허 대신 금 수출세와 싼 광부 권리증이 나왔다.
+  heritage: []
+  sources:
+    - Raffaello Carboni, The Eureka Stockade(https://www.gutenberg.org/cache/epub/3546/pg3546.html)
+    - 위키백과(영어), Victorian gold rush(https://en.wikipedia.org/wiki/Victorian_gold_rush)
+    - 위키백과(영어), Eureka Rebellion(https://en.wikipedia.org/wiki/Eureka_Rebellion)
+- id: oc-southeast-free-selection
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 뉴사우스웨일스·빅토리아(오스트레일리아 남동부)
+  era: 식민지 시대
+  from: 1860
+  to: 1869
+  topic: 생업·경제
+  title: 자유 선택 토지법과 셀렉터 소농
+  text: 1861년 뉴사우스웨일스의 로버트슨 내각은 양목장주의 땅 독점을 깨고 가난한 사람도 작은 농장을 쉽게 얻도록 토지 판매 규정을 바꾸려 했다. 그 땅에 살며 경작하겠다고 밝힌 사람은 식민지 어디서든 원하는 땅을 골라 에이커당 1파운드의 값 가운데 4분의 1(5실링)만 내고 차지했고, 3년 뒤 나머지를 한꺼번에 내거나 연 1실링 임대료를 내며 계속 쓸 수 있었다. 목장주들은 선택자가 비옥한 곳만 골라 목장을 망칠까 봐 반발했고 목장주가 많은 상원이 법안을 부결했다. 내각이 새 의원으로 상원을 누르려 하자 의원들이 집단 사퇴했으며, 법은 뒤에 통과되었다.
+  heritage: []
+  sources:
+    - Alexander·George Sutherland, The History of Australia and New Zealand from 1606 to 1890(https://www.gutenberg.org/cache/epub/25828/pg25828.txt)
+    - 위키백과(영어), Selection Acts(https://en.wikipedia.org/wiki/Selection_Acts)
+- id: oc-hawaii-great-mahele
+  unit: country
+  entity: hawaiian-kingdom
+  modern:
+    - 미국
+  era: 하와이 왕국 후기
+  from: 1848
+  to: 1850
+  topic: 생업·경제
+  title: 마헬레와 평민의 쿨레아나 땅
+  text: 1848년 카메하메하 3세의 대 마헬레는 아후푸아아 단위의 옛 토지 체계를 무너뜨리고 왕과 알리이의 땅을 갈라 '마헬레 책' 네 권에 기록했다. 1850년 7월 10일 외국인도 땅을 가질 수 있게 되었고, 8월 6일 쿨레아나 법이 평민이 직접 경작·거주하는 땅의 소유권 청구를 허용했다. 그러나 청구하려면 수수료와 사전 측량 비용, 증인 두 명이 필요했고 소식이 입소문과 글로 전해져 청구할 수 있다는 것조차 모른 하와이인이 많았다. 평민이 확보한 땅은 1퍼센트 미만이었고 성공한 청구자도 질병과 재산세로 땅을 잃어 외국인 사유로 넘어가는 길이 열렸다.
+  heritage: []
+  sources:
+    - "미 국립의학도서관, Native Voices: Great Mahele(https://nlm.nih.gov/nativevoices/timeline/310.html)"
+    - 위키백과(영어), Great Māhele(https://en.wikipedia.org/wiki/Great_M%C4%81hele)
+- id: oc-fiji-coups-skilled-emigration
+  unit: country
+  entity: fiji
+  modern:
+    - 피지
+  era: 현대
+  from: 1970
+  to: 2006
+  topic: 생업·경제
+  title: 쿠데타와 설탕·의류 불황 속의 피지 이주
+  text: 1987년 5월과 9월 시티베니 랍부카 중령이 두 차례 쿠데타를 일으켰고, 2000년과 2006년에도 정변이 되풀이되었다. 1987년 헌정 위기 뒤 피지는 숙련 인력과 투자 자금, 사업 신뢰를 잃었고 인도계 피지인의 이주가 늘어 그 인구 비중이 줄었다. 사탕수수 임차 계약이 끝나 농민이 쫓겨나며 설탕 수출 수입은 2008년 약 1억 3,670만 달러에서 2010년 약 3,650만 달러로 급감했다. 퇴역 군인 상당수는 이라크 등지 경비 업계에서 일했고, 관광 수입은 1990년 약 3억 달러에서 2015년 6억 달러 넘게 늘었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), 1987 Fijian coups d'état(https://en.wikipedia.org/wiki/1987_Fijian_coups_d%27%C3%A9tat)
+    - 위키백과(영어), Fiji(https://en.wikipedia.org/wiki/Fiji)
+    - "PMC 게재 논문, 'Determinants of Exports in a Small and Vulnerable Economy: Fiji Islands—A Disaggregated Analysis'(https://pmc.ncbi.nlm.nih.gov/articles/PMC8832088/)"
+- id: oc-nuclear-testing-displaced-communities
+  unit: region
+  era: 현대
+  from: 1946
+  to: 1986
+  topic: 의식주
+  title: 핵실험으로 고향을 떠난 마셜 제도와 남호주 사람들
+  text: 1946년 3월 비키니 주민 167명이 론게릭으로 옮겨졌고 7월 1일 크로스로즈 작전이 시작되었으나, 론게릭은 먹을거리가 모자라 이들은 1948년 킬리 섬으로 다시 옮겨졌다. 1954년 3월 1일 브라보 수소폭탄의 낙진이 론게릭·우티릭으로 흘러 마셜 사람 236명이 이송되었고, 론게릭 주민은 1957년 귀환해 식이 제한으로 잔류 방사능을 버텼다. 비키니 주민은 1969년부터 돌아왔으나 몸속 플루토늄·세슘 수치가 올라 1978년 다시 대피했다. 남호주에서는 1953년 10월 토템 1 뒤 검은 안개가 월러티나 목장 일대로 퍼져 약 45명의 얀쿤차차라 사람이 피해를 입었다고 보고되었다.
+  heritage: []
+  sources:
+    - "미국 에너지부(ACHRE 최종보고서), Chapter 12: The Marshallese(https://ehss.energy.gov/ohre/roadmap/achre/chap12_3.html)"
+    - 위키백과(영어), Operation Totem(https://en.wikipedia.org/wiki/Operation_Totem)
+    - 위키백과(영어), Bikini Atoll(https://en.wikipedia.org/wiki/Bikini_Atoll)
+    - 위키백과(영어), Castle Bravo(https://en.wikipedia.org/wiki/Castle_Bravo)
+- id: oc-aus-holocene-population
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 오스트레일리아 대륙
+  era: 선사 시대
+  from: -2000
+  to: 1000
+  topic: 신분·가족
+  title: 인구가 늘고 머무는 곳이 길어진 시기
+  text: 약 9천~6천 년 전 온난기에 사람들은 대륙의 약 75퍼센트로 퍼졌으나, 4천~2천 년 전 엔소가 강해지자 인구가 줄고 식단이 넓어져 씨앗 맷돌과 투라 자귀가 널리 쓰였다. 약 2,500년 전부터 회복해 2천~1,500년 전 인구와 영역이 가장 크게 늘었는데, 연구자들은 기후보다 사회·인구·경제 요인이 이끈 것으로 본다. 사회는 평등해 공식 정부나 추장이 없었고 원로가 의례 지식으로 권위를 가져 합의로 결정했다. 남성은 큰 사냥감을, 여성은 작은 동물·조개·채소·씨앗·견과 채집을 맡았다.
+  heritage: []
+  sources:
+    - "'Holocene Demographic Changes and the Emergence of Complex Societies in Prehistoric Australia', PMC(https://pmc.ncbi.nlm.nih.gov/articles/PMC4471166/)"
+    - 위키백과(영어), Prehistory of Australia(https://en.wikipedia.org/wiki/Prehistory_of_Australia)
+- id: oc-murray-earth-ovens
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 머레이강 하류 범람원(리버랜드, 사우스오스트레일리아)
+  era: 선사 시대
+  from: -2000
+  to: 1000
+  topic: 의식주
+  title: 흙 가마를 되풀이해 쓴 머레이강 사람들
+  text: 머레이강 하류 칼페럼 범람원의 둔덕은 사람들이 같은 자리에 흙 가마를 세대를 이어 거듭 만들어 쓴 흔적이며, 시료는 기원전 2000년경부터 나온다. 열을 품는 점토 덩어리인 이 가마로 부들 뿌리 같은 물풀을 익혔고, 구덩이에 열을 가두어 굽고 찌는 방식은 조리의 가장 단순하고 오랜 틀 가운데 하나다. 연구진은 메마른 기후와 불어난 인구가 새 먹거리 찾기로 이어졌다고 본다. 같은 무렵 빅토리아의 콘다호 사람들은 장어 덫과 반정주 집을 두고도 철 따라 해마다 여러 번 터전을 옮겼다.
+  heritage: []
+  sources:
+    - "'Holocene Demographic Changes and the Emergence of Complex Societies in Prehistoric Australia', PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC4471166/)"
+    - 위키백과(영어), Earth oven(https://en.wikipedia.org/wiki/Earth_oven)
+    - 위키백과(영어), Prehistory of Australia(https://en.wikipedia.org/wiki/Prehistory_of_Australia)
+- id: oc-kuk-early-cultivation
+  unit: area
+  modern:
+    - 파푸아뉴기니
+  area: 뉴기니 고지대 와기 계곡 쿡 늪(파푸아뉴기니)
+  era: 선사 시대
+  from: -8000
+  to: -500
+  topic: 생업·경제
+  title: 고지대 늪에서 시작된 농사
+  text: 쿡 늪은 파푸아뉴기니 서부 고원 상부 와기 계곡 바닥, 해발 약 1,560미터에 있으며 고고학 유적 면적이 약 100헥타르다. 약 1만 년 전 층에서 구덩이·말뚝 구멍·작은 수로가 나오고 바나나 규소체와 타로·얌 전분이 확인되나, 옮겨 심은 이동 경작인지 다른 식물 이용인지는 불확실하다. 두둑을 쌓은 경작의 확실한 증거는 약 7,000~6,400년 전, 도랑 그물은 약 4,400~4,000년 전이다. 잭 골슨이 발굴했고 2008년 독자적 농업 발생지의 하나로 유네스코 세계유산에 올랐다.
+  heritage:
+    - wh-887
+  sources:
+    - 위키백과(영어), Kuk Swamp(https://en.wikipedia.org/wiki/Kuk_Swamp)
+    - "Frontiers in Environmental Archaeology, 'Clarifying ambiguity: a reassessment of the multi-disciplinary evidence for a 10,000 year-old palaeosurface at Kuk Swamp'(https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2026.1818722/xml)"
+- id: oc-near-oceania-island-foragers
+  unit: area
+  modern:
+    - 파푸아뉴기니
+    - 솔로몬 제도
+  area: 비스마르크 제도·솔로몬 제도 북부(파푸아뉴기니·솔로몬 제도)
+  era: 선사 시대
+  from: -31000
+  to: -4000
+  topic: 생업·경제
+  title: 라피타 이전 섬의 수렵채집인
+  text: 비스마르크와 솔로몬 본섬을 이루는 근오세아니아에는 약 5만 년 전 조상 집단이 닿았다고 본다. 솔로몬 제도 부카섬 킬루 동굴의 점유는 보정 약 3만 1천~3만 3천 년 전으로 거슬러 올라가며, 동굴 사람들은 쥐·박쥐·도마뱀과 암초 물고기·상어를 먹었고 카나리움 견과와 코코넛도 이용했다. 쓰던 돌 도구에는 타로 전분이 남았다. 그레이터 부건빌에는 바다를 건넌 뒤 상당 기간 고립돼 살았고, 훗날 라피타 사람들은 솔로몬 본섬을 건너뛰어 먼 오세아니아로 퍼졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Kilu Cave(https://en.wikipedia.org/wiki/Kilu_Cave)
+    - PMC 게재 논문(Philosophical Transactions B, 2022, 오세아니아 섬 변경 적응 개관)(https://pmc.ncbi.nlm.nih.gov/articles/PMC8899615/)
+    - PMC 게재 논문(바누아투 고대 DNA 사례 연구, CC BY 4.0)(https://pmc.ncbi.nlm.nih.gov/articles/PMC11575939/)
+- id: oc-lapita-dentate-pottery
+  unit: country
+  entity: lapita-culture
+  modern:
+    - 파푸아뉴기니
+    - 솔로몬 제도
+    - 바누아투
+    - 누벨칼레도니
+    - 피지
+    - 통가 왕국
+    - 사모아
+  era: 라피타 시대
+  from: -1600
+  to: -500
+  topic: 의식주
+  title: 이로 찍은 무늬 토기와 돌 자귀 꾸러미
+  text: 라피타는 이(톱니) 도장으로 찍은 기하 무늬 토기를 특징으로 하는 문화로, 기원전 1600~500년 무렵 도서 멜라네시아에 바닷길로 퍼졌다. 토기는 조개·모래를 섞은 낮은 온도의 질그릇이었고 무늬는 나무껍질 천·돗자리·문신에서 옮겨 왔거나 거꾸로 토기에서 옮겨 갔을 것으로 본다. 토기와 함께 조개 제품, 간 돌자귀, 흑요석 석기가 한 벌로 나왔다. 서폴리네시아로 갈수록 무늬가 단순해져 통가에서는 무늬 토기가 150년 안에 사라졌고, 바누아투 테우마 묘지에서는 두개골을 떼어 조개 고리로 바꾼 의례의 흔적이 나왔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Lapita culture(https://en.wikipedia.org/wiki/Lapita_culture)
+    - Burley 외, 2018, 통가 라피타·폴리네시아 무문 토기 편년, PMC(https://pmc.ncbi.nlm.nih.gov/articles/PMC5825035)
+    - 위키백과(영어), Teouma(https://en.wikipedia.org/wiki/Teouma)
+- id: oc-lapita-voyaging-obsidian
+  unit: country
+  entity: lapita-culture
+  modern:
+    - 파푸아뉴기니
+    - 솔로몬 제도
+    - 바누아투
+    - 누벨칼레도니
+    - 피지
+  era: 라피타 시대
+  from: -1600
+  to: -800
+  topic: 생업·경제
+  title: 흑요석을 실어 나른 먼 바다 항해
+  text: 라피타 사람들은 비스마르크 제도에서 약 3,350~3,100년 전 처음 나타나 먼 오세아니아로 나아갔다. 바누아투·누벨칼레도니·피지에는 약 3,000년 전, 통가에는 약 2,850년 전, 사모아에는 약 2,750년 전 닿았다. 흑요석·자귀·자귀 원석·조개를 먼 거리까지 주고받았고, 약 2,900년 전의 바누아투 테우마 공동묘지에는 원뿔고둥 발목 장식과 팔찌가 부장되었다. 돼지는 고기 덩이를 묻을 만큼 중요했고 개·닭과 토란·마·야자·바나나·빵나무도 함께 퍼졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Lapita culture(https://en.wikipedia.org/wiki/Lapita_culture)
+    - PMC 게재 논문(바누아투 고대 DNA 사례 연구, CC BY 4.0)(https://pmc.ncbi.nlm.nih.gov/articles/PMC11575939/)
+- id: oc-lapita-stilt-villages
+  unit: country
+  entity: lapita-culture
+  modern:
+    - 파푸아뉴기니
+    - 솔로몬 제도
+    - 바누아투
+    - 피지
+    - 통가 왕국
+  era: 라피타 시대
+  from: -1500
+  to: -500
+  topic: 의식주
+  title: 물가에 선 말뚝집 마을
+  text: 먼 오세아니아의 라피타 마을은 내륙보다 해변이나 작은 바깥 섬에 자리 잡았는데, 말라리아 모기를 피했거나 이미 있던 주민 때문일 수 있다. 일부 집은 석호 위에 말뚝을 박아 지었고 사각 말뚝집은 동남아에서 온 요소였다. 사람들은 돼지·개·닭을 기르고 토란·마·야자·바나나·빵나무를 가꾸는 데 낚시와 조개잡이를 보탰다. 테우마 묘지 사람 17명의 동위원소 분석에서 4명이 다른 곳에서 온 이주민으로 보여, 마을들이 사람의 이동으로 이어져 있었음을 알려 준다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Lapita culture(https://en.wikipedia.org/wiki/Lapita_culture)
+    - Burley 외, 2018, 통가 라피타·폴리네시아 무문 토기 편년, PMC(https://pmc.ncbi.nlm.nih.gov/articles/PMC5825035)
+    - 위키백과(영어), Teouma(https://en.wikipedia.org/wiki/Teouma)
+- id: oc-tonga-lapita-settlement
+  unit: area
+  modern:
+    - 통가 왕국
+    - 사모아
+  area: 통가 제도(통가타푸·하아파이·바바우)와 사모아로 가는 항로
+  era: 서폴리네시아 초기
+  from: -900
+  to: -400
+  topic: 생업·경제
+  title: 통가 제도의 첫 마을과 무문 토기
+  text: 라피타인은 약 2,850년 전(보정 연대, 기원전 900년 무렵) 통가타푸 북동 해안 석호 어귀에 처음 상륙했고, 이곳이 서폴리네시아 정착의 출발점이었다. 가장 오랜 마을은 누쿠레카로 토륨 연대가 기원전 888년±8이다. 무늬 토기는 약 150년 안에 사라지고 무문 토기가 이어졌으며, 무문 토기기 유적 13곳은 통가타푸·하아파이·바바우 전역의 해안 마을로 일부는 지금 마을과 이어진다. 사모아 물리파누아에도 기원전 1000년 무렵 정착의 흔적이 있다.
+  heritage: []
+  sources:
+    - Burley 외, 2018, 통가 라피타·폴리네시아 무문 토기 편년, PMC(https://pmc.ncbi.nlm.nih.gov/articles/PMC5825035)
+    - 위키백과(영어), Tonga(https://en.wikipedia.org/wiki/Tonga)
+    - 위키백과(영어), Lapita culture(https://en.wikipedia.org/wiki/Lapita_culture)
 - id: oc-maori-bop-kainga-pa
   unit: country
   entity: maori
-  modern: [뉴질랜드]
+  modern:
+    - 뉴질랜드
   era: 폴리네시아 사회
   from: 1300
   to: 1769
   topic: 의식주
   title: 열린 마을에서 요새 파로
-  text: "뉴질랜드 북섬 플렌티만 일대의 발굴을 보면, 사람들은 15세기부터 바다에서 얻는 먹을거리와 밭에서 키운 작물로 살았고 마을은 방어 시설 없이 낮은 땅 곳곳에 퍼져 있었다. 해안 절벽 위에 도랑과 둑을 두른 요새 마을 파는 16세기 초부터 생기기 시작한다. 파 안쪽에는 저장 구덩이가 빽빽했고, 계단 모양으로 깎은 평지는 주로 집터로 쓰였다. 마을 둘레는 목책으로 둘렀고 도랑은 여러 번 다시 파거나 이중으로 만들었다."
+  text: 마오리 마을은 처음엔 열려 있었고 파는 나중에 요새로 자랐다. 아나테레 파는 처음엔 텃밭·저장 구덩이·조리 자리가 있는 방어 없는 터였고 큰 단과 방어 시설은 16세기 말~17세기 초에 생겼는데, 1500년께부터 날씨가 현저히 추워지고 모아 같은 큰 새가 사라진 일이 파·무기·전쟁이 두드러진 고전기의 배경으로 꼽힌다. 방어 꼴은 한 겹 목책부터 우물·저장·통로까지 갖춘 정교한 파까지 나뉘었고, 한 파에 오래 사는 사람은 적었다. 쿠마라는 3~4월에 거둬 저장했고 농사철에는 파를 4~6개월 비우기도 했다.
   heritage: []
-  sources: ["G. Law, 『Archaeology of the Bay of Plenty』(Science for Conservation 246, 뉴질랜드 환경보전부, 2008) 9~10장(https://www.doc.govt.nz/globalassets/documents/science-and-technical/sap246b.pdf)", "Proceedings of the Prehistoric Society 「Fortifications and economy in prehistoric New Zealand」 서문(https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/fortifications-and-economy-in-prehistoric-new-zealand/5B018224A826EEC731C503D86C94C9BE)"]
-
+  sources:
+    - 뉴질랜드 환경보전부, G. Law, Archaeology of the Bay of Plenty(Science for Conservation 246, 2008) 9~10장(https://www.doc.govt.nz/globalassets/documents/science-and-technical/sap246b.pdf)
+    - 위키백과(영어), Pā(https://en.wikipedia.org/wiki/P%C4%81)
+    - 위키백과(영어), Māori people(https://en.wikipedia.org/wiki/M%C4%81ori_people)
 - id: oc-maori-kumara-pits-north-south
   unit: country
   entity: maori
-  modern: [뉴질랜드]
+  modern:
+    - 뉴질랜드
   era: 폴리네시아 사회
   from: 1300
   to: 1769
   topic: 생업·경제
   title: 쿠마라 저장 구덩이와 북쪽·남쪽의 차이
-  text: "마오리의 밭농사에서는 고구마의 한 가지인 쿠마라를 겨울 동안 보관하는 일이 중요했다. 비탈이나 평지에 판 사각 구덩이, 또는 절벽에서 파 들어간 종 모양의 동굴 모양 저장고 루아가 있었는데 바닥에 모래를 깔고 벽을 따라 쿠마라를 쌓았다. 이런 저장소는 마을 곳곳과 파 안쪽 어디에나 있었다. 파의 수는 4천 곳가량으로 추정되며 대부분 북섬 해안과 남섬 북부에 있었고, 기후가 밭농사에 맞지 않고 사람이 드문 남섬 남부에는 이 시기의 요새가 거의 없다."
+  text: 마오리는 쿠마라를 저장하려고 구덩이를 팠는데, 평지의 네모난 구덩이도 있었고 절벽이나 구덩이 벽을 파 들어간 동굴 모양 루아도 있었다. 종 모양 루아는 바닥에 모래를 깔고 벽에 쿠마라를 기대어 쌓았으며 최대 약 1톤을 저장했다. 파 아래쪽 단에는 물이 빠지게 비스듬히 건 선반과 배수로를 갖춘 반지하 창고가 있었고, 식량 보관만을 위해 지은 파도 있었다. 파는 내륙 늪에도 있어 와이카토 망가카와레 늪 파에서는 장어·오리·웨카를 얻었고, 남쪽 오타고에도 푸케쿠라와 후리아와 같은 파가 있었다.
   heritage: []
-  sources: ["G. Law, 『Archaeology of the Bay of Plenty』(Science for Conservation 246, 뉴질랜드 환경보전부, 2008) 9장(https://www.doc.govt.nz/globalassets/documents/science-and-technical/sap246b.pdf)", "Proceedings of the Prehistoric Society 「Fortifications and economy in prehistoric New Zealand」 서문(https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/fortifications-and-economy-in-prehistoric-new-zealand/5B018224A826EEC731C503D86C94C9BE)"]
-
-- id: oc-tonga-tui-tonga-langi-state
-  unit: country
-  entity: tui-tonga
-  modern: [통가 왕국]
-  era: 폴리네시아 사회
-  from: 1300
-  to: 1500
-  topic: 신분·가족
-  title: 투이 통가의 거대한 왕릉
-  text: "통가타푸 라파하의 왕릉 파에파에오텔레아는 14세기 무렵에 지어진 것으로 보이며, 크고 양식이 복잡해 이전보다 무덤 규모가 크게 커졌음을 보여 준다. 이런 무덤을 쌓으려면 많은 사람의 노동을 동원해야 했고, 무덤에 쓰인 석기의 성분 분석은 먼 바다를 건너 들여온 돌이 있었음을 알려 준다. 연구자들은 이를 흩어진 섬들에 걸친 자원을 부릴 수 있었던 강력하고 영역이 넓은 초기 통가 왕권의 증거로 읽는다."
-  heritage: []
-  sources: ["G. Clark·C. Reepmeyer·N. Melekiola, 「Rapid emergence of the archaic Tongan state: the royal tomb of Paepaeotelea」, 『Antiquity』 90(352), 2016, 1038~1053쪽 (https://www.cambridge.org/core/product/61E5AB1BFFA00935DBD17112CB90AAE5)"]
-
+  sources:
+    - 뉴질랜드 환경보전부, G. Law, Archaeology of the Bay of Plenty(Science for Conservation 246, 2008) 9장(https://www.doc.govt.nz/globalassets/documents/science-and-technical/sap246b.pdf)
+    - 위키백과(영어), Pā(https://en.wikipedia.org/wiki/P%C4%81)
 - id: oc-samoa-aiga-matai
   unit: area
-  area: "사모아 제도(사모아)"
-  modern: [사모아]
+  modern:
+    - 사모아
+  area: 사모아 제도(사모아)
   era: 폴리네시아 사회
   from: 1000
   to: 1770
   topic: 신분·가족
   title: 아이가와 마타이, 마을 회의
-  text: "사모아 사회는 아이가라는 친족 집단을 중심으로 짜였고, 사람은 네 조부모의 아이가와 모두 이어졌지만 함께 사는 쪽이 가장 중요했다. 땅과 바다에 대한 권리는 아이가가 지녔고, 구성원은 농지와 집터를 쓸 권리를 얻는 대신 마타이에게 봉사해야 했다. 각 아이가는 선임자들이 뽑은 마타이를 두어 재산을 관리하게 했고, 마타이를 모두 모은 마을 회의 포노에서는 가장 높은 알리이가 의장이 되고 말솜씨 있는 툴라팔레가 결정을 전했다. 여성이 권력을 쥐지 못할 이유는 없다고 설명되지만 실제 마타이 칭호는 대부분 남성이 가졌다."
+  text: 사모아 사회의 기본 단위는 혈연·혼인·입양으로 이어진 넓은 친족망 아이가였다. 우두머리 마타이는 섬김의 자리로 가족의 복지와 재산을 맡았고 구성원은 그를 위해 일하며 고운 돗자리 같은 선물을 보탰다. 마타이 칭호는 자녀에게 저절로 넘어가지 않고 가족이 의논해 사오파이 의례에서 수여했으며 남녀 모두 자격이 있었으나 실제로는 대부분 남성이었다. 마을 회의 포노에는 마타이 전원이 참석해 최고위 알리이가 의장을 맡고 웅변가 툴라팔레가 결정을 전달했으며, 다수결이 아니라 합의로 정했다.
   heritage: []
-  sources: ["『Kinship in Samoan Society』(ANU Press) 4장 2절(https://press.anu.edu.au/downloads/press/p32931/mobile/ch04s02.html)", "미 국립공원관리청 미국령 사모아 국립공원, 「People」(https://www.nps.gov/npsa/learn/historyculture/people.htm)"]
-
+  sources:
+    - 미 국립공원관리청 미국령 사모아 국립공원, 「People」(https://www.nps.gov/npsa/learn/historyculture/people.htm)
+    - 위키백과(영어), Faʻamatai(https://en.wikipedia.org/wiki/Fa%CA%BBamatai)
 - id: oc-society-islands-ari-i-marae
   unit: area
-  area: "소시에테 제도(프랑스령 폴리네시아)"
-  modern: [프랑스령 폴리네시아]
+  modern:
+    - 프랑스령 폴리네시아
+  area: 소시에테 제도(프랑스령 폴리네시아)
   era: 폴리네시아 사회
   from: 1000
   to: 1770
   topic: 신분·가족
   title: 아리이와 마라에의 자리
-  text: "소시에테 제도에서는 가장 힘센 족장 아리이 누이가 가장 크고 정교한 마라에를 지어 권위를 드러냈다. 마라에 마당에는 사람마다 계급에 맞는 돌 의자가 있었고, 마라에의 짜임은 족장 사회의 위계를 그대로 비추었다. 사제는 의식을 이끌었고 전사는 싸움 전후의 의례를 치렀으며, 카누 장인 타우아는 작업에 앞서 자귀를 마라에에 가져가 의례를 올렸다. 가족은 조상을 위해 마라에에서 먹을 것을 바치고 계보를 읊었다."
-  heritage: [wh-1529]
-  sources: ["호주 국립도서관 디지털 교실, 「Religious and social significance」(https://library.gov.au/learn/digital-classroom/polynesian-expansion-across-pacific-c700-1756/religious-and-social)"]
-
-- id: oc-polynesia-marae-tapu-mana
-  unit: region
-  era: 폴리네시아 사회
-  from: 1000
-  to: 1770
-  topic: 신앙·풍습
-  title: 마라에와 타푸, 마나
-  text: "폴리네시아 곳곳의 섬에는 돌과 산호로 쌓은 야외 신전이 있었다. 소시에테 제도에서는 마라에, 마르키즈에서는 메아에, 하와이에서는 헤이아우, 라파누이에서는 아후라 불렸고 통가와 사모아에서는 의례 마당을 말라에라 했다. 마라에는 산 사람의 세계와 신과 조상의 세계를 잇는 타푸, 곧 신성한 곳이었고 세워 둔 돌에는 사제가 꽃다발과 음식을 올렸으며, 풍년과 고기잡이를 비는 의례가 열렸고 소시에테 제도에서는 좀생이별이 떠오르는 때를 풍요로운 철의 시작으로 보았다. 중요한 족장의 시신은 몇 주에서 몇 달 동안 높은 단 위에 두었다가 뼈를 따로 거두어 감추었다."
-  heritage: [wh-1529]
-  sources: ["호주 국립도서관 디지털 교실, 「Religious and social significance」(https://library.gov.au/learn/digital-classroom/polynesian-expansion-across-pacific-c700-1756/religious-and-social)"]
-
-- id: oc-polynesia-tattoo-genealogy
-  unit: region
-  era: 폴리네시아 사회
-  from: 1000
-  to: 1770
-  topic: 신분·가족
-  title: 몸의 무늬와 외워 전한 계보
-  text: "폴리네시아에서는 뼈 끌과 천연 염료로 새긴 문신이 그 사람의 정체와 지위, 이야기를 드러냈다. 사모아에서는 문신이 소년이 어른이 되는 전환을 표시했고, 마오리 여성의 턱 문신 모코 카우아에는 혈통과 사회적 지위가 담겼다. 가족들은 마라에를 찾아 조상에게 음식을 올리고 계보를 읊었다."
-  heritage: []
-  sources: ["호주 국립도서관 디지털 교실, 「Religious and social significance」(https://library.gov.au/learn/digital-classroom/polynesian-expansion-across-pacific-c700-1756/religious-and-social)", "『Kinship in Samoan Society』(ANU Press) 4장 2절(https://press.anu.edu.au/downloads/press/p32931/mobile/ch04s02.html)"]
-
-- id: oc-polynesia-wayfinding-star-compass
-  unit: region
-  era: 폴리네시아 사회
-  from: 1000
-  to: 1770
-  topic: 생업·경제
-  title: 별과 너울로 길을 찾는 항해
-  text: "하와이의 항해 학회가 복원한 전통 항해술에서 항해자는 별이 뜨고 지는 자리를 이름 붙여 외운 머릿속의 별 나침반으로 길을 잡는다. 밤에는 220개쯤의 별을 외워 쓰고, 낮에는 낮은 해와 바다 위 반사광을 보다가 해가 높아지면 파도로 방향을 잡으며, 구름이 끼면 너울만 느껴서 간다. 위치는 출발점과 속도, 방향, 흐른 시간을 머릿속에 쌓아 알아낸다. 또 섬 하나가 아니라 여러 섬이 든 넓은 목표 구역을 겨냥해 착륙의 오차를 줄인다."
-  heritage: []
-  sources: ["호쿨레아 항해 학회(Polynesian Voyaging Society), 「The Star Compass by Nainoa Thompson」(https://hokulea.com/the-star-compass-by-nainoa-thompson/)"]
-
+  text: 라이아테아의 타푸타푸아테아 마라에는 폴리네시아에서 가장 성스러운 곳으로 꼽히며 유네스코 세계유산이다. 높은 혈통의 아들은 이곳에 자리를 가졌고, 그 마라에의 돌을 가져다 자기 구역에 같은 이름의 마라에를 세우고 붉은 허리띠 마로우라를 둘렀다. 타히티에서는 아후가 마라에에 딸린 구조의 일부였고 사람들은 마라에를 의례 장소 전반을 가리키는 말로 썼다. 열대 폴리네시아의 마라에 대부분은 19세기 기독교가 오면서 파괴되거나 버려졌다.
+  heritage:
+    - wh-1529
+  sources:
+    - 위키백과(영어), Marae(https://en.wikipedia.org/wiki/Marae)
+    - Reidar Solsvik, 'Lexical Reconstruction of Polynesian Ritual Space', Bulletin of the Indo-Pacific Prehistory Association(https://journals.lib.washington.edu/index.php/BIPPA/article/download/11909/10535)
 - id: oc-rapanui-moai-quarry-clans
   unit: area
-  area: "라파누이(이스터섬)"
-  modern: [칠레]
+  modern:
+    - 칠레
+  area: 라파누이(이스터섬)
   era: 폴리네시아 사회
   from: 1200
   to: 1770
   topic: 신앙·풍습
   title: 씨족별 채석장과 모아이
-  text: "라파누이에는 950기 이상의 석상 모아이가 있으며, 높은 신분의 조상을 나타낸다고 본다. 대부분 라노라라쿠 응회암 채석장에서 깎았고, 150곳쯤의 아후 단 위에 세운 것도 있으며 일부에는 붉은 돌 머리장식 푸카오를 얹었다. 2025년 3차원 지도 연구는 채석장에서 30곳의 작업 구역을 찾아냈고, 석상이 여러 방향으로 옮겨진 점과 함께 한 집단이 공사를 조직하지 않고 씨족 단위 집단이 따로 작업했다고 보았다."
-  heritage: [wh-715]
-  sources: ["LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)", "Archaeology 매거진, 「3D Map of Easter Island Quarry Offers Clues to Moai Construction」(https://archaeology.org/news/2025/12/04/3d-map-of-easter-island-quarry-offers-clues-to-moai-construction/)"]
-
+  text: 라파누이의 모아이는 900기가 넘고 높은 신분의 조상과 우두머리를 나타낸다고 보며 대부분 1250~1500년 사이에 깎였다. 거의 모두 라노라라쿠 응회암으로 조각했고, 일부는 푼나파우의 붉은 돌로 만든 머리장식 푸카오를 썼는데 우두머리의 상투를 나타낸다고 본다. 연안 아후 단에 세운 모아이는 바다가 아니라 마을과 내륙을 향했다. 전문 조각가 신분이 깎았다거나 씨족마다 깎았다는 구전이 갈리고, 길가에 쓰러진 석상이 50기가 넘으며 옮긴 방법도 걷듯 흔들어 옮겼다는 설과 썰매로 끌었다는 설이 맞선다.
+  heritage:
+    - wh-715
+  sources:
+    - LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)
+    - 위키백과(영어), Moai(https://en.wikipedia.org/wiki/Moai)
 - id: oc-rapanui-forest-debate
   unit: area
-  area: "라파누이(이스터섬)"
-  modern: [칠레]
+  modern:
+    - 칠레
+  area: 라파누이(이스터섬)
   era: 폴리네시아 사회
   from: 1200
   to: 1770
   topic: 생업·경제
   title: 사라진 야자 숲, 학설이 갈리다
-  text: "라파누이에는 1200년 무렵 사람이 들어온 것으로 보며, 꽃가루 기록에는 거대한 야자 숲이 풀밭으로 바뀌고 토양이 깎여 나가는 모습이 남아 있다. 재레드 다이아몬드로 대표되는 다수 서술은 석상 건립 경쟁이 숲을 없애고 사회를 무너뜨렸다는 자멸설이다. 헌트와 리포 등의 수정설은 함께 들어온 쥐가 야자 씨를 먹어 치운 몫이 컸고 숲 파괴와 인구 급감은 별개의 일이며 인구 급감은 유럽 접촉 뒤의 질병과 노예 사냥 탓이라고 본다. 수정설도 선사 시대 인구가 1만 5천 명이 넘었다는 근거가 없다고 지적하는데, 다만 쥐의 몫과 인구 규모는 지금도 연구가 이어지는 문제다."
-  heritage: [wh-715]
-  sources: ["T. L. Hunt, 「Rethinking Easter Island's ecological catastrophe」, 『Journal of Archaeological Science』 34, 2007(https://faculty.washington.edu/plape/pacificarchaut12/Hunt%202007.pdf)", "LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)"]
-
+  text: 1722년 네덜란드의 로헤벤이 처음 만났을 때 라파누이 인구는 3천~4천 명이었고 그는 섬이 매우 비옥하다고 적었다. 꽃가루 기록은 몸통 둘레 약 1m의 거대 야자 숲이 풀로 대체되었음을 보여 주고, 헌트와 리포의 수정설은 1200년경 도착한 사람과 함께 온 폴리네시아 쥐가 숲 재생을 막았다고 본다. 다이아몬드는 추장들의 모아이 경쟁이 숲을 무너뜨려 내전·식인으로 이어졌다는 '생태 자멸'을 말했으나 이 설은 매우 논쟁적이고, 소빙기의 기후 악화를 원인으로 드는 견해는 추측이며 소멸 시기에도 합의가 없다.
+  heritage:
+    - wh-715
+  sources:
+    - LibreTexts(Introduction to Archaeology), 'Rapa Nui'(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)
+    - 위키백과(영어), Easter Island(https://en.wikipedia.org/wiki/Easter_Island)
 - id: oc-rapanui-manavai-gardens
   unit: area
-  area: "라파누이(이스터섬)"
-  modern: [칠레]
+  modern:
+    - 칠레
+  area: 라파누이(이스터섬)
   era: 폴리네시아 사회
   from: 1300
   to: 1770
   topic: 의식주
   title: 돌담 정원 마나바이와 돌 덮개 밭
-  text: "숲이 줄고 바람과 가뭄이 심해지는 섬에서 주민들은 돌을 이용한 밭을 일구었다. 마나바이는 높은 둥근 돌담을 두른 작은 구획으로 바람을 막고 그늘과 수분을 주었고, 안의 흙은 바깥보다 기름졌다. 돌을 작물 둘레에 깔아 지온을 고르고 양분이 씻겨 나가는 것을 줄이는 돌 덮개 농법도 쓰였다. 해안에서 1.6킬로미터 안에서 2천5백 곳이 넘는 유구가 확인되었고, 돌 덮개 밭은 이르면 14세기까지 거슬러 오른다는 견해가 있다."
-  heritage: [wh-715]
-  sources: ["LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)", "T. L. Hunt, 「Rethinking Easter Island's ecological catastrophe」, 『Journal of Archaeological Science』 34, 2007(https://faculty.washington.edu/plape/pacificarchaut12/Hunt%202007.pdf)"]
-
+  text: 바위투성이 황무지로 보이던 라파누이의 땅은 사실 돌 덮개 농법의 밭이었다. 작물 둘레에 돌을 깔면 온도가 조절되고 양분이 덜 씻겨 나갔다. 마나바이는 높고 둥근 돌담을 두른 작은 구획으로 바람을 막고 그늘과 수분을 주어 안쪽 흙이 바깥보다 비옥했으며, 이런 유구가 해안 1마일 안에서 2,500곳 넘게 확인된다. 1722년 로헤벤은 섬사람들이 닭만 기르고 바나나·사탕수수·고구마를 가꾼다고 적었고, 암초가 넓지 않아 어업은 덜 중요했다.
+  heritage:
+    - wh-715
+  sources:
+    - LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)
+    - 위키백과(영어), Easter Island(https://en.wikipedia.org/wiki/Easter_Island)
 - id: oc-rapanui-birdman-orongo
   unit: area
-  area: "라파누이(이스터섬)"
-  modern: [칠레]
+  modern:
+    - 칠레
+  area: 라파누이(이스터섬)
   era: 폴리네시아 사회
   from: 1500
   to: 1770
   topic: 신앙·풍습
   title: 오롱고의 새 사람 의례
-  text: "라파누이에서는 9월이 되면 서남쪽 끝 오롱고에서 새 사람 의례가 열렸다. 군장이 내세운 젊은이들이 약 300미터 절벽을 내려가 갈대 뭉치에 의지해 상어가 있는 바다를 헤엄쳐 모투누이 섬에서 제비갈매기 알을 구해 왔다. 첫 알을 가져온 젊은이의 후원 군장이 신 마케마케를 지상에서 대표하는 새 사람이 되었고, 그 집단은 알과 여러 특권을 얻었다. 섬에는 새 사람 암각화가 473점 알려져 있다."
-  heritage: [wh-715]
-  sources: ["LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)"]
-
-- id: oc-aboriginal-brewarrina-fish-traps
-  unit: area
-  area: "바원강 유역(뉴사우스웨일스·오스트레일리아)"
-  modern: [오스트레일리아]
-  era: 폴리네시아 사회
-  from: 1000
-  to: 1770
-  topic: 생업·경제
-  title: 강에 놓은 돌 그물, 브루어리나 어살
-  text: "오스트레일리아 남동부 바원강에는 돌로 쌓은 연못과 물길이 그물처럼 이어진 브루어리나 어살이 있다. 돌담이 거슬러 오르는 물고기를 연못으로 몰아넣으면 사람들은 손이나 창으로 잡거나 연못에 가두어 두었다가 거두었고, 구조는 계절과 수위에 맞게 바꿀 수 있었다. 이 어살은 식량 생산의 터이자 여러 선주민 집단이 모여 일하고 먹고 교역하는 곳이었고, 어살 이용을 규율하는 선주민의 법도가 정신적·정치적·의례적 관계를 이어 주었다. 전승은 창조 조상 바이아메가 그물을 던져 그 모양이 생겼다고 전한다."
-  heritage: []
-  sources: ["뉴사우스웨일스 주정부, 「Brewarrina Fish Traps (Baiame's Ngunnhu)」(https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/brewarrina-fish-traps-baiames-ngunnhu)"]
+  text: 9월 섬 서남단 오롱고에서는 힘 있는 사람들이 참가자를 내세웠고, 후원자가 지명한 젊은 남자 호푸가 대신 약 250~300m 절벽을 내려가 갈대 뭉치로 상어 있는 바다를 헤엄쳐 모투누이 섬의 제비갈매기 알을 가져왔다. 첫 알을 가져온 호푸의 후원자가 신 마케마케의 지상 대표인 새 사람이 되어 머리를 밀고 단식했고, 음식 선물과 공물을 받으며 한 해 동안 특별한 집에서 지냈다. 그 집단은 그해 모투누이의 야생 새알과 새끼 채집 권리를 독점했다. 호푸는 상어·익사·추락으로 많이 죽었으나 대신할 사람은 쉽게 구했다고 한다.
+  heritage:
+    - wh-715
+  sources:
+    - LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)
+    - 위키백과(영어), Tangata manu(https://en.wikipedia.org/wiki/Tangata_manu)
+    - 위키백과(영어), Easter Island(https://en.wikipedia.org/wiki/Easter_Island)
