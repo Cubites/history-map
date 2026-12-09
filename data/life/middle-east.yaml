@@ -1011,3 +1011,1084 @@
     - 위키백과, Isfahan(https://en.wikipedia.org/wiki/Isfahan)
     - 위키백과, Si-o-se-pol(https://en.wikipedia.org/wiki/Si-o-se-pol)
     - "미국 의회도서관, Iran: A Country Study(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0_djvu.txt)"
+- id: me-neolithic-settlement
+  unit: region
+  era: 신석기 시대
+  from: -9599
+  to: -6199
+  topic: 의식주
+  title: 한곳에 머물러 살기 시작함
+  text: 사냥하고 채집하던 사람들이 한곳에 모여 큰 일을 벌이기 시작했다. 괴베클리 테페에서는 높이 약 4m의 T자 돌기둥을 둥글게 세우고 한가운데에 약 10톤짜리 큰 한 쌍을 두었는데, 구역마다 새긴 짐승이 달라 모인 집단의 상징으로 풀이한다. 기원전 7000년께 차탈회위크에는 수천 명이 똑같이 붙은 집에 살며 벽화를 그리고 바구니·흑요석 거울·뼈 손잡이 단검을 만들었고, 양모로 천을 짜 완두·견과·꿀·곡물을 먹었다.
+  heritage:
+    - pre-wh-1572
+    - pre-wh-1405
+  sources:
+    - 위키백과(영어), Göbekli Tepe(https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe)
+    - 위키백과(영어), Çatalhöyük(https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk)
+    - Penn Museum, Cult as a Driving Force of Human History, Expedition 59(3)(https://www.penn.museum/sites/expedition/cult-as-a-driving-force-of-human-history/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 1.6 Agriculture and the Neolithic Revolution(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/01:_Prehistory/1.06:_Agriculture_and_the_Neolithic_Revolution)"
+- id: me-mesopotamia-sumer-temple-economy
+  unit: area
+  modern:
+    - 이라크
+  area: 수메르(이라크 남부)
+  era: 고대 오리엔트
+  from: -3500
+  to: -2004
+  topic: 생업·경제
+  title: 신전과 궁전이 거둔 곡식
+  text: 시민은 신전에 노동 의무가 있었으나 은을 내면 면할 수 있었고, 못 낸 의무는 빌린 돈으로 간주되어 보리 등으로 갚았다. 곡물 창고와 저장 시설은 신전 둘레의 시골 부속 건물에도 있었다. 농업 생산과 신전 장부를 다루려 문자가 생겼다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sumer(https://en.wikipedia.org/wiki/Sumer)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.6 Sumerian City-States(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.06:_Sumerian_City-States)"
+    - Penn Museum Expedition, Sumerian Harvest Time (https://www.penn.museum/sites/expedition/sumerian-harvest-time/)
+- id: me-mesopotamia-irrigation-farming
+  unit: area
+  modern:
+    - 이라크
+  area: 메소포타미아(이라크)
+  era: 고대 오리엔트
+  from: -3500
+  to: -1600
+  topic: 생업·경제
+  title: 운하에 기댄 농사
+  text: 관개에는 샤두프·운하·수로·제방·저수지를 썼고 정부가 운하 부역을 시켰으나 부자는 면제받을 수 있었다. 티그리스강의 홍수는 사납고 잦아 운하를 자주 고치고 토사를 걷어내야 했다. 수확 뒤 이삭줍기는 고아와 과부 등에게 허용되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sumer(https://en.wikipedia.org/wiki/Sumer)
+    - Penn Museum Expedition, Sumerian Harvest Time (https://www.penn.museum/sites/expedition/sumerian-harvest-time/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.6 Sumerian City-States(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.06:_Sumerian_City-States)"
+- id: me-mesopotamia-scribes-cuneiform
+  unit: area
+  modern:
+    - 이라크
+  area: 메소포타미아(이라크)
+  era: 고대 오리엔트
+  from: -3200
+  to: -539
+  topic: 생업·경제
+  title: 점토판에 쓴 서기의 일
+  text: 아카드어 문서는 기원전 24세기부터 확인되고, 지금까지 발견된 점토판 가운데 번역된 것은 일부에 그친다. 문자는 히타이트어·엘람어·후르리어 등에 맞춰 고쳐 쓰였고, 훈련 중인 서기가 문서를 되풀이해 베껴 여러 사본이 남았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Cuneiform(https://en.wikipedia.org/wiki/Cuneiform)
+    - 위키백과(영어), Sumer(https://en.wikipedia.org/wiki/Sumer)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.6 Sumerian City-States(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.06:_Sumerian_City-States)"
+- id: me-mesopotamia-classes-slavery
+  unit: area
+  modern:
+    - 이라크
+  area: 메소포타미아(이라크)
+  era: 고대 오리엔트
+  from: -2300
+  to: -1600
+  topic: 신분·가족
+  title: 자유민과 노예로 나뉜 수메르 사회
+  text: 함무라비 법전은 자유민·평민 격·노예 같은 신분과 성별에 따라 처벌이 달랐다. 부유한 남자는 여자 노예를 첩으로 두기도 했으나 일부일처가 일반적이었다. 초기 수메르 도시는 사제 통치자와 남녀가 함께한 장로 회의가 이끈 것으로 추정된다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sumer(https://en.wikipedia.org/wiki/Sumer)
+    - 위키백과(영어), Code of Hammurabi(https://en.wikipedia.org/wiki/Code_of_Hammurabi)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.6 Sumerian City-States(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.06:_Sumerian_City-States)"
+- id: me-mesopotamia-marriage-women
+  unit: area
+  modern:
+    - 이라크
+  area: 메소포타미아(이라크)
+  era: 고대 오리엔트
+  from: -2000
+  to: -1600
+  topic: 신분·가족
+  title: 계약으로 맺은 혼인과 여성의 재산
+  text: 초기 수메르 여성은 신전의 여사제로 공적 역할을 맡았고 재산 소유·거래도 가능했으나 기원전 2300년 이후에는 처분권이 줄었다. 카니시에서는 아슈르 상인이 도시 곁 평지에 카룸을 두었고 노새 대상이 주석과 직물·모직 옷을 싣고 와 구리·은·금을 사 갔으며, 현지 여성과 혼인한 상인도 있었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sumer(https://en.wikipedia.org/wiki/Sumer)
+    - 위키백과(영어), Kültepe(https://en.wikipedia.org/wiki/K%C3%BCltepe)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.6 Sumerian City-States(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.06:_Sumerian_City-States)"
+    - Livius.org, Kaneš (Kültepe)(https://www.livius.org/articles/place/kanes-kultepe/)
+- id: me-mesopotamia-ziggurat-gods
+  unit: area
+  modern:
+    - 이라크
+  area: 메소포타미아(이라크)
+  era: 고대 오리엔트
+  from: -3500
+  to: -539
+  topic: 신앙·풍습
+  title: 도시마다 섬긴 수호신과 지구라트
+  text: 사람들은 신이 흙으로 자신들을 빚어 섬기게 했다고 믿었고, 도시마다 수호신이 따로 있어 니푸르는 엔릴을, 우루크는 이난나를 모셨다. 우르남무는 구운 벽돌 약 72만 장으로 높이 약 30미터의 지구라트를 올려 달의 여신 난나에게 바쳤고, 집집마다에도 작은 제단이 있었다. 길가메시 서사시는 죽은 뒤의 세계를 빛 없이 어둠에 앉아 있는 곳으로 그렸다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sumer(https://en.wikipedia.org/wiki/Sumer)
+    - 위키백과(영어), Ziggurat(https://en.wikipedia.org/wiki/Ziggurat)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.6 Sumerian City-States(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.06:_Sumerian_City-States)"
+- id: me-assyria-deportation-roads
+  unit: country
+  entity: neo-assyrian-empire
+  modern:
+    - 이라크
+  era: 신아시리아 시대
+  from: -910
+  to: -608
+  topic: 생업·경제
+  title: 길과 조공, 강제 이주
+  text: 신아시리아는 정복지에 관리를 세워 조공을 매기고 사람을 통째로 옮겨 다스렸다. 사르곤 2세는 사마리아에서 2만 7천여 명을 끌고 가 그중 전차 50대 부대를 짰다고 자랑했고, 그 자리에는 다른 나라 사람들을 정착시켰다. 이주민은 가족·소유물과 함께 자리 잡아 시간이 가면 아시리아인으로 대우받았다. 왕의 길이라 불린 도로망과 노새 릴레이 전령 덕에 먼 변경 소식도 빨리 닿았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Neo-Assyrian Empire(https://en.wikipedia.org/wiki/Neo-Assyrian_Empire)
+    - Penn Museum Expedition, Through Assyria's Eyes (https://www.penn.museum/sites/expedition/through-assyrias-eyes/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.7 Mesopotamian Empires (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02%3A_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.07%3A_Mesopotamian_Empires)"
+- id: me-assyria-classes-guilds
+  unit: country
+  entity: neo-assyrian-empire
+  modern:
+    - 이라크
+  era: 신아시리아 시대
+  from: -910
+  to: -608
+  topic: 신분·가족
+  title: 신분의 층위와 채무 노예, 강제 이주민
+  text: 아시리아 주민 대다수는 가족 소유 땅을 가는 농민이었고, 신분은 상층 아래로 시민, 대개 추방민이던 반자유 노동자, 노예 순으로 나뉘었다. 노예는 많지 않았으며 전쟁 포로와 빚을 갚지 못해 채무 노예가 된 아시리아인이었다. 정복지 사람들은 대규모로 강제 이주시켜 반란을 누르고 일손이 필요한 곳에 두었고, 남자는 군대에 징집했다. 국가 관료로 오래 일하면 가문의 신분이 올랐고 외국인도 높은 자리에 올랐다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Neo-Assyrian Empire(https://en.wikipedia.org/wiki/Neo-Assyrian_Empire)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.7 Mesopotamian Empires(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.07:_Mesopotamian_Empires)"
+    - Penn Museum, The Interaction of Empires, Expedition(https://www.penn.museum/sites/expedition/the-interaction-of-empires/)
+- id: me-babylon-judean-exile
+  unit: country
+  entity: neo-babylonian-empire
+  modern:
+    - 이라크
+  era: 신바빌로니아 시대
+  from: -597
+  to: -538
+  topic: 신앙·풍습
+  title: 바빌로니아의 유다 포로 공동체
+  text: 기원전 597년 유다 왕 여호야긴이 포로로 잡혀 갔고, 587년 예루살렘과 솔로몬 성전이 무너지면서 많은 유대인이 바빌론으로 끌려가 돌아가지 못했다. 포로가 된 지도자들은 농사와 건축 일을 했고, 평민은 성전 예배 대신 집에서 할례와 안식일, 시편 낭송을 지켰다. 시파르 근처에는 '유다인의 마을'이 있었고, 바빌론 배급 점토판에는 여호야긴과 다섯 아들이 기름 등을 받은 기록이 남았다. 기원전 539년 페르시아가 바빌로니아를 정복하자 귀환이 허락되어 제2성전을 521~516년에 지었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Babylonian captivity(https://en.wikipedia.org/wiki/Babylonian_captivity)
+    - Livius.org, Jehoiachin in Babylonia (https://www.livius.org/articles/person/jehoiachin-in-babylonia/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.7 Mesopotamian Empires (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02%3A_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.07%3A_Mesopotamian_Empires)"
+- id: me-hittite-village-slavery
+  unit: area
+  modern:
+    - 튀르키예
+  area: 히타이트의 아나톨리아 중부(튀르키예)
+  era: 고대 오리엔트
+  from: -1650
+  to: -1180
+  topic: 생업·경제
+  title: 부역과 노예에 기댄 히타이트 농촌
+  text: 노예 부부의 자식은 여성 노예 쪽이 대부분 맡고 남성 노예가 한 명을 가졌으며, 도망친 노예를 집에 둔 사람은 해마다 은 50 반세겔을 물었다. 왕이 포로를 내리면 그가 병사가 되어 밭을 받는 조항이 법에 있었고, 하투샤 지하 창고에는 기원전 16세기 초 탄화 곡물이 수백 톤 쌓여 있었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Hittites(https://en.wikipedia.org/wiki/Hittites)
+    - Fordham University Internet History Sourcebooks Project, The Code of the Nesilim, c. 1650-1500 BCE(https://sourcebooks.web.fordham.edu/ancient/1650nesilim.asp)
+    - "Diffey 외, The agroecology of an early state: New results from Hattusha, Oxford University Research Archive(https://ora.ox.ac.uk/objects/uuid:e44ea5a3-957a-4261-9dc6-f0b0b8a8def1)"
+- id: me-hittite-religion-divination
+  unit: area
+  modern:
+    - 튀르키예
+  area: 히타이트의 아나톨리아 중부(튀르키예)
+  era: 고대 오리엔트
+  from: -1650
+  to: -1180
+  topic: 신앙·풍습
+  title: 신과 사람을 잇는 왕, 후르리식 신들
+  text: 히타이트에는 정경도 신학 논고도 없었고, 왕이 신과 사람을 잇는 중개자이자 사제였다. 신화와 종교에는 하티·후르리·히타이트 요소가 섞였고 메소포타미아 영향이 후르리를 거쳐 들어왔다. 폭풍신 타르훈트(후르리 이름 테슈브)가 신들의 으뜸이었고, 아린나는 태양 여신 숭배의 중심지였다. 야즐르카야 바위 성소에는 투달리야 4세가 후르리식 이름의 신들과 함께 자기 모습도 새겼다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Hittite mythology and religion(https://en.wikipedia.org/wiki/Hittite_mythology_and_religion)
+    - 위키백과(영어), Hittites(https://en.wikipedia.org/wiki/Hittites)
+    - Penn Museum, The Hittites and the Aegean World, Expedition(https://www.penn.museum/sites/expedition/the-hittites-and-the-aegean-world/)
+    - Metcalf, The New Akkadian Solar Hymn and Prayer from Ortaköy/Šapinuwa (DAAM 2.6), Oxford University Research Archive(https://ora.ox.ac.uk/objects/uuid:5d5183c2-93b4-4992-918e-ec15ff6a61bd)
+- id: me-egypt-bread-beer-houses
+  unit: area
+  modern:
+    - 이집트
+  area: 이집트 나일강 유역(이집트)
+  era: 고대 오리엔트
+  from: -2600
+  to: -1070
+  topic: 의식주
+  title: 빵과 맥주, 범람원 위의 흙집
+  text: 이집트 농민은 범람원 바로 위 높은 곳에 작은 흙집을 짓고 살았고, 농한기에는 파라오 무덤과 제방, 신전 공사에 번갈아 불려 나갔다. 서기 집안은 부모의 직업을 물려받았으며, 양조를 돌보는 맥주 여신 테네넷은 신들이 마시는 술을 지키는 신으로 섬겨졌다.
+  heritage: []
+  sources:
+    - Charlotte Miller, 『World History A/B』 1.7 Dynastic Egypt, Mizzou Academy·Social Sci LibreTexts(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/01:_Early_Middle_Eastern_and_Northeast_African_Civilizations/1.07:_Dynastic_Egypt)
+    - Joshua J. Mark, 『HUM 300 Classical Humanities』 4.3 Women in Ancient Egypt, Humanities LibreTexts(https://human.libretexts.org/Courses/American_River_College/HUM_300:_Classical_Humanities_Textbook_(Collom)/04:_Ancient_Egypt/4.03:_Women_in_Ancient_Egypt)
+- id: me-egypt-women-law
+  unit: area
+  modern:
+    - 이집트
+  area: 이집트 나일강 유역(이집트)
+  era: 고대 오리엔트
+  from: -2040
+  to: -1070
+  topic: 신분·가족
+  title: 재산과 계약을 다룬 이집트 여성
+  text: 혼인 중 모은 재산의 3분의 1은 아내 몫이었고, 이집트학자의 설명으로는 토지 재산이 어머니에게서 딸로 상속되었다. 기원전 15세기에는 여성 파라오 하트셉수트가 약 20년 통치했으며, 혼인은 사제의 의식이 아니라 두 집안이 선물 교환을 합의하는 계약이었다.
+  heritage: []
+  sources:
+    - Joshua J. Mark, 『HUM 300 Classical Humanities』 4.3 Women in Ancient Egypt, Humanities LibreTexts(https://human.libretexts.org/Courses/American_River_College/HUM_300:_Classical_Humanities_Textbook_(Collom)/04:_Ancient_Egypt/4.03:_Women_in_Ancient_Egypt)
+    - Charlotte Miller, 『World History A/B』 1.7 Dynastic Egypt, Mizzou Academy·Social Sci LibreTexts(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/01:_Early_Middle_Eastern_and_Northeast_African_Civilizations/1.07:_Dynastic_Egypt)
+- id: me-egypt-pyramid-workers
+  unit: area
+  modern:
+    - 이집트
+  area: 이집트 나일강 유역(기자 일대)
+  era: 고대 오리엔트
+  from: -2600
+  to: -2181
+  topic: 생업·경제
+  title: 피라미드를 쌓은 사람들
+  text: 쿠푸 지류와 운하·항구 복합체를 따라 자재와 식량이 배로 고원 아래까지 닿았고, 투라 석회암 수송은 와디 알자르프 파피루스에 나온다. 헤로도토스는 10만 명이 석 달씩 교대하며 돌 끄는 둑길에 10년, 피라미드에 20년이 걸렸다고 적었고(쿠푸의 시기는 틀리게 둠), 건설 중 돌에는 왕 이름이 든 일꾼 조의 낙서가 남았다.
+  heritage:
+    - wh-86
+  sources:
+    - 위키백과(영어), Great Pyramid of Giza(https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.14 Dynastic Egypt(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.14:_Dynastic_Egypt)"
+    - Herodotus, An Account of Egypt, Project Gutenberg(https://www.gutenberg.org/files/2131/2131-h/2131-h.htm)
+    - Nile waterscapes facilitated the construction of the Giza pyramids during the 3rd millennium BCE, PNAS 2022(https://pmc.ncbi.nlm.nih.gov/articles/PMC9477388/)
+- id: me-bronze-age-trade-diplomacy
+  unit: region
+  era: 고대 오리엔트
+  from: -1550
+  to: -1200
+  topic: 생업·경제
+  title: 청동기 후기의 교역과 외교
+  text: 카시트 바빌론과 앗시리아도 대왕들의 외교망에 들어 교역을 장려했고, 히타이트의 번영은 교역로와 금속 산지를 쥐는 데 달려 있었다. 큰 나라든 작은 나라든 사절을 보내 선물을 주고받고 양보를 요구했으며, 기원전 14세기 중반의 그 문서가 아마르나 서신으로 보관되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Amarna letters(https://en.wikipedia.org/wiki/Amarna_letters)
+    - 위키백과(영어), Ancient Egypt(https://en.wikipedia.org/wiki/Ancient_Egypt)
+    - 위키백과(영어), Hittites(https://en.wikipedia.org/wiki/Hittites)
+    - "Christopher Brooks, 4.1 The Bronze Age States, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/04%3A_The_Bronze_Age_and_the_Iron_Age/4.01%3A_The_Bronze_Age_States)"
+    - Livius.org, Mitanni(https://www.livius.org/articles/people/mitanni/)
+- id: me-phoenician-sea-trade-alphabet
+  unit: area
+  modern:
+    - 레바논
+  area: 페니키아(레바논)
+  era: 고대 오리엔트
+  from: -1100
+  to: -539
+  topic: 생업·경제
+  title: 바다로 나선 페니키아 도시 상인
+  text: 티레 사람이 기원전 814년 카르타고를 세웠다는 전설이 있고, 식민지는 키프로스에서 모로코까지 이어졌다. 알파벳이 생긴 때는 교재가 기원전 1300년께, 확실한 비문은 기원전 10세기로 갈리며, 티레는 기원전 9세기 중반부터 앗시리아에 조공을 바쳤다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Phoenicia(https://en.wikipedia.org/wiki/Phoenicia)
+    - 위키백과(영어), Phoenician alphabet(https://en.wikipedia.org/wiki/Phoenician_alphabet)
+    - Livius.org, Phoenicians(https://www.livius.org/articles/people/phoenicians/)
+    - "Christopher Brooks, 4.4 Iron Age Cultures and States, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/04%3A_The_Bronze_Age_and_the_Iron_Age/4.04%3A_Iron_Age_Cultures_and_States)"
+    - Penn Museum, Expedition, The Phoenicians in Their Homeland(https://www.penn.museum/sites/expedition/the-phoenicians-in-their-homeland/)
+- id: me-judah-yahweh-worship-temple
+  unit: country
+  entity: judah-kingdom
+  modern:
+    - 이스라엘
+    - 팔레스타인
+  era: 유다 왕국 시대
+  from: -839
+  to: -586
+  topic: 신앙·풍습
+  title: 예루살렘 성전과 야훼 신앙의 정비
+  text: 유다 왕들은 예루살렘으로 신앙과 통치를 모으려 했다. 히즈키야는 성전을 정화하고 지방 산당과 모세의 청동 뱀을 부쉈다고 성서는 전하고, 북왕국이 기원전 722년 멸망한 뒤 몰려온 이스라엘 피난민을 예루살렘 중심 예배로 묶었다는 견해도 있다. '왕의 소유'라는 문구가 찍힌 저장 항아리 손잡이가 1천 개 넘게 알려졌고 라키시에서만 310개가 나와, 왕이 지방 성을 통제했음을 보여 준다. 기원전 701년 센나케리브가 라키시를 부수고 주민 대부분을 끌고 갔으며, 훗날 요시야가 종교 개혁을 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Hezekiah(https://en.wikipedia.org/wiki/Hezekiah)
+    - 위키백과(영어), Kingdom of Judah(https://en.wikipedia.org/wiki/Kingdom_of_Judah)
+    - Penn Museum, Lachish, Expedition(https://www.penn.museum/sites/expedition/lachish/)
+    - Reconstructing biblical military campaigns using geomagnetic field data, PNAS 2022(https://pmc.ncbi.nlm.nih.gov/articles/PMC9636932/)
+- id: me-tunisia-personal-status-code
+  unit: country
+  entity: tunisia
+  modern:
+    - 튀니지
+  era: 현대
+  from: 1956
+  to: 1999
+  topic: 신분·가족
+  title: 일부다처를 금한 개인 신분법
+  text: 독립 몇 달 뒤인 1956년 부르기바가 개인 신분법을 공포해 일부다처를 금하고 남편의 일방적 이혼을 없앴다. 이혼은 남녀가 같은 권리로 법원을 통해 하게 되었고, 여성의 혼인에는 본인 동의가 필요해 후견인이 마음대로 시집보낼 수 없었으며 최저 연령은 17세였다. 아내의 복종 의무는 1993년에, 부부 공동 재산제는 1998년에 도입되며 고쳐졌다. 그러나 남편을 가장으로 두는 23조와, 재혼한 여성이 양육권을 잃을 수 있는 불평등은 남았고, 부르기바는 독립 여성 단체를 해산해 1958년 정부 산하 연맹으로 바꿨다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Code of Personal Status in Tunisia(https://en.wikipedia.org/wiki/Code_of_Personal_Status_in_Tunisia)
+    - Jyhene Kebsi, Bourguiba did a lot for Tunisian women. But was he their emancipator?, The Conversation(https://theconversation.com/bourguiba-did-a-lot-for-tunisian-women-but-was-he-their-emancipator-188026)
+    - "Reproductive Health Policy in Tunisia: Women’s Right to Reproductive Health and Gender Empowerment, PMC(https://pmc.ncbi.nlm.nih.gov/articles/PMC5395000/)"
+- id: me-morocco-women-work-mudawwana-reform
+  unit: country
+  entity: morocco
+  modern:
+    - 모로코
+  era: 현대
+  from: 1980
+  to: 2004
+  topic: 신분·가족
+  title: 모로코 가족법의 개정
+  text: 새 가족법은 일부다처와 남편의 일방 이혼을 엄격한 사법 통제 아래 두고 가정을 부부 공동 책임으로 규정했다. 법안은 2003년 10월 의회에 제출되었고, 새 가족 법원은 지방마다 한 곳씩 70곳을 세울 계획이었으나 문맹률이 도시 여성 42%, 농촌 여성 82%였다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mudawana(https://en.wikipedia.org/wiki/Mudawana)
+    - Stephanie Willman Bordat·Saida Kouzzi, The Challenge of Implementing Morocco’s New Personal Status Law, Carnegie Endowment for International Peace(https://carnegieendowment.org/sada/21211)
+- id: me-early-caliphates-garrison-cities
+  unit: region
+  era: 초기 칼리프 시대
+  from: 636
+  to: 750
+  topic: 신분·가족
+  title: 정복군의 주둔 도시
+  text: 무아위야는 다마스쿠스에서 비잔티움의 행정 기구와 그리스계 상인 집안 출신 관리를 그대로 써서 제국을 다스렸고, 변경의 군사 정착지 암사르에는 무슬림 병사를 모여 살게 했다. 이집트의 푸스타트와 이라크의 쿠파·바스라가 가장 큰 암사르였고, 쿠파는 748년 아부 알아바스가 호의적인 도시로 보고 들어간 곳이다.
+  heritage:
+    - wh-499
+  sources:
+    - 위키백과(영어), Kufa(https://en.wikipedia.org/wiki/Kufa)
+    - 위키백과(영어), Umayyad Caliphate(https://en.wikipedia.org/wiki/Umayyad_Caliphate)
+    - Brian Parkinson 외, The Rashidun Caliphs, World History to 1500, Arkansas Tech University, Humanities LibreTexts(https://human.libretexts.org/Courses/Arkansas_Tech_University/World_History_to_1500/17%3A_Resources/17.08%3A_Islam_to_the_Mamluks/17.8.08%3A_The_Rashidun_Caliphs)
+    - "Brian Parkinson 외, The Umayyad Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08:_Islam_to_the_Mamluks/8.09:_The_Umayyad_Caliphate)"
+    - "Brian Parkinson 외, The ‘Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08:_Islam_to_the_Mamluks/8.10:_The_'Abbasid_Caliphate)"
+- id: me-early-caliphates-diwan-tax
+  unit: region
+  era: 초기 칼리프 시대
+  from: 640
+  to: 900
+  topic: 생업·경제
+  title: 디완과 세금
+  text: 우마이야 칼리프국은 비잔티움과 페르시아의 관료제를 넘겨받아 세금이 다마스쿠스로 올라오게 짰고, 압둘말리크는 첫 이슬람 화폐를 만들었다. 비무슬림은 인두세 지즈야와 토지세 하라지를 내다가 개종하면 면제받았는데, 우마이야 한 세기 동안 무슬림은 인구의 약 10%뿐이어서 대다수는 세를 내고 신앙을 지켰다. 마왈리에게도 비무슬림 세율을 매기자 불만이 커져 우마르 2세가 이를 없애고 군비를 줄여 세수 감소를 메우려 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Umayyad Caliphate(https://en.wikipedia.org/wiki/Umayyad_Caliphate)
+    - 위키백과(영어), Jizya(https://en.wikipedia.org/wiki/Jizya)
+    - "Christopher Brooks, 14.7 The Umayyad Government and Society, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.07%3A_The_Umayyad_Government_and_Society)"
+    - "Christopher Brooks, 14.8 Other Faiths, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.08%3A_Other_Faiths)"
+    - "Berger 외, 8.9 The Umayyad Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.09%3A_The_Umayyad_Caliphate)"
+- id: me-early-caliphates-mawali-conversion
+  unit: region
+  era: 초기 칼리프 시대
+  from: 661
+  to: 900
+  topic: 신분·가족
+  title: 마왈리와 개종의 물결
+  text: 우마르 2세(717~720년 재위)는 개종이 급증한다는 경고를 받자 군사비를 줄여 메우려 했고, 아바스는 아랍 중심 정책을 버리고 어떤 무슬림이든 최고 관직에 오를 수 있다는 보편주의를 내세웠다. 아바스 혁명은 호라산에서 페르시아인 장군 아부 무슬림이 이끌었고, 마왈리는 비아랍 무슬림이라 아랍 부족 엘리트에게 동등한 대우를 받지 못했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Umayyad Caliphate(https://en.wikipedia.org/wiki/Umayyad_Caliphate)
+    - 위키백과(영어), Mawla(https://en.wikipedia.org/wiki/Mawla)
+    - 위키백과(영어), Abbasid Caliphate(https://en.wikipedia.org/wiki/Abbasid_Caliphate)
+    - "Brian Parkinson 외, The Umayyad Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08:_Islam_to_the_Mamluks/8.09:_The_Umayyad_Caliphate)"
+    - "Brian Parkinson 외, The ‘Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08:_Islam_to_the_Mamluks/8.10:_The_'Abbasid_Caliphate)"
+    - "Christopher Brooks, The Abbasids, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-early-caliphates-dhimmi
+  unit: region
+  era: 초기 칼리프 시대
+  from: 632
+  to: 945
+  topic: 신앙·풍습
+  title: 보호받는 비무슬림, 딤미
+  text: 새 예배당 건축·수리를 막는 우마르 협약 같은 제한이 있었고, 아바스 칼리프 무타왁킬 때 복장 구분 등이 강화되었다. 조로아스터교는 쇠퇴해 일부가 인도로 이주해 파르시가 되었으나 기독교는 여러 종파가 살아남았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Dhimmi(https://en.wikipedia.org/wiki/Dhimmi)
+    - 위키백과(영어), Jizya(https://en.wikipedia.org/wiki/Jizya)
+    - "Christopher Brooks, 14.8 Other Faiths, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.08%3A_Other_Faiths)"
+    - "Berger 외, 8.9 The Umayyad Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.09%3A_The_Umayyad_Caliphate)"
+- id: me-early-caliphates-women-law
+  unit: region
+  era: 초기 칼리프 시대
+  from: 632
+  to: 945
+  topic: 신분·가족
+  title: 여성의 권리와 일
+  text: 바스라의 라비아 알아다위야는 해방 노예 출신이라 전하는 초기 수피 신비가였고, 하룬 알라시드의 어머니는 하렘에서 후계자 교육에 영향을 미쳤다. 꾸란은 딸·아내 등에게 상속권을 주되 몫은 남성의 절반이었고, 히잡은 본래 무함마드 아내들을 만나는 남자들 사이에 치던 가림막을 뜻했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Women in Islam(https://en.wikipedia.org/wiki/Women_in_Islam)
+    - 위키백과(영어), Rabia Basri(https://en.wikipedia.org/wiki/Rabia_Basri)
+    - Christopher van der Krogt, What does the Quran say about the rights and status of women?, The Conversation(https://theconversation.com/what-does-the-quran-say-about-the-rights-and-status-of-women-247792)
+    - "Brian Parkinson 외, The ‘Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08:_Islam_to_the_Mamluks/8.10:_The_'Abbasid_Caliphate)"
+- id: me-early-caliphates-slavery
+  unit: region
+  era: 초기 칼리프 시대
+  from: 650
+  to: 945
+  topic: 신분·가족
+  title: 노예와 첩, 노예 군인
+  text: 아바스가 갈라진 뒤 이슬람권 전역에서 노예 군인이 군사력의 바탕이 되었고, 해방된 맘루크는 옛 주인과 계약을 맺어 재산·혼인 권리를 누렸다. 무으타심(833~842)은 부족 군대를 맘루크로 바꾸다 바그다드 주민과 갈등하자 수도를 사마라로 옮겼다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mamluk(https://en.wikipedia.org/wiki/Mamluk)
+    - "Berger 외, 8.10 The 'Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.10%3A_The_'Abbasid_Caliphate)"
+    - "Berger 외, 8.13 The Mamluk Sultanate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.13%3A_The_Mamluk_Sultanate)"
+    - "미 의회도서관 연방조사국, Iran: A Country Study, Historical Setting(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0_djvu.txt)"
+- id: me-early-caliphates-mosque-prayer
+  unit: region
+  era: 초기 칼리프 시대
+  from: 632
+  to: 945
+  topic: 신앙·풍습
+  title: 금요 예배와 모스크의 짜임
+  text: 금요 정오 예배는 남성이 모두 모이는 의무여서, 도시의 으뜸 모스크는 남성 인구를 담을 큰 예배당과 안뜰을 갖췄고 안뜰 분수는 예배 전 씻는 데 쓰였다. 메카를 향한 키블라 벽에는 미흐랍 벽감과 민바르가 놓여 가장 공들여 꾸민 곳이 되었다. 초기 모스크는 아파다나에서 영향받은 다주식 예배당으로, 평평한 지붕을 나무 기둥이 받쳤다. 바그다드 둥근 도시는 한가운데에 궁전과 주 모스크를 놓았고, 카이루안 대모스크에는 바그다드에서 깎아 낙타로 실어 온 티크 민바르가 남아 있다.
+  heritage:
+    - wh-499
+  sources:
+    - Myers, Introduction to Art History I, 13.3 The Early Islamic World, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Introduction_to_Art_History_I_(Myers)/13%3A_Medieval_I-_Reorganization_of_the_Roman_World_and_the_Birth_of_Islam/13.03%3A_The_Early_Islamic_World)
+    - 위키백과(영어), Round City of Baghdad(https://en.wikipedia.org/wiki/Round_City_of_Baghdad)
+- id: me-early-caliphates-quran-literacy
+  unit: region
+  era: 초기 칼리프 시대
+  from: 650
+  to: 945
+  topic: 신앙·풍습
+  title: 쿠란 암송과 쿠피 서체
+  text: 쿠피 계열 서체는 7세기부터 10세기 말까지 쓰였고, 남은 1,300여 점 가운데 쿠란이 아닌 내용은 2~3점뿐이다. 같은 무렵 바그다드의 '지혜의 집'에서는 여러 언어의 학술서를 아랍어로 옮겨 두었고, 초기 사본에는 모음 표시가 없었다.
+  heritage: []
+  sources:
+    - Myers, Introduction to Art History I, 13.3 The Early Islamic World, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Introduction_to_Art_History_I_(Myers)/13%3A_Medieval_I-_Reorganization_of_the_Roman_World_and_the_Birth_of_Islam/13.03%3A_The_Early_Islamic_World)
+    - "Christopher Brooks, Western Civilization 1e: A Concise History I, 14.9 The Abbasids, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-early-caliphates-sunni-shia
+  unit: region
+  era: 초기 칼리프 시대
+  from: 632
+  to: 945
+  topic: 신앙·풍습
+  title: 수니파와 시아파의 갈림
+  text: 시아는 무슬림 전체의 약 10%이고 우마이야 정부를 정당하지 않다고 보며, 우마이야 시대는 알리가 661년 암살된 뒤 무아위야가 칼리프에 오르며 열렸다. 아바스 가문은 무함마드의 숙부 아바스의 후손이었고, 무타왁킬은 미흐나 정책을 거두었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Shia–Sunni relations(https://en.wikipedia.org/wiki/Shia%E2%80%93Sunni_relations)
+    - 위키백과(영어), Battle of Karbala(https://en.wikipedia.org/wiki/Battle_of_Karbala)
+    - 위키백과(영어), Abbasid Caliphate(https://en.wikipedia.org/wiki/Abbasid_Caliphate)
+    - 위키백과(영어), Rabia Basri(https://en.wikipedia.org/wiki/Rabia_Basri)
+    - "Christopher Brooks, 14.6 The Umayyad Caliphate and the Shia, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.06%3A_The_Umayyad_Caliphate_and_the_Shia)"
+    - "Berger 외, 8.9 The Umayyad Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.09%3A_The_Umayyad_Caliphate)"
+    - "Berger 외, 8.10 The 'Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.10%3A_The_'Abbasid_Caliphate)"
+- id: me-early-caliphates-clothing-tiraz
+  unit: region
+  era: 초기 칼리프 시대
+  from: 661
+  to: 945
+  topic: 의식주
+  title: 옷감과 티라즈
+  text: 아바스 세계에서는 마·면·모직·비단이 유통되었고 옷감은 물려주고 되파는 값진 가정 재산이었다. 칼리프는 이름과 축복 글귀를 넣은 자수 띠 티라즈를 붙인 명예 옷 킬아를 충성한 고위 관리에게 내렸는데, 10세기에는 칼리프 직영 공방이 이를 따로 지었다. 터번·소매·쿠션·커튼·낙타 덮개에도 칼리프의 이름을 넣었고 인물상보다 이름과 신을 기리는 글을 선호했다. 9세기 바그다드에서는 키 큰 원뿔 모자 칼란수와가 유행했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tiraz(https://en.wikipedia.org/wiki/Tiraz)
+    - dailylifehistory.com, Daily life in Baghdad during the Abbasid period(https://dailylifehistory.com/medieval/baghdad/abbasid-period/)
+- id: me-early-caliphates-agriculture-irrigation
+  unit: region
+  era: 초기 칼리프 시대
+  from: 700
+  to: 945
+  topic: 생업·경제
+  title: 관개와 새 작물이 퍼진 농촌
+  text: 쌀은 인도에서 이란·이라크·시리아로 퍼진 곡물이지만, 새 작물이 얼마나 보급되었는지는 학자마다 의견이 갈린다. 아바스 시기 이라크의 도시 식탁은 관개 곡물에 기댔고, 바그다드 동안에는 나흐라완 수로가 물을 댔다.
+  heritage: []
+  sources:
+    - "Christopher Brooks, Western Civilization 1e: A Concise History I, 14.9 The Abbasids, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+    - dailylifehistory.com, Daily life in Baghdad during the Abbasid period(https://dailylifehistory.com/medieval/baghdad/abbasid-period/)
+    - Lumen Learning(SUNY FMCC), Boundless World History, The Umayyad and Abbasid Empires(https://courses.lumenlearning.com/suny-fmcc-boundless-worldhistory/chapter/the-umayyad-and-abbasid-empires/)
+- id: me-early-caliphates-umayyad-coinage-arabic
+  unit: country
+  entity: umayyad-caliphate
+  modern:
+    - 시리아
+  era: 우마이야 시대
+  from: 661
+  to: 750
+  topic: 생업·경제
+  title: 아랍어 행정과 글자 화폐
+  text: 압드 알말리크는 길과 운하, 댐을 지었고, 697년 이후의 동전에는 아랍어 신앙 문구와 연도·주조지가 새겨졌다. 아랍어가 관료와 엘리트의 언어로 자리 잡는 사이 조정이 아랍 명문가를 우대해 마왈리가 불만을 품었고, 이들은 750년 아바스 혁명을 지지했다.
+  heritage:
+    - wh-20
+  sources:
+    - Myers, Introduction to Art History I, 13.3 The Early Islamic World, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Introduction_to_Art_History_I_(Myers)/13%3A_Medieval_I-_Reorganization_of_the_Roman_World_and_the_Birth_of_Islam/13.03%3A_The_Early_Islamic_World)
+    - "Christopher Brooks, Western Civilization 1e: A Concise History I, 14.9 The Abbasids, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-early-caliphates-umayyad-monuments
+  unit: country
+  entity: umayyad-caliphate
+  modern:
+    - 시리아
+    - 이스라엘
+  era: 우마이야 시대
+  from: 685
+  to: 750
+  topic: 신앙·풍습
+  title: 바위 돔과 다마스쿠스 대모스크
+  text: 다마스쿠스 대모스크는 이슬람권과 비잔티움 영역의 수천 명 장인이 지었고, 완공을 711년으로 보는 설도 있다. 압드 알말리크가 세운 바위 돔은 모스크가 아니라 바위를 감싼 기념 건물이며, 팔각 평면에는 콥트·사산 요소도 섞였다.
+  heritage:
+    - wh-148
+    - wh-20
+  sources:
+    - Myers, Introduction to Art History I, 13.3 The Early Islamic World, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Introduction_to_Art_History_I_(Myers)/13%3A_Medieval_I-_Reorganization_of_the_Roman_World_and_the_Birth_of_Islam/13.03%3A_The_Early_Islamic_World)
+    - 위키백과(영어), Dome of the Rock(https://en.wikipedia.org/wiki/Dome_of_the_Rock)
+    - 위키백과(영어), Umayyad Mosque(https://en.wikipedia.org/wiki/Umayyad_Mosque)
+- id: me-early-caliphates-baghdad-city
+  unit: country
+  entity: abbasid-caliphate
+  modern:
+    - 이라크
+  era: 아바스 시대
+  from: 762
+  to: 945
+  topic: 의식주
+  title: 바그다드의 둥근 도시와 구역들
+  text: 남쪽 카르크 구역에는 건설 노동자와 공방, 시장이 있었고, 하룬 알라시드의 궁전은 교재에 도시의 3분의 1을 차지했다고 서술된다. 북서쪽 하르비야에는 호라산·트란스옥시아나 출신 군인이 살았고, 만수르가 762년 시작한 둥근 도시의 원래 이름은 '평화의 도시'였다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Round City of Baghdad(https://en.wikipedia.org/wiki/Round_City_of_Baghdad)
+    - dailylifehistory.com, Daily life in Baghdad during the Abbasid period(https://dailylifehistory.com/medieval/baghdad/abbasid-period/)
+    - "Christopher Brooks, Western Civilization 1e: A Concise History I, 14.9 The Abbasids, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-early-caliphates-abbasid-food
+  unit: country
+  entity: abbasid-caliphate
+  modern:
+    - 이라크
+  era: 아바스 시대
+  from: 750
+  to: 945
+  topic: 의식주
+  title: 아바스 시기의 부엌과 밥상
+  text: 일상 식재료는 빵·대추·콩류·채소·기름·허브·유제품·생선·가금·고기였으나 어느 쪽이 얼마나 되었는지는 복원할 수 없다. 10세기 이븐 사야르 알와라크의 요리책은 식초·허브·박·가지 요리를 실었지만 궁정 취향이었고, 가난한 이는 주식 값이 오르내리면 먼저 흔들렸다.
+  heritage: []
+  sources:
+    - dailylifehistory.com, Daily life in Baghdad during the Abbasid period(https://dailylifehistory.com/medieval/baghdad/abbasid-period/)
+    - "Christopher Brooks, Western Civilization 1e: A Concise History I, 14.9 The Abbasids, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-early-caliphates-paper-translation
+  unit: country
+  entity: abbasid-caliphate
+  modern:
+    - 이라크
+  era: 아바스 시대
+  from: 750
+  to: 945
+  topic: 생업·경제
+  title: 종이와 번역, 책을 만드는 사람들
+  text: 바그다드는 50만 넘는 사람이 사는 당대 최대 도시로 커져 건설 사업이 10만 명을 고용했고, 꾸란 암송을 장려한 덕에 문해율이 높아 학자와 상인이 겸하는 일도 흔했다. 하룬 알라시드가 짓기 시작한 지혜의 집을 알마문이 완성하며 학문 후원을 크게 늘려, 학자와 번역가가 생계를 잇기 쉬웠다. 그리스어·시리아어·페르시아어·산스크리트어·중국어 글이 아랍어로 옮겨졌으며, 네스토리우스파 기독교도 후나인 이븐 이스학이 이를 맡았고 의사 가문 부크티슈는 여러 대에 걸쳐 칼리프의 주치의를 냈다. 탈라스 전투 포로가 제지법을 전했다는 이야기는 학자들이 사실성을 의심한다.
+  heritage: []
+  sources:
+    - 위키백과(영어), History of paper(https://en.wikipedia.org/wiki/History_of_paper)
+    - 위키백과(영어), House of Wisdom(https://en.wikipedia.org/wiki/House_of_Wisdom)
+    - 위키백과(영어), Hunayn ibn Ishaq(https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq)
+    - 위키백과(영어), Bukhtishu(https://en.wikipedia.org/wiki/Bukhtishu)
+    - "Christopher Brooks, 14.9 The Abbasids, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+    - "Berger 외, 8.10 The 'Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.10%3A_The_'Abbasid_Caliphate)"
+- id: me-early-caliphates-abbasid-merchants
+  unit: country
+  entity: abbasid-caliphate
+  modern:
+    - 이라크
+  era: 아바스 시대
+  from: 750
+  to: 945
+  topic: 생업·경제
+  title: 먼 길을 오가는 상인들
+  text: 바그다드의 일터에는 포터·뱃사공뿐 아니라 서기·필사자·서적상이 섞였고, 교재는 수표와 상업 보험 같은 금융 장치가 쓰였다고 설명한다. 상인의 활동은 에스파냐에서 중국까지 닿았으며, 아바스 칼리프는 군대로 교역로를 지켰다.
+  heritage: []
+  sources:
+    - "Christopher Brooks, Western Civilization 1e: A Concise History I, 14.9 The Abbasids, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+    - dailylifehistory.com, Daily life in Baghdad during the Abbasid period(https://dailylifehistory.com/medieval/baghdad/abbasid-period/)
+- id: me-early-caliphates-samarra-ware
+  unit: country
+  entity: abbasid-caliphate
+  modern:
+    - 이라크
+  era: 아바스 시대
+  from: 836
+  to: 892
+  topic: 의식주
+  title: 사마라의 장식과 광택 그릇
+  text: 사마라에서 나온 도기는 색을 풍부히 썼고, 러스터 기법은 주변 지역으로 퍼져 이후 수백 년간 타일에도 쓰였다. 이곳 장인은 곡선 식물 무늬인 아라베스크를 돌·나무·도기에 새기는 새 기법도 개발했다.
+  heritage:
+    - wh-276
+  sources:
+    - Myers, Introduction to Art History I, 13.3 The Early Islamic World, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Introduction_to_Art_History_I_(Myers)/13%3A_Medieval_I-_Reorganization_of_the_Roman_World_and_the_Birth_of_Islam/13.03%3A_The_Early_Islamic_World)
+    - dailylifehistory.com, Daily life in Baghdad during the Abbasid period(https://dailylifehistory.com/medieval/baghdad/abbasid-period/)
+- id: me-syria-wine-oil-press-villages
+  unit: area
+  modern:
+    - 시리아
+  area: 북부 시리아 석회암 산지·하우란(자발 알아랍)(시리아)
+  era: 고대 후기
+  from: 300
+  to: 650
+  topic: 생업·경제
+  title: 마을마다 서 있던 포도 압착장
+  text: 하우란의 시아 마을에는 포장된 밟는 마당과 바위 통, 직접 나사 압착기를 갖춘 팔레스타인형 포도주 압착장이 있었다. 이런 마을이 버려진 까닭을 두고 올리브유 교역에 기댄 부유한 마을이었다는 견해, 비잔티움 교역로가 바뀌어 상업을 잃었다는 견해, 압착 기술 개선이 수입 감소를 메웠다는 해석이 맞선다.
+  heritage:
+    - wh-1348
+  sources:
+    - 위키백과(영어), Dead Cities(https://en.wikipedia.org/wiki/Dead_Cities)
+    - 위키백과(영어), Hauran(https://en.wikipedia.org/wiki/Hauran)
+    - "Zerbini, Landscapes of production in Late Antiquity: wineries in the Jebel al-‘Arab and Limestone Massif, Presses de l’Ifpo(https://books.openedition.org/ifpo/2886)"
+- id: me-egypt-aphrodito-monastic-landowners
+  unit: country
+  entity: byzantine-empire
+  modern:
+    - 이집트
+  era: 동로마 제국
+  from: 500
+  to: 641
+  topic: 생업·경제
+  title: 이집트 마을의 수도원 지주
+  text: 6세기 이집트의 큰 사유지는 국가에 낼 세금을 스스로 거두어 바치는 아우토프라기아 지위를 얻었고, 540년대 말~550년대 초 문서에 아프로디토가 그렇게 나온다. 디오스코로스는 543년 문서에서 아파 수로스 수도원의 농지를 맡아 관리했고, 재산을 사들이고 임대하며 마을 행정도 도왔다. 이런 자체 징세가 국가 일을 대신한 것인지 국가 권위를 약화하려는 시도였는지는 학자 사이에 논쟁이 있다. 이 모습은 1905년 아프로디토(오늘의 콤 이슈카우)에서 우연히 발견된 6세기 파피루스 보관소 덕에 알려졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Dioscorus of Aphrodito(https://en.wikipedia.org/wiki/Dioscorus_of_Aphrodito)
+    - "After Justinian: Foreign Policy in the Byzantine Empire, Oxford University Research Archive(https://ora.ox.ac.uk/objects/uuid:e57ba442-2c32-4c98-8dc7-84f82c26a9e0/files/ddb78tc035)"
+- id: me-sasanian-church-of-east-marriage-law
+  unit: country
+  entity: sasanian-empire
+  modern:
+    - 이란
+    - 이라크
+  era: 사산 제국
+  from: 480
+  to: 560
+  topic: 신분·가족
+  title: 동방 교회 신자들의 혼인 규범
+  text: 조로아스터교에서 근친혼은 경건한 행위였고, 이슬람 시대에는 무슬림과 기독교 저술가의 논쟁 표적이 되었다. 540~552년 총대주교를 지낸 아바 1세는 조로아스터교 가문 출신 개종자로, 그 무렵 종교회의 문서에 들어간 가까운 친족 혼인 금지는 이 관습에 맞선 대응으로 보인다. 조로아스터교도들이 배교자 아바를 못마땅해해 호스로 1세를 압박했고 아바는 가택 연금 뒤 유배당했다. 바빌로니아 탈무드도 형제자매 혼인을 금했지만, 관습을 전하는 팔라비어 문헌은 대부분 이슬람 시대에 쓰여 사산 시기 내용을 가르기 어렵다고 학자들은 경고한다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Aba I(https://en.wikipedia.org/wiki/Aba_I)
+    - 위키백과(영어), Barsauma of Nisibis(https://en.wikipedia.org/wiki/Barsauma_of_Nisibis)
+    - 위키백과(영어), Xwedodah(https://en.wikipedia.org/wiki/Xwedodah)
+    - Lance Jenott, The Eastern (Nestorian) Church, Silk Road Seattle, University of Washington(https://depts.washington.edu/silkroad/exhibit/religion/nestorians/essay.html)
+    - "Christian C. Sahner, A Zoroastrian Dispute in the Caliph’s Court: The Gizistag Abāliš in its Early Islamic Context, Oxford University Research Archive(https://ora.ox.ac.uk/objects/uuid:6d2a79c1-1c26-4df0-9f6b-6dd25a2fde05/files/svt150j418)"
+- id: me-sasanian-mixed-religious-neighbors
+  unit: country
+  entity: sasanian-empire
+  modern:
+    - 이라크
+    - 이란
+  era: 사산 제국
+  from: 224
+  to: 600
+  topic: 신앙·풍습
+  title: 조로아스터교도·유대인·기독교도가 섞여 산 서부
+  text: 조로아스터교에서 근친혼은 경건한 행위로 여겨졌고, 바빌로니아의 유대 랍비들은 이를 의식하며 혼인 법리를 세웠다. 동방 교회는 전통적으로 410년 종회를 체제 정비의 시작으로 보며, 6세기에도 조로아스터교의 박해를 자주 겪었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Church of the East(https://en.wikipedia.org/wiki/Church_of_the_East)
+    - 위키백과(영어), Xwedodah(https://en.wikipedia.org/wiki/Xwedodah)
+    - 위키백과(영어), Aba I(https://en.wikipedia.org/wiki/Aba_I)
+    - Lance Jenott, The Eastern (Nestorian) Church, Silk Road Seattle, University of Washington(https://depts.washington.edu/silkroad/exhibit/religion/nestorians/essay.html)
+- id: me-islamic-dhimmi-communities
+  unit: region
+  era: 중세 이슬람 세계
+  from: 945
+  to: 1258
+  topic: 신분·가족
+  title: 보호받는 비무슬림 공동체
+  text: 딤미는 지즈야를 내고 충성하는 대가로 생명과 재산, 종교의 자유를 보호받았지만 정부 결정에는 참여하지 못한 비무슬림이다. 딤미 법정은 자기 법 체계로 운영되어 카디도 당사자가 원치 않으면 관여하지 못했으나, 재산 거래 기록에는 이슬람 법정도 자주 이용했다. 무슬림 남성은 유대·기독교 여성과 혼인할 수 있어도 무슬림 여성은 딤미 남성과 혼인할 수 없었고, 새 예배 장소 건립과 요란한 기도는 금지되거나 제한되었다. 복장 구분은 무타왁킬 때 강화되었으며 제약의 엄격함은 시기와 지역에 따라 달랐고, 우마르 약정의 본문은 한참 뒤의 것이라는 평가가 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Dhimmi(https://en.wikipedia.org/wiki/Dhimmi)
+    - 위키백과(영어), Pact of Umar(https://en.wikipedia.org/wiki/Pact_of_Umar)
+    - "Christopher Brooks, 14.8 Other Faiths, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.08%3A_Other_Faiths)"
+    - "Berger 외, 8.9 The Umayyad Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.09%3A_The_Umayyad_Caliphate)"
+- id: me-islamic-language-arabic-persian-turkish
+  unit: region
+  era: 중세 이슬람 세계
+  from: 945
+  to: 1258
+  topic: 신앙·풍습
+  title: 아랍어·페르시아어·튀르크어가 나눠 맡은 글과 말
+  text: 아랍어는 중세 페르시아어·튀르크어 어휘를 받아들였고 바이트 알히크마의 번역으로 그리스어 용어도 들어왔으며, 번역은 아람어·페르시아어 번역가가 많이 맡았다. 9세기 이란계 왕조가 서며 페르시아어가 부활해 아랍어 차용어를 받고 아랍 문자로 적게 되었고, 아랍인과 이란인은 서로 문화를 치켜세우는 논쟁을 이어 갔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Arabic(https://en.wikipedia.org/wiki/Arabic)
+    - "Christopher Brooks, 14.7 The Umayyad Government and Society, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.07%3A_The_Umayyad_Government_and_Society)"
+    - "미 의회도서관 연방조사국, Iran: A Country Study, Historical Setting(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0_djvu.txt)"
+    - "Berger 외, 8.10 The 'Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.10%3A_The_'Abbasid_Caliphate)"
+    - "Berger 외, 11.7 Islam, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/11%3A_Central_Asia/11.07%3A_Islam)"
+- id: me-islamic-credit-caravanserai-trade
+  unit: region
+  era: 중세 이슬람 세계
+  from: 945
+  to: 1258
+  topic: 생업·경제
+  title: 수표와 대상 숙소로 이어진 상업망
+  text: 먼 거래를 하는 상인은 아바스 때 나온 수표와 상업 보험의 도움을 받았고, 길에서는 카라반사라이에 묵었다. 이 여관은 칸·푼두크·위칼라 등으로도 불렸으며, 보호된 출입구 하나에 안뜰을 둘러싼 방과 가축 공간, 짐 창고를 갖추었고 도시에서는 바자르 부근에 몰렸다. 하루 길 간격으로 지었다고 흔히 말하지만 기록된 약 960곳을 분석하면 이웃과의 간격 중앙값이 약 21km이고 하루 거리 범위는 12%쯤이며, 터키와 이란에 78%가 있다. 상관습은 샤리아에 법전화되었고 칼리프국은 해적을 눌러 항로를 지원했으며 모스크는 법정과 은행, 학교 구실도 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Caravanserai(https://en.wikipedia.org/wiki/Caravanserai)
+    - "Christopher Brooks, 14.7 The Umayyad Government and Society, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.07%3A_The_Umayyad_Government_and_Society)"
+    - "Christopher Brooks, 14.9 The Abbasids, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+    - "Tristan Hotham, Caravanserais of the Silk Roads: Where the Inns Were, How Far Apart, and Who Built Them, Zenodo(https://zenodo.org/records/24043674)"
+- id: me-islamic-muhtasib-market-inspection
+  unit: region
+  era: 중세 이슬람 세계
+  from: 945
+  to: 1258
+  topic: 생업·경제
+  title: 시장을 살피는 무흐타십
+  text: 시장 감독관 무흐타십은 초기 아바스 시기에 처음 언급되며 비잔티움 시장 감독관 아고라노모스의 직계 후신이라는 설이 통용된다. '선을 권하고 악을 금하는' 하스바 의무와 이어지지만, 실제로는 시장 감독이 주된 업무였다는 연구도 있다. 맘루크 카이로에서 그의 권위는 법학 교본과 술탄의 통치 정책 두 갈래에서 나왔고, 임명장은 가격 책정과 재량 처벌에서 통치자에게 더 넓은 여지를 주는 말리크 법학파를 따르라고 지시했다. 술탄은 여성의 외출 금지, 제방을 위한 지역세, 사기 조사 같은 정책을 포고로 직접 정하기도 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Enjoining good and forbidding wrong (Hisbah, Muhtasib)(https://en.wikipedia.org/wiki/Enjoining_good_and_forbidding_wrong)
+    - "Yossef Rapoport, Royal Justice and Religious Law: Siyasah and Shari‘ah under the Mamluks, Mamluk Studies Review 16, 2012, University of Chicago(https://knowledge.uchicago.edu/records/545s5-dbj90/files/MSR_XVI_2012_Rapoport_pp71-102.pdf)"
+    - "Christopher Brooks, The Abbasids, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-islamic-slavery-household
+  unit: region
+  era: 중세 이슬람 세계
+  from: 945
+  to: 1258
+  topic: 신분·가족
+  title: 집안과 농장에서 부려진 노예
+  text: 합법적인 노예의 주된 원천은 비신자 포로였고, 자유 무슬림은 어떤 경우에도 노예가 될 수 없었으며 딤미도 계약으로 보호받아 이슬람권 밖에서 습격이나 거래로 들여왔다. 가장 흔한 쓰임은 병사·경호·가사였고, 엘리트 여성의 격리는 흑인 남성 노예인 환관이 지켰으며 여성 노예는 대개 가사를 맡았다. 노예 신분은 흔히 일시적이고 해방 가능성이 협조를 이끌어 냈다. 아바스 시대 이라크 남부의 간척 늪지 농장은 잔즈 노예의 대규모 착취에 기댔는데, 잔즈 반란이 농장 노예제 쇠퇴에 영향을 주었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), History of slavery in the Muslim world(https://en.wikipedia.org/wiki/History_of_slavery_in_the_Muslim_world)
+    - Oxford University Research Archive, Islam, Slave Agency and Abolitionism in the Middle East and North Africa(https://ora.ox.ac.uk/objects/uuid:4935bc32-e8ef-4f68-81b0-9d143a0646cc/files/m402bc6879defc0142404e28549cbbfc6)
+    - "Berger 외, 8.10 The 'Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.10%3A_The_'Abbasid_Caliphate)"
+- id: me-islamic-learning-centers
+  unit: region
+  era: 중세 이슬람 세계
+  from: 945
+  to: 1258
+  topic: 신앙·풍습
+  title: 카이로·바그다드·페스의 배움터
+  text: 배움터는 도시마다 후원자의 뜻을 안고 섰다. 바그다드의 지혜의 집은 알마문이 완성한 학교와 천문대, 큰 도서관을 갖춘 학문의 중심이었다. 카이로의 알아즈하르는 이스마일파 시아인 파티마 왕조가 세웠으나 살라딘이 수니 학문 중심지로 바꾸었고, 학생은 꾸란·법과 함께 논리·문법·수사·달의 위상 계산을 배웠다. 셀주크의 재상 니잠 알물크는 이스마일파를 견제하려 니자미야 학교망을 세우고 알가잘리를 바그다드로 불러 후원했다.
+  heritage:
+    - wh-89
+    - wh-170
+  sources:
+    - 위키백과(영어), Al-Azhar University(https://en.wikipedia.org/wiki/Al-Azhar_University)
+    - 위키백과(영어), Nizamiyya(https://en.wikipedia.org/wiki/Nizamiyya)
+    - "Berger 외, 8.11 The Fatimid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.11%3A_The_Fatimid_Caliphate)"
+    - "Berger 외, 8.12 The Crusades, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.12%3A_The_Crusades)"
+    - "미 의회도서관 연방조사국, Iran: A Country Study, Historical Setting(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0_djvu.txt)"
+    - "Berger 외, 8.10 The 'Abbasid Caliphate, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.10%3A_The_'Abbasid_Caliphate)"
+- id: me-seljuk-nomads-and-towns
+  unit: country
+  entity: seljuk-empire
+  modern:
+    - 이란
+    - 이라크
+    - 시리아
+    - 튀르키예
+  era: 셀주크 제국
+  from: 1037
+  to: 1194
+  topic: 생업·경제
+  title: 반유목 튀르크와 도시 생활
+  text: 셀주크는 옥수스강 북쪽에 살던 오구즈 튀르크의 한 씨족으로, 이란으로 옮겨 와 유목과 도시 정복을 함께 이끌었다. 유목 튀르크는 계절 이동 목축을 하며 겨울엔 산기슭에 머물렀고 수피가 그들의 개종을 도왔다. 투그릴은 호라산에서 도시를 정복하되 허물지 않았고 1055년 바그다드에 들어가 술탄 칭호를 받았다. 1071년 만지케르트에서 비잔티움을 꺾자 튀르크멘 무리가 아나톨리아로 들어가 룸 술탄국이 섰고, 말리크샤 때는 재상 니잠 알물크가 큰 도시마다 종교 학교를 세웠다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Seljuk Empire(https://en.wikipedia.org/wiki/Seljuk_Empire)
+    - "미 의회도서관 연방조사국, Iran: A Country Study, Historical Setting(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0_djvu.txt)"
+    - "Berger 외, 11.6 Turkic Migrations, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/11%3A_Central_Asia/11.06%3A_Turkic_Migrations)"
+    - "Berger 외, 11.7 Islam, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/11%3A_Central_Asia/11.07%3A_Islam)"
+    - "Berger 외, 8.12 The Crusades, World History: Cultures, States, and Societies to 1500, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/08%3A_Islam_to_the_Mamluks/8.12%3A_The_Crusades)"
+    - "Christopher Brooks, 14.9 The Abbasids, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-seljuk-iqta-grants
+  unit: country
+  entity: seljuk-empire
+  modern:
+    - 이란
+    - 이라크
+    - 시리아
+    - 튀르키예
+  era: 셀주크 제국
+  from: 1037
+  to: 1194
+  topic: 신분·가족
+  title: 군사·행정 봉사의 대가로 받는 땅, 이크타
+  text: 이크타는 군 관리에게 정규 급료 대신 일정 토지의 세수를 거두게 맡기는 제도로, 원칙은 회수 가능하고 세습되지 않는 것이었다. 이크타를 보유한 무크티는 정해진 지세만 거둘 뿐 농민에게 다른 권리가 없었고, 군대를 유지해 술탄이 부르면 내놓아야 했다. 부와이 왕조가 기존 세수 청부를 이크타로 체계화했고 니잠 알물크가 셀주크 시대에 이를 다듬었으나, 한 설명은 그가 지휘관의 세습을 허용해 자립 영주로 굳어졌다고 본다. 말리크샤가 죽자 아들들이 다투고 이크타 군벌이 독립하며 제국은 쪼개져, 1194년 호라즘의 공격으로 마지막 술탄이 쓰러졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Iqta'(https://en.wikipedia.org/wiki/Iqta%27)
+    - 위키백과(영어), Seljuk Empire(https://en.wikipedia.org/wiki/Seljuk_Empire)
+    - Seljuks and Mamelukes A.D. 950-1517, World History Volume(https://worldhistoryvolume.com/east-middle-ages-b-c-214-1644-a-d/seljuks-mamelukes/)
+- id: me-seljuk-nizamiyya-sunni-revival
+  unit: country
+  entity: seljuk-empire
+  modern:
+    - 이란
+    - 이라크
+  era: 셀주크 제국
+  from: 1055
+  to: 1194
+  topic: 신앙·풍습
+  title: 니잠 알물크의 학교망과 수니파 회복
+  text: 셀주크는 수니 신학을 가르쳐 이스마일파의 영향을 누르려 했고, 투그릴 때 재상 쿤두리 아래 아슈아리파와 이스마일파 시아가 호라산에서 추방되어 금요 설교에서 저주받았다. 니잠 알물크의 니자미야는 큰 도시마다 선 종교 학교로, 알가잘리를 바그다드로 불러 후원했고 시인 사아디도 바그다드 니자미야에서 배웠다. 교과는 종교학·이슬람 법·아랍 문학·산술에서 뒤에 역사·수학·자연과학·음악까지 넓어졌다. 한편 알라무트의 이스마일파는 150년 넘게 근거지를 지키며 요인 암살로 셀주크를 위협했고, 말리크샤의 미망인 타르켄 하툰은 니자미야에 맞서는 학교 건립을 후원했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Nizamiyya(https://en.wikipedia.org/wiki/Nizamiyya)
+    - 위키백과(영어), Seljuk Empire(https://en.wikipedia.org/wiki/Seljuk_Empire)
+    - "미 의회도서관 연방조사국, Iran: A Country Study, Historical Setting(https://tile.loc.gov/storage-services/master/frd/frdcstdy/ir/irancountrystudy00curt_0/irancountrystudy00curt_0_djvu.txt)"
+    - "Christopher Brooks, 14.9 The Abbasids, Western Civilization 1e: A Concise History I, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.09%3A_The_Abbasids)"
+- id: me-safavid-silk-carpets-ceramics
+  unit: country
+  entity: safavid-iran
+  modern:
+    - 이란
+  era: 사파비 왕조
+  from: 1501
+  to: 1722
+  topic: 생업·경제
+  title: 아르다빌 카펫과 사파비 궁정 공방
+  text: 마크수드 카샤니는 카펫 제작을 맡은 궁정 관리로 짐작되며, 최고급 주문 카펫의 도안은 궁정 아틀리에 화가들이 공급해 필사본·타일 도안과 같은 양식을 이뤘다. 큰 카펫은 런던 빅토리아 앨버트 박물관에, 작은 쪽은 로스앤젤레스 카운티 미술관에 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Ardabil Carpet(https://en.wikipedia.org/wiki/Ardabil_Carpet)
+    - SmartHistory(LibreTexts 수록), The Ardabil Carpet(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/03%3A_SmartHistory_of_Art_III-_The_Islamic_World/04%3A_Later_period/4.09%3A_The_Ardabil_Carpet)
+- id: me-ottoman-safavid-border-merchants
+  unit: region
+  era: 오스만·사파비 시대
+  from: 1550
+  to: 1700
+  topic: 생업·경제
+  title: 오스만·사파비 국경을 오간 비단 상인
+  text: 아바스 1세는 오스만과의 전쟁 중 옛 줄파 주민을 이스파한 교외로 옮겨 신줄파를 이루었고, 이 상인들은 17세기부터 1740년대까지 이란 생비단 교역을 쥐었다. 알레포 시장에는 인도산 향료·염료가 들어오고 다마스쿠스에서 커피가 왔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Aleppo(https://en.wikipedia.org/wiki/Aleppo)
+    - 위키백과(영어), New Julfa(https://en.wikipedia.org/wiki/New_Julfa)
+    - Tamara Ganjalyan, Armenian trade networks, 유럽사 온라인 EGO(https://www.ieg-ego.eu/en/threads/european-networks/economic-networks/tamara-ganjalyan-armenian-trade-networks)
+    - "ASCCC OERI, Modern World History: New Perspectives, 3.2 Gunpowder Empires: Safavids(https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_%28OERI%29/03%3A_Expansive_Cultures_-_1500-1650/3.02%3A_Gunpowder_Empires-_Safavids)"
+- id: me-achaemenid-satrapy-tribute
+  unit: country
+  entity: achaemenid-empire
+  modern:
+    - 이란
+    - 이라크
+    - 이집트
+    - 튀르키예
+  era: 아케메네스 제국
+  from: -521
+  to: -330
+  topic: 생업·경제
+  title: 총독 관할구별 공물과 선물
+  text: 아케메네스는 왕의 길과 역참 체계, 페르시아어·아람어 공용어를 두었고, 이집트 국경의 두 민족은 2년에 한 번 금·흑단·상아를 선물로 바쳤다. 기원전 4세기 중엽 아르타크세르크세스 3세는 이집트를 되찾은 뒤 높은 세금을 매겼다.
+  heritage:
+    - wh-114
+  sources:
+    - Livius.org, The Satrapies (Herodotus)(https://www.livius.org/articles/person/darius-the-great/sources/the-satrapies-herodotus/)
+    - 위키백과(영어), Achaemenid Empire(https://en.wikipedia.org/wiki/Achaemenid_Empire)
+- id: me-achaemenid-persepolis-rations
+  unit: country
+  entity: achaemenid-empire
+  modern:
+    - 이란
+  era: 아케메네스 제국
+  from: -505
+  to: -460
+  topic: 생업·경제
+  title: 페르세폴리스 점토판에 적힌 현물 급여
+  text: 페르세폴리스에서는 급여를 곡식과 술 같은 현물로 주고 그 내역을 엘람어 점토판에 적었다. 요새 점토판은 약 2만~2만 5천 점(원문서 1만 5천~1만 8천 건)으로 주로 식량 현물 거래를 담았고, 기록 대상은 곡물·과일·가축·밀가루·빵·맥주·포도주·기름·고기·가죽의 수령·세금·이동·저장이었다. 다리우스 21년 11~12월(기원전 501년)에는 보리 130리터가 바리크엘의 급여로 나갔다. 기원전 467년 재무 구역에서는 1,348명이 일했다는 기록이 있으며, 처음 문서고는 점토판이 최대 10만 점일 수 있고 출간된 것은 5%도 안 된다고 추산한다.
+  heritage:
+    - wh-114
+  sources:
+    - Livius.org, Persepolis Fortification Tablets(https://www.livius.org/sources/about/persepolis-fortification-tablets)
+    - Livius.org, Persepolis(https://www.livius.org/articles/place/persepolis)
+    - 위키백과(영어), Persepolis Administrative Archives(https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives)
+- id: me-achaemenid-persepolis-court-receptions
+  unit: country
+  entity: achaemenid-empire
+  modern:
+    - 이란
+  era: 아케메네스 제국
+  from: -517
+  to: -330
+  topic: 신앙·풍습
+  title: 페르세폴리스의 접견과 축제
+  text: 페르세폴리스는 왕이 계절 따라 머문 의례 단지였던 듯하고, 왕의 사적 거처가 어디였는지는 확실하지 않다. 건물 공사는 기원전 518년경 다리우스 1세 때 시작해 크세르크세스 때까지 이어졌으며, 속국 사절이 왕에게 포도주를 바치는 장면이 아파다나 부조에 남았다.
+  heritage:
+    - wh-114
+  sources:
+    - Livius.org, 'Persepolis'(https://www.livius.org/articles/place/persepolis)
+    - 위키백과(영어), Persepolis(https://en.wikipedia.org/wiki/Persepolis)
+- id: me-seleucid-seleucia-layout
+  unit: country
+  entity: seleucid-empire
+  modern:
+    - 이라크
+  era: 셀레우코스 제국
+  from: -310
+  to: -141
+  topic: 의식주
+  title: 티그리스강가 셀레우키아의 격자 도시
+  text: 셀레우코스 1세가 티그리스강과 '왕의 운하'가 만나는 곳에 세운 바둑판형 계획도시로, 기원전 275년 점토판에는 바빌론 주민 거의 전부를 이곳으로 옮기게 했다는 기록이 남았다. 주택지에서는 집 안에 시신을 묻는 바빌로니아 관습이 확인되고, 이탈리아 발굴단은 문서고에서 그리스 양식의 인장 약 3만 개를 찾았다.
+  heritage: []
+  sources:
+    - Livius.org, 'Seleucia on the Tigris'(https://www.livius.org/articles/place/seleucia-on-the-tigris/)
+    - 위키백과(영어), Seleucia(https://en.wikipedia.org/wiki/Seleucia)
+- id: me-seleucid-seleucia-mixed-people
+  unit: country
+  entity: seleucid-empire
+  modern:
+    - 이라크
+  era: 셀레우코스 제국
+  from: -310
+  to: -141
+  topic: 신분·가족
+  title: 그리스인·바빌로니아인이 섞여 산 도시
+  text: 셀레우키아는 셀레우코스 1세가 제국의 수도로 못박은 '왕권의 도시'로, 그리스 문명의 중심이면서 바빌로니아인이 함께 살았다. 시의회를 마케도니아식 '펠리가네스'라 부른 것은 마케도니아 식민 도시였다는 뜻이지만, 파우사니아스가 바빌로니아인도 정착시켰다고 적었고 고고 자료도 그리스 문화권 밖 인구가 많았음을 보여 준다. 스트라본이 전하는 인물로는 바빌로니아 천문학을 익힌 천문학자 셀레우코스와 바빌로니아 혈통의 스토아 철학자 디오게네스가 있다. 셀레우코스가 곧 주된 수도를 안티오크로 옮긴 뒤에도 이 도시는 무역과 헬레니즘 문화의 중심으로 남았다.
+  heritage: []
+  sources:
+    - Livius.org, 'Seleucia on the Tigris'(https://www.livius.org/articles/place/seleucia-on-the-tigris/)
+    - 위키백과(영어), Seleucia(https://en.wikipedia.org/wiki/Seleucia)
+- id: me-seleucid-dura-europos-founding
+  unit: country
+  entity: seleucid-empire
+  modern:
+    - 시리아
+  era: 셀레우코스 제국
+  from: -302
+  to: -141
+  topic: 의식주
+  title: 유프라테스강가 두라에우로포스의 마케도니아 정착민
+  text: 두라에우로포스는 기원전 300~303년경(자료마다 다름) 마케도니아 정착민이 유프라테스 서안에 세운 셀레우코스 도시로, 안티오키아와 티그리스 셀레우코스를 잇는 길의 유프라테스 건널목에 자리했다. 이름은 아람어로 '요새'를 뜻하는 두라에에, 그리스인이 셀레우코스의 고향 이름을 따 에우로포스를 붙인 것이다. 초기에는 주둔 병사에게 계급 따라 농지를 나눠 준 요새와 폴리스의 중간 꼴로, 기원전 3세기에는 신전·체육관·극장·바둑판 거리가 없었다는 서술이 있다. 뒤에 중앙 열주 거리, 별도 언덕 성채, 아고라, 아르테미스 신전을 갖추었다.
+  heritage: []
+  sources:
+    - Jona Lendering, Livius.org, Dura Europos(https://www.livius.org/articles/place/dura-europos/)
+    - 위키백과(영어), Dura-Europos(https://en.wikipedia.org/wiki/Dura-Europos)
+- id: me-ptolemaic-demotic-marriage
+  unit: country
+  entity: ptolemaic-kingdom
+  modern:
+    - 이집트
+  era: 프톨레마이오스 왕국
+  from: -322
+  to: -29
+  topic: 신분·가족
+  title: 이집트식 혼인 계약과 이혼
+  text: 혼인은 대개 부모가 짝을 골라 주선했고, 고대 이집트 여성은 재산을 소유하며 법정에서 남성과 같은 지위로 소송할 수 있었다. 이혼은 가능했으나 어려웠으며, 데모틱 혼인 계약에서 남편은 아내에게 거처와 옷감을 대고 신부 선물로 은 1을 주기로 약속했다.
+  heritage: []
+  sources:
+    - Penn Museum, John R. Abercrombie, Egyptian Papyri, Expedition Magazine 20(2)(https://www.penn.museum/sites/expedition/egyptian-papyri/)
+    - 위키백과(영어), Women in ancient Egypt(https://en.wikipedia.org/wiki/Women_in_ancient_Egypt)
+- id: me-ptolemaic-taxes-and-seed
+  unit: country
+  entity: ptolemaic-kingdom
+  modern:
+    - 이집트
+  era: 프톨레마이오스 왕국
+  from: -322
+  to: -29
+  topic: 생업·경제
+  title: 세금 영수증에 남은 농민의 부담
+  text: 프톨레마이오스 왕실은 농지와 신전 재산의 상당 부분을 갖고 무겁게 과세했고, 파피루스·올리브유·아마포·맥주 같은 주요 상품의 제조와 판매도 왕이 통제했다. 왕실 주화만 통용되는 폐쇄적 화폐 체계였으나 현물 거래가 널리 남아 그리스어·데모틱 영수증으로 기록되었다. 영수증과 목록에는 판매세 10%, 인두세, 직조세, 제방 유지세 같은 세목이 개인이 징수관에게 내는 몫으로 많았다. 나일 범람이 끝나기 전 국가 곡창이 종자 일부를 농민에게 빌려 주었고, 그해 무엇을 심을지도 국가가 제한했다.
+  heritage: []
+  sources:
+    - Penn Museum, John R. Abercrombie, Egyptian Papyri, Expedition Magazine 20(2)(https://www.penn.museum/sites/expedition/egyptian-papyri/)
+    - 위키백과(영어), Ptolemaic Kingdom(https://en.wikipedia.org/wiki/Ptolemaic_Kingdom)
+- id: me-parthian-noble-houses
+  unit: country
+  entity: parthian-empire
+  modern:
+    - 이란
+    - 이라크
+  era: 파르티아 제국
+  from: -246
+  to: 224
+  topic: 신분·가족
+  title: 귀족 가문과 지방 군주
+  text: 파르티아의 귀족 질서는 왕 아래 세 층이었다. 왕 바로 아래의 지역 왕, 왕실과 혼인으로 이어진 이들, 지방 씨족장이며(사산 초 칭호에 비추어 추정), 속왕은 약 18명으로 하트라·카락스·아르메니아 등을 맡았다. 기록에 이름이 남은 대가문은 수렌과 카렌뿐이고 수렌은 새 왕에게 관을 씌울 권리를 쥐었다. 지방 유력층은 공물만 바치면 자치를 누렸고 속국은 제 동전도 찍었으니, 1세기에는 귀족이 즉위와 폐위를 좌우했고 2세기 말에는 세금과 병사 제공까지 거부했다.
+  heritage: []
+  sources:
+    - Jona Lendering, Livius.org, Parthian Empire(https://www.livius.org/articles/misc/parthian-empire/)
+    - University of Washington, The Parthian Empire, Silk Road Seattle(https://depts.washington.edu/silkroad/exhibit/parthians/essay.html)
+    - 위키백과(영어), Parthian Empire(https://en.wikipedia.org/wiki/Parthian_Empire)
+- id: me-parthian-silk-road-tolls
+  unit: country
+  entity: parthian-empire
+  modern:
+    - 이란
+    - 이라크
+  era: 파르티아 제국
+  from: -141
+  to: 224
+  topic: 생업·경제
+  title: 비단길 중계와 통행세
+  text: 파르티아는 아시아와 지중해를 잇는 육로 교역을 장악해 큰 재정적 번영을 누렸고, 왕실 수입원은 복속 지방 엘리트의 조공과 통행세 둘이었다. 기원전 121년 한나라 사절이 미트리다테스 2세 궁정에 와 비단길 교역을 공식으로 열었고, 파르티아는 대상 무역에 세금을 매겼다. 중국에서 비단과 진주를 들여오고 향신료·향유·과일을 팔았으며 소그디아 상인이 비단 중개의 중심이었다. 로마 상인은 비단 말고도 인도산 철, 향신료, 고급 가죽을 파르티아를 거쳐 사들였다.
+  heritage: []
+  sources:
+    - Jona Lendering, Livius.org, Parthian Empire(https://www.livius.org/articles/misc/parthian-empire/)
+    - University of Washington, The Parthian Empire, Silk Road Seattle(https://depts.washington.edu/silkroad/exhibit/parthians/essay.html)
+    - 위키백과(영어), Parthian Empire(https://en.wikipedia.org/wiki/Parthian_Empire)
+- id: me-parthian-religions-coexist
+  unit: country
+  entity: parthian-empire
+  modern:
+    - 이란
+    - 이라크
+  era: 파르티아 제국
+  from: -246
+  to: 224
+  topic: 신앙·풍습
+  title: 여러 종교가 큰 충돌 없이 함께함
+  text: 파르티아 땅에서는 신앙이 달라도 큰 충돌 없이 어울려 살았다. 하트라의 중심 성소는 바빌로니아 신 샤마시·네르갈, 그리스 헤르메스, 시리아 아타르가티스, 아라비아 알라트를 한자리에서 모셨다. 동쪽 끝에서는 불교가 실천되어 파르티아 귀족 출신 승려 안세고가 2세기 낙양에서 불경을 옮겼다. 그 사이에서 조로아스터교의 비중이 점차 커졌고, 볼로가세스 1세가 궁정에 마기 사제를 두고 성전 편찬을 후원했다는 이야기는 후원 정도를 두고 학계가 다툰다.
+  heritage:
+    - wh-277
+  sources:
+    - University of Washington, The Parthian Empire, Silk Road Seattle(https://depts.washington.edu/silkroad/exhibit/parthians/essay.html)
+    - Jona Lendering, Livius.org, Hatra(https://www.livius.org/articles/place/hatra/)
+    - 위키백과(영어), Parthian Empire(https://en.wikipedia.org/wiki/Parthian_Empire)
+- id: me-parthian-hatra-walled-city
+  unit: country
+  entity: parthian-empire
+  modern:
+    - 이라크
+  era: 파르티아 제국
+  from: 1
+  to: 241
+  topic: 의식주
+  title: 둥근 성벽 도시 하트라
+  text: 하트라는 둥근 평면에 외벽 둘레 약 2km, 탑 160개 넘는 성벽으로 둘러싸여 로마인에게 '높고 튼튼하다'는 평을 들었다. 트라야누스(116/117)와 셉티미우스 세베루스(197~199)의 포위는 견뎠지만 241년 사산 왕 샤푸르 1세에게 무너졌다. 약 1.2헥타르 신전 구역의 높이 30m 대신전에서는 샤마시·네르갈·헤르메스·아타르가티스·알라트 등을 모셨다. 도시 이름은 아람어로 '울타리'를 뜻해 샤마시 성역을 가리킨 듯하고 신전은 '신의 집'이라 불렀으며, 거주 증거는 파르티아기부터이나 셀레우코스기 창건설도 있다.
+  heritage:
+    - wh-277
+  sources:
+    - Jona Lendering, Livius.org, Hatra(https://www.livius.org/articles/place/hatra/)
+    - 위키백과(영어), Hatra(https://en.wikipedia.org/wiki/Hatra)
+- id: me-parthian-greek-to-iranian-court
+  unit: country
+  entity: parthian-empire
+  modern:
+    - 이란
+    - 이라크
+  era: 파르티아 제국
+  from: -246
+  to: 224
+  topic: 신앙·풍습
+  title: 그리스풍 궁정에서 이란풍으로
+  text: 오로데스 2세의 궁정에서는 에우리피데스의 『바카이』를 상연하며 크라수스의 잘린 머리를 소품으로 썼다는 이야기가 전한다. 기원전 123~87년의 미트리다테스 2세는 동전에 아케메네스 칭호 '왕 중의 왕'을 처음 새긴 것으로 여겨지고, 볼로가세스 1세는 그리스 문자 곁에 파르티아 문자를 처음 넣었다.
+  heritage: []
+  sources:
+    - Jona Lendering, Livius.org, Parthian Empire(https://www.livius.org/articles/misc/parthian-empire/)
+    - University of Washington, The Parthian Empire, Silk Road Seattle(https://depts.washington.edu/silkroad/exhibit/parthians/essay.html)
+    - 위키백과(영어), Parthian Empire(https://en.wikipedia.org/wiki/Parthian_Empire)
+- id: me-parthian-dura-europos-gods
+  unit: country
+  entity: parthian-empire
+  modern:
+    - 시리아
+  era: 파르티아 제국
+  from: -139
+  to: 164
+  topic: 신앙·풍습
+  title: 파르티아 시기 두라에우로포스의 뒤섞인 신들
+  text: 파르티아 시기 두라에우로포스는 마케도니아계 후손에 셈·이란계 이름의 새 주민이 더해진 혼합 사회로, 비문이 그리스어·라틴어·히브리어·아람어 방언·중세 페르시아어·파르티아어·사파어로 남았다. 파르티아가 접수한 시점은 기원전 140년대와 113년으로 견해가 갈리며, 군사 기능이 컸다가 점차 민간 도시로 바뀌었다. 아르테미스 나나이아 신전은 기원전 2세기 말 불탔다가 1세기 중반 새로 지었고, 팔미라 신들의 신전은 기원전 3세기, 가드 신전은 파르티아 말기에 세웠다. 제우스 테오스 신전은 2세기에 지은 주요 성소이며 도시는 164~165년 루키우스 베루스의 로마가 정복했다.
+  heritage: []
+  sources:
+    - Jona Lendering, Livius.org, Dura Europos(https://www.livius.org/articles/place/dura-europos/)
+    - 위키백과(영어), Dura-Europos(https://en.wikipedia.org/wiki/Dura-Europos)
+- id: me-region-many-scripts-many-laws
+  unit: region
+  era: 페르시아·헬레니즘 시기
+  from: -540
+  to: 224
+  topic: 신앙·풍습
+  title: 여러 언어·문자가 한 나라 안에서 쓰이다
+  text: 아케메네스에서 파르티아에 이르는 땅에서는 한 나라 안에 여러 언어와 문자가 함께 쓰였다. 페르세폴리스 요새 점토판 약 2만~2만 5천 점(원문서 1만 5천~1만 8천 건)은 대부분 엘람어이고 아람어는 몇 점에서 약 680점까지 설명이 갈리며, 그리스어·프리기아어는 각 한 점쯤이다. 이집트 파피루스 컬렉션의 그리스·데모틱 자료는 대부분 기원전 300~기원후 300년의 것으로 임대·혼인 계약·이혼 증서·차용증이 들어 있다. 곡물·포도주·가축을 나눠 준 기록은 엘람 훔반·아후라마즈다·셈족 아다드 같은 여러 신에게도 똑같이 음식을 배급했음을 보여 주고, 파르티아 왕실 신하는 페르시아어와 팔라비 문자를 쓰면서도 동전에는 그리스어 글귀를 오래 유지했다.
+  heritage: []
+  sources:
+    - Jona Lendering, Livius.org, Persepolis Fortification Tablets(https://www.livius.org/sources/about/persepolis-fortification-tablets)
+    - Penn Museum, John R. Abercrombie, Egyptian Papyri, Expedition Magazine 20(2)(https://www.penn.museum/sites/expedition/egyptian-papyri/)
+    - Jona Lendering, Livius.org, Parthian Empire(https://www.livius.org/articles/misc/parthian-empire/)
+    - 위키백과(영어), Persepolis Administrative Archives(https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives)

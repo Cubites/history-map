@@ -731,3 +731,1504 @@
     - 위키백과(영어), Persecution of Christians in the Eastern Bloc(https://en.wikipedia.org/wiki/Persecution_of_Christians_in_the_Eastern_Bloc)
     - 미시간주립대 ‘Seventeen Moments in Soviet History’, ‘Antireligious Propaganda’(https://soviethistory.msu.edu/1924/antireligious-propaganda/)
     - 미시간주립대 ‘Seventeen Moments in Soviet History’, ‘Khrushchev’s Anti-Religious Campaign’(https://soviethistory.msu.edu/1961/fight-against-superstition/)
+- id: eu-paleolithic-cave-art
+  unit: region
+  era: 구석기 시대
+  from: -34999
+  to: -9700
+  topic: 신앙·풍습
+  title: 동굴 벽에 그린 짐승
+  text: 알타미라 동굴은 약 3만 6500년 전부터 1만 3000년 전까지 2만 2000년 동안 쓰였고 입구가 무너져 막히며 보존되었다. 쇼베 동굴의 코뿔소 두 마리 숯 그림은 3만 340~3만 2410년 전(보정 전)으로 나오고, 라스코의 그림은 기원전 1만 5천 년 무렵으로 본다.
+  heritage:
+    - pre-wh-1426
+    - pre-wh-310
+  sources:
+    - 위키백과(영어), Chauvet Cave(https://en.wikipedia.org/wiki/Chauvet_Cave)
+    - 위키백과(영어), Cave of Altamira(https://en.wikipedia.org/wiki/Cave_of_Altamira)
+    - Myers 외, Introduction to Art History I, 5.1 Paleolithic Art(LibreTexts)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/Introduction_to_Art_History_I_(Myers)/05%3A_Art_of_the_Stone_Age/5.01%3A_Paleolithic_Art)
+    - Multimodal Research Approach to the Polychrome Hall at Altamira Cave, Sensors 23(22)(https://www.mdpi.com/1424-8220/23/22/9153/htm)
+- id: eu-neolithic-megaliths
+  unit: region
+  era: 신석기 시대
+  from: -4999
+  to: -2299
+  topic: 신앙·풍습
+  title: 거석 기념물
+  text: 잉글랜드 솔즈베리 평원의 스톤헨지는 기원전 3000년 무렵 둑과 도랑을 쌓으면서 시작되어, 뒤에도 여러 번 손질하며 쓰였다. 큰 사르센 돌 원과 삼석탑은 기원전 2640~2470년에 세워졌는데, 이때 근처 더링턴 월스에도 사람들이 살며 잔치를 벌였다. 브르타뉴의 카르나크는 열석과 고인돌, 봉분이 빽빽이 모인 거석 유적이다.
+  heritage:
+    - pre-wh-1725
+    - pre-wh-373
+  sources:
+    - 위키백과(영어), Carnac stones(https://en.wikipedia.org/wiki/Carnac_stones)
+    - 위키백과(영어), Stonehenge(https://en.wikipedia.org/wiki/Stonehenge)
+    - Parker Pearson 외, Feeding Stonehenge(https://eprints.whiterose.ac.uk/id/eprint/112443/1/Parker-Pearson%20et%20al%20%282011%29%20feeding%20Stonehenge.pdf)
+    - Petrological and geochemical characterisation of the sarsen stones at Stonehenge, PLOS ONE(https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0254760)
+    - 펜 박물관 Expedition, Stone and Other Henges(https://www.penn.museum/sites/expedition/stone-and-other-henges/)
+- id: eu-region-peasant-women
+  unit: region
+  era: 중세 성기
+  from: 1000
+  to: 1300
+  topic: 신분·가족
+  title: 농촌 여성의 일
+  text: 농노의 딸은 영주 저택의 여성 건물에서 실 잣기·베 짜기·양조를 했다. 수녀원장은 때로 남녀 수도원을 함께 다스렸는데, 힐데가르트나 퐁트브로 수도원이 그 예다. 미혼 여성과 과부는 스스로와 자식을 먹여 살리려 일했고, 남편이 집을 비운 여성은 토지를 관리하기도 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Women in the Middle Ages(https://en.wikipedia.org/wiki/Women_in_the_Middle_Ages)
+    - "State Library Victoria, Medieval lives: working women in English society 1300-1500(https://blogs.slv.vic.gov.au/our-stories/medieval-lives-working-women-in-english-society-1300-1500)"
+    - James Harvey Robinson, An Introduction to the History of Western Europe, Project Gutenberg(https://www.gutenberg.org/files/26042/26042-h/26042-h.htm)
+- id: eu-region-pilgrimage-relics
+  unit: region
+  era: 중세 성기
+  from: 1000
+  to: 1200
+  topic: 신앙·풍습
+  title: 성유물과 순례길
+  text: 세례 요한의 머리를 콘스탄티노폴리스와 앙제가 서로 자기 것이라 주장하자, 한 성인이 머리 둘이 된다는 비꼼이 나왔다. 순례 교회는 인파를 받으려 이중 측랑과 방사형 예배당을 갖췄고, 순례는 주로 도시 사람이 했으며 남녀가 비슷하게 나섰다.
+  heritage:
+    - wh-347
+  sources:
+    - "포덤대 Internet Medieval Sourcebook, Guibert de Nogent: On Relics(https://sourcebooks.fordham.edu/source/nogent-relics.asp)"
+    - "화이트로즈 연구 저장소(요크대 등), Pérez-Ramallo 외, To the Field of Stars: Stable isotope analysis of Medieval pilgrims along the Camino de Santiago(https://eprints.whiterose.ac.uk/id/eprint/196002/)"
+    - Lumen Learning(SUNY), 'Pilgrimage Routes', 미술사 강의(https://courses.lumenlearning.com/suny-arthistory1/chapter/pilgrimage-routes/)
+- id: eu-region-towns-guilds
+  unit: region
+  era: 중세 성기
+  from: 1100
+  to: 1300
+  topic: 생업·경제
+  title: 도시의 자치와 길드
+  text: 1100년 직후부터 많은 도시가 영주와 성직자에게 값을 치르고 자유를 사 헌장을 받았고, 일부는 화폐를 찍고 통행세를 걷고 자기 법까지 만들었다. 도시 안의 장인들은 동업 길드로 뭉쳐 가격과 도제 수를 정했으며, 도제에서 직인을 거쳐 장인이 되려면 걸작을 내놓아 심사받아야 했다. 여성은 대개 아내·과부·딸 자격으로만 길드에 들 수 있었다.
+  heritage: []
+  sources:
+    - World History Volume, 'The Revival of Town Life and the Growth of Learning'(https://worldhistoryvolume.com/western-europe-widens-its-horizons/revival-growth-learning-middle-ages/)
+    - Humanities LibreTexts(Lumen), 'High Middle Ages'(https://human.libretexts.org/Bookshelves/Humanities/Humanities:_Prehistory_to_the_15th_Century_(Lumen)/08:_Western_European_Civilization_During_the_Middle_Ages/8.05:_High_Middle_Ages)
+    - 위키백과(영어), Guild(https://en.wikipedia.org/wiki/Guild)
+- id: eu-region-town-houses-hygiene
+  unit: region
+  era: 중세 성기
+  from: 1100
+  to: 1300
+  topic: 의식주
+  title: 좁은 성벽 도시의 집과 마실 거리
+  text: 성벽 안에 갇힌 도시는 위로 자랐다. 4~5층 건물의 위층을 길 쪽으로 내밀면 같은 땅에서 방을 늘리고 짧은 목재로도 지을 수 있었다. 초가지붕과 벽난로 탓에 불이 자주 났으나 석판 지붕과 돌벽이 퍼지면서 번짐은 줄었다. 우물이 배수로에 쉽게 오염돼 사람들은 물보다 맥주와 포도주를 마셨다.
+  heritage: []
+  sources:
+    - World History Volume, 'The Revival of Town Life and the Growth of Learning'(https://worldhistoryvolume.com/western-europe-widens-its-horizons/revival-growth-learning-middle-ages/)
+    - 위키백과(영어), Jettying(https://en.wikipedia.org/wiki/Jettying)
+    - 위키백과(영어), Medieval demography(https://en.wikipedia.org/wiki/Medieval_demography)
+- id: eu-england-ale-brewsters
+  unit: country
+  entity: england
+  modern:
+    - 영국
+  era: 노르만·앙주 시기
+  from: 1100
+  to: 1300
+  topic: 의식주
+  title: 잉글랜드의 에일과 여성 양조
+  text: 에일은 왜 여성의 일이었을까. 며칠이면 시어 버려 늘 새로 빚어야 해서 동네마다 작은 양조업자가 많았고, 판매용 에일 대부분을 여성이 빚었다. 농가와 도시 여성에게는 부업으로 현금을 버는 길이었으며, 문 앞에 빗자루를 걸어 팔고 있음을 알렸다. 에일 값은 곡물 값과 이어 매기는 '빵과 에일 법령'으로 규제되었다.
+  heritage: []
+  sources:
+    - "State Library Victoria, 'Medieval lives: working women in English society 1300-1500'(https://blogs.slv.vic.gov.au/our-stories/medieval-lives-working-women-in-english-society-1300-1500)"
+    - 위키백과(영어), Alewife (trade)(https://en.wikipedia.org/wiki/Alewife_(trade))
+- id: eu-venice-mediterranean-finance
+  unit: country
+  entity: venice
+  modern:
+    - 이탈리아
+  era: 베네치아 공화국 성기
+  from: 1100
+  to: 1300
+  topic: 생업·경제
+  title: 베네치아와 이탈리아 해양 도시의 상업
+  text: 12~13세기 지중해 교역을 키운 베네치아·제노바·피사는 복식부기와 위험을 나누는 상거래 계약 같은 새 금융 기법을 썼다. 베네치아는 1204년 콘스탄티노폴리스 함락 뒤 가장 유리한 항구를 차지해 교역 제국의 기반을 얻었는데, 그 앞에는 1201~1202년 수송 대금을 못 낸 십자군에게 군사 지원을 요구한 일이 있었다.
+  heritage:
+    - wh-394
+  sources:
+    - Humanities LibreTexts(Lumen), 'High Middle Ages'(https://human.libretexts.org/Bookshelves/Humanities/Humanities:_Prehistory_to_the_15th_Century_(Lumen)/08:_Western_European_Civilization_During_the_Middle_Ages/8.05:_High_Middle_Ages)
+    - Humanities LibreTexts, '13.16 The Fourth Crusade'(https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/13%3A_Western_Europe_and_Byzantium_circa_1000-1500_CE/13.16%3A_The_Fourth_Crusade)
+    - 위키백과(영어), Commercial revolution(https://en.wikipedia.org/wiki/Commercial_revolution)
+    - 위키백과(영어), Fourth Crusade(https://en.wikipedia.org/wiki/Fourth_Crusade)
+- id: eu-byzantium-constantinople-1204
+  unit: country
+  entity: byzantine-empire
+  modern:
+    - 튀르키예
+    - 그리스
+  era: 콤네노스 이후와 라틴 제국기
+  from: 1185
+  to: 1261
+  topic: 생업·경제
+  title: 1204년 전후 콘스탄티노폴리스의 약탈과 쇠퇴
+  text: 1195년 알렉시오스 3세는 형 이사키오스 2세의 눈을 멀게 해 폐위했고 해군을 베네치아에 맡겨 재정이 말라 있었다. 1202년 모인 십자군은 계약한 병력 약 3만 3,500에 못 미치는 약 1만 2천 명이라 대금을 못 냈고, 1204년 성벽을 뚫고 사흘간 약탈했으며 가장 유리한 항구는 베네치아 몫이 되었다. 콘스탄티노폴리스 인구는 1203년 40만~50만에서 1261년 수만으로 줄었다는 추정이 있다.
+  heritage:
+    - wh-356
+  sources:
+    - Humanities LibreTexts, 13.16 The Fourth Crusade(https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/13%3A_Western_Europe_and_Byzantium_circa_1000-1500_CE/13.16%3A_The_Fourth_Crusade)
+    - 위키백과(영어), Fourth Crusade(https://en.wikipedia.org/wiki/Fourth_Crusade)
+    - 위키백과(영어), Medieval demography(https://en.wikipedia.org/wiki/Medieval_demography)
+- id: eu-crete-minoan-palaces
+  unit: area
+  modern:
+    - 그리스
+  area: 크레타섬(그리스)
+  era: 에게 문명
+  from: -1999
+  to: -1400
+  topic: 생업·경제
+  title: 바다를 오간 크레타의 궁전 사회
+  text: 크레타섬의 미노아인은 큰 궁전 복합 건물과 뛰어난 미술품을 남긴 부유한 해상 문명이었다. 도시다운 정착은 기원전 2000년경 시작되었고 첫 궁전은 기원전 1925~1875년 크노소스·파이스토스·말리아 등에 섰다. 농산물과 사치 공예품을 팔고 구리 같은 금속을 사 들였으며, 크레타 상형문자와 선문자 A는 해독되지 않았다. 기원전 1450년 이후에는 본토 미케네의 지배 아래 혼합 문화가 기원전 1100년경까지 이어졌다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 5.1 The Greek Dark Age(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/05%3A_The_Archaic_Age_of_Greece/5.01%3A_The_Greek_Dark_Age)"
+    - 위키백과(영어), Minoan civilization(https://en.wikipedia.org/wiki/Minoan_civilization)
+- id: eu-mycenae-bronze-trade
+  unit: area
+  modern:
+    - 그리스
+  area: 미케네·펠로폰네소스(그리스)
+  era: 에게 문명
+  from: -1599
+  to: -1200
+  topic: 생업·경제
+  title: 청동과 바닷길의 미케네 세계
+  text: 기원전 14세기 울루부룬 난파선은 지중해 교역망의 증거이고, 궁전들은 금속·상아·유리를 들여오고 올리브유·향유·포도주·양모·도자기를 내다 팔았다. 기원전 13세기 미케네 청동 쌍날도끼가 아일랜드와 잉글랜드에서도 나왔지만, 구리와 주석의 합금인 청동은 만들어 병사에게 나눠 주기 비싸 큰 부유한 나라만 대량으로 썼다. 미케네인은 상인 겸 약탈자로 이웃이든 교역 상대든 가리지 않고 싸웠다.
+  heritage:
+    - wh-941
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 5.1 The Greek Dark Age(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/05%3A_The_Archaic_Age_of_Greece/5.01%3A_The_Greek_Dark_Age)"
+    - Brooks, 같은 책 4장 The Bronze Age and the Iron Age(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/04%3A_The_Bronze_Age_and_the_Iron_Age)
+    - 위키백과(영어), Mycenaean Greece(https://en.wikipedia.org/wiki/Mycenaean_Greece)
+- id: eu-greece-olive-oil-daily-use
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 폴리스 시대
+  from: -799
+  to: -323
+  topic: 의식주
+  title: 올리브기름이 스며든 일상
+  text: 기원전 7세기 초부터 폴리스들의 체육장에서는 몸에 올리브기름을 바르는 풍습이 퍼졌고, 경기 우승자가 받는 상품도 이 기름이었다. 값이 비싼데도 풍습은 천 년 가까이 이어졌으며, 미케네 시대부터 수출되던 기름은 등잔을 밝히는 데도 쓰였다.
+  heritage: []
+  sources:
+    - Horovitz, 『History 151』 6.4 Geography and Topography (https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/06%3A_The_Greek_World_from_Bronze_Age_to_Roman_Conquest/6.04%3A_Geography_and_Topography)
+    - 위키백과(영어), Olive oil(https://en.wikipedia.org/wiki/Olive_oil)
+- id: eu-greece-house-andron
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 폴리스 시대
+  from: -599
+  to: -323
+  topic: 의식주
+  title: 남자 방과 여자 방으로 나뉜 집
+  text: 안드론은 집 안 남성 시민 구역으로 벽을 따라 긴 의자 7~9개를 두어 한 번에 대략 14~30명이 앉아 심포지온을 열던 방이었다. 집 앞쪽은 남성이 친구를 접대하는 공적 공간이었고, 뒤쪽에서 육아와 바느질을 하던 상류층 여성은 집 안쪽에 머물며 외출 때 동행이 따라야 했다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 7.1 Athens and the Ironies of Democracy (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/07%3A_The_Classical_Age_of_Greece/7.01%3A_Athens_and_the_Ironies_of_Democracy)"
+    - 위키백과(영어), Symposium (ancient Greece)(https://en.wikipedia.org/wiki/Symposium_(ancient_Greece))
+- id: eu-greece-pottery-silver
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 폴리스 시대
+  from: -599
+  to: -323
+  topic: 생업·경제
+  title: 도기 수출과 라우리온 은광
+  text: 아테네 국가의 주요 수입원이던 라우리온 은광에서 은은 주로 주화로 쓰였는데, 그곳은 노예 일 가운데 가장 가혹해 펠로폰네소스 전쟁 중 약 2만 명이 도망쳤다. 니키아스 같은 부유한 시민은 노예 1,000명을 라우리온에 빌려 주었고, 아티카와 코린토스의 점토로 빚은 정교한 도기는 지중해 곳곳에서 출토된다.
+  heritage: []
+  sources:
+    - Horovitz, 『History 151』 6.4 Geography and Topography (https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/06%3A_The_Greek_World_from_Bronze_Age_to_Roman_Conquest/6.04%3A_Geography_and_Topography)
+    - "Brooks, 『Western Civilization: A Concise History I』 7.1 Athens and the Ironies of Democracy (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/07%3A_The_Classical_Age_of_Greece/7.01%3A_Athens_and_the_Ironies_of_Democracy)"
+    - 위키백과(영어), Lavrio(https://en.wikipedia.org/wiki/Lavrio)
+    - 위키백과(영어), Slavery in ancient Greece(https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece)
+- id: eu-greece-colonies-trade
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 아르카이크기
+  from: -749
+  to: -500
+  topic: 생업·경제
+  title: 식민 도시와 지중해 교역망
+  text: 암흑기 뒤 인구가 늘어 척박한 땅이 감당하지 못하자 그리스인들은 서쪽 에스파냐에서 북쪽 흑해까지 퍼져 나갔고, 식민시는 거의 바다에서 멀지 않았다. 올리브와 포도를 기르는 본토 방식을 잇되 더 기름진 땅에서는 다른 작물도 키웠으며, 카이사르는 갈리아 켈트가 식민시에서 배운 그리스 문자를 쓰는 것을 보았다. 테라 왕은 기원전 630년께 리비아에 식민하라는 신탁을 무시하다 7년 가뭄 끝에 키레네를 세웠다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Greek colonisation(https://en.wikipedia.org/wiki/Greek_colonisation)
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 5.3 Greek Culture and Trade(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/05%3A_The_Archaic_Age_of_Greece/5.03%3A_Greek_Culture_and_Trade)
+    - Horovitz, 『History 151』 6.8 Archaic Greece(https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/06%3A_The_Greek_World_from_Bronze_Age_to_Roman_Conquest/6.08%3A_Archaic_Greece)
+- id: eu-greece-hoplite-citizens
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 아르카이크기
+  from: -699
+  to: -479
+  topic: 신분·가족
+  title: 제 무기를 사는 시민 보병
+  text: 갑옷과 무기를 제 돈으로 장만한 시민 보병은 방패를 왼팔에 들어 왼쪽 동료를 지켰지만, 대열 오른쪽 끝 병사는 반쯤 드러나 적이 노리는 자리였다. 정치 발언권을 요구하는 이런 시민들 사이에서 7세기 이후 참주가 나타나, 귀족 땅을 시민에게 나눠 주고 공공사업을 벌였다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 5.4 Military Organization and Politics (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/05%3A_The_Archaic_Age_of_Greece/5.04%3A_Military_Organization_and_Politics)"
+    - 위키백과(영어), Hoplite(https://en.wikipedia.org/wiki/Hoplite)
+- id: eu-athens-debt-bondage
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 아르카이크기
+  from: -649
+  to: -594
+  topic: 신분·가족
+  title: 아테네 농민의 빚과 노예 신분
+  text: 기원전 600년경 시민과 귀족의 갈등이 내전 직전까지 번지던 때 지대를 못 낸 농민들은 몸을 저당 잡히는 헥테모로이로 몰렸다. 기원전 594년 아르콘이 된 솔론은 드라콘의 법에서 살인법만 남기고 세이사크테이아로 빚을 없앴으며, 외국에 팔린 이는 공금으로 되사 왔다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 5.5 Sparta and Athens (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/05%3A_The_Archaic_Age_of_Greece/5.05%3A_Sparta_and_Athens)"
+    - 위키백과(영어), Solon(https://en.wikipedia.org/wiki/Solon)
+    - 위키백과(영어), Slavery in ancient Greece(https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece)
+- id: eu-sparta-upbringing-women
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 폴리스 시대
+  from: -649
+  to: -370
+  topic: 신분·가족
+  title: 막사의 소년과 집을 꾸린 스파르타 여성
+  text: 스파르타 소년은 7세에 막사로 들어가 세 단계로 나뉜 아고게를 거쳤고, 기혼자도 30세까지 막사에서 지내며 몰래 아내를 만났다. 한편 여성은 토지를 소유하고 공개 석상에서 발언하며 운동에도 나서, 다른 폴리스 여성보다 자유로웠다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 5.5 Sparta and Athens (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/05%3A_The_Archaic_Age_of_Greece/5.05%3A_Sparta_and_Athens)"
+    - 위키백과(영어), Agoge(https://en.wikipedia.org/wiki/Agoge)
+- id: eu-athens-democracy-pay-citizens
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 고전기
+  from: -507
+  to: -338
+  topic: 신분·가족
+  title: 아테네 민주정과 시민 자격
+  text: 아테네에서 투표할 수 있는 사람은 성인 남성 시민뿐이어서 전체 인구의 약 10~20퍼센트에 그쳤다. 이들 수는 기원전 5세기 중엽 최대 6만 명쯤, 4세기에는 3만 명쯤이었다. 민회는 선출이 아니라 시민이 자유롭게 참석했고 500인 평의회는 해마다 추첨으로 뽑았다. 페리클레스 때 공직자에게 수당을 주어 재산 적은 시민도 공직을 맡을 수 있게 되었으나, 기원전 451/450년에는 시민권이 양친이 모두 아테네인인 자녀로 제한되었다.
+  heritage:
+    - wh-404
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 7.1 Athens and the Ironies of Democracy (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/07%3A_The_Classical_Age_of_Greece/7.01%3A_Athens_and_the_Ironies_of_Democracy)"
+    - 위키백과(영어), Athenian democracy(https://en.wikipedia.org/wiki/Athenian_democracy)
+- id: eu-greece-slavery
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 고전기
+  from: -499
+  to: -323
+  topic: 신분·가족
+  title: 폴리스를 돌린 노예 노동
+  text: 라우리온 은광에 노예 1,000명을 임대한 니키아스의 사례처럼 광산은 가장 가혹한 일터였고, 그 노예는 전쟁 포로와 흑해 노예 무역으로 들어왔다. 반면 교육받은 노예 가운데에는 서기·교사로 일하다 자유를 사들인 이도 있었으며, 기원전 450년경 아테네의 노예 수는 2만~8만 명으로 추정이 엇갈린다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 7.1 Athens and the Ironies of Democracy (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/07%3A_The_Classical_Age_of_Greece/7.01%3A_Athens_and_the_Ironies_of_Democracy)"
+    - 위키백과(영어), Slavery in ancient Greece(https://en.wikipedia.org/wiki/Slavery_in_ancient_Greece)
+- id: eu-athens-war-plague
+  unit: country
+  entity: greek-city-states
+  modern:
+    - 그리스
+  era: 고전기
+  from: -430
+  to: -404
+  topic: 생업·경제
+  title: 전쟁과 역병 속의 아테네 사람들
+  text: 전쟁 둘째 해 스파르타군이 앗티카에 쳐들어오자마자 역병이 번져 아테네를 가장 심하게 덮쳤다. 투키디데스에 따르면 피레우스 항에서 먼저 시작해 윗도시로 올라왔고, 사람들은 펠로폰네소스 쪽이 저수조에 독을 탔다고 수군거렸다. 집 없는 시골 피난민은 한여름 숨 막히는 오두막에 몰려 죽은 이가 겹쳐 쓰러지고 신전에도 시신이 가득했으며, 장례 관습은 무너져 남의 화장 더미에 시신을 던지기도 했다. 유행은 첫 번이 2년, 이듬 겨울 다시 와 1년을 갔고 중무장 보병 4,400명과 기병 300명이 죽었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Plague of Athens(https://en.wikipedia.org/wiki/Plague_of_Athens)
+    - 위키백과(영어), Peloponnesian War(https://en.wikipedia.org/wiki/Peloponnesian_War)
+    - "Thucydides, 『The History of the Peloponnesian War』 (Project Gutenberg #7142, https://www.gutenberg.org/ebooks/7142)"
+    - Horovitz, 『History 151』 6.9 The Classical Period(https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/06%3A_The_Greek_World_from_Bronze_Age_to_Roman_Conquest/6.09%3A_The_Classical_Period)
+- id: eu-hellenistic-greeks-and-locals
+  unit: country
+  entity: ptolemaic-kingdom
+  modern:
+    - 이집트
+  era: 헬레니즘 시대
+  from: -322
+  to: -30
+  topic: 신분·가족
+  title: 권력을 쥔 그리스인과 현지 주민
+  text: 헬레니즘 왕국에서 정치 권력 대부분은 알렉산드로스의 후계를 자처한 그리스인 몫이었다. 이집트를 다스린 프톨레마이오스 왕조는 파라오와 그리스식 왕(바실레우스) 칭호를 아울러 쓰고 이집트풍 기념물에 제 모습을 새겨 현지의 마음을 얻으려 했다. 프톨레마이오스 2세가 첫 아내를 내친 뒤 이집트 관습대로 누이 아르시노에 2세와 혼인한 것도 이집트인에게 환영받았다. 그럼에도 사제 등은 그리스 지배자의 몰락을 예언하는 글을 지었고, 기원전 205~186년 테베 대반란은 약 20년 동안 통제를 크게 흔들었다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 8.5 Culture (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/08%3A_The_Hellenistic_Era/8.05%3A_Culture)"
+    - 위키백과(영어), Ptolemaic Kingdom(https://en.wikipedia.org/wiki/Ptolemaic_Kingdom)
+- id: eu-alexandria-learning-trade
+  unit: country
+  entity: ptolemaic-kingdom
+  modern:
+    - 이집트
+  era: 헬레니즘 시대
+  from: -322
+  to: -30
+  topic: 생업·경제
+  title: 알렉산드리아의 항구와 학문
+  text: 알렉산드리아는 항구이면서 책의 도시였다. 프톨레마이오스 2세 때 세운 파로스 등대는 칠대 불가사의로 꼽혔고, 홍해 연안 교역 거점에서는 에리트레아·에티오피아 일대의 상아와 금을 들여왔다. 책에 대한 집착도 컸다. 2세는 도서관을 넓히고 시인을 후원했으며 3세는 항구에 들어온 책을 압수해 베껴 두었고, 알렉산드리아 유대인을 위해 히브리 성경을 그리스어로 옮겼다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 8.5 Culture (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/08%3A_The_Hellenistic_Era/8.05%3A_Culture)"
+    - Horovitz, 『History 151』 6.10 Hellenistic Period (https://human.libretexts.org/Courses/University_of_Hawaii_Maui_College/History_151%3A_World_History_to_1500_(University_of_Hawaii_Maui_College)/06%3A_The_Greek_World_from_Bronze_Age_to_Roman_Conquest/6.10%3A_Hellenistic_Period)
+    - 위키백과(영어), Lighthouse of Alexandria(https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria)
+    - 위키백과(영어), Ptolemaic Kingdom(https://en.wikipedia.org/wiki/Ptolemaic_Kingdom)
+- id: eu-rome-republic-farmer-soldiers
+  unit: country
+  entity: roman-republic
+  modern:
+    - 이탈리아
+  era: 공화정
+  from: -264
+  to: -107
+  topic: 생업·경제
+  title: 땅을 잃은 농민 병사와 대농장
+  text: 토지 위원회는 기원전 118년까지 이어지며 부자가 불법으로 차지한 땅을 크게 되돌렸다. 그러나 티베리우스는 두 번째 호민관에 나선 해에 목숨을 잃었고, 동생 가이우스도 기원전 121년 스스로 생을 끊었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tiberius Gracchus(https://en.wikipedia.org/wiki/Tiberius_Gracchus)
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 9.9 Roman Society(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/09%3A_The_Roman_Republic/9.09%3A_Roman_Society)
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 9.10 The End of the Republic(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/09%3A_The_Roman_Republic/9.10%3A_The_End_of_the_Republic)
+- id: eu-rome-empire-paterfamilias-marriage
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 제정
+  from: -26
+  to: 284
+  topic: 신분·가족
+  title: 가장의 권한과 혼인
+  text: 혼인 동의 연령은 여자 12세, 남자 14세였고 로마 여성 대부분은 십대 초에 혼인했다. 혼인과 출산이 줄어들자 국가가 나서서 간통을 범죄로 정했고, 아내는 상속 재산을 스스로 관리할 수 있었다(공화정 기록).
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History I』 9.9 Roman Society (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/09%3A_The_Roman_Republic/9.09%3A_Roman_Society)"
+    - 위키백과(영어), Marriage in ancient Rome(https://en.wikipedia.org/wiki/Marriage_in_ancient_Rome)
+- id: eu-rome-clothing-toga-tunic
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 공화정·제정
+  from: -200
+  to: 300
+  topic: 의식주
+  title: 토가와 튜닉, 옷이 말하는 신분
+  text: 토가는 반원형 양모 천을 튜닉 위에 둘러 입는 시민 정장으로, 보통 염색하지 않은 흰 양모(토가 푸라)였다. 팔다리를 크게 얽어 걸음이 느려져 의례에 알맞았고 값이 비싸 가난한 노동자는 거의 못 입었다. 보라 테두리의 토가 프라이텍스타는 쿠룰 정무관·감찰관·독재관과 소년이, 금실 자수 보라 토가 픽타는 개선 장군과 훗날 황제가 입었으며, 튜닉의 보라 줄은 원로원 의원이 넓게 기사 계급이 좁게 달았다. 기혼 여성(마트로나)은 발끝까지 오는 스톨라를 입고 허리띠를 맸다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Toga(https://en.wikipedia.org/wiki/Toga)
+    - Harold W. Johnston, The Private Life of the Romans(1903), 의복 장(Project Gutenberg)(https://www.gutenberg.org/files/40549/40549-h/40549-h.htm)
+    - 펜 박물관 Expedition, K. D. Matthews, The Imperial Wardrobe of Ancient Rome(https://www.penn.museum/sites/expedition/the-imperial-wardrobe-of-ancient-rome/)
+- id: eu-rome-slavery-work-sources
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 공화정·제정
+  from: -200
+  to: 284
+  topic: 신분·가족
+  title: 노예의 일과 해방
+  text: 법적 보호 없이 주인 손에 놓였던 노예들이 기원전 73년 베수비오 산에 약 7만 명이나 모였다. 풀려난 뒤에도 해방 노예는 권리가 제한되었고 옛 주인의 피후견인으로서 의무를 졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Slavery in ancient Rome(https://en.wikipedia.org/wiki/Slavery_in_ancient_Rome)
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 9.9 Roman Society(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/09%3A_The_Roman_Republic/9.09%3A_Roman_Society)
+- id: eu-rome-gladiator-games
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 공화정·제정
+  from: -264
+  to: 395
+  topic: 신앙·풍습
+  title: 검투사 경기와 맹수 사냥
+  text: 콜로세움은 베스파시아누스가 네로의 인공 호수 자리에 짓기 시작했고, 티투스가 문을 열던 때 하루에 맹수 5천 마리가 나왔다. 검투사 경기의 기원을 에트루리아에서 찾는 설은 근거가 약해, 에트루리아 그림에는 사람끼리 싸우는 장면이 없다.
+  heritage:
+    - wh-91
+  sources:
+    - 위키백과(영어), Gladiator(https://en.wikipedia.org/wiki/Gladiator)
+    - 위키백과(영어), Cura annonae(https://en.wikipedia.org/wiki/Cura_annonae)
+    - Livius.org, Gladiator(https://www.livius.org/articles/concept/gladiator/)
+    - "Suetonius, 『The Lives of the Twelve Caesars』 Titus(Project Gutenberg #6400, https://www.gutenberg.org/ebooks/6400)"
+- id: eu-rome-hadrian-wall-army
+  unit: area
+  modern:
+    - 영국
+  area: 브리타니아(영국)
+  era: 제정
+  from: 43
+  to: 410
+  topic: 생업·경제
+  title: 군단과 국경 생활
+  text: 클라우디우스는 기원후 43년 브리타니아 남부를 정복해 속주로 삼았다. 훗날 그 땅에 세운 방벽은 80로마 마일, 곧 약 117킬로미터에 걸쳤다.
+  heritage:
+    - wh-430
+  sources:
+    - Arthur E. R. Boak, A History of Rome to 565 A.D. (Project Gutenberg, https://www.gutenberg.org/files/32624/32624-h/32624-h.html)
+    - History Skills, Hadrian's Wall(https://www.historyskills.com/classroom/ancient-history/hadrian-s-wall/)
+    - 위키백과(영어), Hadrian's Wall(https://en.wikipedia.org/wiki/Hadrian%27s_Wall)
+- id: eu-rome-pompeii-bakery-garum
+  unit: area
+  modern:
+    - 이탈리아
+  area: 폼페이(이탈리아 캄파니아)
+  era: 제정
+  from: 1
+  to: 79
+  topic: 생업·경제
+  title: 폼페이의 빵집과 생선 소스
+  text: 가룸은 생선 전체나 내장·피를 소금물에 발효시킨 액즙으로 향신료·포도주·식초와 섞었고, 움브리키우스 스카우루스의 이름이 찍힌 항아리가 많이 나와 폼페이 제조를 한 집안이 거의 독점한 듯하다. 제분업자와 제빵사는 옛날엔 한 사람이어서 맷돌 없는 화덕은 개인 집 말고는 드물었다.
+  heritage:
+    - wh-829
+  sources:
+    - 위키백과(영어), Pompeii(https://en.wikipedia.org/wiki/Pompeii)
+    - 위키백과(영어), Garum(https://en.wikipedia.org/wiki/Garum)
+    - A. Mau, Pompeii, Its Life and Art, 프로젝트 구텐베르크(https://www.gutenberg.org/files/42715/42715-h/42715-h.htm)
+    - Transmission of Zoonotic Diseases in the Daily Life of Ancient Pompeii and Herculaneum, Animals 12(2)(https://www.mdpi.com/2076-2615/12/2/213/htm)
+- id: eu-rome-state-cults-mystery
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 제정
+  from: -26
+  to: 312
+  topic: 신앙·풍습
+  title: 베스타 여사제와 외래 신앙
+  text: 베스타 여사제는 6~10세에 여섯 명 단위로 뽑혀 30년 봉사했고, 그 대신 아버지 권한에서 벗어나 유언·재산 거래가 가능했으며 법정에서 직접 증언할 수 있는 유일한 로마 여성으로 경기장 앞자리에 앉았다. 성화를 꺼뜨리면 대제관(폰티펙스 막시무스)에게 매질을 받았고, 순결을 잃으면 빵·우유·물·기름을 곁들여 성벽 안에 산 채로 묻혔다.
+  heritage: []
+  sources:
+    - Margaret McElduff, UnRoman Romans 9.3 Vestal Virgins (Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/UnRoman_Romans_(McElduff)/09:_Religion/09.3:_Vestal_Virgins)
+    - 위키백과(영어), Vestal Virgin(https://en.wikipedia.org/wiki/Vestal_Virgin)
+    - 위키백과(영어), Persecution of Christians in the Roman Empire(https://en.wikipedia.org/wiki/Persecution_of_Christians_in_the_Roman_Empire)
+- id: eu-rome-christians-persecution
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 제정
+  from: 64
+  to: 313
+  topic: 신앙·풍습
+  title: 박해받은 로마의 기독교인
+  text: 비티니아 총독 플리니우스는 기독교인이냐고 세 번 묻고 버티면 처형했으며, 로마 시민은 로마로 보냈다. 황제 신상과 신들 앞에서 포도주·향을 바치고 그리스도를 저주하면 풀려났다. 그의 보고에 따르면 신자들은 해 뜨기 전 모여 그리스도께 기도하고 사기·도둑질·간통을 하지 않겠다고 서약했다. 네로 때 수에토니우스는 '새롭고 해로운 미신'의 기독교인을 처벌했다고 적었고, 디오클레티아누스는 교회를 닫고 성서를 압수하며 모든 시민에게 신전 제사를 요구해 수천 명을 처형했으나 313년 밀라노 칙령으로 박해가 끝났다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Persecution of Christians in the Roman Empire(https://en.wikipedia.org/wiki/Persecution_of_Christians_in_the_Roman_Empire)
+    - "Suetonius, 『The Lives of the Twelve Caesars』 Nero(Project Gutenberg #6400, https://www.gutenberg.org/ebooks/6400)"
+    - "Pliny the Younger, 『Letters』 X.96(Project Gutenberg #2811, https://www.gutenberg.org/ebooks/2811)"
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 11.2 Diocletian(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/11%3A_The_Late_Empire_and_Christianity/11.02%3A_Diocletian)
+    - Humanities LibreTexts, 『Western Civilization I』 1.10 The Transformation of the Roman Empire(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_I/01:_Chapters/1.10:_The_Transformation_of_the_Roman_Empire)
+- id: eu-rome-late-coloni-tax
+  unit: country
+  entity: roman-empire
+  modern:
+    - 이탈리아
+  era: 제정 후기
+  from: 200
+  to: 395
+  topic: 신분·가족
+  title: 콜로누스가 된 농민
+  text: 콜로누스는 말기 로마의 반자유 소작농으로, 자유와 노예 사이에 놓여 중세 농노의 선구로 본다. 정복이 멈춰 노예 공급이 줄자 농민의 처지가 농노에 가깝게 내려갔다. 가난한 농민은 소작을 부치거나 대농장에 밀려 땅을 잃었고 소송할 힘도 없었으며, 세리가 두려워 땅을 부유한 지주에게 바치고 보호를 구하기도 했다. 3세기 이후 엘리트는 큰 영지로 물러나 콜로누스에게서 이익을 얻었고, 디오클레티아누스(284~305)가 세제를 고치고 호구 조사를 두자 독립 농민 대부분이 콜로누스가 되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Colonus (person)(https://en.wikipedia.org/wiki/Colonus_(person))
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 11.2 Diocletian(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/11%3A_The_Late_Empire_and_Christianity/11.02%3A_Diocletian)
+    - Christopher Brooks, 『Western Civilization 1e - A Concise History I』 10.9 Social Classes(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/10%3A_The_Roman_Empire/10.09%3A_Social_Classes)
+    - Humanities LibreTexts, 『Western Civilization I』 1.10 The Transformation of the Roman Empire(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_I/01:_Chapters/1.10:_The_Transformation_of_the_Roman_Empire)
+- id: eu-rome-gaul-romanization
+  unit: area
+  modern:
+    - 프랑스
+  area: 갈리아(프랑스)
+  era: 제정
+  from: -50
+  to: 284
+  topic: 의식주
+  title: 로마화된 갈리아의 귀족과 도시
+  text: 카이사르는 기원전 58년 갈리아 침공을 시작해 약 8년 싸웠고, 52년 베르킨게토릭스의 큰 반란은 알레시아에서 꺾였다. 아우구스투스는 갈리아를 황제 관리가 다스리는 속주들로 재편했고, 도미티아 가도가 갈리아 나르보넨시스와 히스파니아를 이었다. 리옹·아를·오툉은 행정 중심 도시가 되었고 님에는 원형 경기장·신전·수로가 섰다. 갈리아 귀족 다수는 로마식 빌라를 짓고 아들을 라틴어로 교육시켰다.
+  heritage: []
+  sources:
+    - History Skills, Who were the Gauls?(https://www.historyskills.com/classroom/ancient-history/gauls/)
+    - 위키백과(영어), Roman Gaul(https://en.wikipedia.org/wiki/Roman_Gaul)
+- id: eu-region-ruralization-post-roman
+  unit: region
+  era: 중세 초기
+  from: 476
+  to: 700
+  topic: 생업·경제
+  title: 도시가 줄고 시골이 된 서유럽
+  text: 6세기에 서유럽 도시가 급격히 줄어 루아르강 북쪽 갈리아에서는 거의 사라졌다. 로마시 인구도 기원전후 약 45만에서 초기 중세 2만 수준으로 줄었다는 추정이 있다. 로마 도로가 낡아 장거리 교역은 물길에 더 기댔고 장원은 자급 중심이 되었다. 게르만 왕들은 로마 사회를 허물 생각 없이 로마 엘리트처럼 살고자 했으나, 로마식 이모작이 사라져 수확이 줄었고 541년 이후 역병으로 유럽 인구가 50~60퍼센트 줄었다는 추정도 있다(역사가 일부).
+  heritage: []
+  sources:
+    - "Andrew Reeves, 7.5 Successor Kingdoms to the Western Roman Empire, World History: Cultures, States, and Societies to 1500(Humanities LibreTexts, CC BY-SA 4.0, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.05%3A_Successor_Kingdoms_to_the_Western_Roman_Empire)"
+    - 위키백과(영어), Early Middle Ages(https://en.wikipedia.org/wiki/Early_Middle_Ages)
+- id: eu-region-farmers-dependent-yields
+  unit: region
+  era: 중세 초기
+  from: 500
+  to: 1000
+  topic: 생업·경제
+  title: 씨앗의 세 배를 거두던 농민
+  text: 교회 땅은 거의 세금이 면제된 거대 영지였고, 세금은 가신이 아니라 땅의 농민에게서 나왔다. 수확은 뿌린 씨앗의 약 세 배였는데, 의존 농민은 그 잉여를 귀족 지주에게 넘겼고 많은 마을에서는 다수가 제 땅을 가지고 일종의 자치를 누렸다.
+  heritage: []
+  sources:
+    - "Andrew Reeves, 7.12 Daily Life in Western Europe and the Byzantine Empires, World History: Cultures, States, and Societies to 1500(Humanities LibreTexts, CC BY-SA 4.0, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.12%3A_Daily_Life_in_Western_Europe_and_the_Byzantine_Empires)"
+    - "Brooks, 『Western Civilization: A Concise History I』 15.4 The Feudal System (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/15%3A_Early_Medieval_Europe/15.04%3A_The_Feudal_System)"
+- id: eu-region-women-household-farm
+  unit: region
+  era: 중세 초기
+  from: 500
+  to: 1000
+  topic: 신분·가족
+  title: 집과 밭을 꾸린 여성들
+  text: 중세 그리스도교에서 마리아 숭배가 커지며 이전에 없던 여성의 모습이 신앙 안에 자리 잡았다. 한편 로마 공화정 기록에는 아내가 이혼을 청구하고 상속 재산을 스스로 관리한 예가 보인다.
+  heritage: []
+  sources:
+    - "Andrew Reeves, 7.12 Daily Life in Western Europe and the Byzantine Empires, World History: Cultures, States, and Societies to 1500(Humanities LibreTexts, CC BY-SA 4.0, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.12%3A_Daily_Life_in_Western_Europe_and_the_Byzantine_Empires)"
+    - "Brooks, 『Western Civilization: A Concise History I』 15.3 Characteristics of Medieval Christianity (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/15%3A_Early_Medieval_Europe/15.03%3A_Characteristics_of_Medieval_Christianity)"
+    - "Brooks, 『Western Civilization: A Concise History I』 9.9 Roman Society (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/09%3A_The_Roman_Republic/9.09%3A_Roman_Society)"
+- id: eu-region-nuns-abbesses
+  unit: region
+  era: 중세 초기
+  from: 500
+  to: 900
+  topic: 신분·가족
+  title: 수녀원이 열어 준 길
+  text: 수녀원은 대개 귀족 여성의 길이었고 교육 기회가 따랐으며, 결혼하라는 가족 뜻을 거스른 이도 신앙을 내세워 교회의 지원을 기대했다. 잇타는 납치하려는 자들에게서 딸을 지키려 머리를 삭발해 수도 생활로 표시했고, 지금의 벨기에에 있는 니벨 수도원을 게르트루드와 세웠다. 652년 잇타가 죽은 뒤 게르트루드가 홀로 수도원을 다스리다 659년에 죽었다.
+  heritage: []
+  sources:
+    - "Andrew Reeves, 7.12 Daily Life in Western Europe and the Byzantine Empires, World History: Cultures, States, and Societies to 1500(Humanities LibreTexts, CC BY-SA 4.0, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.12%3A_Daily_Life_in_Western_Europe_and_the_Byzantine_Empires)"
+    - 위키백과(영어), Gertrude of Nivelles(https://en.wikipedia.org/wiki/Gertrude_of_Nivelles)
+- id: eu-region-conversion-germanic
+  unit: region
+  era: 중세 초기
+  from: 400
+  to: 1000
+  topic: 신앙·풍습
+  title: 게르만 신앙에서 그리스도교로
+  text: 5세기에 이주한 반달·서고트·동고트는 삼위일체를 부정하는 아리우스파라 신민 다수의 가톨릭과 달랐고, 프랑크 왕 클로비스(재위 481~509)는 496년 신민과 같은 가톨릭을 택해 교회에서 왕의 정통성을 얻었다. 프랑크 공주 베르타는 580년 이교도 켄트 왕 에설버트와 혼인하되 자기 신앙을 지키기로 했고, 개종은 선교사의 끈기와 그리스도교 세력과 가까워지려는 마음에서, 때로는 힘으로 강요되어 이뤄졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Clovis I(https://en.wikipedia.org/wiki/Clovis_I)
+    - 위키백과(영어), Bertha of Kent(https://en.wikipedia.org/wiki/Bertha_of_Kent)
+    - Andrew Reeves, 「7.5 Successor Kingdoms to the Western Roman Empire」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.05%3A_Successor_Kingdoms_to_the_Western_Roman_Empire)
+    - "Brooks, 『Western Civilization: A Concise History I』 15.1 The Latin Church (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/15%3A_Early_Medieval_Europe/15.01%3A_The_Latin_Church)"
+- id: eu-frankish-itinerant-warrior-elite
+  unit: country
+  entity: frankish-kingdom
+  modern:
+    - 프랑스
+    - 독일
+  era: 메로빙거·카롤링거 시기
+  from: 481
+  to: 800
+  topic: 신분·가족
+  title: 궁정을 따라 다닌 무장 귀족
+  text: 프랑크 귀족은 한곳에 머물지 않고 순회하는 왕의 궁정을 따라다녔고 토지 수입으로 말과 무기를 마련했다. 국고 급여 대신 병사에게 땅을 주어 잉여로 장비를 갖추게 했고, 왕을 대신해 땅과 선물을 나눠 주고 군대를 이끈 궁재 가운데 카롤링거 가문이 두드러졌다. 봉건 질서에서는 영주가 충성을 맹세한 가신에게 보호와 봉토를 주고 가신은 그 땅의 농민에게서 수입을 얻었다.
+  heritage: []
+  sources:
+    - Andrew Reeves, 「7.12 Daily Life in Western Europe and the Byzantine Empires」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.12%3A_Daily_Life_in_Western_Europe_and_the_Byzantine_Empires)
+    - "Andrew Reeves, 「7.10 Western Europe: The Rise of the Franks」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.10%3A_Western_Europe_-_The_Rise_of_the_Franks)"
+    - "Brooks, 『Western Civilization: A Concise History I』 15.4 The Feudal System (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/15%3A_Early_Medieval_Europe/15.04%3A_The_Feudal_System)"
+- id: eu-carolingian-renaissance-aachen
+  unit: country
+  entity: carolingian-empire
+  modern:
+    - 프랑스
+    - 독일
+  era: 카롤링거 시기
+  from: 790
+  to: 843
+  topic: 신앙·풍습
+  title: 샤를마뉴 궁정의 학문과 글씨
+  text: 알퀸은 아헨 궁정 학교를 맡은 뒤 투르 수도원 학교를 이끌었고, 루이 경건왕은 아니안의 베네딕투스에게 제국 수도원의 규율 조정을 맡겼다. 789년 일반 훈계가 소년을 위한 학교를 두라 명한 뒤에는 읽고 베끼기 쉬운 소문자체 덕에 책 베끼기가 크게 늘었다. 805년께 완성된 아헨 팔라티나 예배당은 뒤 교회의 본보기가 되었다.
+  heritage:
+    - wh-3
+  sources:
+    - History Skills, The Carolingian Renaissance(https://www.historyskills.com/classroom/ancient-history/medieval-history/carolingian-renaissance/)
+    - 위키백과(영어), Carolingian Renaissance(https://en.wikipedia.org/wiki/Carolingian_Renaissance)
+    - 위키백과(영어), Benedict of Aniane(https://en.wikipedia.org/wiki/Benedict_of_Aniane)
+- id: eu-byzantium-rural-themes
+  unit: country
+  entity: byzantine-empire
+  modern:
+    - 튀르키예
+    - 그리스
+  era: 비잔티움 제국
+  from: 650
+  to: 950
+  topic: 생업·경제
+  title: 시골 마을과 테마 군관구
+  text: 작은 마을에서 자급하던 농촌 사회에서 병사는 받은 땅을 직접 갈며 자신과 아들의 무기를 마련했고, 황제가 직접 임명한 장군 밑에서 같은 테마 출신끼리 복무했다. 처음 제국의 약 4분의 1 크기였던 테마는 전성기에 약 30만 병력을 뒷받침했다고 한 교재가 서술한다.
+  heritage: []
+  sources:
+    - Andrew Reeves, 「7.12 Daily Life in Western Europe and the Byzantine Empires」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.12%3A_Daily_Life_in_Western_Europe_and_the_Byzantine_Empires)
+    - "Brooks, 『Western Civilization: A Concise History I』 13.4 Themes and Organization (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_I_(Brooks)/13%3A_Byzantium/13.04%3A_Themes_and_Organization)"
+- id: eu-byzantium-slavic-mission
+  unit: country
+  entity: byzantine-empire
+  modern:
+    - 튀르키예
+    - 불가리아
+  era: 비잔티움 제국
+  from: 860
+  to: 1000
+  topic: 신앙·풍습
+  title: 슬라브 사람들에게 간 정교회
+  text: 테살로니키 출신 키릴로스와 메토디오스 형제는 862년 대모라비아 라스티슬라프의 요청으로 슬라브인 선교를 시작했고, 성경과 전례를 슬라브어로 적으려 글라골 문자를 만들었다. 864년 불가르 칸이 세례를 받았고, 988년 키이우 대공 블라디미르는 바실리오스 2세의 누이 안나와 혼인하며 세례를 받았다. 현지어를 쓴 것이 선교 성공의 한 까닭으로 꼽힌다.
+  heritage: []
+  sources:
+    - "Andrew Reeves, 「7.15 Byzantine Apogee: The Macedonian Emperors」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.15%3A_Byzantine_Apogee_-_The_Macedonian_Emperors)"
+    - 위키백과(영어), Cyril and Methodius(https://en.wikipedia.org/wiki/Cyril_and_Methodius)
+    - 위키백과(영어), Early Middle Ages(https://en.wikipedia.org/wiki/Early_Middle_Ages)
+- id: eu-anglo-saxon-conversion-monks
+  unit: country
+  entity: anglo-saxon-kingdoms
+  modern:
+    - 영국
+  era: 앵글로색슨 시대
+  from: 450
+  to: 800
+  topic: 신앙·풍습
+  title: 앵글로색슨의 개종과 수도원 학문
+  text: 앵글로색슨은 족장과 왕 아래 나뉜 이주 게르만 집단으로 사회 조직이 프랑크 등보다 덜 정교했고, 아일랜드 수도사 아이단은 635년 노섬브리아 왕 오스왈드의 청으로 린디스판에 수도원을 세웠다. 아우구스티누스는 교황 그레고리우스 1세의 파견으로 595~597년 켄트에 닿았는데 켄트를 고른 데는 왕비 베르타의 영향이 있었고, 669년에는 테오도루스 대주교와 하드리아누스가 와 학문이 꽃피었다. 베다(672~735)는 이 개종 과정을 잉글랜드 민족사로 썼다.
+  heritage: []
+  sources:
+    - "Andrew Reeves, 「7.8 The British Isles: Europe's Periphery」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.08%3A_The_British_Isles_-_Europe's_Periphery)"
+    - 위키백과(영어), Anglo-Saxons(https://en.wikipedia.org/wiki/Anglo-Saxons)
+- id: eu-scandinavia-silver-slave-trade
+  unit: area
+  modern:
+    - 덴마크
+    - 노르웨이
+    - 스웨덴
+  area: 스칸디나비아(덴마크·노르웨이·스웨덴)
+  era: 바이킹 시대
+  from: 700
+  to: 1000
+  topic: 생업·경제
+  title: 은과 모피가 오간 러시아 강길
+  text: 스칸디나비아 사람 대부분은 거의 자급하는 농장에 살았고 교역 도시의 전업 상인·장인은 인구의 1~2%뿐이었으며, 쟁기 끌기나 거름 주기 같은 고된 일은 잡아 온 노예 몫이었다. 바이킹은 은을 부의 표준으로 삼았고 노예도 큰 수익원이어서 845년 함부르크는 바이킹 800척에게 은으로 막대한 몸값을 치렀다. 8세기 중엽부터 러시아 강길로 모피·호박·꿀을 실어 나르다 돌아올 때 들여온 비잔티움·아바스 화폐가 물물교환 위주이던 북·서유럽에 현금을 퍼뜨렸다.
+  heritage: []
+  sources:
+    - Christopher Brooks, 『Western Civilization 1e』 15.8 'The Vikings'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/15%3A_Early_Medieval_Europe/15.08%3A_The_Vikings)
+    - Daniel McCoy, 'Daily Life in the Viking Age', Norse Mythology for Smart People (https://norse-mythology.org/daily-life-viking-age/)
+- id: eu-scandinavia-burial-ships
+  unit: area
+  modern:
+    - 덴마크
+    - 노르웨이
+    - 스웨덴
+  area: 스칸디나비아(덴마크·노르웨이·스웨덴)
+  era: 바이킹 시대
+  from: 800
+  to: 1000
+  topic: 신앙·풍습
+  title: 농장 가장자리의 무덤과 배 무덤
+  text: 오세베르 배는 노르웨이 무덤 둔덕에서 나온 길이 약 21.6m, 노 구멍 15쌍의 배로 연륜 연대로 834년 가을에 묻혔고, 여성 둘의 유골과 썰매 넷·마차·침대 기둥, 말 14마리·소·개가 함께 나왔다. 묘지는 농장이나 마을 가장자리에 있어 조상이 같은 땅에서 살고 일했음을 보여 산 사람의 토지 권리를 내세우는 표지였고, 어린이의 30~40%는 어른이 되기 전에 죽었다. 완강한 이교도이던 바이킹 사이에 1000년경 개종이 흔해지며 습격 시대가 끝나 갔다.
+  heritage: []
+  sources:
+    - Daniel McCoy, 'Daily Life in the Viking Age', Norse Mythology for Smart People (https://norse-mythology.org/daily-life-viking-age/)
+    - Christopher Brooks, 『Western Civilization 1e』 15.8 'The Vikings'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/15%3A_Early_Medieval_Europe/15.08%3A_The_Vikings)
+    - 위키백과(영어), Oseberg ship(https://en.wikipedia.org/wiki/Oseberg_ship)
+- id: eu-cordoba-andalus-crops-city
+  unit: country
+  entity: cordoba-caliphate
+  modern:
+    - 스페인
+  era: 후우마이야 칼리프국
+  from: 929
+  to: 1000
+  topic: 의식주
+  title: 오렌지와 설탕이 들어온 코르도바
+  text: 압드 알라흐만 3세가 929년 칼리프를 선언하며 코르도바의 10세기 전성기가 열렸고, 인구는 교재가 약 10만이라 하나 추정은 10만~100만으로 갈린다. 이슬람 세계 교역망을 타고 사탕수수·쌀·오렌지·레몬이 스페인에 들어와 관개 농업이 유럽에서 월등히 앞섰고, 같은 시기 유럽에는 인구 1만 5천이 넘는 도시가 없었다. 코르도바는 가죽·금속 세공·유약 타일·직물이 특산이었고 포장 거리와 가로등, 부유층 집의 실내 배관을 갖췄다.
+  heritage:
+    - wh-313
+  sources:
+    - 위키백과(영어), Al-Andalus(https://en.wikipedia.org/wiki/Al-Andalus)
+    - 위키백과(영어), Córdoba, Spain(https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Spain)
+    - Christopher Brooks, 『Western Civilization 1e』 14.10 'Europe'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_I_(Brooks)/14%3A_Islam_and_the_Caliphates/14.10%3A_Europe)
+    - "Andrew Reeves, 「7.10 Western Europe: The Rise of the Franks」, Berger 외(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/07%3A_Western_Europe_and_Byzantium_circa_500-1000_CE/7.10%3A_Western_Europe_-_The_Rise_of_the_Franks)"
+- id: eu-region-peasant-house-building
+  unit: region
+  era: 중세 성기
+  from: 1000
+  to: 1300
+  topic: 의식주
+  title: 농가의 구조와 지붕·벽
+  text: 농가 지붕은 대개 초가였고 바닥은 맨흙인 집이 흔했으며, 가운데 불 구덩이의 연기로 겨울에는 집 안이 매캐하고 창은 유리 대신 덧문이었다. 웨일스·서잉글랜드에서는 사람과 가축이 한 지붕을 쓰는 롱하우스였지만 미들랜즈와 남·동부에서는 외양간을 따로 두는 일이 더 흔했다. 벽은 목골에 흙·점토·욋가지를 바르거나 돌·백악이 나는 곳에서는 그것으로 세웠고, 요크셔 와램 퍼시의 집은 갈아 끼울 수 있는 백악 벽에 통로 건너 외양간을 두었다.
+  heritage: []
+  sources:
+    - Daily Life History, Daily life in a medieval English village during the 1300s(https://dailylifehistory.com/medieval/england/1300s/village/)
+    - 위키백과(영어), Longhouse(https://en.wikipedia.org/wiki/Longhouse)
+- id: eu-region-village-layout-open-fields
+  unit: region
+  era: 중세 성기
+  from: 1000
+  to: 1300
+  topic: 생업·경제
+  title: 마을의 짜임과 영주의 몫
+  text: 중세 성기의 농촌은 개방경지 마을이 기본 틀이었다. 집집이 흩어진 띠 땅을 부치고 목초지와 공유 방목지를 규칙대로 나눠 썼으므로 쟁기질·파종·수확을 공동 달력에 맞춰야 했다. 삼포제는 한 쟁기 몫 180에이커를 겨울 곡식·사순절 곡식·휴경에 60씩 나누었고 이포제는 160에이커를 절반씩 나누었다. 농민의 집은 토프트 뒤에 크로프트가 딸리고 안뜰·텃밭·헛간이 있었으며, 곡식은 영주 방앗간에서 빻아 가루 일부를 방아 삯으로 냈고, 영주 직영지의 강제 노동은 1300년께 생산의 비교적 작은 몫이었다.
+  heritage: []
+  sources:
+    - Daily Life History, Daily life in a medieval English village during the 1300s(https://dailylifehistory.com/medieval/england/1300s/village/)
+    - Frederic Seebohm, The English Village Community (Project Gutenberg, https://www.gutenberg.org/files/46354/46354-h/46354-h.htm)
+    - History Skills, What did ordinary medieval peasants eat every day?(https://www.historyskills.com/classroom/year-8/medieval-peasant-food/)
+    - 위키백과(영어), Open-field system(https://en.wikipedia.org/wiki/Open-field_system)
+- id: eu-region-noble-table-spices
+  unit: region
+  era: 중세 성기
+  from: 1000
+  to: 1300
+  topic: 의식주
+  title: 귀족의 식탁과 향신료
+  text: 귀족은 식사 전후 얕은 대야와 린넨 수건으로 손을 씻고 앉았다. 부유한 부엌은 후추와 서아프리카의 그레인스 오브 파라다이스 같은 수입 향신료를 썼고, 베르쥐의 신맛을 더했으며, 고기에 과일과 설탕을 짝지은 뒤 향신료를 얹는 단짠신 배합을 즐겼다. 식후에는 생강으로 속을 가라앉히고 설탕 입힌 향신료 덩이(드라제)와 향신료 포도주(히포크라스)를 소화제로 들었다. 잔치상에는 설탕 반죽과 마지팬으로 빚은 먹는 조각(소틀티)과 닭고기·쌀·아몬드 우유에 설탕을 섞은 블랑망제가 올랐다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Medieval cuisine(https://en.wikipedia.org/wiki/Medieval_cuisine)
+    - History Skills, Feasting on peacock and porpoise, and the weird world of medieval cuisine(https://www.historyskills.com/classroom/year-8/medieval-food/)
+- id: eu-region-fast-days-diet
+  unit: region
+  era: 중세 성기
+  from: 1000
+  to: 1300
+  topic: 신앙·풍습
+  title: 금식일이 정한 식탁의 달력
+  text: 교회가 정한 금식일은 식탁의 달력을 갈랐다. 사람들은 금식이 몸을 씻고 체액의 균형을 되찾게 한다고 믿었고, 갈레노스의 네 체액설에 따라 붉은 고기는 덥고 건조하며 생선은 차고 습하다고 보았다. 사순절 40일에는 동물성 식품이 모두 금지되어 아몬드 우유와 말린 대구(스톡피시)가 고기와 유제품을 대신했다. 교회가 퍼핀 같은 물새를 물고기로 분류한 덕에 금식 식단에 변화가 생겼고, 금식하는 날이 있던 대림절에는 생선과 채식 요리를 더 먹었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Medieval cuisine(https://en.wikipedia.org/wiki/Medieval_cuisine)
+    - History Skills, Feasting on peacock and porpoise, and the weird world of medieval cuisine(https://www.historyskills.com/classroom/year-8/medieval-food/)
+- id: eu-region-craftsman-household
+  unit: region
+  era: 중세 성기
+  from: 1150
+  to: 1300
+  topic: 신분·가족
+  title: 장인의 집과 도제·직인
+  text: 수공업 기술은 도제에서 직인, 장인으로 이어지며 전수되었고, 길드는 직물·금속·유리·제빵 같은 생산을 감독했다. 길드는 거래 시간·가격·도제 수를 정하고 대도시에서는 도시 정치와 상업까지 좌우했으며, 왕·영주·도시 정부가 준 법적 독점 덕에 길드 밖에서 같은 일을 하면 벌금·투옥·추방이 따랐다. 여성은 혼인하거나 장인의 과부·딸로 들어갔고 흑사병 뒤 일손이 귀해지자 한동안 몇몇 길드에도 가입했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Guild(https://en.wikipedia.org/wiki/Guild)
+    - "Brooks, 『Western Civilization: A Concise History II』 1.7절 Cities and Economic Change, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/01%3A_The_Crusades_and_the_High_Middle_Ages/1.07%3A_Cities_and_Economic_Change)"
+    - "Brooks, 『Western Civilization: A Concise History II』 2.4절 Effects of the Plague's Aftermath, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.04%3A_Effects_of_the_Plague's_Aftermath)"
+- id: eu-region-famine-grain-diet
+  unit: region
+  era: 중세 후기
+  from: 1300
+  to: 1322
+  topic: 의식주
+  title: 한계에 이른 곡물 식단과 대기근
+  text: 13세기 말 유럽은 땅이 먹일 수 있는 인구의 한계에 닿고 기후도 서늘해졌는데, 인구의 약 95%였던 농민은 비축 식량 없이 1316년 봄에도 비가 그치지 않는 날씨를 맞았다. 굶주림이 식인에까지 이르렀다는 당대 기록이 있고, 1330년 피렌체는 공식 인구 10만 중 2만이 시골에서 올라온 빈민이었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Great Famine of 1315–1317(https://en.wikipedia.org/wiki/Great_Famine_of_1315%E2%80%931317)
+    - Andrew Reeves, '13.21 Fourteenth Century Crises'(Humanities LibreTexts, https://human.libretexts.org/Courses/Harrisburg_Area_Community_College/History_101%3A_World_History_I_(Malick_and_Gurian)/13%3A_Western_Europe_and_Byzantium_circa_1000-1500_CE/13.21%3A_Fourteenth_Century_Crises)
+    - Christopher Brooks, 『Western Civilization 1e II』 2.3 'The Black Death'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.03%3A_The_Black_Death)
+- id: eu-region-plague-responses
+  unit: region
+  era: 중세 후기
+  from: 1347
+  to: 1352
+  topic: 신앙·풍습
+  title: 흑사병을 겪는 사람들의 대응
+  text: 역병이 악취 나는 독기에서 온다고 믿은 의사들은 손쓸 방법이 없었고, 사람들은 기도하며 채찍질 고행단을 이루어 마을을 떠돌았다. 유대인이 우물에 독을 탔다는 소문에 수천 명이 학살되었다. 도시 정부가 증상 있는 사람을 한 달 넘게 집에 가둔 격리만 그나마 통했고, 사망은 유럽 인구의 약 3분의 1에서 많게는 절반에 가깝다는 추산이 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Black Death(https://en.wikipedia.org/wiki/Black_Death)
+    - "Brooks, 『Western Civilization: A Concise History II』 2.3절 The Black Death, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.03%3A_The_Black_Death)"
+- id: eu-region-labor-wages-serfdom
+  unit: region
+  era: 중세 후기
+  from: 1349
+  to: 1450
+  topic: 생업·경제
+  title: 일손이 귀해지며 오른 품삯
+  text: 군주와 의회가 법으로 농민 신분을 지키려 한 시도는 대체로 실패했으나, 맘루크 이집트 지배층은 임금 상승을 막아 냈다. 서유럽에서는 살아남은 농민이 더 많은 땅을 얻었고 여성도 약 한 세기 동안 재산·상업 참여 권리가 넓어져 일부 길드에까지 들어갔다. 인구가 3분의 1에서 절반 남짓 줄었다는 추정은 교재마다 다르다.
+  heritage: []
+  sources:
+    - Andrew Reeves, '13.21 Fourteenth Century Crises'(Humanities LibreTexts, https://human.libretexts.org/Courses/Harrisburg_Area_Community_College/History_101%3A_World_History_I_(Malick_and_Gurian)/13%3A_Western_Europe_and_Byzantium_circa_1000-1500_CE/13.21%3A_Fourteenth_Century_Crises)
+    - Christopher Brooks, 『Western Civilization 1e II』 2.3 'The Black Death'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.03%3A_The_Black_Death)
+    - Christopher Brooks, 『Western Civilization 1e II』 2.4 'Effects of the Plague's Aftermath'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.04%3A_Effects_of_the_Plague's_Aftermath)
+- id: eu-region-guilds-after-plague
+  unit: region
+  era: 중세 후기
+  from: 1350
+  to: 1500
+  topic: 생업·경제
+  title: 비밀을 지킨 길드와 도제
+  text: 금세공에서 통 만들기까지 기술과 도구를 비밀처럼 지킨 길드는 품질을 보증하는 한편 바깥사람을 막아 장인들을 부유하게 했다. 소년 도제는 장인 집안의 일원처럼 한 집에 살았고, 흑사병 뒤 일손이 모자라던 약 한 세기 동안은 여성이 일부 길드에 들어갈 수 있었다.
+  heritage: []
+  sources:
+    - Christopher Brooks, 『Western Civilization 1e II』 1.7 'Cities and Economic Change'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/01%3A_The_Crusades_and_the_High_Middle_Ages/1.07%3A_Cities_and_Economic_Change)
+    - Christopher Brooks, 『Western Civilization 1e II』 2.4 'Effects of the Plague's Aftermath'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.04%3A_Effects_of_the_Plague's_Aftermath)
+    - "Lumen Learning, 'Western Civilization I' 14.4 'Reading: Medieval Life'(https://socialsci.libretexts.org/Courses/Lumen_Learning/Book%3A_Western_Civilization_I_(Lumen)/14%3A_Week_12%3A_The_Holy_Roman_Empire_and_England/14.4%3A_Reading%3A_Medieval_Life)"
+- id: eu-region-revolts-sumptuary-laws
+  unit: region
+  era: 중세 후기
+  from: 1350
+  to: 1400
+  topic: 신분·가족
+  title: 농민 봉기와 옷차림 규제
+  text: 백년 전쟁 중 프랑스 왕실이 소금세(가벨)와 가구세(타유)를 새로 매겨 서민의 부담이 커졌고 전쟁과 흑사병에 인구는 절반으로 줄었다. 1358년 5월 28일 북프랑스 생르데세랑 일대에서 농민 봉기 자크리가 터졌으나 6월 초 귀족군에게 진압되었다. 1381년 잉글랜드 대봉기는 흑사병의 사회·경제 긴장과 백년 전쟁 세금이 원인이었고 5월 30일 에식스에서 인두세 체납을 걷으려던 관리와의 충돌이 직접 계기였다. 영주가 임금을 옛 수준에 묶으려 하자 각지에서 봉기가 일었고 대부분 피로 진압되었지만 임금은 결국 올랐으며, 상류층은 농민이 윗사람처럼 입고 먹지 못하게 사치 규제법을 두었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Jacquerie(https://en.wikipedia.org/wiki/Jacquerie)
+    - 위키백과(영어), Peasants' Revolt(https://en.wikipedia.org/wiki/Peasants%27_Revolt)
+    - Christopher Brooks, 『Western Civilization 1e II』 2.5 'The Hundred Years War'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.05%3A_The_Hundred_Years_War)
+    - Christopher Brooks, 『Western Civilization 1e II』 2.4 'Effects of the Plague's Aftermath'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.04%3A_Effects_of_the_Plague's_Aftermath)
+    - "Lumen Learning, 'Western Civilization I' 14.4 'Reading: Medieval Life'(https://socialsci.libretexts.org/Courses/Lumen_Learning/Book%3A_Western_Civilization_I_(Lumen)/14%3A_Week_12%3A_The_Holy_Roman_Empire_and_England/14.4%3A_Reading%3A_Medieval_Life)"
+- id: eu-region-women-work
+  unit: region
+  era: 중세 후기
+  from: 1300
+  to: 1500
+  topic: 신분·가족
+  title: 농촌과 도시 여성의 일
+  text: 흑사병 뒤 약 한 세기 동안은 일손이 모자라 여성의 토지 소유와 상업 참여가 이전보다 넓어졌고, 사우샘프턴의 애그니스 패퍼드는 브르타뉴와 큰 규모로 교역했다. 법으로는 아버지나 남편 같은 남성 친족에 종속됐고 기혼 여성의 벌이는 남편 소득을 보태는 몫으로 여겨졌다. 시골 여성은 이삭줍기·타작·지붕 잇기에 양 돌보기까지 하고도 가사와 육아를 따로 졌으며, 독신 여성과 과부는 스스로와 자녀를 먹여야 했다.
+  heritage: []
+  sources:
+    - "State Library Victoria, 'Medieval lives: working women in English society 1300-1500'(https://blogs.slv.vic.gov.au/our-stories/medieval-lives-working-women-in-english-society-1300-1500)"
+    - Christopher Brooks, 『Western Civilization 1e II』 2.4 'Effects of the Plague's Aftermath'(Humanities LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.04%3A_Effects_of_the_Plague's_Aftermath)
+    - "Lumen Learning, 'Western Civilization I' 14.4 'Reading: Medieval Life'(https://socialsci.libretexts.org/Courses/Lumen_Learning/Book%3A_Western_Civilization_I_(Lumen)/14%3A_Week_12%3A_The_Holy_Roman_Empire_and_England/14.4%3A_Reading%3A_Medieval_Life)"
+- id: eu-region-schism-reform-movements
+  unit: region
+  era: 중세 후기
+  from: 1309
+  to: 1450
+  topic: 신앙·풍습
+  title: 교황청의 추락과 교회 권위의 흔들림
+  text: 교황의 자리를 누가 쥐었는지 보면, 아비뇽 시기 새 추기경 134명 가운데 113명이 프랑스인이었고 1431년에는 에우게니우스 4세가 교황의 절대 권위를 다시 내세워 공의회 우위론을 눌렀다. 두 교황이 서로를 파문하며 40년 가까이 맞선 분열은 1417년 공의회가 마르티누스 5세를 세워서야 끝났다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Western Schism(https://en.wikipedia.org/wiki/Western_Schism)
+    - "Brooks, 『Western Civilization: A Concise History II』 2.6절 The Babylonian Captivity and the Great Western Schism, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/02%3A_The_Crises_of_the_Middle_Ages/2.06%3A_The_Babylonian_Captivity_and_the_Great_Western_Schism)"
+- id: eu-region-printing-books
+  unit: region
+  era: 중세 후기
+  from: 1450
+  to: 1500
+  topic: 신앙·풍습
+  title: 인쇄술과 책의 보급
+  text: 1500년께 손으로 베낀 책은 공문서와 고급품 정도만 남았지만, 러시아에는 1552년에야 인쇄가 들어갔다. 마인츠의 금세공사 구텐베르크가 키운 도제 인쇄공은 어디서나 귀한 몸이었고, 그가 1454~55년께 내놓은 불가타 성경은 최초의 대량 시판 인쇄본으로 꼽힌다.
+  heritage: []
+  sources:
+    - "Palomar College, Pressbooks, 『Europe: A Concise History』 13 The Renaissance (https://pressbooks.palomar.edu/europeaconcisehistory/chapter/the-renaissance/)"
+    - "Humanities LibreTexts, Brooks, 『Western Civilization: A Concise History II』 3 The Renaissance (Political and Social Setting) (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/03%3A_The_Renaissance_-_Political_and_Social_Setting)"
+    - 위키백과(영어), Gutenberg Bible(https://en.wikipedia.org/wiki/Gutenberg_Bible)
+- id: eu-florence-banking-merchants
+  unit: country
+  entity: florence
+  modern:
+    - 이탈리아
+  era: 중세 후기
+  from: 1300
+  to: 1500
+  topic: 생업·경제
+  title: 피렌체와 이탈리아 상인·은행가
+  text: 교회가 이자 놀이를 죄로 규정했는데도 교황청의 공식 은행가가 된 이는 귀족이 아닌 출신의 메디치 가문이었고, 이 가문은 1434년께 피렌체 시정부를 장악했다. 허용된 직업이 적어 대금업에 몰린 유대인은 돈을 빌려 간 기독교인에게 멸시를 받았다. 무게당 금보다 값진 비단·향신료 거래를 거의 틀어쥔 이탈리아 상인은 아랍 세계에서 배운 복식부기와 아라비아 숫자를 유럽에 처음 들여왔다.
+  heritage:
+    - wh-174
+  sources:
+    - "Humanities LibreTexts, Brooks, 『Western Civilization: A Concise History II』 1.7 Cities and Economic Change (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/01%3A_The_Crusades_and_the_High_Middle_Ages/1.07%3A_Cities_and_Economic_Change)"
+    - "Palomar College, Pressbooks, 『Europe: A Concise History』 13 The Renaissance (https://pressbooks.palomar.edu/europeaconcisehistory/chapter/the-renaissance/)"
+    - "Humanities LibreTexts, Brooks, 『Western Civilization: A Concise History II』 3 The Renaissance (Political and Social Setting) (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/03%3A_The_Renaissance_-_Political_and_Social_Setting)"
+- id: eu-florence-patronage-schools
+  unit: country
+  entity: florence
+  modern:
+    - 이탈리아
+  era: 중세 후기
+  from: 1400
+  to: 1500
+  topic: 신앙·풍습
+  title: 후원과 학교, 피렌체의 문화 생활
+  text: 인구 약 10만의 15세기 피렌체에서 학교에 다닌 아이는 약 8천 명이었고, 여자아이에게는 도덕·정숙·순종을 가르치라 권했다. 메디치 가문이 후원한 브루넬레스키는 대성당에 유럽에서 가장 큰 자립형 돔을 올렸으며, 시민들은 노동자도 단테를 읊는다고 자랑했다.
+  heritage:
+    - wh-174
+  sources:
+    - "Palomar College, Pressbooks, 『Europe: A Concise History』 13 The Renaissance (https://pressbooks.palomar.edu/europeaconcisehistory/chapter/the-renaissance/)"
+    - "Humanities LibreTexts, Brooks, 『Western Civilization: A Concise History II』 3 The Renaissance (Political and Social Setting) (https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/03%3A_The_Renaissance_-_Political_and_Social_Setting)"
+- id: eu-region-walled-towns-guild-oligarchy
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1789
+  topic: 생업·경제
+  title: 근세 도시의 길드와 장인
+  text: 도시 안 거래를 쥔 길드는 영업 시간과 도제 수까지 정했으나, 대부분 19세기 중반까지 사라지고 일부만 준길드로 남았다. 여성은 대개 장인의 아내·과부·딸일 때만 길드에 들어갔고 임원직에서는 빠졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Guild(https://en.wikipedia.org/wiki/Guild)
+    - "Brooks, 『Western Civilization: A Concise History II』 1.7절 Cities and Economic Change, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/01%3A_The_Crusades_and_the_High_Middle_Ages/1.07%3A_Cities_and_Economic_Change)"
+- id: eu-region-price-rise-lagging-wages
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1650
+  topic: 생업·경제
+  title: 치솟는 물가와 쪼들린 고정 소득
+  text: 16세기 유럽의 물가는 몇 배로 올랐다(한 추정은 세기 말에 세기 초의 3~4배, 연 1~1.5퍼센트). 원인 가운데 하나는 흑사병 뒤 인구가 회복되며 식량·의복·주거 수요가 늘어난 것이다. 1545년 지금의 볼리비아 포토시 산에서 세계 최대급 은광이 발견되어 수십 년 동안 수천 톤의 은이 스페인 왕실로 쏟아져 들어왔고, 유럽에 은이 너무 많이 풀려 인플레이션이 일어나 은의 값어치가 깎였으며 스페인은 쉽게 얻은 은 탓에 상업이 정체했다. 고정 소득이나 작은 지대에 기대던 소지주·하급 성직자·관리는 물가를 못 따라가 생활 수준이 내려갔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Price revolution(https://en.wikipedia.org/wiki/Price_revolution)
+    - "Brooks, 『Western Civilization: A Concise History II』 6.5절 New World Wealth, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_II_(Brooks)/06:_European_Exploration_and_Conquest/6.05:_New_World_Wealth)"
+- id: eu-region-begging-bans-poor-relief
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1789
+  topic: 신분·가족
+  title: 구빈세와 가난한 이들의 구호
+  text: 잉글랜드와 웨일스의 교구 약 9천 곳은 각자 세금을 거둬 가난한 이웃을 도왔고 교구 구빈감독관은 치안판사가 감독했다. 일할 수 없는 사람(저는 이·늙은이·맹인)은 돈으로 구호하고 일할 수 있는 실업자는 일을 시켰으며 가난한 아이는 도제로 보내고 건장한 걸인은 교정원에 넣었다. 구빈원 짓기가 비싸서 집에서 받는 원외 구호가 주류였고, 1690년대 구빈세는 해마다 약 40만 파운드로 인구 약 5퍼센트를 먹일 만한 몫이었다. 1597~98년 법을 거의 그대로 다시 제정한 1601년 구빈법은 원래 한시법이었으나 1834년 개정 때까지 기본 법이 되었고, 부모는 자식을, 이때부터는 조부모까지 부양할 법적 책임을 졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Poor Relief Act 1601(https://en.wikipedia.org/wiki/Poor_Relief_Act_1601)
+    - Healey, The 'Old' Poor Law, Coping with Risk in the Seventeenth Century 6장(옥스퍼드 ORA)(https://ora.ox.ac.uk/objects/uuid:4ca93f75-edd7-4f2d-9377-cdf48b838917/files/mf8c58e8c284ba9d21d587adef98b40be)
+    - Leonard, The Early History of English Poor Relief, 1900(구텐베르크)(https://www.gutenberg.org/files/59129/59129-h/59129-h.htm)
+- id: eu-region-protestant-worship-discipline
+  unit: region
+  era: 근세
+  from: 1520
+  to: 1600
+  topic: 신앙·풍습
+  title: 개신교의 성경 읽기, 성직자의 혼인, 칼뱅파의 규율
+  text: 같은 시기 제네바에서는 목사 모임이 시민의 행실을 살펴 벌금·투옥을 물렸고, 트렌트 공의회(1545~63)는 사제를 길러 낼 신학교를 두게 했다. 루터는 성경을 독일어로 옮겨 신자가 직접 읽게 하려 했으며, 그의 아내가 된 카타리나 폰 보라는 베네딕토회 수녀원 출신이었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Katharina von Bora(https://en.wikipedia.org/wiki/Katharina_von_Bora)
+    - 위키백과(영어), Council of Trent(https://en.wikipedia.org/wiki/Council_of_Trent)
+    - "Brooks, 『Western Civilization: A Concise History II』 7.3절 Lutheranism, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/07%3A_The_Protestant_Reformation/7.03%3A_Lutheranism)"
+    - "Brooks, 『Western Civilization: A Concise History II』 7.4절 Calvinism, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/07%3A_The_Protestant_Reformation/7.04%3A_Calvinism)"
+    - "Brooks, 『Western Civilization: A Concise History II』 8.2절 The Inquisition and the Council of Trent, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/08%3A_The_Catholic_Reformation/8.02%3A_The_Inquisition_and_the_Council_of_Trent)"
+- id: eu-region-witch-hunts-village
+  unit: region
+  era: 근세
+  from: 1560
+  to: 1650
+  topic: 신앙·풍습
+  title: 신성 로마 제국의 마녀 사냥
+  text: 신성 로마 제국의 카롤리나 법전(1532)은 마법이 사람을 죽였을 때만 처벌했으나, 집단 재판은 이 제국에서 특히 심했다. 트리어 마녀 사냥(1581~1593)은 대주교 요한 7세가 시작했고 어린이가 많이 얽혔으며 희생자에 시장 디트리히 플라데와 학자 코르넬리우스 로스가 있었다. 노르틀링겐(1589~98)에서는 여성 34명, 엘방겐(1611~18)에서는 수백 명이 희생되었고, 퀘들린부르크(1589)의 '하루 133명' 화형설은 흔히 인용되나 정정 대상이다. 밤베르크의 두 번째 사냥(1626~1630)은 약 600명이었고 뷔르츠부르크(1629)는 160명에서 900명까지 자료가 갈린다.
+  heritage: []
+  sources:
+    - Wikipedia, Witch trials in the early modern period(https://en.wikipedia.org/wiki/Witch_trials_in_the_early_modern_period)
+    - Wikipedia, Trier witch trials(https://en.wikipedia.org/wiki/Trier_witch_trials)
+    - Brian A. Pavlac, Timeline of the Witch Hunts, King's College(https://departments.kings.edu/womens_history/witch/witchlist.html)
+- id: eu-east-europe-second-serfdom
+  unit: area
+  modern:
+    - 폴란드
+    - 러시아
+    - 독일
+  area: 동유럽(폴란드·러시아·엘베강 동쪽 독일)
+  era: 근세
+  from: 1500
+  to: 1789
+  topic: 신분·가족
+  title: 다시 묶이는 농민과 동유럽 농노제
+  text: 흑사병 뒤 일손이 귀해지자 군주들은 귀족의 지지를 얻으려 농민 통제를 허용했는데, 서유럽 영주가 금전 지대와 각종 요금을 거둔 것과 달리 동유럽 영주는 농노의 이동까지 거의 틀어쥐었다. 프리드리히 2세는 계몽사상의 영향으로 왕령지 농노를 풀어 주었지만, 러시아 영지는 땅 넓이 대신 농노('영혼')의 수로 값이 매겨졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), History of serfdom(https://en.wikipedia.org/wiki/History_of_serfdom)
+    - "Brooks, 『Western Civilization: A Concise History II』 14.3절 The Common People, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/14%3A_The_Society_of_Orders/14.03%3A_The_Common_People)"
+    - "Brooks, 『Western Civilization: A Concise History II』 13.4절 Politics and Society, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/13%3A_The_Enlightenment/13.04%3A_Politics_and_Society)"
+- id: eu-france-versailles-court-ritual
+  unit: country
+  entity: france
+  modern:
+    - 프랑스
+  era: 앙시앵 레짐
+  from: 1682
+  to: 1789
+  topic: 신분·가족
+  title: 베르사유 궁정의 예법과 귀족
+  text: 왕과 궁정·정부는 1682년 5월 6일부터 1789년 10월 6일까지 섭정기(1715~1723)만 빼고 베르사유에 머물렀고, 루이 14세는 엄격한 예법과 후원·위신을 내걸어 귀족을 불러 모아 그들의 지방 기반을 약하게 했다. 귀족이 아니면 평시에 칼을 찰 수도 사냥을 할 수도 없었고, 귀족은 재치와 옷차림, 음악, 독서로 '예의 바른 사교계'를 가꾸었다.
+  heritage:
+    - wh-83
+  sources:
+    - 위키백과(영어), Palace of Versailles(https://en.wikipedia.org/wiki/Palace_of_Versailles)
+    - "Brooks, 『Western Civilization: A Concise History II』 14.2절 Social Orders Divisions - The Nobility, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/14%3A_The_Society_of_Orders/14.02%3A_Social_Orders_Divisions_-_The_Nobility)"
+- id: eu-dutch-republic-trade-voc-tulip
+  unit: country
+  entity: dutch-republic
+  modern:
+    - 네덜란드
+  era: 네덜란드 공화국
+  from: 1602
+  to: 1700
+  topic: 생업·경제
+  title: 중개 무역, 동인도회사, 튤립 투기
+  text: 1601년 런던 항에는 영국 배보다 네덜란드 배가 100척 더 많았고, 연합 동인도회사(VOC)는 보호를 내세워 향신료 산지의 무역권을 쥐었다. 네덜란드 상인은 러시아 목재·영국 직물·독일 포도주를 실어 날랐으며, 튤립 구근 하나가 1625년 암스테르담 저택 값의 절반인 5000길더에 팔린 열풍은 1637년 겨울 무렵 꺼졌다.
+  heritage:
+    - wh-1349
+  sources:
+    - 위키백과(영어), Dutch East India Company(https://en.wikipedia.org/wiki/Dutch_East_India_Company)
+    - 위키백과(영어), Tulip mania(https://en.wikipedia.org/wiki/Tulip_mania)
+    - "Brooks, 『Western Civilization: A Concise History II』 11.4절 The Netherlands, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/11%3A_Trade_Empires_and_Early_Capitalism/11.04%3A_The_Netherlands)"
+- id: eu-dutch-republic-tolerance-hidden-churches
+  unit: country
+  entity: dutch-republic
+  modern:
+    - 네덜란드
+  era: 네덜란드 공화국
+  from: 1648
+  to: 1750
+  topic: 신앙·풍습
+  title: 공공연하지 않은 예배와 종교 공존
+  text: 세파르디 유대인은 이베리아 종교재판을 피해 16세기 말부터 홀란트로 왔고, 가톨릭·루터파·재세례파도 공개 예배는 못 했지만 용인되었다. 1579년 위트레흐트 동맹 13조의 신앙의 자유는 사적 신앙에 한정되어 공직에는 개혁교회 신자만 나갔고, 18세기에는 사적 교회 안의 비공개 예배를 봐주는 쪽으로 기울었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Dutch Republic(https://en.wikipedia.org/wiki/Dutch_Republic)
+    - Freist, The Dutch Century, 유럽사 온라인(IEG)(https://www.ieg-ego.eu/en/threads/models-and-stereotypes/the-dutch-century/dagmar-freist-the-dutch-century/)
+- id: eu-russia-serf-estates-18c
+  unit: country
+  entity: russia
+  modern:
+    - 러시아
+  era: 러시아 제국
+  from: 1721
+  to: 1789
+  topic: 생업·경제
+  title: 영혼 수로 매겨진 영지와 농노
+  text: 러시아 농촌 공동체 미르는 경작 띠를 주기적으로 재분배했고, 영지의 값은 딸린 농노 '영혼'의 수로 매겨졌다. 오스트리아 제국과 러시아의 봉기는 수천 명의 귀족을 죽였으나 진압당했고, 땅 없이 팔릴 수 있던 가내 농노도 재산과 종교의 권리만은 법의 보호를 받았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Serfdom in Russia(https://en.wikipedia.org/wiki/Serfdom_in_Russia)
+    - 위키백과(영어), Emancipation reform of 1861(https://en.wikipedia.org/wiki/Emancipation_reform_of_1861)
+    - "Brooks, 『Western Civilization: A Concise History II』 14.3절 The Common People, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/14%3A_The_Society_of_Orders/14.03%3A_The_Common_People)"
+- id: eu-spain-silver-bankruptcy-plague
+  unit: country
+  entity: spain
+  modern:
+    - 스페인
+  era: 합스부르크 스페인
+  from: 1556
+  to: 1621
+  topic: 생업·경제
+  title: 은에 기댄 스페인, 빚과 역병
+  text: 합스부르크 왕실은 아메리카에서 은이 쏟아져 들어와도 빚에 시달렸다. 네덜란드와의 전쟁이 1648년까지 이어졌고 군수품을 나르는 스페인 가도에도 막대한 돈이 들었기 때문이다. 포토시 은광(1545년 발견)은 원주민 강제 노동으로 수천 톤의 은을 댔으나 물가만 올렸고, 필리프 3세는 질 낮은 구리 동전을 찍어 적자를 메웠다. 1596~1602년경 역병으로 수십만 명이 숨지자 노동력까지 줄어 경제는 더 기울었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Philip III of Spain(https://en.wikipedia.org/wiki/Philip_III_of_Spain)
+    - 위키백과(영어), Great Plague of Seville(https://en.wikipedia.org/wiki/Great_Plague_of_Seville)
+    - "Brooks, 『Western Civilization: A Concise History II』 6.5절 New World Wealth, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/06%3A_European_Exploration_and_Conquest/6.05%3A_New_World_Wealth)"
+    - "Brooks, 『Western Civilization: A Concise History II』 9.4절 Spain and the Netherlands, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/09%3A_Religious_Wars/9.04%3A_Spain_and_the_Netherlands)"
+- id: eu-venice-dowry-malmaritate
+  unit: country
+  entity: venice
+  modern:
+    - 이탈리아
+  era: 베네치아 공화국
+  from: 1500
+  to: 1789
+  topic: 신분·가족
+  title: 지참금과 혼인에 지친 아내들
+  text: 카타리나 콘티는 지참금 관리를 두고 남편과 소송하다 개심자의 집(콘베르티테)에 몸을 의탁했는데, 사별·별거·무효로 혼인이 끝난 아내에게는 지참금을 되찾을 권리가 있었다. 딸의 몫이 상속 대신 지참금이던 이탈리아에서는 남편이 유언으로 '지참금을 되찾지 않는 조건'을 걸어 과부에게 자녀 후견을 맡기는 일도 있었다.
+  heritage:
+    - wh-394
+  sources:
+    - 위키백과(영어), Dowry(https://en.wikipedia.org/wiki/Dowry)
+    - James E. Shaw, Women, Credit, and Dowry in Early Modern Italy, 2018(https://eprints.whiterose.ac.uk/id/eprint/140747/8/m.eer-eb.5.115753.pdf)
+- id: eu-hre-thirty-years-war-towns-farms
+  unit: country
+  entity: holy-roman-empire
+  modern:
+    - 독일
+  era: 종교 전쟁기
+  from: 1618
+  to: 1648
+  topic: 생업·경제
+  title: 삼십 년 전쟁이 남긴 농촌과 도시
+  text: 삼십 년 전쟁(1618~1648)은 신성 로마 제국 한복판에서 벌어졌고, 병사들의 약탈이 너무 참혹해 이후 각국은 용병 대신 귀족 장교가 이끄는 상비군을 길렀다. 제국 인구 감소는 약 800만 명으로도 추정되며, 1648년 베스트팔렌 조약 뒤 제국 중앙권력은 더 약해졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Thirty Years' War(https://en.wikipedia.org/wiki/Thirty_Years'_War)
+    - 위키백과(영어), Peace of Westphalia(https://en.wikipedia.org/wiki/Peace_of_Westphalia)
+    - "Brooks, 『Western Civilization: A Concise History II』 9.6절 The Thirty Years' War, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/09%3A_Religious_Wars/9.06%3A_The_Thirty_Years'_War)"
+- id: eu-region-industrial-city-housing
+  unit: region
+  era: 혁명과 산업화
+  from: 1800
+  to: 1914
+  topic: 의식주
+  title: 비좁은 노동자 주거
+  text: 1840년 파리 시테 섬에서는 5제곱미터 방 하나에 어른과 아이 23명이 산 사례가 기록되었고, 공업 도시의 가족은 한 칸짜리 지하실이나 오두막에 모여 살았다. 굴뚝을 높여 오염을 멀리 퍼뜨릴 뿐이던 공장 곁에서 짙은 색 나방이 번성했고, 노동자는 1839~1842년 불황에 해고되어 굶기도 했다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_III_(Brooks)/02:_The_Industrial_Revolution/2.04:_Social_Effects)"
+    - 위키백과(영어), Haussmann's renovation of Paris(https://en.wikipedia.org/wiki/Haussmann's_renovation_of_Paris)
+- id: eu-region-sanitation-cholera
+  unit: region
+  era: 혁명과 산업화
+  from: 1830
+  to: 1914
+  topic: 의식주
+  title: 산업 도시의 오염과 콜레라
+  text: 당시 의학은 병이 악취와 나쁜 공기로 퍼진다고 믿었고, 1858년 여름 런던에서는 더운 날씨에 템스강으로 흘러든 미처리 하수가 '대악취'를 풍겼다. 공장 폐수가 걸러지지 않고 물로 흘러들던 도시에서 바잘제트의 연결 하수도 계획이 채택되어 하수를 하류로 보냈고, 이는 콜레라를 멈춘 것으로 평가된다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Great Stink(https://en.wikipedia.org/wiki/Great_Stink)
+    - 위키백과(영어), Joseph Bazalgette(https://en.wikipedia.org/wiki/Joseph_Bazalgette)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4절 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/02%3A_The_Industrial_Revolution/2.04%3A_Social_Effects)"
+- id: eu-region-second-industrial-everyday
+  unit: region
+  era: 혁명과 산업화
+  from: 1870
+  to: 1914
+  topic: 의식주
+  title: 전등·합성 염료·통조림이 바꾼 일상
+  text: 염료, 전구, 먹거리가 한꺼번에 바뀌었다. 열여덟 살 퍼킨이 키니네를 인공으로 만들려다 1856년 초 아닐린 실험에서 모베인을 얻었고, 1857년 말 그린퍼드 그린 공장이 돌며 석탄 타르 염료 산업이 시작되어 뒤에는 독일에서 크게 자랐다. 전구는 스완이 먼저 탄소 필라멘트를 시도했고, 에디슨이 백금 실패 뒤 종이·대나무를 태워 실용 전구를 완성했다. 철도·증기선 덕에 차·커피·과일이 싸게 들어왔고 대서양 생선과 감자튀김은 값싼 즉석 음식 피시 앤드 칩스가 되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Incandescent light bulb(https://en.wikipedia.org/wiki/Incandescent_light_bulb)
+    - 위키백과(영어), Mauveine(https://en.wikipedia.org/wiki/Mauveine)
+    - 1911 Encyclopædia Britannica, Swan, Sir Joseph Wilson, 위키문헌(https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Swan,_Sir_Joseph_Wilson)
+    - 1911 Encyclopædia Britannica, Perkin, Sir William Henry, 위키문헌(https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Perkin,_Sir_William_Henry)
+    - 1911 Encyclopædia Britannica, Edison, Thomas Alva, 위키문헌(https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Edison,_Thomas_Alva)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.5절 Cultural Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/02%3A_The_Industrial_Revolution/2.05%3A_Cultural_Effects)"
+- id: eu-region-factory-hours-wages
+  unit: region
+  era: 혁명과 산업화
+  from: 1800
+  to: 1914
+  topic: 생업·경제
+  title: 공장의 긴 하루와 성별·나이별 임금
+  text: 1833년 면 공장에서 9~13세는 하루 8시간으로 묶였는데, 의회가 더 마음을 쓴 것은 노동 조건보다 소녀와 여성이 남성 노동자 곁에서 일하는 모습이었다. 1847년에는 10시간법이 여성과 아동의 하루를 줄였지만 이런 법은 드문 예였고, 이후의 보호는 수십 년의 투쟁을 거쳐서야 얻어졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Factory Acts(https://en.wikipedia.org/wiki/Factory_Acts)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_III_(Brooks)/02:_The_Industrial_Revolution/2.04:_Social_Effects)"
+- id: eu-region-continental-industrialization
+  unit: region
+  era: 혁명과 산업화
+  from: 1815
+  to: 1914
+  topic: 생업·경제
+  title: 영국에서 대륙으로 번진 공장
+  text: 대륙의 산업화는 석탄이 가까운 곳에서부터 시작되었다. 영국 북부에서 벨기에·프랑스 동부·서독으로 이어지는 탄층 띠가 유럽 공업 중심지가 되었고, 벨기에는 수로·석탄·숙련 장인을 밑천 삼아 1830년 독립 무렵 대륙에서 가장 먼저 산업화했다. 프랑스는 부유했으나 은행 제도가 거칠고 수송비가 비싸며 독립 농민이 공장행을 꺼려 북동부 탄광 지대에 산업이 머물렀고, 독일은 1834년 관세 동맹 뒤에야 본격적으로 자랐다. 귀족이 상업을 깔본 대륙에서 이탈리아 북부·러시아 서부는 19세기 말, 스페인은 20세기에야 산업화했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Industrial Revolution(https://en.wikipedia.org/wiki/Industrial_Revolution)
+    - 위키백과(영어), Zollverein(https://en.wikipedia.org/wiki/Zollverein)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.2절 Geography of the Industrial Revolution, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/02%3A_The_Industrial_Revolution/2.02%3A_Geography_of_the_Industrial_Revolution)"
+- id: eu-region-department-stores
+  unit: region
+  era: 혁명과 산업화
+  from: 1850
+  to: 1914
+  topic: 생업·경제
+  title: 백화점과 중간계급 여성
+  text: 19세기 중엽 문을 연 백화점은 중간계급이 안전하게 사교하는 공간이 되었다. 돈벌이 일을 피하고 집을 지키며 방문·접대로 인맥을 이어 가던 중간계급 여성이 점차 주 고객이 되어, 영국에서는 큰 거리마다 백화점이 있었다. 노동계급이 술집에서 만난 것과는 대조적이다. 파리 봉마르셰 같은 신기한 가게는 독서실·신문 광고·카탈로그로 판촉하며 백화점으로 커 갔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Department store(https://en.wikipedia.org/wiki/Department_store)
+    - "Brooks, 『Western Civilization: A Concise History III』 3.9절 Social Classes, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/03%3A_Political_Ideologies_and_Movements/3.09%3A_Social_Classes)"
+- id: eu-region-child-labor-laws
+  unit: region
+  era: 혁명과 산업화
+  from: 1819
+  to: 1891
+  topic: 신분·가족
+  title: 아이를 일터에서 빼내는 법
+  text: 1819년 면직 공장법은 널리 회피되어 기소가 드물었고, 의회는 소녀·여성이 광산·공장에서 남성과 섞이는 문란을 더 걱정해 법을 냈다. 1833년 공장법은 영국 최초의 공장 감독관 제도를 두었고, 1842년 광산법은 열 살 미만 소년의 갱내 노동을 금지했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Factory Acts(https://en.wikipedia.org/wiki/Factory_Acts)
+    - 위키백과(영어), Mines and Collieries Act 1842(https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4절 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/02%3A_The_Industrial_Revolution/2.04%3A_Social_Effects)"
+- id: eu-region-working-class-wives-piecework
+  unit: region
+  era: 혁명과 산업화
+  from: 1850
+  to: 1914
+  topic: 신분·가족
+  title: 집에서 일감을 받는 노동자의 아내
+  text: 산업 도시의 노동자 가족은 한 칸 방에 몰려 살았고, 아내들은 중산층 부인처럼 집안 관리와 접대 의례만 맡을 형편이 못 되었다. 상인·제조업자가 원료를 나눠 주면 집이나 작은 작업장에서 마무리해 돌려주는 선대제로 일감을 받았기 때문이다. 런던 램버스의 과부 재봉사 비델 부인은 고용주가 준 천으로 집에서 바지와 셔츠를 꿰맸고, 후드의 시 「셔츠의 노래」(1843)가 그 비참한 삶을 읊었다. 공장에서는 어린 여성과 아이가 성인 남성과 같은 조건으로 일하며 학대를 겪었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Putting-out system(https://en.wikipedia.org/wiki/Putting-out_system)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_III_(Brooks)/02:_The_Industrial_Revolution/2.04:_Social_Effects)"
+    - "Brooks, 『Western Civilization: A Concise History III』 3.9 Social Classes, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/03%3A_Political_Ideologies_and_Movements/3.09%3A_Social_Classes)"
+- id: eu-region-bourgeois-household
+  unit: region
+  era: 혁명과 산업화
+  from: 1800
+  to: 1914
+  topic: 신분·가족
+  title: 중산층의 단정한 집안
+  text: 19세기 초 서·중부 유럽 인구의 15~20퍼센트를 차지한 부르주아에는 공장주·의사·변호사·언론인이 들었고, 가게 주인이던 '프티 부르주아'는 그중 가장 불안했다. 이들은 옛 귀족을 부패했다고 보면서도 땅을 열심히 사들였고, 귀족은 이들을 깔보다가도 돈이 필요하면 혼인했다.
+  heritage: []
+  sources:
+    - "Brooks, 『Western Civilization: A Concise History III』 3.9 Social Classes, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/03%3A_Political_Ideologies_and_Movements/3.09%3A_Social_Classes)"
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_III_(Brooks)/02:_The_Industrial_Revolution/2.04:_Social_Effects)"
+- id: eu-region-unions-socialism
+  unit: region
+  era: 혁명과 산업화
+  from: 1840
+  to: 1914
+  topic: 신분·가족
+  title: 노동조합과 사회주의 정당
+  text: 19세기 중엽까지 노조는 대부분 나라에서 불법이었으나, 오언 추종자들이 1836년 런던노동자협회까지 초기 노조를 조직했다. 영국 노동조합 대표 대회는 1866~68년 무렵부터 해마다 열려 의회 위원회를 뽑고 노조 관련 일을 감시했다. 독일에서는 라살 계열과 마르크스 계열이 경찰 탄압이라는 공동 위협 앞에서 1875년 고타 대회에서 합쳤고, 1878년 예외법으로 활동이 막혔으나 1890년 갱신이 거부되었다. 사회주의 득표는 1878년 약 44만에서 1890년대 200만 안팎으로 늘었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Trades Union Congress(https://en.wikipedia.org/wiki/Trades_Union_Congress)
+    - 위키백과(영어), Social Democratic Party of Germany(https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany)
+    - 1911 Encyclopædia Britannica, Trade Unions, 위키문헌(https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Trade_Unions)
+    - 1911 Encyclopædia Britannica, Socialism, 위키문헌(https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Socialism)
+    - "Brooks, 『Western Civilization: A Concise History III』 3.8절 Socialism, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/03%3A_Political_Ideologies_and_Movements/3.08%3A_Socialism)"
+- id: eu-region-pubs-music-halls
+  unit: region
+  era: 혁명과 산업화
+  from: 1830
+  to: 1914
+  topic: 신앙·풍습
+  title: 술집과 뮤직홀, 노동자의 여가
+  text: 노동계급은 영국의 펍에서 모였고, 부르주아는 체면을 지키려 사설 클럽과 19세기 중반 처음 생긴 백화점, 집 현관처럼 사적인 공간 안에서 사교했다. 뮤직홀은 1830년대 펍 안 살롱 바에서 시작해 1850년대에는 일부 펍을 헐고 전용 극장이 들어섰다. 관객은 극장과 달리 테이블에 앉아 술을 마시고 담배를 피우며 공연을 보았다. 첫 진짜 뮤직홀로 꼽히는 캔터베리는 1852년 5월 17일 런던 램버스에 문을 열었고, 찰스 모턴이 자기 펍 옆 땅에 지었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Music hall(https://en.wikipedia.org/wiki/Music_hall)
+    - "Brooks, 『Western Civilization: A Concise History III』 3.9 Social Classes, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/03%3A_Political_Ideologies_and_Movements/3.09%3A_Social_Classes)"
+- id: eu-uk-coal-miners-women-law
+  unit: country
+  entity: uk
+  modern:
+    - 영국
+  era: 산업 혁명기
+  from: 1800
+  to: 1880
+  topic: 생업·경제
+  title: 탄광의 광부와 갱내 여성·아이
+  text: 1841년 약 21만 6천 명이던 영국 광산 종사자 중 여성과 아이도 하루 11~12시간 갱내에서 일했고, 비가 폐석 더미를 지나며 나온 독성 유출수는 상수원을 오염시켰다. 1842년 광산법은 소년의 갱내 최소 연령을 10세로 정했지만, 십대에 입갱한 광부는 대개 40세 안에 죽었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mines and Collieries Act 1842(https://en.wikipedia.org/wiki/Mines_and_Collieries_Act_1842)
+    - "Brooks, 『Western Civilization: A Concise History III』 2.4 Social Effects, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_-_A_Concise_History_III_(Brooks)/02:_The_Industrial_Revolution/2.04:_Social_Effects)"
+- id: eu-uk-mill-village-new-lanark
+  unit: country
+  entity: uk
+  modern:
+    - 영국
+  era: 산업 혁명기
+  from: 1785
+  to: 1900
+  topic: 신분·가족
+  title: 공장 마을과 고용주의 돌봄
+  text: 로버트 오언은 생산성이 행복과 이어진다고 믿었고, 뉴래너크의 노동자 공동체에서 건강 관리와 교육을 맡았다. 이 마을에는 방문객이 모여들었다.
+  heritage:
+    - wh-429
+    - wh-1028
+    - wh-730
+  sources:
+    - 위키백과(영어), New Lanark(https://en.wikipedia.org/wiki/New_Lanark)
+    - 위키백과(영어), Robert Owen(https://en.wikipedia.org/wiki/Robert_Owen)
+    - "Brooks, 『Western Civilization: A Concise History III』 3.8절 Socialism, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/03%3A_Political_Ideologies_and_Movements/3.08%3A_Socialism)"
+- id: eu-france-estates-hunger-1789
+  unit: country
+  entity: france
+  modern:
+    - 프랑스
+  era: 혁명기
+  from: 1770
+  to: 1799
+  topic: 신분·가족
+  title: 세 신분과 굶주린 농민
+  text: 백 년 전쟁과 미국 독립전쟁 지원으로 세입의 약 60퍼센트를 이자로 내던 국가에 1787·1788년 흉작이 겹쳐 빵값이 치솟았다. 1614년 이후 열리지 않던 삼부회가 1789년 봄 소집되었고, 농촌에서는 곡식 사재기 소문 속에 '대공포'가 퍼져 농민이 영주 저택을 덮쳐 부채 장부를 태웠다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Estates General of 1789(https://en.wikipedia.org/wiki/Estates_General_of_1789)
+    - "Brooks, 『Western Civilization: A Concise History II』 15.1절 The Causes of the Revolution, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/15%3A_The_French_Revolution/15.01%3A_The_Causes_of_the_Revolution)"
+    - "Brooks, 『Western Civilization: A Concise History II』 15.2절 Events of the Early Revolution, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_II_(Brooks)/15%3A_The_French_Revolution/15.02%3A_Events_of_the_Early_Revolution)"
+- id: eu-russia-serf-emancipation-1861
+  unit: country
+  entity: russia
+  modern:
+    - 러시아
+  era: 제정 러시아 후기
+  from: 1800
+  to: 1900
+  topic: 신분·가족
+  title: 농노와 1861년 해방령
+  text: 1861년 해방령은 약 2200만~2300만 명의 농노를 영주의 권위에서 풀었지만, 큰 땅이 '오트레스키'로 지주에게 넘어가 숲·길·강을 쓰려면 돈을 내야 했다. 2년 뒤인 1863년 비슷한 법으로 국가 농민이 풀려났고, 상환 조건에 실망한 농민의 불만은 1917년 혁명까지 이어졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Emancipation reform of 1861(https://en.wikipedia.org/wiki/Emancipation_reform_of_1861)
+    - 위키백과(영어), Serfdom in Russia(https://en.wikipedia.org/wiki/Serfdom_in_Russia)
+    - Shane O'Rourke, The Emancipation of the Serfs in Europe, Cambridge World History of Slavery vol. 4, 2017(https://eprints.whiterose.ac.uk/id/eprint/124853/1/The_Emancipaton_of_Sefs_in_Europe_.pdf)
+- id: eu-world-wars-trench-life
+  unit: region
+  era: 세계 대전 시기
+  from: 1914
+  to: 1918
+  topic: 의식주
+  title: 서부 전선 참호의 병사들
+  text: 1915년부터 양쪽이 독가스를 써 폐·눈·피부를 태웠고, 같은 해 한 공격은 1000야드를 얻는 데 1만 3천 명이 숨졌다. 머리 위로 포탄이 날아다니는 진흙 속에서 병사들은 참호족과 쥐·이에 시달렸으나, 1914년 크리스마스에는 비공식 휴전이 있었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Trench warfare(https://en.wikipedia.org/wiki/Trench_warfare)
+    - 위키백과(영어), Christmas truce(https://en.wikipedia.org/wiki/Christmas_truce)
+    - "Brooks, 『Western Civilization: A Concise History III』 7.4절 The Evolution of the War, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/07%3A_World_War_I/7.04%3A_The_Evolution_of_the_War)"
+- id: eu-world-wars-weimar-hyperinflation
+  unit: country
+  entity: weimar-republic
+  modern:
+    - 독일
+  era: 바이마르 공화국
+  from: 1921
+  to: 1924
+  topic: 생업·경제
+  title: 손수레에 실은 돈과 사라진 저축
+  text: 1923년 독일이 배상금을 못 내 프랑스가 루르 공업 지대를 점령하는 동안, 평생 모은 저축은 한 해 사이에 휴지가 되었다. 1923년 말 달러당 마르크는 수십억~수조에 이르러 임금을 점심시간에 손수레 가득 받아도 오후엔 물가가 올라 있었고, 1924년 미국 은행 주도의 긴급 협상으로 새 안정 화폐가 나오며 진정되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Hyperinflation in the Weimar Republic(https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic)
+    - "Brooks, 『Western Civilization: A Concise History III』 9.4절 The Weimar Republic, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/09%3A_Fascism/9.04%3A_The_Weimar_Republic)"
+- id: eu-world-wars-depression-trade-collapse
+  unit: region
+  era: 세계 대전 시기
+  from: 1929
+  to: 1939
+  topic: 생업·경제
+  title: 대공황, 무너진 무역과 일자리
+  text: 미국 관세에 항의가 이어지는 가운데 미국의 수출입이 크게 줄었고, 독일에서는 실업률이 정점에 30퍼센트 가까이 올랐다. 1929년 10월 24일 미국 주가가 폭락한 뒤 은행이 유럽 대출을 회수하자 기업이 문을 닫고 실업이 치솟았으며, 정부가 긴축으로 사회 지출을 줄이는 동안 대공황은 1939년까지 이어졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Great Depression in Germany(https://en.wikipedia.org/wiki/Great_Depression_in_Germany)
+    - 위키백과(영어), Smoot–Hawley Tariff Act(https://en.wikipedia.org/wiki/Smoot%E2%80%93Hawley_Tariff_Act)
+    - "Brooks, 『Western Civilization: A Concise History III』 8.5절 The Great Depression, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/08%3A_The_Early_Twentieth_Century/8.05%3A_The_Great_Depression)"
+- id: eu-world-wars-collectivization-famine
+  unit: country
+  entity: soviet-union
+  modern:
+    - 러시아
+    - 우크라이나
+  era: 스탈린 시기
+  from: 1928
+  to: 1939
+  topic: 생업·경제
+  title: 집단농장과 기근
+  text: 집단농장이 들어선 뒤 소련 가축 수는 크게 줄어 1950년대 말에야 1928년 수준에 접근했고, 1932~1933년 겨울 우크라이나에서는 농민이 굶어 죽었다. 쿨라크로 몰린 농민은 추방·수용소행 위협을 받았지만, 오 개년 계획과 함께 소련은 전쟁 직전 미국·독일 다음의 산업 대국이 되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Collectivization in the Soviet Union(https://en.wikipedia.org/wiki/Collectivization_in_the_Soviet_Union)
+    - 위키백과(영어), Soviet famine of 1930–1933(https://en.wikipedia.org/wiki/Soviet_famine_of_1930%E2%80%931933)
+    - "Brooks, 『Western Civilization: A Concise History III』 12.2절 Stalinism, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/12%3A_The_Soviet_Union_and_the_Cold_War/12.02%3A_Stalinism)"
+- id: eu-world-wars-nazi-youth-schooling
+  unit: country
+  entity: nazi-germany
+  modern:
+    - 독일
+  era: 나치 독일
+  from: 1933
+  to: 1945
+  topic: 신분·가족
+  title: 히틀러 청소년단과 소녀 교육
+  text: 나치는 거의 모든 사회 집단에 선전과 가입 단체를 따로 두었고, 아이들도 예외가 아니었다. 소년은 준군사 소년단인 히틀러 청소년단에 등록되었고, 청소년단은 나치 지도자와 군 장교 후보를 기르는 학교와 군단도 운영했다. 소녀는 독일 소녀 동맹에서 장래 어머니·가정부로 훈련받았으며, 1933년 소녀 교육 과정은 라틴어·과학 대신 독일어와 가사 교육으로 바뀌어 대학 진학을 막는 방향이었다. 1933년 5월 10일 전후에는 전국에서 책을 불태웠다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Hitler Youth(https://en.wikipedia.org/wiki/Hitler_Youth)
+    - 위키백과(영어), Nazi book burnings(https://en.wikipedia.org/wiki/Nazi_book_burnings)
+    - 위키백과(영어), Women in Nazi Germany(https://en.wikipedia.org/wiki/Women_in_Nazi_Germany)
+    - "Brooks, 『Western Civilization: A Concise History III』 9.5절 The Nazis, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/09%3A_Fascism/9.05%3A_The_Nazis)"
+- id: eu-world-wars-nazi-work-and-autobahn
+  unit: country
+  entity: nazi-germany
+  modern:
+    - 독일
+  era: 나치 독일
+  from: 1933
+  to: 1939
+  topic: 생업·경제
+  title: 대규모 공공 사업과 통제된 노동
+  text: 1935년 베르사유 조약을 공개 파기하며 재무장이 이어지는 동안 노동자들은 노동 수첩에 묶여 직장을 옮기기 어려워졌다. 나치 정부는 빚을 끌어다 대규모 공공 사업을 벌였으나 식량·소비재 부족은 남았고, 기존 노조는 해산되어 나치 통제 노동전선으로 대체되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Economy of Nazi Germany(https://en.wikipedia.org/wiki/Economy_of_Nazi_Germany)
+    - "Brooks, 『Western Civilization: A Concise History III』 9.5절 The Nazis, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/09%3A_Fascism/9.05%3A_The_Nazis)"
+- id: eu-world-wars-nazi-nuremberg-exclusion
+  unit: country
+  entity: nazi-germany
+  modern:
+    - 독일
+  era: 나치 독일
+  from: 1933
+  to: 1939
+  topic: 신분·가족
+  title: 뉘른베르크 법과 유대인의 배제
+  text: 혈통 보호법은 조부모 수로 유대인을 규정하고 유대인 가정이 젊은 독일 여성을 고용하지 못하게 했으며, 1933년부터 이미 장애인·혼혈인의 강제 불임이 시작되었다. 1935년 뉘른베르크 법이 시민권을 빼앗은 뒤 '수정의 밤'에는 남성들이 수용소에 감금되었고, 영국은 부모 없는 유대인 아동을 받아들였다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Nuremberg Laws(https://en.wikipedia.org/wiki/Nuremberg_Laws)
+    - 위키백과(영어), Kristallnacht(https://en.wikipedia.org/wiki/Kristallnacht)
+    - 위키백과(영어), Kindertransport(https://en.wikipedia.org/wiki/Kindertransport)
+    - "Brooks, 『Western Civilization: A Concise History III』 9.5절 The Nazis, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Western_Civilization_1e_-_A_Concise_History_III_(Brooks)/09%3A_Fascism/9.05%3A_The_Nazis)"
+- id: eu-uk-welfare-state-insurance
+  unit: country
+  entity: uk
+  modern:
+    - 영국
+  era: 복지 국가 시대
+  from: 1945
+  to: 1970
+  topic: 신분·가족
+  title: 요람에서 무덤까지의 사회 보험
+  text: 베버리지 보고서는 발표 첫 1년에 전체판 약 25만 6천 부가 팔렸고, 1950년대 말 서유럽 가계 소득의 37%는 주택·식품 보조, 의료, 교육 같은 정부 지원이었다. 베버리지는 자산 조사형 급여에 반대했으며, 1946년 국민보험법은 기혼 여성을 뺀 일하는 연령 사람들에게 기여금을 거두었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Beveridge Report(https://en.wikipedia.org/wiki/Beveridge_Report)
+    - 위키백과(영어), National Insurance Act 1946(https://en.wikipedia.org/wiki/National_Insurance_Act_1946)
+    - "영국 정부 ‘History of government’ 블로그, ‘The founding of the NHS: 75 years on’(https://history.blog.gov.uk/2023/07/13/the-founding-of-the-nhs-75-years-on/)"
+    - 미주리 아카데미(Mizzou Academy), 『AP European History』 24.2 Social Democracy(https://socialsci.libretexts.org/Courses/Mizzou_Academy/AP_European_History/24%3A_Postwar_Society/24.02%3A_Social_Democracy)
+- id: eu-uk-nhs-new-towns-schooling
+  unit: country
+  entity: uk
+  modern:
+    - 영국
+  era: 복지 국가 시대
+  from: 1944
+  to: 1960
+  topic: 의식주
+  title: 무상 의료, 신도시, 학교
+  text: 1944년 교육법(버틀러 법)은 국립 중등학교 수업료를 없애고 지방 당국에 학교 급식·우유 제공 의무를 지웠으며, 신도시법은 개발공사가 폭격 피해·열악 주거 주민을 옮길 신도시를 만들게 했다. 출범 전 의사 단체가 거세게 저항했으나 지정일에는 주민 4분의 3이 등록했고, 자발 병원 1143곳과 지방 병원 1545곳이 NHS로 넘어왔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), National Health Service Act 1946(https://en.wikipedia.org/wiki/National_Health_Service_Act_1946)
+    - 위키백과(영어), National Health Service(https://en.wikipedia.org/wiki/National_Health_Service)
+    - 위키백과(영어), New towns in the United Kingdom(https://en.wikipedia.org/wiki/New_towns_in_the_United_Kingdom)
+    - 위키백과(영어), Education Act 1944(https://en.wikipedia.org/wiki/Education_Act_1944)
+    - "영국 정부 ‘History of government’ 블로그, ‘The founding of the NHS: 75 years on’(https://history.blog.gov.uk/2023/07/13/the-founding-of-the-nhs-75-years-on/)"
+- id: eu-czechoslovakia-faith-under-party-rule
+  unit: country
+  entity: czechoslovakia
+  modern:
+    - 체코
+    - 슬로바키아
+  era: 사회주의 시기
+  from: 1948
+  to: 1991
+  topic: 신앙·풍습
+  title: 약해진 가톨릭과 슬로바키아의 신앙
+  text: 공산 정권이 장악했을 때 시민 3명 중 2명이 가톨릭이었으나, 1950년대 재판에서 종교인 6,000명 넘게 평균 5년 넘는 징역을 받았다. 1948~68년 사제 수는 절반으로 줄고 남은 사제의 절반은 60세 넘었으며, 1986년 중반에는 주교직 13곳 중 9곳이 비었다. 1960년대 북모라비아 조사는 무신론 30%·신자 30%·미정 40%였던 반면 슬로바키아는 무신론이 14%에 그쳤다. 신앙이 전통적으로 강한 슬로바키아에서는 성 메토디우스 사후 1,100주년 행사에 순례자 10만 명 넘게 모였고 그 3분의 2가 청년이었다.
+  heritage: []
+  sources:
+    - "미 의회도서관 Country Studies, Czechoslovakia: A Country Study, 'Religion'(https://tile.loc.gov/storage-services/master/frd/frdcstdy/cz/czechoslovakiaco00gawd/czechoslovakiaco00gawd_djvu.txt)"
+    - Pew Research Center, Religious Belief and National Belonging in Central and Eastern Europe(https://www.pewresearch.org/religion/2017/05/10/religious-belief-and-national-belonging-in-central-and-eastern-europe/)

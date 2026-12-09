@@ -756,3 +756,1076 @@
   sources:
     - 위키백과(영어), Nazca culture(https://en.wikipedia.org/wiki/Nazca_culture)
     - Sakai 외, AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs and sheds light on their purpose (PNAS 2024, PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/)
+- id: la-teotihuacan-apartment-compounds
+  unit: country
+  entity: teotihuacan
+  modern:
+    - 멕시코
+  era: 고전기
+  from: 150
+  to: 650
+  topic: 의식주
+  title: 테오티우아칸의 아파트형 주거 단지
+  text: 기원후 100년경 6만 명이던 테오티우아칸의 인구는 550년경 10만~12만 5천 명 안팎까지 늘었고, 도시는 20㎢를 넘게 뻗었다. 시장과 행정 구역 곁에서 고위층, 중급 엘리트, 노동층은 신분에 따라 서로 다른 단지에 살았다. 벽화 제작은 450~650년에 절정에 올랐다.
+  heritage:
+    - wh-414
+  sources:
+    - 위키백과(영어), Teotihuacan(https://en.wikipedia.org/wiki/Teotihuacan)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.6 The Maya(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-teotihuacan-sacred-city-decline
+  unit: country
+  entity: teotihuacan
+  modern:
+    - 멕시코
+  era: 고전기
+  from: 200
+  to: 750
+  topic: 신앙·풍습
+  title: 죽은 자의 길의 신전 도시와 쇠퇴
+  text: 죽은 자의 길 양끝에는 달의 피라미드와 깃털 달린 뱀 신전이 있는 시우다델라가 섰고, 길가의 해의 피라미드는 신성한 동굴 위에 지어져 창조 신화와 이어졌다고 본다. 건물을 새로 짓거나 넓힐 때는 주로 포로 전사로 보이는 이를 바쳤다. 250~350년 사이 정치 중심이 죽은 자의 길 단지로 옮겨 갔고, 이후 공공 건물의 절반가량과 신전·궁전이 지배층 건물 위주로 불타 헐렸다. 535~536년 기후 이변에 따른 가뭄으로 6세기 어린 유골에 영양 부족 흔적이 늘었고, 도시는 이전 인구를 회복하지 못했다.
+  heritage:
+    - wh-414
+  sources:
+    - 위키백과(영어), Teotihuacan(https://en.wikipedia.org/wiki/Teotihuacan)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.6 The Maya(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-maya-classic-city-states
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+    - 온두라스
+  era: 고전기
+  from: 250
+  to: 900
+  topic: 신분·가족
+  title: 고전기 마야의 도시국가와 신성한 왕
+  text: 여왕은 왕조가 끊길 때만 왕위를 이었고, 378년 테오티우아칸은 티칼 등에 개입해 왕을 갈아치우고 새 왕조를 세웠다. 마야는 같은 문화와 언어계통을 나누되 단일 통치자는 없었고, 750년경 인구는 티칼 8만, 칼라크물 5만이었다.
+  heritage:
+    - wh-64
+    - wh-1061
+  sources:
+    - 위키백과(영어), Maya civilization(https://en.wikipedia.org/wiki/Maya_civilization)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.6 The Maya(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-maya-classic-farming-landscape
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+    - 온두라스
+  era: 고전기
+  from: 400
+  to: 850
+  topic: 생업·경제
+  title: 화전과 다듬은 땅, 마야의 농사
+  text: 마야 평민은 지배층이 쓸 면화와 카카오를 키우면서 옥수수·콩·호박 같은 제 먹을거리도 함께 길렀다. 예전에는 화전이 식량 대부분을 댄다고 보았으나, 돋움 밭·계단밭·집약 텃밭·산림 정원과 휴경 관리도 중요했다고 본다. 후기 고전기에 이르면 물 관리 시설과 깎은 능선, 계단식 비탈로 땅이 거의 통째로 가공되었고 돋움 밭과 수로는 항공사진에도 보인다. 9세기 초 장기 가뭄이 닥치자 인구가 빽빽하던 도시와 농촌이 함께 흔들렸다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Maya civilization(https://en.wikipedia.org/wiki/Maya_civilization)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.6 The Maya(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-maya-writing-calendar
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+    - 온두라스
+  era: 고전기
+  from: 250
+  to: 900
+  topic: 신앙·풍습
+  title: 마야의 문자와 달력
+  text: 마야 사람들은 단어와 음절을 함께 적는 로고음절 문자를 썼고, 마야로 확인되는 가장 이른 명문은 기원전 3세기 것이다. 필경사는 대개 사제 계층이었으나 미술에는 여성 필경사도 나오며, 수는 점(1)과 막대(5)로 적고 영(0)도 썼다. 260일 촐킨과 365일 하압이 맞물려 52년(18,980일)마다 같은 날이 돌아왔고, 시간을 되풀이로 보아 날마다 과거의 길흉이 붙었으며 달력 사제는 통치자에게 유리하게 역사를 고쳐 쓰기도 했다. 순환이 한 평생 만에 돌아오므로 정확한 연대는 날수를 세는 장기력으로 따로 적었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Maya script(https://en.wikipedia.org/wiki/Maya_script)
+    - 위키백과(영어), Maya calendar(https://en.wikipedia.org/wiki/Maya_calendar)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.6 The Maya(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-maya-royal-women-waka
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+    - 온두라스
+  era: 고전기
+  from: 500
+  to: 800
+  topic: 신분·가족
+  title: 마야 왕가의 여성과 혼인 동맹
+  text: 칼라크물(칸 왕조) 출신 공주 카벨은 와카의 왕 키니치 바흘람 2세와 혼인해 두 나라의 군사 동맹을 맺었고, 672~692년 적어도 20년을 함께 다스리며 와카의 군사 총독을 맡았다고 전한다. 692년에 새긴 와카 석비 34는 홀과 방패를 쥔 그를 남편의 초상 옆에 세웠고, 발굴 책임자 프라이델은 '칼로움테'(최고 전사) 칭호 때문에 카벨이 남편보다 높은 권위를 가졌다고 설명한다. 2012년 발굴단은 설화석고 단지의 글리프 등을 근거로 한 무덤을 그의 것으로 보았으나 확정은 아니다. 와카는 칼라크물과 동맹했다가 743년 티칼에 패해 속국이 되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), El Perú (Maya site)(https://en.wikipedia.org/wiki/El_Per%C3%BA_(Maya_site))
+    - 워싱턴대학교 세인트루이스 뉴스룸, Tomb of Maya queen K’abel discovered in Guatemala(https://source.washu.edu/2012/10/tomb-of-maya-queen-kabel-discovered-in-guatemala/)
+    - 클리블랜드 미술관 공개 소장 자료, Front Face of a Stela (1967.29)(https://www.clevelandart.org/art/1967.29)
+- id: la-maya-collapse-debate
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+    - 온두라스
+  era: 고전기
+  from: 750
+  to: 950
+  topic: 생업·경제
+  title: 마야 남부 저지의 쇠퇴와 그 원인 논쟁
+  text: 9세기 중부 마야 지역에서는 도시가 버려지고 왕조가 끝났으며, 정착지 인구 손실이 85%에 가까운 곳에서는 버려진 밭을 숲이 되찾았다. 원인으로는 전쟁 격화와 과잉 인구에 따른 환경 악화, 가뭄이 함께 꼽혀 통설이 없고, 종말 고전기에는 북부의 욱스말 활동이 늘었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Maya civilization(https://en.wikipedia.org/wiki/Maya_civilization)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.6 The Maya(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-moche-irrigation-hierarchy
+  unit: country
+  entity: moche-culture
+  modern:
+    - 페루
+  era: 고전기
+  from: 100
+  to: 600
+  topic: 생업·경제
+  title: 모체의 관개 농사와 위계 사회
+  text: 와카 델 솔은 왕의 거처로 추정되는 벽돌 1억 4,300만 장 넘는 건물이었고 와카 델 라 루나는 예배 장소였으며, 치카마 계곡의 길이 120km 수로는 지금도 쓰인다. 평민은 단층 어도비 집에서 금속·베 짜기 기술을 지녔고, 수도 밖 주민은 라마로 친차 제도의 구아노를 날라 비료로 썼다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Moche culture(https://en.wikipedia.org/wiki/Moche_culture)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+- id: la-wari-cerro-baul-chicha
+  unit: country
+  entity: wari
+  modern:
+    - 페루
+  era: 고전기
+  from: 600
+  to: 1000
+  topic: 신분·가족
+  title: 와리 식민지 세로 바울의 치차 양조와 여성
+  text: 세로 바울은 와리가 600년 직전 수도에서 600km 남쪽 모케과 계곡 산꼭대기에 세운 변경 식민지로, 1,000명 넘는 사람이 네 세기 동안 살며 티와나쿠와 맞닿았다. 이곳 양조장의 큰 발효통 12개(통당 최대 150리터)로는 치차를 한 번에 약 1,800리터 빚을 수 있었고, 엘리트 여성의 튀푸 숄 핀이 많이 나와 그들이 생산에 큰 몫을 했음을 알려 준다. 와리는 연회·세금·분배·종교 의식으로 주변 집단을 끌어들이며 맥주를 함께 마시는 일을 통치 수단으로 삼았다. 식민지의 마지막은 양조와 음주, 연회, 그릇 깨기, 건물 불태우기 의식이었다.
+  heritage: []
+  sources:
+    - "Moseley 외, 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baúl, Peru', 『PNAS』 102(48), 2005 (https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/)"
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+    - 위키백과(영어), Wari Empire(https://en.wikipedia.org/wiki/Wari_Empire)
+- id: la-wari-terraces-administrative-centers
+  unit: country
+  entity: wari
+  modern:
+    - 페루
+  era: 고전기
+  from: 550
+  to: 800
+  topic: 생업·경제
+  title: 와리의 관개 수로와 계단밭
+  text: 와리는 지역 관개와 노동 체계를 조율해 중앙집권 국가를 세웠고, 700년경 수도 인구는 25,000명, 영향권은 도로망으로 이은 700km 폭이었다. 600년 직전 모케과 계곡 산지를 차지한 뒤 해발 2,600m 토라타강에서 약 20km 등고선 수로를 끌어 개간했는데, 수로는 최대 초당 400리터로 324ha를 적셔 약 2,000명을 먹였고 세로 메히아 비탈 계단밭에 물을 댔다. 평민은 석축을 두른 언덕 계단에, 엘리트는 산정 안뜰 단지에 살았으며 피킬랴크타에도 수로와 계단을 지었다. 새로 얻은 땅은 현지 지도자가 따르기만 하면 계속 다스리게 했다.
+  heritage: []
+  sources:
+    - "Moseley 외, 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baúl, Peru', 『PNAS』 102(48), 2005 (https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/)"
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+    - 위키백과(영어), Wari Empire(https://en.wikipedia.org/wiki/Wari_Empire)
+- id: la-colonial-cities-institutions
+  unit: region
+  era: 식민 전기
+  from: 1535
+  to: 1700
+  topic: 의식주
+  title: 광장과 시의회가 있는 식민 도시
+  text: 에스파냐식 식민 도시는 중앙 광장(플라사 마요르)에서 곧은 길이 뻗고 광장 둘레에 카빌도와 관청·성당·엘리트의 집이 모였다. 원주민 도시가 있던 곳에는 같은 자리에 새 도시를 세우고 원주민 신전터에 성당을 짓는 일이 잦았으며, 옛 도시국가의 귀족이 카빌도 관직을 맡게 했다. 시 의회인 카빌도는 1심 재판관인 알칼데 오르디나리오와 재판 기능 없는 레히도르로 이루어졌고, 1507년 에스파뇰라 도시들은 이들을 스스로 뽑을 권리를 얻었다. 브라질 도시의 카마라 무니시팔은 지주·상인·노예 상인 같은 유력자가 맡아 상업과 공공 기반 시설, 장인, 감옥을 규제했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Cabildo (council)(https://en.wikipedia.org/wiki/Cabildo_(council))
+    - 위키백과(영어), Spanish colonization of the Americas(https://en.wikipedia.org/wiki/Spanish_colonization_of_the_Americas)
+    - Rabinovich 외, La ciudad en la historia de América Latina, Palabras propias, LibreTexts(https://human.libretexts.org/Bookshelves/Languages/Spanish/Palabras_propias_(Rabinovich_et_al.)/01:_Modulos_con_enfoque_en_Latinoamerica/1.02:_La_ciudad_en_la_historia_de_America_Latina)
+    - The Audiencia in the Spanish Colonies as Illustrated by the Audiencia of Manila, Project Gutenberg(https://www.gutenberg.org/files/41443/41443-h/41443-h.htm)
+- id: la-new-spain-silver-workforce
+  unit: country
+  entity: new-spain-viceroyalty
+  modern:
+    - 멕시코
+  era: 식민 전기
+  from: 1550
+  to: 1700
+  topic: 생업·경제
+  title: 누에바에스파냐 은광의 일꾼들
+  text: 누에바에스파냐의 은 대광맥은 원주민 밀집 지대 밖 북부(사카테카스·과나후아토)에서 발견되어 일꾼을 먼 곳에서 데려와야 했다. 광산은 왕실이 아닌 민간 모험가들이 운영했고 광석은 노새로 빻아 광산 아시엔다에서 수은 아말감(파티오 공법)으로 정제했으며, 일손은 원주민과 아프리카인 노예였고 징발 노동(레파르티미엔토)은 인구가 줄며 임금 노동으로 바뀌었다. 왕실이 독점한 수은은 멕시코는 에스파냐 알마덴 것을, 페루는 우앙카벨리카 것을 썼는데 신경독이라 사람과 노새를 해쳤다. 안데스에서는 톨레도가 미타를 되살려 지역 인구의 7분의 1 이하를 반년씩 일하게 하고 하루 2~4실링을 주도록 정했다.
+  heritage:
+    - wh-482
+  sources:
+    - 위키백과(영어), Spanish colonization of the Americas(https://en.wikipedia.org/wiki/Spanish_colonization_of_the_Americas)
+    - 위키백과(영어), Repartimiento(https://en.wikipedia.org/wiki/Repartimiento)
+    - 위키백과(영어), Potosí(https://en.wikipedia.org/wiki/Potos%C3%AD)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+    - Yepes, Brief Hispanic Cultural History, 2.2 The Colonial Era in Spanish America, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Languages/Spanish/History_and_Culture_Bookshelf/Brief_Hispanic_Cultural_History_(Yepes)/02:_XVI-XVII_Centuries/2.02:_The_Colonial_Era_in_Spanish_America)
+- id: la-new-spain-pueblos-de-indios
+  unit: country
+  entity: new-spain-viceroyalty
+  modern:
+    - 멕시코
+  era: 식민 전기
+  from: 1521
+  to: 1700
+  topic: 신분·가족
+  title: 원주민 마을과 자체 의회
+  text: 에스파냐는 원주민 도시국가를 에스파냐식 읍으로 바꾸고 원주민 귀족에게 읍 의회(카빌도) 관직을 맡겼으나, 실권은 왕실 관리가 쥐어 민주적 의회와는 거리가 멀었다. 읍 밖 원주민 마을은 카시케가 전통 관습대로 다스렸고 그 직위는 세습되기도 했으며, 왕실은 소송에서 원주민을 대변할 '원주민 보호관'을 두었다. 원주민 남자(15~50세)는 해마다 평균 4실링쯤을 공물로 냈고 그 4분의 3은 왕실이나 엔코멘데로에게 갔다. 엔코미엔다·레파르티미엔토를 피해 푸에블로를 떠난 이는 땅과 공동체를 잃고 임금 노동자나 계약 노동자가 되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Spanish colonization of the Americas(https://en.wikipedia.org/wiki/Spanish_colonization_of_the_Americas)
+    - 위키백과(영어), Repartimiento(https://en.wikipedia.org/wiki/Repartimiento)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+    - Locks 외, United States History to 1877, 3.3 Control - Iberian Nations Manage their New World Territories, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/History/National_History/United_States_History_to_1877_(Locks_et_al.)/03%3A_Initial_Contact_and_Conquest/3.03%3A_Control-_Iberian_Nations_Manage_their_New_World_Territories)
+- id: la-brazil-enslaved-africans
+  unit: country
+  entity: portuguese-brazil
+  modern:
+    - 브라질
+  era: 식민 전기
+  from: 1580
+  to: 1700
+  topic: 신분·가족
+  title: 브라질 설탕 농장의 아프리카인 노예
+  text: 제당 농장(엔제뉴) 한 곳에는 흑인 노예 50~100명이 일해 한 곳이 작은 마을만 했다. 바이아 제당 지대는 몇 해 일을 시켜 죽이고 새 노예로 바꾸는 쪽이 싸게 먹힐 만큼 가혹했으나, 매니옥 재배지는 조건이 덜 나빴고 광산 지역에서는 숙련 노예가 값져 이익을 내놓는 한 이동이 비교적 자유로웠다. 처음엔 원주민을 부렸지만 사냥 중 낙오와 사망이 많아 붙잡힌 이가 절반만 도착하기도 했고, 농경 경험이 있고 구대륙 질병에 덜 약한 서아프리카인을 들이는 쪽으로 옮겨 갔다. 브라질이 받은 아프리카인은 대서양 노예무역의 약 3분의 1에서 절반 가까이로 추정이 갈린다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Colonial Brazil(https://en.wikipedia.org/wiki/Colonial_Brazil)
+    - 위키백과(영어), Atlantic slave trade(https://en.wikipedia.org/wiki/Atlantic_slave_trade)
+    - The Conversation, Transatlantic slave trade was not entirely 'triangular'(https://theconversation.com/transatlantic-slave-trade-was-not-entirely-triangular-countries-in-the-americas-sent-ships-out-too-97115)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+- id: la-spanish-america-bourbon-reforms-taxes
+  unit: area
+  modern:
+    - 멕시코
+    - 과테말라
+    - 페루
+    - 콜롬비아
+    - 베네수엘라
+    - 쿠바
+    - 아르헨티나
+    - 칠레
+  area: 스페인령 아메리카(멕시코·중미·안데스·카리브·라플라타)
+  era: 식민 후기
+  from: 1700
+  to: 1808
+  topic: 생업·경제
+  title: 부르봉 개혁과 무거워진 세금
+  text: 7년 전쟁 패배 뒤 카를로스 3세는 식민지 자원 개발과 증세, 새 항구, 전매를 밀어붙였고 크리오요는 세금이 늘고 관직 참여가 줄었다고 느꼈다. 코레히도르를 인텐던트로 바꾸고 세금 청부제를 없애 직접 징수로 돌리자 세율은 높아지고 협상은 불가능해졌으며, 이 과중한 세금과 노역이 1780년 투팍 아마루 봉기의 배경이 되었다. 1778년 무역 규정은 카디스의 독점을 풀어 입항지를 에스파냐 항구 9곳과 식민지 항구 24곳으로 넓히고 금·은 수입 관세도 낮췄다. 부에노스아이레스의 가죽 수출은 연 15만 장에서 70만~80만 장으로 늘었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Bourbon Reforms(https://en.wikipedia.org/wiki/Bourbon_Reforms)
+    - 위키백과(영어), Túpac Amaru II(https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+    - Yepes, Brief Hispanic Cultural History, 3.3 The 18th Century in Latin America, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Languages/Spanish/History_and_Culture_Bookshelf/Brief_Hispanic_Cultural_History_(Yepes)/03:_18th_Century/3.03:_The_18th_Century_in_Latin_America)
+- id: la-peru-tupac-amaru-ii-rebellion
+  unit: country
+  entity: peru-viceroyalty
+  modern:
+    - 페루
+    - 볼리비아
+  era: 식민 후기
+  from: 1780
+  to: 1783
+  topic: 신분·가족
+  title: 투팍 아마루 2세 봉기
+  text: 쿠스코주 틴타의 쿠라카 호세 가브리엘 콘도르칸키는 마지막 잉카 투팍 아마루의 후손을 자처하며 투팍 아마루 2세를 이름으로 삼았고, 1780년 틴타 지방관 아리아가를 잡아 처형하며 봉기를 일으켰다. 처음엔 왕의 이름으로 미타·레파르토·오브라헤 폐지를 요구했고 잉카 제국 부활 구상도 있었다고 하나 학자마다 해석이 갈린다. 아내 미카엘라 바스티다스도 지휘관으로 활약했으며 원주민 6만 명 규모라 전하는 군대는 산가라라에서 에스파냐·원주민 충성군을 무찔렀지만 병사 통제는 어려웠다. 1781년 그는 쿠스코 아르마스 광장에서 가족·측근과 처형되었고, 따로 군을 이끈 아이마라의 투팍 카타리도 그해 잡혔다.
+  heritage:
+    - wh-273
+  sources:
+    - 위키백과(영어), Túpac Amaru II(https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II)
+    - Yepes, Brief Hispanic Cultural History, 3.3 The 18th Century in Latin America, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Languages/Spanish/History_and_Culture_Bookshelf/Brief_Hispanic_Cultural_History_(Yepes)/03:_18th_Century/3.03:_The_18th_Century_in_Latin_America)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+- id: la-spanish-america-castas-creoles
+  unit: area
+  modern:
+    - 멕시코
+    - 페루
+    - 콜롬비아
+    - 아르헨티나
+  area: 스페인령 아메리카(부왕령 전역)
+  era: 식민 후기
+  from: 1700
+  to: 1810
+  topic: 신분·가족
+  title: 카스타와 크리오요의 신분 사회
+  text: 식민 사회는 에스파냐 본토에서 온 차페톤, 식민지 태생 크리오요, 혼혈, 흑인, 원주민 차례로 층이 졌고, 관직은 본토 출신이 독점하며 구기독교도 혈통 증명을 요구했다. 에스파냐인과 메스티소는 공물이 면제되고 사제 서품도 받을 수 있었지만 자유 흑인·원주민·혼혈 카스타는 공물을 내고 사제직에서 배제되었다. 크리오요는 대토지와 재산이 있어도 부르봉 왕실이 반도 출신을 우대해 고등법원과 주요 관직·상업 자리에서 밀려나 불만을 품었다. 18세기에 유행한 카스타 그림은 부모의 인종에 따른 위계를 그렸으나, 실제 사회는 훨씬 유동적이었고 카스타 제도 자체도 학계에서 논쟁 중이다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Casta(https://en.wikipedia.org/wiki/Casta)
+    - 위키백과(영어), Bourbon Reforms(https://en.wikipedia.org/wiki/Bourbon_Reforms)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+    - Yepes, Brief Hispanic Cultural History, 3.3 The 18th Century in Latin America, Humanities LibreTexts(https://human.libretexts.org/Bookshelves/Languages/Spanish/History_and_Culture_Bookshelf/Brief_Hispanic_Cultural_History_(Yepes)/03:_18th_Century/3.03:_The_18th_Century_in_Latin_America)
+- id: la-new-spain-mexico-city-baroque
+  unit: country
+  entity: new-spain-viceroyalty
+  modern:
+    - 멕시코
+  era: 식민 후기
+  from: 1700
+  to: 1810
+  topic: 의식주
+  title: 멕시코시티의 저택과 성당
+  text: 식민지 멕시코시티는 격자로 설계되어 소칼로 둘레에 교회·부왕궁·시의회 건물이 섰고, 아스테카 템플로 마요르를 허문 자리에 큰 광장과 새 교회를 앉혔다. 대성당은 1573년에 착공해 1813년에야 완공되었으며, 높이 약 25미터의 레예스 제단은 '황금 동굴'이라 불렸고 1718년 발바스가 추리게라 양식을 들여왔다. 18세기 부르봉 개혁기에는 은광 개발이 직업으로 올라서 광산주가 귀족 작위를 얻었고, 상류층은 집 안을 미술품·병풍·도자기로 꾸며 부를 드러냈다. 홍수를 막으려는 배수 사업(데사궤)에는 식민기 내내 수천 원주민이 강제로 동원되었다.
+  heritage:
+    - wh-412
+  sources:
+    - 위키백과(영어), Mexico City(https://en.wikipedia.org/wiki/Mexico_City)
+    - Palo Verde College Art History, 5.6 Mexican Baroque, Humanities LibreTexts(https://human.libretexts.org/Courses/Palo_Verde_College/Art_History%3A_Renaissance_to_Modern/05%3A_The_Effects_of_Colonization_(1700_CE__1800_CE)/5.06%3A_Mexican_Baroque_(Late_15th_century_-_1868))
+- id: la-atlantic-slave-trade-scale
+  unit: region
+  era: 식민 후기
+  from: 1700
+  to: 1825
+  topic: 생업·경제
+  title: 브라질과 카리브로 간 노예선
+  text: 1,000만 명이 넘는 아프리카인이 노예선에 실려 아메리카로 보내졌고 그중 상당수가 항해 중 숨졌다고 추정한다. 주요 노예무역국은 물량 순으로 포르투갈·영국·에스파냐·프랑스·네덜란드·미국·덴마크였다. 브라질은 아프리카인의 약 3분의 1에서 절반 가까이를 받았는데, 브라질 상인은 카샤사·담배·금을 아프리카에 가져가 사람과 맞바꾸었고 1630년대부터 본격 참여해 1830년에야 공식 포기했다. 생도맹그는 1780년대 말 이 무역의 큰 몫을 흡수했으며, 설탕 수요와 혹사·열악한 식사로 노예 인구가 자연 감소한 것이 무역 확대의 주 동력이었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Atlantic slave trade(https://en.wikipedia.org/wiki/Atlantic_slave_trade)
+    - 위키백과(영어), Saint-Domingue(https://en.wikipedia.org/wiki/Saint-Domingue)
+    - 위키백과(영어), Colonial Brazil(https://en.wikipedia.org/wiki/Colonial_Brazil)
+    - The Conversation, Transatlantic slave trade was not entirely 'triangular'(https://theconversation.com/transatlantic-slave-trade-was-not-entirely-triangular-countries-in-the-americas-sent-ships-out-too-97115)
+- id: la-caribbean-sugar-plantation-work
+  unit: region
+  era: 식민 후기
+  from: 1700
+  to: 1825
+  topic: 의식주
+  title: 사탕수수 농장의 노동과 식사
+  text: 사탕수수 농장의 노동은 사람을 소모하는 방식이었다. 제당 농장(엔제뉴) 한 곳에서 흑인 50~100명이 일했고, 바이아 제당 지대에서는 몇 해 일을 시켜 죽이고 새로 사들이는 쪽이 값쌌다. 네덜란드 지배기 총독 나사우는 들여온 흑인의 높은 사망률을 상한 음식과 고된 몸 고생 탓으로 보았고, 노예가 주인을 해치려다 실패하고 목숨을 끊는 일이 잦았다고 한다. 무거운 노동과 부실한 식사로 노예 인구가 자연 감소해 설탕 수요와 함께 노예무역이 팽창했고, 생도맹그는 18세기 설탕 생산량이 영국령 서인도제도 전체보다 많았으며 낮은 생산비로 유럽 시장에서 영국을 눌렀다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Atlantic slave trade(https://en.wikipedia.org/wiki/Atlantic_slave_trade)
+    - 위키백과(영어), Colonial Brazil(https://en.wikipedia.org/wiki/Colonial_Brazil)
+    - Robert Grant Watson, Spanish and Portuguese South America during the Colonial Period, Vol. 2(1884), Project Gutenberg(https://www.gutenberg.org/ebooks/52252)
+    - The Conversation, Transatlantic slave trade was not entirely 'triangular'(https://theconversation.com/transatlantic-slave-trade-was-not-entirely-triangular-countries-in-the-americas-sent-ships-out-too-97115)
+- id: la-saint-domingue-plantation-society
+  unit: country
+  entity: saint-domingue
+  modern:
+    - 아이티
+  era: 식민 후기
+  from: 1700
+  to: 1791
+  topic: 신분·가족
+  title: 생도맹그의 노예·백인·자유 유색인
+  text: 생도맹그는 프랑스 식민지 가운데 가장 크고 부유해 '앤틸리스의 진주'라 불렸고, 1780년대 세계 설탕의 상당 몫과 커피를 유럽에 댔다. 소수 백인 농장주 엘리트 아래 대다수가 노예였는데 1789년경 노예 40만 명 안팎, 자유 유색인 3만 명 안팎, 백인 3만~4만 5천 명 안팎으로 추정이 갈린다. 대농장은 그랑 블랑이, 소농장은 쁘띠 블랑과 유색인이 소유했고 유색인은 커피 농장을 많이 가져 커피 경제를 쥐었다. 도망 노예(마룬)는 농장 가장자리에 숨어 습격했고 부두 사제 프랑수아 마캉달은 마룬 집단을 묶어 반란을 이끈 적이 있었으며, 1789년 프랑스 혁명이 이 얽힌 갈등을 터뜨렸다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Saint-Domingue(https://en.wikipedia.org/wiki/Saint-Domingue)
+    - 위키백과(영어), Haitian Revolution(https://en.wikipedia.org/wiki/Haitian_Revolution)
+    - The Conversation, Haiti has suffered hugely over centuries but its revolution was stunningly innovative(https://theconversation.com/haiti-has-suffered-hugely-over-centuries-but-its-revolution-was-stunningly-innovative-183954)
+- id: la-saint-domingue-vodou-uprising
+  unit: country
+  entity: saint-domingue
+  modern:
+    - 아이티
+  era: 아이티 혁명기
+  from: 1791
+  to: 1804
+  topic: 신앙·풍습
+  title: 부두교 의식과 1791년 봉기
+  text: 1791년 여름 폭풍 속에서 비밀 부두 의식을 치른 뒤 노예들이 주인을 죽이며 봉기해 곧 북부 평원을 장악했다. 전승에 따르면 부두 사제 부크만과 세실 파티만이 보와 카이망 숲 의식에서 봉기 신호를 주었으나 세부는 학자마다 다르다. 노예 봉기에 이어 프랑스가 노예제 폐지를 선언해 1790년대 중반 모든 식민지에서 노예제를 금지한 첫 유럽 나라가 되었다. 데살린이 고나이브에서 독립을 선포하고 나라 이름을 아이티로 정했는데 시기는 1803년 12월 말~1804년 1월 1일 사이로 갈리며, 아이티는 노예 반란의 성공으로 세워진 라틴아메리카 최초의 독립국이자 첫 흑인 공화국이다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Haitian Revolution(https://en.wikipedia.org/wiki/Haitian_Revolution)
+    - 위키백과(영어), Saint-Domingue(https://en.wikipedia.org/wiki/Saint-Domingue)
+    - The Conversation, Haiti has suffered hugely over centuries but its revolution was stunningly innovative(https://theconversation.com/haiti-has-suffered-hugely-over-centuries-but-its-revolution-was-stunningly-innovative-183954)
+- id: la-haiti-after-revolution
+  unit: country
+  entity: haiti
+  modern:
+    - 아이티
+  era: 아이티 혁명기
+  from: 1804
+  to: 1825
+  topic: 신분·가족
+  title: 혁명 뒤 아이티의 배상금과 빈곤
+  text: 혁명은 노예제를 끝냈으나 강제 노동까지 없앤 것은 아니었고, 1825년 프랑스는 독립 승인 조건으로 1억 5천만 프랑 배상금을 요구했다. 1806년 데살린 사후 북부를 다스린 크리스토프는 국립 학교 체계를 세웠으나, 배상금을 갚느라 보이에 정부가 무거운 세금을 매기면서 학교·보건·기반 시설 투자가 오래 막혔다는 평가가 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Haitian Revolution(https://en.wikipedia.org/wiki/Haitian_Revolution)
+    - "The Conversation, When France extorted Haiti: the greatest heist in history(https://theconversation.com/when-france-extorted-haiti-the-greatest-heist-in-history-137949)"
+- id: la-peru-velasco-agrarian-reform
+  unit: country
+  entity: peru
+  modern:
+    - 페루
+  era: 현대
+  from: 1968
+  to: 1975
+  topic: 생업·경제
+  title: 벨라스코 군사 정부의 농지개혁
+  text: 벨라스코 개혁은 수백만 헥타르를 수용해 수십만 가구가 혜택을 봤으나, 1975년 모랄레스 베르무데스가 그를 몰아내고 기술자와 지원을 거둬 들이면서 1978년 중단되었다. 수용 농장은 쪼개지 않고 협동조합(CAP·SAIS)으로 묶었으며, 협동조합 땅 점거가 이어지는 가운데 1970년대 내내 거의 모든 작물의 전국 생산이 줄었다는 평가가 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Peruvian Agrarian Reform(https://en.wikipedia.org/wiki/Peruvian_Agrarian_Reform)
+    - Origins(Ohio State Univ.), Reforming Peruvian Agriculture Again(https://origins.osu.edu/read/reforming-peruvian-agriculture-again)
+- id: la-argentina-junta-disappeared-families
+  unit: country
+  entity: argentina
+  modern:
+    - 아르헨티나
+  era: 현대
+  from: 1976
+  to: 1983
+  topic: 신분·가족
+  title: 군사 정권기의 실종자와 어머니들
+  text: 1976년 3월 쿠데타로 비델라 등 군부가 정권을 잡아 '국가재조직과정'을 내걸자, 노조·정치 조직·학생 운동에 몸담은 젊은이와 사제·수녀가 주된 표적이 되었다. 비밀 수용소에서 총살하거나 라플라타 강과 남대서양에 던지는 '죽음의 비행'으로 1만 3천~3만 명이 사라졌다. 이듬해 4월 14명의 어머니가 5월 광장에 모였고, 집회가 금지되자 흰 두건을 쓰고 광장을 빙빙 돌며 걸었다. 1983년 국가 유전자 은행이 세워진 뒤 120명 넘는 손주가 신원을 되찾았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Dirty War(https://en.wikipedia.org/wiki/Dirty_War)
+    - 위키백과(영어), Mothers of Plaza de Mayo(https://en.wikipedia.org/wiki/Mothers_of_Plaza_de_Mayo)
+    - The Conversation, How government killings and kidnappings in Argentina drove mothers to resist and revolt - and eventually win(https://theconversation.com/how-government-killings-and-kidnappings-in-argentina-drove-mothers-to-resist-and-revolt-and-eventually-win-273440)
+- id: la-debt-crisis-lost-decade-households
+  unit: region
+  era: 현대
+  from: 1982
+  to: 1990
+  topic: 생업·경제
+  title: 외채 위기와 잃어버린 10년의 살림
+  text: 1975년 이후 불어난 외채는 1983년 무렵 역내 GDP의 큰 몫이 되었고, 1982년 8월 멕시코가 빚을 갚을 수 없다고 밝히면서 상업 은행의 대출이 멈췄다. IMF가 정부 지출 삭감을 요구한 가운데 기업은 문을 닫고 실업과 빈곤이 늘고 실질임금은 떨어졌다. 1983년에는 냄비를 두드리는 '카세롤라소'를 호소하는 전단이 돌았다. 라틴아메리카 사람들은 1980년대를 '잃어버린 10년'이라 불렀고, 1990년 멕시코가 부채 35퍼센트 감면을 얻은 뒤에야 성장이 돌아왔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Latin American debt crisis(https://en.wikipedia.org/wiki/Latin_American_debt_crisis)
+    - Carnegie Endowment, How Much Longer Will the Crisis Last?(https://carnegieendowment.org/europe/strategic-europe/2013/03/how-much-longer-will-the-crisis-last?lang=en&center=europe)
+- id: la-region-telenovela-popular-culture
+  unit: region
+  era: 현대
+  from: 1948
+  to: 2012
+  topic: 신앙·풍습
+  title: 텔레노벨라, 가정으로 들어온 연속극
+  text: 텔레노벨라는 19세기 연재소설과 라디오 노벨라가 텔레비전으로 옮겨 온 연속극이며, 한 이야기를 대개 1년 안쪽에 끝내도록 길이를 미리 정해 끝없이 이어지는 소프트오페라와 다르다. 가난한 여성이 부유한 남자를 만나 결혼이나 운명으로 신분이 오르는 신데렐라 이야기가 가장 사랑받았다. 쿠바 라디오극 『태어날 권리』(1948)가 첫 텔레노벨라 격으로 꼽히고, 콜롬비아의 『베티 라 페아』(1999)는 세계에서 리메이크된 첫 작품이 되었다. 한 비평은 이를 이 지역의 가장 중요한 문화 산업이라 부른다.
+  heritage: []
+  sources:
+    - 위키백과, Telenovela (https://en.wikipedia.org/wiki/Telenovela)
+    - 위키백과, Yo soy Betty, la fea (https://en.wikipedia.org/wiki/Yo_soy_Betty,_la_fea)
+    - 위키백과, El derecho de nacer (https://en.wikipedia.org/wiki/El_derecho_de_nacer)
+    - "하버드대 DRCLAS ReVista, First Take: Our Telenovela, Ourselves(https://revista.drclas.harvard.edu/first-take-our-telenovela-ourselves/)"
+- id: la-brazil-coffee-paraiba-slave-fazenda
+  unit: country
+  entity: brazil
+  modern:
+    - 브라질
+  era: 제2제정
+  from: 1840
+  to: 1888
+  topic: 생업·경제
+  title: 파라이바 계곡 커피 농장과 노예 노동
+  text: 1840~1851년 약 37만 2000명의 노예가 브라질로 들어왔지만, 커피 농장주는 노예보다 유럽 이민 노동을 선호해 폐지를 지지했다. 1860년대부터 영국 기술자들이 산투스에서 내륙으로 철도를 놓아 상파울루 내륙을 시장과 이었고, 땅이 지력을 잃으면 재배지는 삼림을 밀어내며 상파울루 쪽으로 남하했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Coffee production in Brazil(https://en.wikipedia.org/wiki/Coffee_production_in_Brazil)
+    - Brown University Library, Five Centuries of Change, '3.3 Coffee'(https://library.brown.edu/create/fivecenturiesofchange/?p=69)
+    - Brown University Library, Five Centuries of Change, '4.2 Slavery in the 19th Century'(https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-3/slavery-and-aboliton/)
+- id: la-brazil-abolition-1888-golden-law
+  unit: country
+  entity: brazil
+  modern:
+    - 브라질
+  era: 제2제정
+  from: 1870
+  to: 1890
+  topic: 신분·가족
+  title: 도망과 해방, 1888년 황금법
+  text: 아버지 페드루 2세가 유럽에 있는 동안 섭정 이사벨 공주가 황금법(법률 3353호)에 서명했고, 노예 소유 상류층의 분노는 1889년 왕정 붕괴의 직접 원인 가운데 하나로 꼽힌다. 해방 노예에게는 임금·땅·교육·일자리가 주어지지 않았고, 농장주들은 1886년 이민 촉진 협회를 세워 일손을 유럽 이민으로 채우려 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Lei Áurea(https://en.wikipedia.org/wiki/Lei_%C3%81urea)
+    - 위키백과(영어), Coffee production in Brazil(https://en.wikipedia.org/wiki/Coffee_production_in_Brazil)
+    - Brown University Library, Five Centuries of Change, '4.3 Abolition'(https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-4/abolition/)
+    - Brown University Library, Five Centuries of Change, '4.2 Slavery in the 19th Century'(https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-3/slavery-and-aboliton/)
+    - Brown University Library, Five Centuries of Change, '4.5 Immigration'(https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-4/immigration/)
+- id: la-brazil-colonato-immigrants-sao-paulo
+  unit: country
+  entity: brazil
+  modern:
+    - 브라질
+  era: 제1공화국
+  from: 1880
+  to: 1930
+  topic: 생업·경제
+  title: 상파울루 커피 농장의 이민 콜로노
+  text: 커피 호황은 이민자를 끌어들여 상파울루를 작은 도시에서 대공업 도시로 키웠다. 초기 농장 일꾼은 대부분 이탈리아 이민자였고 뱃삯은 정부가 보조했으며, 모집업자에게 사람 수대로 돈을 주던 방식이 비판받자 1895년까지 주 정부가 일을 넘겨받았다. 유럽 노동자를 다루기 어렵다고 본 지주들은 일본인에게 눈을 돌려, 1908년 가사토 마루호가 781명을 싣고 온 뒤 1941년까지 약 18만 9000명이 들어왔다. 그러나 5년 계약의 조건이 나빠 많은 이가 첫 해 안에 떠났다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Japanese Brazilians(https://en.wikipedia.org/wiki/Japanese_Brazilians)
+    - 위키백과(영어), Coffee production in Brazil(https://en.wikipedia.org/wiki/Coffee_production_in_Brazil)
+    - Brown University Library, Five Centuries of Change, '4.5 Immigration'(https://library.brown.edu/create/fivecenturiesofchange/chapters/chapter-4/immigration/)
+    - Brown University Library, Five Centuries of Change, '3.3 Coffee'(https://library.brown.edu/create/fivecenturiesofchange/?p=69)
+- id: la-argentina-gaucho-estancia-work
+  unit: country
+  entity: argentina
+  modern:
+    - 아르헨티나
+  era: 연방 시기와 국가 통합
+  from: 1820
+  to: 1890
+  topic: 생업·경제
+  title: 가우초의 일과 목장 사회의 변화
+  text: 가우초는 팜파에서 소를 치고 사냥하는 기마인으로, 18세기 스페인 기록에는 밀수꾼·소 도둑·무법자로 나오는 모욕어였다가 도시 제도에서 먼 곳의 자급과 개인주의를 상징하게 되었다. 부랑자 단속법은 농촌 노동자에게 고용 증명 서류를 지니게 하고 없으면 군복무를 시켰으며, 이들은 소 낙인 같은 일의 일손이자 인디언 전선과 내전의 병력이었다. 강제 징집과 가혹한 규율을 피해 에스탄시아의 임금 일꾼이 되는 길도 있었다. 1870년대 말 '사막 정복' 뒤 철조망이 팜파를 나누자 가우초는 외국인 농민과 이민에 밀려났다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Gaucho(https://en.wikipedia.org/wiki/Gaucho)
+    - 위키백과(영어), Estancia(https://en.wikipedia.org/wiki/Estancia)
+    - Civilización hispanoamericana, 5.4 Argentina desde su independencia(LibreTexts)(https://human.libretexts.org/Bookshelves/Languages/Spanish/Civilizacion_hispanoamericana/05:_Quinta_parte-_el_Cono_Sur/5.04:_Argentina_desde_su_independencia)
+    - Albert B. Martinez·Maurice Lewandowski, The Argentine in the Twentieth Century(Project Gutenberg)(https://www.gutenberg.org/cache/epub/45261/pg45261-images.html)
+- id: la-argentina-buenos-aires-conventillo
+  unit: country
+  entity: argentina
+  modern:
+    - 아르헨티나
+  era: 대이민 시기
+  from: 1870
+  to: 1914
+  topic: 의식주
+  title: 부에노스아이레스의 콘벤티요
+  text: 콘벤티요에서는 방 하나에 부부·아이·친척·하숙인이 함께 살았고, 옛 집을 쪼개 세를 놓은 곳도 처음부터 세 놓으려 지은 건물도 있었다. 탱고는 콘벤티요 같은 노동자 사교 자리에서 추어졌다고 하나 20세기 초에는 극장과 단체 모임 홀에서도 췄고, 라보카·산텔모·바라카스에는 세 놓는 밀집 주택이 몰렸다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tenement(https://en.wikipedia.org/wiki/Tenement)
+    - 위키백과(영어), Immigration to Argentina(https://en.wikipedia.org/wiki/Immigration_to_Argentina)
+    - Daily Life History, Daily life in Buenos Aires during the early 20th century(https://dailylifehistory.com/industrial/buenos-aires/early-20th-century/)
+- id: la-peru-guano-chinese-contract-labor
+  unit: country
+  entity: peru
+  modern:
+    - 페루
+  era: 구아노 시대
+  from: 1841
+  to: 1879
+  topic: 생업·경제
+  title: 구아노 섬의 노동자와 중국인 계약 노동
+  text: 페루로 실려 온 중국인 계약 노동자는 8만~10만 명으로 추산되며 거의 모두 남성이었고, 마카오가 거래의 중심 항구였다. 계약은 보통 5~8년이었고 약 5000명은 항해 중 자살·아편·총격 등으로 숨졌다. 치친차 군도의 구아노 채취장은 '지옥의 섬'으로 불렸는데, 암모니아 먼지를 마시며 굳은 구아노를 곡괭이와 쇠막대로 깨야 했고 사망 비율이 매우 높았다. 중국인은 사탕수수 농장과 철도 공사에도 쓰였고, 자유로워진 중국인이 계약 노동자의 반란을 부추기자 의회에서 이들을 쫓아내자는 안까지 나왔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Chinese Peruvians(https://en.wikipedia.org/wiki/Chinese_Peruvians)
+    - 위키백과(영어), Coolie(https://en.wikipedia.org/wiki/Coolie)
+    - A. J. Duffield, Peru in the Guano Age(Project Gutenberg, 1877)(https://www.gutenberg.org/cache/epub/45998/pg45998-images.html)
+    - The Conversation, Bird droppings were a foundation of modern agriculture and American empire(https://theconversation.com/bird-droppings-were-a-foundation-of-modern-agriculture-and-american-empire-287441)
+- id: la-region-women-domesticity-and-work
+  unit: region
+  era: 국가 형성기
+  from: 1850
+  to: 1930
+  topic: 신분·가족
+  title: 가정의 이상과 여성의 일
+  text: 마리아니스모는 성모 마리아에서 끌어온 '좋은 여성'상으로, 순결·인내·자기희생·가족을 앞세우고 여성이 영적으로 우월하다고 믿게 했다. 말은 1970년대 연구자 에블린 스티븐스가 퍼뜨렸으나 이상 자체는 식민 시대 가톨릭 교회가 들여온 것으로 본다. 개혁기에는 덕을 가르칠 어머니를 기르려 여성 교육을 옹호했고, 포르피리아토 때는 어머니의 가정 돌봄이 국가의 온전함을 지킨다는 주장이 나왔다. 그러나 도시 여성은 하녀·세탁부·재봉사·점원·공장 일꾼으로 일하면서 집안일도 무보수로 떠맡았고, 아르헨티나는 1907년 여성·미성년 노동을 일부 제한했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Marianismo(https://en.wikipedia.org/wiki/Marianismo)
+    - 위키백과(영어), Porfiriato(https://en.wikipedia.org/wiki/Porfiriato)
+    - Social Sci LibreTexts, 5.1 The Roots and Routes of Chicana/Latina Feminisms(https://socialsci.libretexts.org/Bookshelves/Ethnic_Studies/New_Directions_in_Chicanx_and_Latinx_Studies_(Gonzalez_et_al.)/05:_Feminisms/5.01:_The_Roots_and_Routes_of_Chicana_Latina_Feminisms)
+    - Daily Life History, Daily life in Buenos Aires during the early 20th century(https://dailylifehistory.com/industrial/buenos-aires/early-20th-century/)
+- id: la-region-rural-to-city-and-mining-migration
+  unit: region
+  era: 국가 형성기
+  from: 1880
+  to: 1930
+  topic: 생업·경제
+  title: 농촌에서 도시와 광산으로
+  text: 철조망에 밀린 아르헨티나의 가우초와 공유지 세속화로 땅을 잃은 멕시코의 농민이 일자리를 찾아 농촌을 떠났다. 부에노스아이레스는 1895년 50만 남짓에서 1914년 150만 넘게 커졌고, 칠레 북부 질산염 지대에는 세계 각지 사람이 섞여 오피시나 둘레에 함석집 마을을 이루었다. 도시로 온 여성은 하녀·세탁부·재봉사·점원·공장 일꾼으로 일했고 아이들도 심부름·견습·공장일에 나섰다. 1919년 1월 바세나 금속 공장 파업은 거리 폭력으로 번져 '비극의 주간'이 되었고 사망자는 수십 명에서 수백 명까지로 추정된다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Porfiriato(https://en.wikipedia.org/wiki/Porfiriato)
+    - 위키백과(영어), Immigration to Argentina(https://en.wikipedia.org/wiki/Immigration_to_Argentina)
+    - 위키백과(영어), Gaucho(https://en.wikipedia.org/wiki/Gaucho)
+    - 위키백과(영어), Santa María School massacre(https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_School_massacre)
+    - 위키백과(영어), Tragic Week (Argentina)(https://en.wikipedia.org/wiki/Tragic_Week_(Argentina))
+    - Paul Alexander Bartlett, The Haciendas of Mexico(Project Gutenberg)(https://www.gutenberg.org/cache/epub/48053/pg48053-images.html)
+    - Albert B. Martinez·Maurice Lewandowski, The Argentine in the Twentieth Century(Project Gutenberg)(https://www.gutenberg.org/cache/epub/45261/pg45261-images.html)
+    - Nevin O. Winter, Chile and Her People of To-day(Project Gutenberg, 1912)(https://www.gutenberg.org/cache/epub/60438/pg60438-images.html)
+    - Daily Life History, Daily life in Buenos Aires during the early 20th century(https://dailylifehistory.com/industrial/buenos-aires/early-20th-century/)
+- id: la-aztec-chinampa-island-city
+  unit: country
+  entity: aztec
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 1428
+  to: 1521
+  topic: 의식주
+  title: 호수 위의 섬 도시와 치남파 밭
+  text: 나우아틀어를 쓰던 옛 유목민 메시카가 세운 이 도시에서 호수는 물새·도롱뇽·조류까지 먹을거리를 보태 주었다. 공공 건물은 약 45채였고 대신전은 우이칠로포츠틀리와 비의 신 틀랄록에게 바쳐졌으며, 인구는 텍스코코를 합쳐 약 30만이라는 교재의 서술도 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tenochtitlan(https://en.wikipedia.org/wiki/Tenochtitlan)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.7 The Aztec(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.07%3A_The_Aztec)"
+- id: la-aztec-market-cacao-currency
+  unit: country
+  entity: aztec
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 1428
+  to: 1521
+  topic: 생업·경제
+  title: 장터와 카카오 콩 화폐
+  text: 칼풀리마다 시장이 있었고 주 시장은 자매 도시 틀라텔롤코에 섰는데, 하루 거래 인원은 코르테스가 약 6만, 사아군은 평일 2만·축제일 4만으로 어림했다. 카카오 콩은 화폐이자 공물이고 의례와 약에도 쓰였다. 원거리 상인 포츠테카는 적대 지역에서 변장해 교역하며 제국의 첩자 노릇도 했고, 제물로 쓸 포로와 노예는 값이 커서 농민·어부·소상인은 엄두를 못 내 부유한 귀족과 상인이 샀다. 1428년 동맹 뒤에는 중앙 시장과 대신전도 새로 지었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tenochtitlan(https://en.wikipedia.org/wiki/Tenochtitlan)
+    - 위키백과(영어), Chocolate(https://en.wikipedia.org/wiki/Chocolate)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.7 The Aztec(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.07%3A_The_Aztec)"
+    - Jill Leslie McKeever Furst, Food for the Gods(Penn Museum, Expedition, 2003, https://www.penn.museum/sites/expedition/food-for-the-gods/)
+- id: la-aztec-classes-women-work
+  unit: country
+  entity: aztec
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 1428
+  to: 1521
+  topic: 신분·가족
+  title: 귀족·평민·노예와 제물
+  text: 모크테수마 1세는 법으로 귀족과 평민을 갈라 놓고 간통 같은 죄에 사형을 두었으며, 같은 무렵 원거리 상인 포츠테카는 영향력을 키워 가는 중이었다. 도시를 위한 제물은 땅과 부가 있는 이들이 댔고, 제물이 된 이는 대개 말과 풍습을 모르고 편들 친족도 없는 사회 밖 사람이었다.
+  heritage: []
+  sources:
+    - Jill Leslie McKeever Furst, Food for the Gods(Penn Museum, Expedition, 2003, https://www.penn.museum/sites/expedition/food-for-the-gods/)
+    - 위키백과(영어), Aztec Empire(https://en.wikipedia.org/wiki/Aztec_Empire)
+- id: la-aztec-temple-sacrifice-flower-war
+  unit: country
+  entity: aztec
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 1428
+  to: 1521
+  topic: 신앙·풍습
+  title: 대신전의 의례와 꽃 전쟁
+  text: 삼각 동맹 뒤 지은 대신전 템플로 마요르는 우이칠로포츨리와 틀랄록에게 바친 신전으로, 도시의 방향점이자 수천 번의 인신 공희 장소였다. 제물은 대개 전투 포로나 사들인 노예였고 보석·깃털·신의 옷으로 치장해 신의 활력을 입은 모습으로 만들었다. 꽃 전쟁은 양측이 미리 합의해 포로를 모으려고 치른 의례 전쟁으로, 숙련 전사와 제물을 꾸준히 공급했다. 아스테카는 위대함 속에도 쇠퇴가 불가피하다고 보았고 희생자는 벌새나 나비가 된다고 믿었으며, 가뭄에는 어린이를 제물로 삼기도 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tenochtitlan(https://en.wikipedia.org/wiki/Tenochtitlan)
+    - 위키백과(영어), Aztec Empire(https://en.wikipedia.org/wiki/Aztec_Empire)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.7 The Aztec(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.07%3A_The_Aztec)"
+    - Jill Leslie McKeever Furst, Food for the Gods(Penn Museum, Expedition, 2003, https://www.penn.museum/sites/expedition/food-for-the-gods/)
+- id: la-chichen-itza-cenote-ballcourt
+  unit: country
+  entity: chichen-itza
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 900
+  to: 1200
+  topic: 신앙·풍습
+  title: 치첸이트사의 성스러운 세노테와 구기장
+  text: 치첸이트사는 지표수가 없는 카르스트 평원에 자리해 천연 싱크홀 네 곳의 물에 기댔다. 에드워드 H. 톰프슨은 세노테 바닥의 공물을 건지려 물을 빼거나 잠수하는 대신 크레인 같은 틀과 준설 장비를 썼다. 춘분과 추분 늦은 오후에는 엘 카스티요 모서리의 삼각 그림자가 계단을 타고 뱀처럼 꿈틀거렸고, 도시 안 구기장은 모두 13곳이었다.
+  heritage:
+    - wh-483
+  sources:
+    - 위키백과(영어), Chichen Itza(https://en.wikipedia.org/wiki/Chichen_Itza)
+    - 치첸이트사 고대 유전체 연구, 옥스퍼드 연구 저장소 ORA(CC BY 판)(https://ora.ox.ac.uk/objects/uuid:ed364880-898b-4789-853d-a831da3fae95/files/r37720f67z)
+    - T. A. Willard, The City of the Sacred Well, 프로젝트 구텐베르크(https://www.gutenberg.org/ebooks/62702)
+- id: la-mixtec-small-kingdoms-kinship
+  unit: country
+  entity: mixtec
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 900
+  to: 1520
+  topic: 신분·가족
+  title: 믹스텍의 작은 도시국가와 코덱스
+  text: 믹스텍은 오악사카 고지에 살았는데 산맥과 깊은 계곡이 땅을 갈라 농사지을 땅이 적었고, 그래서 독립된 작은 도시국가가 여럿 생겼다. 땅은 고지·저지·해안 세 구역으로 나뉘었으며, 틸란톤고 출신 영웅 여덟 사슴 재규어 발톱은 여러 왕국을 정복해 믹스테카 대부분을 아우르고 해안에 투투테펙을 세웠다. 이웃 사포텍과 경쟁하다 동맹하기도 했고, 15세기 아스테카가 뻗쳐 오자 통치자들은 지방 통치를 유지하며 공납을 바쳤다. 사슴 가죽 접이책에 역사와 계보를 적은 코덱스가 대표 유산이다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mixtecs(https://en.wikipedia.org/wiki/Mixtecs)
+    - Gavilan College, Art of the Ancient Americas, 9.3 Mixtec(LibreTexts)(https://human.libretexts.org/Courses/Gavilan_College/Art_of_the_Ancient_Americas/09:_Chapter_Nine_-_The_Most_Powerful_Civilizations_(1000_CE__1500_CE)/9.03:_Mixtec_(800_CE_-_1500_CE))
+- id: la-mixtec-terraces-gold-codices
+  unit: country
+  entity: mixtec
+  modern:
+    - 멕시코
+  era: 후고전기
+  from: 900
+  to: 1520
+  topic: 생업·경제
+  title: 금속·보석 공예와 코덱스
+  text: 믹스텍 장인은 판금 타출과 밀랍 주조로 금을 다루어 메소아메리카 최고의 금세공인으로 평가받았고, 그 금 제품은 아스테카에 바치는 공물의 중요한 몫이었다. 밀랍 주조 금 구슬 34개와 금 방울로 엮은 재규어 이빨 목걸이가 남아 있고, 다채색 토기와 오닉스 대리석 조각 등 돌·나무·금속 공예도 높이 평가되었다. 비의 신 틀랄록의 가면 같은 터키석 모자이크는 정치 동맹의 선물, 신으로 분장하는 의례, 장례 꾸러미에 쓰였다. 역사와 계보는 사슴 가죽 코덱스에 그림으로 적었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mixtecs(https://en.wikipedia.org/wiki/Mixtecs)
+    - Gavilan College, Art of the Ancient Americas, 9.3 Mixtec(LibreTexts)(https://human.libretexts.org/Courses/Gavilan_College/Art_of_the_Ancient_Americas/09:_Chapter_Nine_-_The_Most_Powerful_Civilizations_(1000_CE__1500_CE)/9.03:_Mixtec_(800_CE_-_1500_CE))
+- id: la-chimu-canals-labor-tax
+  unit: country
+  entity: chimu
+  modern:
+    - 페루
+  era: 후고전기
+  from: 900
+  to: 1470
+  topic: 생업·경제
+  title: 치무의 운하 농사와 노동 세금
+  text: 치무의 수도 찬찬은 약 1000년에 세워졌다고도 적히며, 치모르는 1375년경 시칸(람바예케)을 정복해 리마 가까이까지 뻗었다. 4단계 위계 사회였던 치무에서 찬찬이 정점이었고, 새 왕은 새 궁성을 짓고 선왕은 자기 궁성에 묻혔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Chimor(https://en.wikipedia.org/wiki/Chimor)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes, LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+    - Sarahh Scher, Introduction to the Chimú culture, Smarthistory(LibreTexts판)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04%3A_South_America_before_c._1500/4.02%3A_Peru_and_Bolivia/4.2.11%3A_Chimu_culture/4.2.11.01%3A_Introduction_to_the_Chimu_culture)
+- id: la-chimu-hierarchy-artisans
+  unit: country
+  entity: chimu
+  modern:
+    - 페루
+  era: 후고전기
+  from: 900
+  to: 1470
+  topic: 신분·가족
+  title: 치무의 엄격한 신분과 장인
+  text: 시우다델라의 높은 어도비 벽 안에는 긴 복도가 넓은 광장·창고·우물로 이어졌고, 찬찬 주민 대부분은 전문 분야별 구역에 사는 장인이었다. 평민은 궁성 밖 가장자리 바리오에 살며 의례·관료 직책에 접근이 제한된 반면, 왕은 염색한 고급 직물과 금·은 세공, 에콰도르 해안의 스폰딜루스 조개를 갖추었다.
+  heritage:
+    - wh-366
+  sources:
+    - 위키백과(영어), Chimor(https://en.wikipedia.org/wiki/Chimor)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes, LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+    - Sarahh Scher, Introduction to the Chimú culture, Smarthistory(LibreTexts판)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04%3A_South_America_before_c._1500/4.02%3A_Peru_and_Bolivia/4.2.11%3A_Chimu_culture/4.2.11.01%3A_Introduction_to_the_Chimu_culture)
+- id: la-inca-ayllu-mita-storehouses
+  unit: country
+  entity: inca
+  modern:
+    - 페루
+    - 에콰도르
+    - 볼리비아
+    - 칠레
+    - 아르헨티나
+    - 콜롬비아
+  era: 후고전기
+  from: 1438
+  to: 1532
+  topic: 생업·경제
+  title: 아이유와 미타, 창고에 쌓은 곡식
+  text: 잉카의 사람들은 확대 가족 중심의 공동체 아이유에 속해 땅 한 조각씩을 소유했고, 몫은 가구 크기에 따라 해마다 배분되었으며 병자·노인·과부와 원정 나간 군인의 몫도 포함되어 병사가 없는 동안 다른 사람이 그 밭을 갈았다. 수확은 신전·황제·공동체 몫으로 나뉘었다. 노동으로 내는 세금 미타는 길·다리·계단밭·요새 건설과 군 복무에 쓰였고 감독관이 자기 땅과 가족을 돌볼 시간이 남는지 살폈다. 길가 창고에 옥수수와 말린 알파카 고기를 쌓아 군인과 관리를 먹이고 가뭄 같은 재난 때 나눠 주었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Ayllu(https://en.wikipedia.org/wiki/Ayllu)
+    - 위키백과(영어), Mit'a(https://en.wikipedia.org/wiki/Mit%27a)
+    - 위키백과(영어), Inca Empire(https://en.wikipedia.org/wiki/Inca_Empire)
+    - SmartHistory, Introduction to the Inka(LibreTexts)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04%3A_South_America_before_c._1500/4.02%3A_Peru_and_Bolivia/4.2.13%3A_Inka/4.2.13.01%3A_Introduction_to_the_Inka)
+    - Pedro Sarmiento de Gamboa·Clements Markham 편역, History of the Incas(Project Gutenberg)(https://www.gutenberg.org/cache/epub/20218/pg20218-images.html)
+- id: la-inca-roads-quipu-chasqui
+  unit: country
+  entity: inca
+  modern:
+    - 페루
+    - 에콰도르
+    - 볼리비아
+    - 칠레
+    - 아르헨티나
+    - 콜롬비아
+  era: 후고전기
+  from: 1438
+  to: 1532
+  topic: 생업·경제
+  title: 잉카의 길, 키푸와 전령
+  text: 길가에는 숙소와 창고를 겸한 탐보가 이어졌고, 올란타이탐보에는 계단밭까지 갖춘 중계 거점이 있었다. 풀로 엮은 밧줄 다리가 있었고 아푸리막 다리 근처에는 터널도 있었다. 키푸를 만들고 읽는 관리를 키푸카마욕이라 불렀으나 일부 키푸가 역사를 담았는지는 아직 읽지 못해 논쟁이 이어진다.
+  heritage:
+    - wh-1459
+  sources:
+    - 위키백과(영어), Inca road system(https://en.wikipedia.org/wiki/Inca_road_system)
+    - 위키백과(영어), Quipu(https://en.wikipedia.org/wiki/Quipu)
+    - 위키백과(영어), Inca Empire(https://en.wikipedia.org/wiki/Inca_Empire)
+    - SmartHistory, Introduction to the Inka(LibreTexts)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04%3A_South_America_before_c._1500/4.02%3A_Peru_and_Bolivia/4.2.13%3A_Inka/4.2.13.01%3A_Introduction_to_the_Inka)
+    - Pedro Sarmiento de Gamboa·Clements Markham 편역, History of the Incas(Project Gutenberg)(https://www.gutenberg.org/cache/epub/20218/pg20218-images.html)
+- id: la-inca-mitmaq-curaca-quechua
+  unit: country
+  entity: inca
+  modern:
+    - 페루
+    - 에콰도르
+    - 볼리비아
+    - 칠레
+    - 아르헨티나
+    - 콜롬비아
+  era: 후고전기
+  from: 1438
+  to: 1532
+  topic: 신분·가족
+  title: 강제 이주 미트마크와 지방 수장
+  text: 제국은 쿠스코를 중앙으로 아푸가 다스리는 4개 수유로 나뉘었고, 세습 지방 수장 쿠라카는 가구 100 이상 단위를 이끄는 십진 위계에서 잉카 관리의 감독을 받았다. 미트마라는 강제 이주 정책은 충성스러운 지방 사람을 반항적이거나 미개척한 지역에, 반란 마을을 통제하기 쉬운 곳에 옮겼으며 중요한 요새에는 쿠스코 출신 수비대를 두었다. 이주민은 고향과 기후가 비슷한 계곡에 씨앗을 가지고 정착했고 2년간 국가 창고를 썼으나 돌아가려 하면 고문, 거듭하면 처형이었다. 현지 말과 함께 공용어 케추아도 잊지 말아야 했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Mitma(https://en.wikipedia.org/wiki/Mitma)
+    - 위키백과(영어), Inca Empire(https://en.wikipedia.org/wiki/Inca_Empire)
+    - Pedro Sarmiento de Gamboa·Clements Markham 편역, History of the Incas(Project Gutenberg)(https://www.gutenberg.org/cache/epub/20218/pg20218-images.html)
+    - SmartHistory, Introduction to the Inka(LibreTexts)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04%3A_South_America_before_c._1500/4.02%3A_Peru_and_Bolivia/4.2.13%3A_Inka/4.2.13.01%3A_Introduction_to_the_Inka)
+- id: la-inca-sun-cult-ritual-calendar
+  unit: country
+  entity: inca
+  modern:
+    - 페루
+    - 에콰도르
+    - 볼리비아
+    - 칠레
+    - 아르헨티나
+    - 콜롬비아
+  era: 후고전기
+  from: 1438
+  to: 1532
+  topic: 신앙·풍습
+  title: 태양 숭배와 의례 달력
+  text: 잉카 황제 사파 잉카는 '태양의 아들'이었고 태양신 인티는 지배 집단의 신성한 조상으로 다른 신앙 위에 놓였지만 지방 와카 숭배도 계속되었다. 사람들은 쿠스코를 '세계의 배꼽'으로 여겼으며 산 정상 의례에서 어린이·물건·라마를 바쳤고 직물을 불태워 인티에게 올리기도 했다. 달마다 축제를 여는 태음태양력은 동지에 맞춰 조정되었고, 6월 하지에 시작한 이치 라이미는 아흐레 뒤 황제의 쟁기질로 끝났다. 귀족은 자주색 긴 옷으로 카팍 라이미를 추었고, 아클라라 불린 선택된 여성들은 고운 천을 짰다.
+  heritage:
+    - wh-273
+  sources:
+    - 위키백과(영어), Inca Empire(https://en.wikipedia.org/wiki/Inca_Empire)
+    - 위키백과(영어), Inca road system(https://en.wikipedia.org/wiki/Inca_road_system)
+    - SmartHistory, Introduction to the Inka(LibreTexts)(https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04%3A_South_America_before_c._1500/4.02%3A_Peru_and_Bolivia/4.2.13%3A_Inka/4.2.13.01%3A_Introduction_to_the_Inka)
+    - Pedro Sarmiento de Gamboa·Clements Markham 편역, History of the Incas(Project Gutenberg)(https://www.gutenberg.org/cache/epub/20218/pg20218-images.html)
+- id: la-mesoamerica-maize-villages
+  unit: area
+  modern:
+    - 멕시코
+    - 과테말라
+  area: 메소아메리카 남부 저지·고지(멕시코·과테말라)
+  era: 선고전기
+  from: -2000
+  to: -400
+  topic: 생업·경제
+  title: 옥수수 농사와 정착 마을
+  text: 테우아칸 동굴에서는 약 5450년 전의 옥수수 이삭이 나왔고, 산호세 모고테의 가구는 집 바깥 종 모양 구덩이에 옥수수 같은 식량을 저장하며 맷돌과 조리 화덕을 갖췄다. 알이 굵은 오늘날의 옥수수는 수천 년의 길들이기 끝에 나와 형성기에는 수만 명을 먹이는 주식이 되었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Maize(https://en.wikipedia.org/wiki/Maize)
+    - 위키백과(영어), Preclassic Maya(https://en.wikipedia.org/wiki/Preclassic_Maya)
+    - 위키백과(영어), San José Mogote(https://en.wikipedia.org/wiki/San_Jos%C3%A9_Mogote)
+    - Sánchez González 외, Evolutionary history and taxonomy of the genus Zea, American Journal of Botany(PMC)(https://pmc.ncbi.nlm.nih.gov/articles/PMC13716927/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.5 Mesoamerica, LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.05%3A_Mesoamerica)"
+- id: la-olmec-farming-basalt
+  unit: country
+  entity: olmec-culture
+  modern:
+    - 멕시코
+  era: 선고전기
+  from: -1199
+  to: -399
+  topic: 생업·경제
+  title: 올멕의 농경 마을과 현무암 운반
+  text: 라벤타에는 사문암 블록 1000톤 넘게가 의례 공물로 묻혔고, 두상 석재인 투스틀라 현무암은 가장 큰 조각이 40톤을 넘었다. 알려진 기념 석조물 200여 점 가운데 약 3분의 1이 샌로렌소 일대에 있으며, 샌로렌소와 라벤타가 의례 중심지였다 해도 대다수 올멕은 마을과 촌락에 살았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Olmecs(https://en.wikipedia.org/wiki/Olmecs)
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.5 Mesoamerica (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.05%3A_Mesoamerica)"
+- id: la-olmec-religion-ballgame
+  unit: country
+  entity: olmec-culture
+  modern:
+    - 멕시코
+  era: 선고전기
+  from: -1199
+  to: -399
+  topic: 신앙·풍습
+  title: 올멕의 신들과 고무공 경기
+  text: 엘 마나티의 옛 샘에서는 기원전 1600년까지 올라가는 고무공이 나왔는데 크기가 제각각이어서 일부는 향처럼 태운 제물, 일부는 경기용이었을 가능성이 있다. 산 로렌소에서는 올멕풍 공놀이 선수의 작은 토제 인형이 많이 나왔고 석조 조각 하나에는 선수가 포로 위에 놓인 모습이 있다. 샤먼은 의례와 동물 영혼 동반자 나구알의 도움으로 초자연 세계를 오갔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Olmecs(https://en.wikipedia.org/wiki/Olmecs)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.5 Mesoamerica, LibreTexts(https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.05%3A_Mesoamerica)"
+    - "Blomster·Salazar Chávez, Origins of the Mesoamerican ballgame: Earliest ballcourt from the highlands found at Etlatongo, Oaxaca, Mexico, Science Advances(PMC)(https://pmc.ncbi.nlm.nih.gov/articles/PMC7069692/)"
+- id: la-olmec-elite-trade
+  unit: country
+  entity: olmec-culture
+  modern:
+    - 멕시코
+  era: 선고전기
+  from: -1199
+  to: -399
+  topic: 신분·가족
+  title: 올멕의 지배층과 교역망
+  text: 올멕을 독립적으로 발달한 문화로 보는 근래 학계의 시각은 카소의 '어머니 문화' 가설이 산호세 모고테 같은 앞선 유적 앞에서 힘을 잃은 뒤 자리 잡았다. 고위층 무덤에는 옥과 연마한 자철석 거울이 묻혔고, 두 중심지도 올멕 지역 전체를 지배하지는 못했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Olmecs(https://en.wikipedia.org/wiki/Olmecs)
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.5 Mesoamerica (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.05%3A_Mesoamerica)"
+- id: la-maya-preclassic-villages
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+  era: 선고전기
+  from: -1999
+  to: 250
+  topic: 의식주
+  title: 선고전기 마야의 마을과 광장
+  text: 저지대 마야는 기원전 약 1000년에 정착해 옥수수에 크게 기대기 시작했고 같은 무렵 토기가 나타났다. 그러나 정착은 한꺼번에 일어나지 않아, 초기에는 임시 구조물에 사는 이동성 높은 주민이 모여 공공 건축을 함께 지었고 식단에서도 물고기·사냥감·채집 식량이 큰 비중이었다. 중기 선고전기 마을에는 중앙 광장과 흙 둔덕이 생겼으며 낡은 광장 바닥에는 새 바닥을 덧씌웠다. 세이발에서는 기원전 약 950년 의례 복합체가 서고 높이 2미터 기단이 3~5미터 피라미드형 신전으로 커졌으며 인구는 크게 늘었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Preclassic Maya(https://en.wikipedia.org/wiki/Preclassic_Maya)
+    - "Inomata 외, Development of sedentary communities in the Maya lowlands: Coexisting mobile groups and public ceremonies at Ceibal, Guatemala (PNAS 2015, PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC4394245/)"
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.6 The Maya (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-maya-preclassic-rulers-writing
+  unit: country
+  entity: maya-civilization
+  modern:
+    - 멕시코
+    - 과테말라
+    - 벨리즈
+  era: 선고전기
+  from: -999
+  to: 250
+  topic: 신앙·풍습
+  title: 선고전기 마야의 통치자와 의례
+  text: 마야는 한 왕 아래 통일된 적이 없고 왕국들이 흥망을 거듭했으며, 왕은 신이 고른 세습 통치자로 여겨졌다. 세이발에서는 기원전 약 800~700년 엘리트 거주 복합체로 보이는 플랫폼이 섰고 공공 의례 건축이 이어졌다. 산바르톨로의 '7 사슴' 260일 달력 날짜는 마야 지역에서 알려진 가장 이른 달력 표기이고, 기원전 약 100년 벽화는 옥수수 신과 창조 신화를 담았다. 후기 선고전기에는 엘미라도르 중심의 칸 왕국이 첫 마야 국가 가운데 하나였고, 고지의 카미날후유는 대규모 관개를 조직하며 과테말라 고지를 수 세기 지배했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Preclassic Maya(https://en.wikipedia.org/wiki/Preclassic_Maya)
+    - An early Maya calendar record from San Bartolo, Guatemala (Science Advances 2022, PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC9007507/)
+    - "Inomata 외, Development of sedentary communities in the Maya lowlands: Coexisting mobile groups and public ceremonies at Ceibal, Guatemala (PNAS 2015, PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC4394245/)"
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.6 The Maya (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.06%3A_The_Maya)"
+- id: la-monte-alban-founding
+  unit: area
+  modern:
+    - 멕시코
+  area: 오악사카 계곡(멕시코 남부)
+  era: 선고전기
+  from: -499
+  to: 250
+  topic: 신분·가족
+  title: 몬테알반 건설과 사포텍 사회
+  text: 산호세 모고테는 기원전 1500~500년 형성기 초·중기에 계곡의 지역 중심으로 정교한 의례 건축과 엘리트 주거 건축을 갖췄다. 몬테알반의 단사테스는 300점 넘는 돌판에 고문받거나 희생된 전쟁 포로를 새겼고, I자형 구기장은 후기 형성기 끝 무렵에 처음 나타났다.
+  heritage:
+    - wh-415
+  sources:
+    - 위키백과(영어), Monte Albán(https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n)
+    - 위키백과(영어), San José Mogote(https://en.wikipedia.org/wiki/San_Jos%C3%A9_Mogote)
+    - Pacheco-Forés 외, Radiogenic strontium isotope variability in the Valley of Oaxaca, PLOS ONE(https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0338628)
+    - Local economies and household spacing in early chiefdom communities, PLOS ONE(https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252532)
+    - Blomster·Salazar Chávez, Origins of the Mesoamerican ballgame, Science Advances(PMC)(https://pmc.ncbi.nlm.nih.gov/articles/PMC7069692/)
+- id: la-norte-chico-cotton-monuments
+  unit: country
+  entity: norte-chico
+  modern:
+    - 페루
+  era: 선고전기
+  from: -2999
+  to: -1799
+  topic: 생업·경제
+  title: 노르테 치코의 면화와 기념 건축
+  text: 카랄에는 플랫폼 둔덕 6기와 원형 지하 광장 2곳이 있었고, 이곳 사람들은 토기가 전혀 없어 작물을 불에 구워 조리했다. 해안 유적에서는 면 어망과 아보카도·옥수수가 함께 나왔으며, 기원전 2800년께 아스페로는 이미 15헥타르에 둔덕 6기를 갖추고 있었다.
+  heritage:
+    - wh-1269
+  sources:
+    - 위키백과(영어), Caral–Supe civilization(https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization)
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.8 Early Andes (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+- id: la-norte-chico-sunken-plazas
+  unit: country
+  entity: norte-chico
+  modern:
+    - 페루
+  era: 선고전기
+  from: -2599
+  to: -1799
+  topic: 신앙·풍습
+  title: 노르테 치코의 원형 광장과 둔덕
+  text: 카랄에서 가장 큰 플랫폼 둔덕인 대피라미드 둘레에는 소형 둔덕 여러 기와 원형 지하 광장 2곳, 주거 시설이 있다. 사람들은 채석한 돌과 강자갈을 쓰고 시크라 풀로 엮은 자루에 돌을 채워 계단식 피라미드 옹벽 뒤를 메웠다. 방어 시설이나 전쟁 흔적이 없고 중앙 수도도 없는 정주 패턴이었으며, 함께 짓고 함께 요리하고 먹은 흔적이 있어 건기인 7~8월에 순례와 기념물 건설이 이루어졌을 수 있다. 토기와 시각 예술은 거의 없으나 펠리컨 뼈 피리와 직물이 나왔다.
+  heritage:
+    - wh-1269
+  sources:
+    - 위키백과(영어), Caral–Supe civilization(https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization)
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.8 Early Andes (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+- id: la-chavin-temple-pilgrimage
+  unit: country
+  entity: chavin-culture
+  modern:
+    - 페루
+  era: 선고전기
+  from: -899
+  to: -249
+  topic: 신앙·풍습
+  title: 차빈 데 완타르의 신전과 순례
+  text: 차빈 데 완타르의 지하 회랑은 건물이 증축되며 안쪽으로 감싸이면서 생겼고 한 회랑은 기원전 약 500년께 봉인되었다. 사람들은 고지 작물 감자와 저지 옥수수를 함께 키우고 라마를 길러 짐을 날랐다. 회랑 안 뼈 관 유물 23점에서는 빌카와 담배의 코담배 흔적이 나왔고 산페드로 선인장은 조각에도 나온다.
+  heritage:
+    - wh-330
+  sources:
+    - 위키백과(영어), Chavín de Huántar(https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10:_The_Americas/10.08:_Early_Andes)"
+    - Rick 외, Pre-Hispanic ritual use of psychoactive plants at Chavín de Huántar, Peru, PNAS 2025(https://pmc.ncbi.nlm.nih.gov/articles/PMC12088378/)
+- id: la-chavin-social-burial
+  unit: country
+  entity: chavin-culture
+  modern:
+    - 페루
+  era: 선고전기
+  from: -599
+  to: -249
+  topic: 신분·가족
+  title: 차빈 사회의 신분 분화
+  text: 차빈 시기의 무덤은 신분 차이를 보여 준다. 소수 엘리트는 귀금속과 화려한 직물 같은 값진 부장품을 가졌고 대부분은 얕은 구덩이에 면옷을 입은 채 간단한 도구만 묻혔다. 북부 고지 파코팜파에서는 엘리트 무덤의 금 귀걸이와 안료, 두개골 인공 변형이 신분의 표지였고, 쿤투르 와시 무덤에는 에콰도르산 조개와 볼리비아산 구슬이 있어 먼 곳과의 귀중품 교역이 신분 차이를 뒷받침했다. 이 분화는 농업 잉여를 정치가 통제한 결과가 아니라 기념 건축과 의례를 거듭 짓는 협동 속에서 생겼고, 기원전 500~300년에는 큰 의례 중심지들이 버려졌다.
+  heritage:
+    - wh-330
+  sources:
+    - 위키백과(영어), Chavín de Huántar(https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar)
+    - "Nagaoka 외, Pacopampa: Early evidence of violence at a ceremonial site in the northern Peruvian highlands, PLOS ONE 2017(https://pmc.ncbi.nlm.nih.gov/articles/PMC5619763/)"
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 10.8 Early Andes(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10:_The_Americas/10.08:_Early_Andes)"
+- id: la-chavin-textile-metal-llama
+  unit: country
+  entity: chavin-culture
+  modern:
+    - 페루
+  era: 선고전기
+  from: -899
+  to: -199
+  topic: 의식주
+  title: 차빈 양식의 직물·금속·라마 수송
+  text: 차빈 양식의 유물에는 돌 조각과 석제 절구, 소라 나팔, 뼈 도구, 금속 숟가락과 주걱, 태피스트리 같은 직물, 다양한 병과 사발이 있다. 라마는 고지 마을의 식량이면서 가파른 비탈에서 짐을 나르는 동물이었고, 훗날 모체 사람들은 라마를 몰아 해안 섬의 구아노를 날라 밭에 주었다. 모체의 금속 기술과 모티프 일부도 차빈에서 이어졌다. 파라카스 직물은 바탕천은 해안의 면, 자수는 고지 라마·알파카·비쿠냐 털로 짜 장거리 교역을 보여 주며, 파라카스는 처음엔 차빈풍 제의를 받아들였다가 중기에 자체 정체성을 키웠다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Chavín de Huántar(https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar)
+    - 위키백과(영어), Paracas culture(https://en.wikipedia.org/wiki/Paracas_culture)
+    - 위키백과(영어), Moche culture(https://en.wikipedia.org/wiki/Moche_culture)
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.8 Early Andes (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"
+    - Smarthistory, Paracas Textiles, an introduction (LibreTexts, https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIa_-_The_Americas_before_1500/04:_South_America_before_c._1500/4.02:_Peru_and_Bolivia/4.2.06:_Paracas/4.2.6.02:_Paracas_Textiles_an_introduction)
+- id: la-paracas-textiles-burial
+  unit: area
+  modern:
+    - 페루
+  area: 페루 남부 해안 파라카스(이카·파라카스 반도)
+  era: 선고전기
+  from: -699
+  to: 100
+  topic: 신분·가족
+  title: 파라카스의 미라 꾸러미와 직물
+  text: 파라카스 반도는 나스카에서 칭차까지 넓은 지역 사람들의 엘리트 묘지 터였을 가능성이 있고, 1931~1933년에는 대규모 도굴이 벌어졌다. 만타 자수는 색 배열이 여섯 단위로 반복되며 깊은 붉은색·장미색·금색·올리브색·청록색 등을 썼다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Paracas culture(https://en.wikipedia.org/wiki/Paracas_culture)
+    - Tantaleán 외, The Final Days of Paracas in Cerro del Gentil, Chincha Valley, Peru, PLOS ONE 2016(https://pmc.ncbi.nlm.nih.gov/articles/PMC4856392/)
+    - Penn Museum, An Ancient Paracas Manta, University Museum Bulletin 7(4)(https://www.penn.museum/documents/publications/bulletin/07-4/ancient_paracas_manta.pdf)
+- id: la-titicaca-formative-farming
+  unit: area
+  modern:
+    - 페루
+    - 볼리비아
+  area: 티티카카 호수 분지(페루·볼리비아)
+  era: 선고전기
+  from: -1399
+  to: 250
+  topic: 생업·경제
+  title: 티티카카 호반의 고지 농경
+  text: 해발 3800미터가 넘는 티티카카 호반에서는 키노아와 감자 정도만 지을 수 있었다. 사람 치아 32개의 동위원소 분석을 보면 키노아·감자와 이를 먹은 동물이 식단의 주축이었고 호수 물고기는 주된 단백질원이 아니었으며, 라마 같은 낙타과 동물은 짐 운반·털·연료·비료로 쓰였다. 감자는 기원전 800~500년 층에서 이미 나왔고 감자·오카는 형성기 후기에 비중이 커졌다. 치리파 문화는 기원전 1400~100년경 인공 둔덕 위에 건물을 짓고 후기에는 가운데 직사각형 지하 광장을 두었으며, 건물마다 저장 칸이 아홉 개여서 식량 접근을 통제했다고 해석한다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Chiripa culture(https://en.wikipedia.org/wiki/Chiripa_culture)
+    - Quinoa, potatoes, and llamas fueled emergent social complexity in the Lake Titicaca Basin of the Andes (PNAS 2021, PMC, https://pmc.ncbi.nlm.nih.gov/articles/PMC8670472/)
+    - Penn Museum Expedition, The Significance of Chiripa in Lake Titicaca Basin Developments (https://www.penn.museum/sites/expedition/the-significance-of-chiripa-in-lake-titicaca-basin-developments/)
+- id: la-early-moche-irrigation
+  unit: area
+  modern:
+    - 페루
+  area: 페루 북부 해안 모체 계곡
+  era: 선고전기
+  from: -199
+  to: 250
+  topic: 신분·가족
+  title: 초기 모체의 관개 농경과 위계 사회
+  text: 모체의 미술에는 사냥·어로·전투·희생·의식 장면이 자세히 그려졌고, 시작 시점은 기원전 200년경으로 보는 교재부터 기원후 약 100~800년으로 보는 견해까지 갈린다. 사람들은 라마를 몰고 해안 섬에서 구아노를 실어 와 밭에 뿌렸고, 달 와카는 예배 장소로 본다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Moche culture(https://en.wikipedia.org/wiki/Moche_culture)
+    - "Berger 외, 『World History: Cultures, States, and Societies to 1500』 10.8 Early Andes (LibreTexts, https://human.libretexts.org/Bookshelves/History/World_History/Book%3A_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/10%3A_The_Americas/10.08%3A_Early_Andes)"

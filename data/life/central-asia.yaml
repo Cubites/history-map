@@ -600,3 +600,793 @@
     - "Stevens 외, 'Between China and South Asia: A Middle Asian corridor of crop dispersal and agricultural innovation in the Bronze Age', The Holocene 26(10) (2016)(https://pmc.ncbi.nlm.nih.gov/articles/PMC5125436/)"
     - Spengler 외, Early agriculture and crop transmission among Bronze Age mobile pastoralists of Central Eurasia, Proc. R. Soc. B 281 (2014)(https://pmc.ncbi.nlm.nih.gov/articles/PMC3996608/)
     - 위키백과(영어), Sarazm(https://en.wikipedia.org/wiki/Sarazm)
+- id: ca-contemporary-labor-migration-remittances
+  unit: region
+  era: 현대
+  from: 2000
+  to: 2012
+  topic: 생업·경제
+  title: 러시아로 떠난 일꾼과 고향으로 돌아온 송금
+  text: 우즈베키스탄 이주민은 계절 노동자가 많아 공식 집계는 수십만인데 추산은 수백만에 이르고, 키르기스스탄은 송금이 국내총생산의 27~29%를 차지했다. 2008년 12월 러시아가 외국인의 소매·시장 판매 취업을 막고 취업 허가에 쿼터를 두자, 계약 없이 비공식 부문에서 일하는 사람이 늘어 착취에 취약해졌다.
+  heritage: []
+  sources:
+    - Carnegie Endowment for International Peace, 'Central Asia's Migrant Headache' (2012) (https://carnegieendowment.org/research/2012/06/central-asias-migrant-headache)
+    - 위키백과(영어), Uzbeks in Russia(https://en.wikipedia.org/wiki/Uzbeks_in_Russia)
+    - 위키백과(영어), Economy of Tajikistan(https://en.wikipedia.org/wiki/Economy_of_Tajikistan)
+- id: ca-contemporary-uzbekistan-cotton-harvest-mobilization
+  unit: country
+  entity: uzbekistan
+  modern:
+    - 우즈베키스탄
+  era: 독립 이후
+  from: 2017
+  to: 2022
+  topic: 생업·경제
+  title: 수확철마다 동원되던 사람들과 자발적 수확으로의 전환
+  text: 2020년 수확기 집계로 약 180만 명, 일할 나이 인구 여덟 명 가운데 한 명이 면화 수확에 불려 나가던 나라였다. 학생·교사·의사·간호사를 조직적으로 보내던 관행은 2020년 수확기에 멈췄고, 2021년 수확기 면접 약 1만 1천 건에서는 99%가 자발적으로 일했다고 답했다. 채취자는 평균 21일 일해 약 150달러를 벌었는데, 이는 교사 평균 월급보다 많았다.
+  heritage: []
+  sources:
+    - 위키백과, Cotton production in Uzbekistan(https://en.wikipedia.org/wiki/Cotton_production_in_Uzbekistan)
+    - 국제노동기구(ILO), Systemic forced labour and child labour has come to an end in Uzbek cotton(https://www.ilo.org/resource/news/systemic-forced-labour-and-child-labour-has-come-end-uzbek-cotton)
+    - 국제노동기구(ILO), Uzbek cotton is free from systemic child labour and forced labour(https://www.ilo.org/resource/news/uzbek-cotton-free-systemic-child-labour-and-forced-labour)
+- id: ca-sogdiana-paper-and-willow-sticks
+  unit: area
+  modern:
+    - 우즈베키스탄
+    - 타지키스탄
+  area: 소그디아나(우즈베키스탄·타지키스탄)
+  era: 이슬람·튀르크 시대
+  from: 700
+  to: 800
+  topic: 생업·경제
+  title: 아랍군에 밀린 소그드와 무그산 문서, 이슬람권의 종이
+  text: 8세기 소그드 땅의 생활은 아랍군의 진출 속에 흔들렸다. 판지켄트를 다스린 디바슈티치는 아랍군이 침입하자 자라프샨강 상류의 무그산 요새로 물러났고, 722년 봄~여름 아랍 총독 하라시가 요새를 하나씩 공략했다. 첫 표적 아브가르 요새의 영주는 항복했다가 뒤에 처형되었다. 무그산 은신처에서 쏟아져 나온 소그드 정부 문서는 이슬람 이전 사회·경제 생활을 보여 주며, 제지술은 이후 이슬람권으로 퍼져 사마르칸트·바그다드에서 종이를 만들었다.
+  heritage: []
+  sources:
+    - 위키백과, Divashtich(https://en.wikipedia.org/wiki/Divashtich)
+    - 위키백과, Battle of Talas(https://en.wikipedia.org/wiki/Battle_of_Talas)
+    - 위키백과, Papermaking(https://en.wikipedia.org/wiki/Papermaking)
+    - 워싱턴 대학교 Silk Road Seattle, Waugh, Wednesday University Lecture 5(https://depts.washington.edu/silkroad/lectures/wulec5.html)
+    - H. A. R. Gibb, The Arab Conquests in Central Asia, 프로젝트 구텐베르크(https://www.gutenberg.org/cache/epub/61791/pg61791-images.html)
+- id: ca-bukhara-arab-quarters-and-local-nobles
+  unit: area
+  modern:
+    - 우즈베키스탄
+  area: 부하라 오아시스(우즈베키스탄)
+  era: 이슬람·튀르크 시대
+  from: 750
+  to: 900
+  topic: 신분·가족
+  title: 도시에 아랍 식민지를 둔 부하라와 봉신이 된 토착 군주
+  text: 부하라에서는 쿠타이바가 토착 군주 투그샤다를 부하르 쿠다로 앉히고 도시에 아랍 군사 식민지를 두었다. 쿠타이바는 706~712년 사이 소그드를 차지해 현지 군주들을 아랍의 봉신으로 만들었고, 715년 무렵 트란스옥시아나 정복이 끝났다. 우마이야 시기에는 비무슬림을 이등 신민으로 대해 소그드 평민의 개종이 적었으나 750년 아바스 왕조로 바뀐 뒤 대규모 개종이 일어났다. 이슬람화는 몇 세기가 걸렸지만 아랍화는 되지 않아 튀르크·페르시아 언어가 남았고, 아바스 전성기 부하라는 학문 중심이 되었다.
+  heritage:
+    - wh-602
+  sources:
+    - 위키백과, Muslim conquest of Transoxiana(https://en.wikipedia.org/wiki/Muslim_conquest_of_Transoxiana)
+    - LibreTexts(Mizzou Academy World History A/B), 8.6 Islam(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.06%3A_Islam)
+    - 워싱턴대학교 Silk Road Seattle, Sogdiana(https://depts.washington.edu/silkroad/exhibit/sogdians/essay.html)
+    - 미 의회도서관(Country Studies 판), Uzbekistan 'The Early Islamic Period'(https://www.loc.gov/item/97005110/)
+- id: ca-samanid-persian-and-arabic-writing
+  unit: country
+  entity: samanid-empire
+  modern:
+    - 우즈베키스탄
+    - 타지키스탄
+  era: 이슬람·튀르크 시대
+  from: 900
+  to: 999
+  topic: 신앙·풍습
+  title: 아랍 글자로 쓴 페르시아어, 부하라 궁정의 두 언어
+  text: 사만 왕조는 819년 칼리프의 총독으로 출발한 이란계 가문이 10세기 부하라를 도읍으로 삼아 999년까지 이어 간 독자 정권이었다. 이슬람을 국교로 삼고 부하라에 신학교를 세웠지만 트란스옥시아나는 아랍화되지 않아, 튀르크어·페르시아어를 지키고 종교 어휘만 아랍어를 많이 받았다. 궁정은 관료제와 외교 문서에는 아랍어를 쓰면서 루다키 같은 페르시아어 시인과 역사가를 후원해 새 페르시아어를 문학어로 키웠다. 이 땅에서 부하리·티르미지, 마투리디, 파라비, 이븐 시나 같은 학자가 나왔다.
+  heritage: []
+  sources:
+    - LibreTexts, World History A/B (Mizzou Academy) 8.6 Islam (https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.06%3A_Islam)
+    - Hamilton College, Central Asian History 강의 자료, Khalid 'Traditional Islamic Learning' (https://academics.hamilton.edu/central-asian-history/khalid-traditional-islamic-learning-1)
+    - 위키백과(영어), Samanid Empire(https://en.wikipedia.org/wiki/Samanid_Empire)
+- id: ca-samanid-mausoleum-baked-brick
+  unit: country
+  entity: samanid-empire
+  modern:
+    - 우즈베키스탄
+  era: 이슬람·튀르크 시대
+  from: 892
+  to: 943
+  topic: 의식주
+  title: 구운 벽돌로 쌓은 부하라의 사만 묘
+  text: 부하라의 사만 묘는 사만 왕조 시대인 892~943년 사이에 세워졌고, 이스마일 대인지 나스르 2세 대인지는 견해가 갈린다. 구운 벽돌을 구조재이자 장식재로 두루 써서 바구니 엮기·체크무늬 문양을 안팎에 일관되게 반복했고, 새겨 만든 문양이 매우 정교하다. 네 모서리의 스퀸치가 원형 돔을 사각 몸체 위에 받치며, 작은 돔들과 뾰족 아치 출입구를 갖췄다. 사산 조로아스터 불의 신전 배치와 닮고 소그드식 모서리 버팀벽도 이어받았으며, 무덤 위에 건물을 짓지 말라는 이슬람 전통에서 벗어난 가장 이른 현존 사례로 꼽힌다.
+  heritage:
+    - wh-602
+  sources:
+    - 위키백과(영어), Samanid Mausoleum(https://en.wikipedia.org/wiki/Samanid_Mausoleum)
+    - "Sachant 외, Introduction to Art: Design, Context, and Meaning 10.5 Funerary Spaces and Grave Goods (LibreTexts, CC BY-SA)(https://human.libretexts.org/Bookshelves/Art/Art_Introduction_and_Fundamentals/Introduction_to_Art:_Design_Context_and_Meaning_(Sachant_et_al.)/10:_Art_and_Ritual_Life/10.05:_Funerary_Spaces_and_Grave_Goods)"
+    - "Ungalov, Syncretism of Islamic Architecture and Local Building Traditions: From the Samanids to the Timurids, Zenodo(CC BY 4.0)(https://zenodo.org/records/17406267)"
+- id: ca-conversion-from-the-top-and-by-networks
+  unit: region
+  era: 이슬람·튀르크 시대
+  from: 750
+  to: 1100
+  topic: 신앙·풍습
+  title: 위에서 아래로, 수피 상인을 따라 천천히 퍼진 개종
+  text: 중앙아시아의 이슬람화는 몇 세기가 걸린 느린 과정이었고 아랍화로 이어지지 않아 튀르크어·페르시아어가 남았다. 개종은 위에서 아래로 번져, 지방 지도자는 지위를 지키려고 먼저 받아들였고 정복자는 이슬람을 믿는 귀족에게 관직을 주었다. 도시와 농민은 수니 이슬람과 샤리아를 받아들였지만 율법이 엄격해 초원 유랑민에게는 맞지 않았고, 교리가 유연한 수피가 유목 사회에 맞는 길이 되었다. 수피 상인이 이슬람을 많이 실어 날랐으며 야사위야 교단은 교역로에, 나크샤반디 교단은 여행자 숙소에 자리 잡고 포교했다.
+  heritage: []
+  sources:
+    - LibreTexts, World History A/B (Mizzou Academy) 8.6 Islam (https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.06%3A_Islam)
+    - Hamilton College, Central Asian History 강의 자료, Khalid 'Traditional Islamic Learning' (https://academics.hamilton.edu/central-asian-history/khalid-traditional-islamic-learning-1)
+- id: ca-old-faiths-and-protected-communities
+  unit: region
+  era: 이슬람·튀르크 시대
+  from: 750
+  to: 1000
+  topic: 신분·가족
+  title: 불교·기독교·조로아스터교와 보호받는 비무슬림
+  text: 아랍이 오기 전 소그드는 주로 조로아스터교 사회였고 토착 신앙·불교·마니교·시리아계 기독교 공동체가 섞여 있었으며, 실크로드는 유대교·샤머니즘·네스토리우스 기독교까지 들여왔다. 발흐의 나바하르 사원은 순례자를 모으는 불교 중심지였다. 딤미 제도 아래에서 비무슬림은 지즈야를 내고 보호받았고 강제 개종은 금지되었다. 그래도 지도층이 개종하면 지위와 행정직을 지켰으므로 이슬람화는 위에서 아래로 나아갔고, 동방교회를 받아들였던 카를룩도 뒤에 다수가 카라한 왕조 아래서 이슬람으로 돌아섰다.
+  heritage: []
+  sources:
+    - 위키백과, Muslim conquest of Transoxiana(https://en.wikipedia.org/wiki/Muslim_conquest_of_Transoxiana)
+    - 위키백과, Dhimmi(https://en.wikipedia.org/wiki/Dhimmi)
+    - 위키백과, Kara-Khanid Khanate(https://en.wikipedia.org/wiki/Kara-Khanid_Khanate)
+    - 위키백과, Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+    - LibreTexts(Mizzou Academy World History A/B), 8.6 Islam(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.06%3A_Islam)
+    - 워싱턴대학교 Silk Road Seattle, Sogdiana(https://depts.washington.edu/silkroad/exhibit/sogdians/essay.html)
+- id: ca-karakhanid-conversion-of-the-khan
+  unit: country
+  entity: karakhanid-dynasty
+  modern:
+    - 키르기스스탄
+    - 카자흐스탄
+    - 우즈베키스탄
+  era: 이슬람·튀르크 시대
+  from: 893
+  to: 1041
+  topic: 신앙·풍습
+  title: 칸의 개종과 카슈가르의 이슬람
+  text: 카라한 왕조가 일어나기 전 이 땅에서는 샤먼(텡그리) 신앙과 카를룩의 동방교회 기독교 등 여러 종교가 섞여 있었다. 왕조의 왕 가운데 이슬람을 처음 받아들인 이는 사투크 부그라 칸이라 전하며, 카슈가르에 이슬람이 들어온 경위를 적은 튀르크어 『부그라 칸 전기』는 전승마다 줄거리가 다르다. 부하라 상인에게 배웠다는 설이 있고, 파트와를 얻어 가족을 죽이고 카슈가르를 차지했다는 설도 있다. 카라한은 11세기에 이슬람을 동쪽 타림 분지로 퍼뜨렸고 카슈가르를 수도 가운데 하나로 삼았으며, 개종 뒤에도 칸·카간·일릭·테긴 같은 튀르크식 칭호를 유지하다 나중에 술탄 칭호를 썼다.
+  heritage: []
+  sources:
+    - 위키백과, Sultan Satuq Bughra Khan(https://en.wikipedia.org/wiki/Sultan_Satuq_Bughra_Khan)
+    - 위키백과, Kara-Khanid Khanate(https://en.wikipedia.org/wiki/Kara-Khanid_Khanate)
+    - Skrine & Ross, The Heart of Asia, 1899, 각주 244·257(https://www.gutenberg.org/cache/epub/57750/pg57750-images.html)
+    - University of Washington, Silk Road Seattle, The Uighurs(https://depts.washington.edu/silkroad/exhibit/uighurs/essay.html)
+- id: ca-karakhanid-turkic-books-and-minaret
+  unit: area
+  modern:
+    - 키르기스스탄
+    - 우즈베키스탄
+  area: 카라한 왕조령(발라사군·카슈가르·부하라 일대)
+  era: 이슬람·튀르크 시대
+  from: 1040
+  to: 1200
+  topic: 신앙·풍습
+  title: 튀르크어로 쓴 통치서와 부하라의 칼란 미나레트
+  text: 카라한 시대 튀르크어 글의 대표작으로 유수프 하스 하집의 『쿠타드구 빌리그』가 있다. 장차 통치자가 될 젊은이에게 지혜로운 통치의 길을 밝히려 한 '군주의 거울' 갈래의 교훈시로, 작품 속 인물들이 문답으로 정의·도덕·지혜를 논하며 덕을 갖춘 이상적 군주상 '쿤 토그드'를 그린다. 마흐무드 카슈가리의 '튀르크어 대사전'은 튀르크어 단어를 아랍어로 풀이하고 튀르크 거주 지역 지도를 실었으며 바그다드 칼리프에게 헌정되었다. 부하라 칼란 미나레트는 아르슬란 칸이 세운 구운 벽돌 원통 탑으로, 칭기즈 칸이 감명받아 파괴를 면하게 했다고 전한다.
+  heritage:
+    - wh-602
+  sources:
+    - 위키백과, Kutadgu Bilig(https://en.wikipedia.org/wiki/Kutadgu_Bilig)
+    - 위키백과, Dīwān Lughāt al-Turk(https://en.wikipedia.org/wiki/D%C4%ABw%C4%81n_Lugh%C4%81t_al-Turk)
+    - 위키백과, Kalyan Minaret(https://en.wikipedia.org/wiki/Kalyan_Minaret)
+    - Nauruzbayev 외, 'Yūsuf Khāṣṣ-Hājib on Virtuous Leadership', RUDN Journal of Philosophy, 2024(https://journals.rudn.ru/philosophy/article/view/39818)
+- id: ca-yasawi-sufis-and-the-steppe
+  unit: area
+  modern:
+    - 카자흐스탄
+  area: 시르다리야 중류와 투르키스탄(카자흐스탄)
+  era: 이슬람·튀르크 시대
+  from: 1050
+  to: 1218
+  topic: 신앙·풍습
+  title: 수피 시인 야사위와 초원의 이슬람
+  text: 율법이 엄격한 이슬람은 초원 유목민에게 맞지 않았는데, 교리가 유연한 수피즘이 개종을 도왔고 정주 문명과 튀르크 목축 문화가 섞여 중앙아시아식 수피즘이 나왔다. 야사위야는 최초의 튀르크 수피 교단으로, 교역로를 따라 자리 잡고 여행자에게 다가가 튀르크어권에 빠르게 퍼졌으며 샤먼 신앙 요소의 영향이 다른 교단보다 컸다. 1166년 무렵 세상을 떠난 아흐마드 야사위는 중기 튀르크어로 시를 쓴 가장 이른 튀르크 시인으로 알려졌고, 그의 시는 종교적 민간 시가라는 새 갈래를 열었다. 티무르가 야시(훗날 투르키스탄)의 무덤 자리에 영묘를 세웠고, 교단은 이후 오래 영향력을 유지해 부하라 궁정에도 자리를 가졌다.
+  heritage: []
+  sources:
+    - 위키백과, Ahmad Yasawi(https://en.wikipedia.org/wiki/Ahmad_Yasawi)
+    - LibreTexts(Mizzou Academy World History A/B), 8.6 Islam(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.06%3A_Islam)
+    - "해밀턴 칼리지, Central Asian History — Keller: Oasis kingdoms(https://academics.hamilton.edu/central-asian-history/keller-oasis-kingdoms)"
+- id: ca-court-scholars-ibn-sina-biruni
+  unit: region
+  era: 이슬람·튀르크 시대
+  from: 970
+  to: 1050
+  topic: 신앙·풍습
+  title: 궁정이 길러 낸 학자, 이븐 시나와 비루니
+  text: 사만 왕조 궁정은 부하라에서 학자를 길러 냈다. 이븐 시나는 980년 부하라 가까운 아프샤나에서 태어나 1037년에 죽었고, 아버지는 사만 왕조 아래 세금을 거두던 관리였다. 열일곱 무렵 사만 군주(누흐 2세)의 병을 고쳐 궁정 의사가 되었으며 그 보상으로 사만 왕실 서고를 쓸 수 있었고, 스물두 살 무렵 아버지가 죽자 행정 일도 이었다. 973년 호라즘 카트 부근에서 태어난 비루니는 사만이 무너진 1004년 뒤 우르겐치로 가 재상의 후원을 받았다가 곧 떠돌았고, 1017년 마흐무드가 카트를 차지하자 가즈니로 끌려가 인도 원정에 닿아 그 연구로 1030년 무렵 '인도'를 썼다.
+  heritage: []
+  sources:
+    - 위키문헌 브리태니커 백과사전 11판(1911), Avicenna(https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Avicenna)
+    - MacTutor 수학사 아카이브(세인트앤드루스대학교), Al-Biruni(https://mathshistory.st-andrews.ac.uk/Biographies/Al-Biruni/)
+    - 위키백과, Avicenna(https://en.wikipedia.org/wiki/Avicenna)
+    - 위키백과, Al-Biruni(https://en.wikipedia.org/wiki/Al-Biruni)
+- id: ca-khanates-oasis-steppe-exchange
+  unit: region
+  era: 칸국 시대
+  from: 1500
+  to: 1865
+  topic: 생업·경제
+  title: 오아시스와 초원이 맞물린 살림
+  text: 투르크멘 습격대가 잡은 이란 시아파나 러시아 기독교도는 히바·부하라 시장에 팔리거나 부족에 남겨졌고, 군대가 싸우는 동안에도 상인은 거래를 이어 갔다. 초원 쪽에서는 양·염소를 여름·겨울 목초지로 옮겨 키웠으며, 투르크멘 안에서는 농사보다 목축을 더 높이 쳤다.
+  heritage:
+    - wh-603
+  sources:
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Introduction' (https://academics.hamilton.edu/central-asian-history/introduction)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Pastoralist nomads' (https://academics.hamilton.edu/central-asian-history/keller-pastoralist-nomads)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Oasis kingdoms' (https://academics.hamilton.edu/central-asian-history/keller-oasis-kingdoms)
+    - 미 의회도서관 Country Studies 판, Uzbekistan 'The Uzbek Period' (https://www.loc.gov/item/97005110/)
+- id: ca-khanates-sunni-shia-frontier
+  unit: region
+  era: 칸국 시대
+  from: 1510
+  to: 1722
+  topic: 신앙·풍습
+  title: 수니 칸국과 시아 이란 사이의 경계
+  text: 우즈벡 칸국의 샤이바니는 호라산·헤라트를 자기 몫이라 하며 수니 정통을 내세웠고, 시아파를 강제하던 사파비 이란과 서로 정통성을 부정했다. 싸움 끝에 경계가 대체로 아무다리야로 굳었고, 이웃 시아 강국의 존재가 우즈벡의 하나피 수니 정체성을 또렷하게 했다. 1510년 전후 마르브 근처 싸움에서 샤이바니가 전사하자 사파비 쪽은 그의 두개골로 술잔을 만들었다고 전한다.
+  heritage: []
+  sources:
+    - 미 의회도서관 Country Studies 판, Uzbekistan 'The Uzbek Period' (https://www.loc.gov/item/97005110/)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Oasis kingdoms' (https://academics.hamilton.edu/central-asian-history/keller-oasis-kingdoms)
+- id: ca-khanates-identity-by-role-and-lifeway
+  unit: region
+  era: 칸국 시대
+  from: 1500
+  to: 1865
+  topic: 신분·가족
+  title: 이름표가 아니라 사회·경제적 자리로 갈린 정체성
+  text: 이 시대 정체성은 이름표보다 맡은 자리에서 나왔다. 사르트는 '대상 지도자'에서 온 말로 18세기에는 대개 도시에 사는 페르시아어 화자를 가리켰고, 유목에서 정착한 사람들이 우즈벡이나 사르트로 불린 것은 민족이 바뀌어서가 아니라 행정 통제를 받는 도시민 신분으로 옮겨 갔기 때문이다. 타직도 본래 아랍 부족 이름이었다가 709년 아랍 침입 뒤 페르시아어를 쓰는 무슬림을 뜻하게 되었다.
+  heritage: []
+  sources:
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Introduction' (https://academics.hamilton.edu/central-asian-history/introduction)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Pastoralist nomads' (https://academics.hamilton.edu/central-asian-history/keller-pastoralist-nomads)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Russia Expands East' (https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+- id: ca-khanates-maktab-otin-girls
+  unit: region
+  era: 칸국 시대
+  from: 1800
+  to: 1865
+  topic: 신분·가족
+  title: 달쇼드의 여학교와 마크탑
+  text: 달쇼드는 우마르 칸이 포로로 데려온 뒤 약 50년간 여학교를 꾸렸고, 같은 시대 도시와 마을의 사내아이는 대개 마크탑에서 이슬람 전통의 기초 교육을 받았다. 우마르 칸의 아내 노디라(1792~1842)는 무함마드 알리의 어머니이자 궁정 여성 시인이었고, 달쇼드의 회고록 『난민의 역사』는 투르키어와 페르시아어로 쓰였다.
+  heritage: []
+  sources:
+    - Hamilton College, Central Asian History 강의 자료, Khalid 'Traditional Islamic Learning' (https://academics.hamilton.edu/central-asian-history/khalid-traditional-islamic-learning-1)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Russia Expands East' (https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+- id: ca-khanates-ulama-ruler-bargain
+  unit: region
+  era: 칸국 시대
+  from: 1800
+  to: 1865
+  topic: 신앙·풍습
+  title: 우마르 칸과 하이다르의 성직자 대접
+  text: 코칸드의 우마르 칸은 관개 농지를 이슬람 재산법상 물크로 나눠 주어 매매·임대를 성직자 감독 아래 두었고, 부하라 에미르 하이다르(재위 1800~1826)는 나크샤반디 수피로서 울라마와 카디에게 의례와 실권을 주었다. 1840년 부하라 에미르가 코칸드를 침공한 빌미는 무함마드 알리 칸이 자매 둘과 장모와 혼인한 일이었고, 이 시대 유목민과 반유목 우즈벡 사이에서는 부족 관습법이 샤리아보다 우선했다.
+  heritage: []
+  sources:
+    - Hamilton College, Central Asian History 강의 자료, Khalid 'Traditional Islamic Learning' (https://academics.hamilton.edu/central-asian-history/khalid-traditional-islamic-learning-1)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Russia Expands East' (https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+- id: ca-khanates-bukhara-khanate-cities-decline
+  unit: country
+  entity: bukhara-khanate
+  modern:
+    - 우즈베키스탄
+  era: 부하라 칸국
+  from: 1550
+  to: 1750
+  topic: 생업·경제
+  title: 비단길 교역이 줄어 쇠퇴하는 부하라·사마르칸트
+  text: 유럽에서 인도·중국으로 가는 바닷길이 열려 비단길 교역이 줄자 부하라·메르브·사마르칸트는 계속 쇠퇴했다. 부하라와 사마르칸트는 사실상 타직의 도시를 우즈벡이 다스린 꼴이었고, 새 지배자도 티무르 시대부터의 페르시아어 관료를 그대로 썼다. 16세기 말에는 끝없는 전쟁과 왕위 경쟁으로 약해졌고, 1747~1756년 무함마드 라힘이 올라 칸 대신 에미르를 칭하며 종교에서 정통성을 구했다.
+  heritage:
+    - wh-602
+    - wh-603
+  sources:
+    - 미 의회도서관(Country Studies 판), Uzbekistan 'The Uzbek Period'(https://www.loc.gov/item/97005110/)
+    - Hamilton College, Central Asian History, Keller 'Oasis kingdoms'(https://academics.hamilton.edu/central-asian-history/keller-oasis-kingdoms)
+    - Hamilton College, Central Asian History, Keller 'Pastoralist nomads'(https://academics.hamilton.edu/central-asian-history/keller-pastoralist-nomads)
+    - Hamilton College, Central Asian History, Keller 'Russia expands east'(https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+- id: ca-khanates-ferghana-settled-nomad-ties
+  unit: area
+  modern:
+    - 우즈베키스탄
+    - 키르기스스탄
+    - 타지키스탄
+  area: 페르가나 분지(우즈베키스탄·키르기스스탄·타지키스탄)
+  era: 코칸드 칸국
+  from: 1710
+  to: 1865
+  topic: 신분·가족
+  title: 코칸드 칸국의 도시민과 유목민
+  text: 코칸드의 유목 집단 다수는 칸의 권위를 인정하지 않거나 자기 칭기스 혈통만 인정해, 칸이 쓸 수단은 세금·조공 징수와 병력 동원 정도였다. 도시민은 인구의 작은 몫이었지만 칸의 이슬람 규범과 행정이 실제로 미친 대상이었다. 1810년 알림 칸이 타슈켄트를 차지한 뒤 팽창해, 19세기 중반에는 키르기스·카자흐·카라칼팍 유목민을 아랄해 쪽까지 거느렸다.
+  heritage: []
+  sources:
+    - Hamilton College, Central Asian History, Keller 'Russia expands east'(https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+    - 미 의회도서관(Country Studies 판), Uzbekistan 'The Uzbek Period'(https://www.loc.gov/item/97005110/)
+    - 위키백과(영어), Khanate of Kokand(https://en.wikipedia.org/wiki/Khanate_of_Kokand)
+- id: ca-khanates-slave-labor-and-trade
+  unit: region
+  era: 칸국 시대
+  from: 1750
+  to: 1873
+  topic: 신분·가족
+  title: 노예 노동에 기댄 칸국의 살림
+  text: 중앙아시아의 노예 제도에는 유목 연합·도시국가·제국이 두루 참여했고 실크로드 교역망에 사람 거래가 함께 실렸다. 투르크멘 습격대(알라만)는 이란 시아파를, 19세기에는 특히 러시아 기독교도를 붙잡아 히바·부하라 시장에 팔거나 부족 안에 두었으며, 수니파가 시아파를 노예로 삼는 일을 정당화했다. 러시아는 1873년 히바를 정복했으나 비공식 노예 관행은 소련 시기까지 이어졌다.
+  heritage: []
+  sources:
+    - 위키백과, Slavery in Asia(https://en.wikipedia.org/wiki/Slavery_in_Asia)
+    - 위키백과, Khanate of Khiva(https://en.wikipedia.org/wiki/Khanate_of_Khiva)
+    - "해밀턴 칼리지, Central Asian History — Keller: Pastoralist nomads(https://academics.hamilton.edu/central-asian-history/keller-pastoralist-nomads)"
+    - "해밀턴 칼리지, Central Asian History — Keller: Russia expands east(https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)"
+    - LibreTexts(Mizzou Academy World History A/B), 8.5 Turkic Migrations(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.05%3A_Turkic_Migrations)
+- id: ca-khanates-kazakh-seasonal-migration
+  unit: country
+  entity: kazakh-khanate
+  modern:
+    - 카자흐스탄
+  era: 카자흐 칸국
+  from: 1700
+  to: 1853
+  topic: 생업·경제
+  title: 양과 말을 따라 천 킬로미터를 오간 카자흐 목축
+  text: 카자흐 유목민은 철 따라 가축을 몰고 먼 길을 오갔다. 평야의 목축민은 북쪽 초원에서 남쪽 사막 쪽으로 남북 최대 1000km 넘게 오가며 겨울을 남쪽에서 났고, 산지에서는 겨울엔 계곡·반사막, 여름엔 고산 초지에 머물러 두 목초지 간격이 100km를 넘기도 했다. 16~17세기 무렵 카자흐는 대·중·소 세 주즈로 갈라져 각자 정해진 영역을 오갔다. 말·소·모피 등은 실크로드 교역으로 팔아 소득을 얻었으나, 10~12년마다 닥치는 눈·얼음 재해 주트로 가축이 크게 죽으면 수가 회복하는 데 약 10년이 걸려 늘었다 줄었다를 되풀이했다.
+  heritage: []
+  sources:
+    - Kerven·Robinson·Behnke, Frontiers in Sustainable Food Systems 리뷰 논문 (2021) (https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2020.590401/full)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Oasis kingdoms' (https://academics.hamilton.edu/central-asian-history/keller-oasis-kingdoms)
+    - 위키백과(영어), Kazakh Khanate(https://en.wikipedia.org/wiki/Kazakh_Khanate)
+- id: ca-khanates-kazakh-aul-yurt
+  unit: country
+  entity: kazakh-khanate
+  modern:
+    - 카자흐스탄
+  era: 카자흐 칸국
+  from: 1700
+  to: 1853
+  topic: 의식주
+  title: 양모 펠트 유르트와 겨울 고정 숙소의 아울
+  text: 카자흐의 아울은 부계 친족이 함께 살며 계절마다 옮겨 다니는 이동 마을이었고, 겨울에는 진흙 벽돌이나 목재로 지은 고정 건물에서 지냈다. 유르트는 꼭대기에 연기 구멍이 있어 밥 짓는 불이 곧 난방이었고, 방수·보온이 되는 펠트로 벽과 양탄자·이불을 만들었다. 한 아울은 유르트 5채에서 80채까지였으나 19세기 말에는 평균 4~5채로 줄었다.
+  heritage: []
+  sources:
+    - Kerven·Robinson·Behnke, Frontiers in Sustainable Food Systems 리뷰 논문 (2021) (https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2020.590401/full)
+    - Hamilton College, Central Asian History 강의 자료, McChesney 'Building materials' (https://academics.hamilton.edu/central-asian-history/mcchesney-building-materials)
+    - Hamilton College, Central Asian History 강의 자료, McChesney 'Structures' (https://academics.hamilton.edu/central-asian-history/mcchesney-structures)
+- id: ca-khanates-kazakh-bai-client-biy
+  unit: country
+  entity: kazakh-khanate
+  modern:
+    - 카자흐스탄
+  era: 카자흐 칸국
+  from: 1700
+  to: 1853
+  topic: 신분·가족
+  title: 아크사칼과 비이, 부유한 바이와 의지하는 가난한 친족
+  text: 카자흐 사회는 칭기스 혈통 등 '백골' 귀족과 '흑골' 평민으로 갈렸고, 가축이 많은 바이와 가난한 친족·의뢰인은 노동 제공과 보호를 맞바꾸는 후원 관계로 묶였다. 가축을 잃은 가난한 사람은 부유한 친척 밑에서 먹고 사는 대가로 일했고, 강한 부족에서는 부자와 함께 이동하며 보호를 노동으로 갚았다. 아울의 우두머리는 '흰 수염'이라는 뜻의 원로 아크사칼로 목초지와 사람을 지킬 책임을 졌고, 비이는 씨족을 대표해 협상하며 관습법 아닷으로 분쟁을 판결한 유목 판관이었다. 러시아 통치가 닿자 비이는 러시아 법과 관리를 다루는 법을 익혀야 영향력을 지켰고 용맹과 전투 기술은 쓸모가 줄었다.
+  heritage: []
+  sources:
+    - Kerven·Robinson·Behnke, Frontiers in Sustainable Food Systems 리뷰 논문 (2021) (https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2020.590401/full)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Russia Expands East' (https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Oasis kingdoms' (https://academics.hamilton.edu/central-asian-history/keller-oasis-kingdoms)
+    - 위키백과(영어), Kazakh Khanate(https://en.wikipedia.org/wiki/Kazakh_Khanate)
+- id: ca-khanates-kazakh-dzungar-displacement
+  unit: country
+  entity: kazakh-khanate
+  modern:
+    - 카자흐스탄
+  era: 카자흐 칸국
+  from: 1720
+  to: 1790
+  topic: 생업·경제
+  title: 준가르 침입에 밀려난 카자흐 땅
+  text: 1720년대 준가르 침입으로 카자흐 세력이 크게 꺾이고 부족들이 원래 거주지에서 밀려났다. 밀려난 집단이 부하라 땅으로 쳐들어가 부하라 칸국이 무너질 위기에 놓이면서 유목민과 정착민의 관계 전반이 흔들렸다. 소 주즈의 아불하이르는 러시아 여제에게 충성을 맹세했으나 이름뿐인 복속이라는 평가가 많고, 대 주즈는 1780년대 타슈켄트 통치자들에게 공물을 바쳤다.
+  heritage: []
+  sources:
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Russia Expands East' (https://academics.hamilton.edu/central-asian-history/keller-russia-expands-east)
+    - 위키백과(영어), Kazakh Khanate(https://en.wikipedia.org/wiki/Kazakh_Khanate)
+- id: ca-rulers-camps-outside-city-walls
+  unit: region
+  era: 몽골·티무르 시대
+  from: 1219
+  to: 1405
+  topic: 의식주
+  title: 성벽 밖 초지로 옮겨 앉은 통치자의 거처
+  text: 튀르크·몽골계 통치자의 궁정은 계절 따라 옮겨 다니는 틀이었고, 몽골 이전 셀주크 등에서도 같은 이동 방식이 나타났다. 11세기 이후 통치자가 도시 성벽 밖에 큰 건물을 짓고 도시 가장자리에 사는 경향이 카라한조에서 티무르까지 이어졌다. 차가타이는 도시에는 야사 대신 이슬람 관리 전통과 샤리아를 두고 초원은 몽골 관습법으로 다스리는 이중 행정(인주)을 폈으나, 유목 귀족에게 도시에 눌러앉는 일은 성가셔 인주는 어긋났다. 말에서 내려 도시에 정착해야 한다고 느낀 유목민은 슬며시 목초지로 돌아갔고, 차가타이 칸들은 중앙아시아가 정주 무슬림의 트란스옥시아나와 유목 이교도의 모굴리스탄으로 갈라지는 것을 막지 않았다.
+  heritage:
+    - wh-886
+    - wh-602
+    - wh-603
+  sources:
+    - "Katie Campbell, Cities and the Mongol Conquest: Urban Change in Central Asia 1200-1400, 옥스퍼드대 박사논문 7장(https://ora.ox.ac.uk/objects/uuid:78c64807-5c43-43d9-999b-06ed6943d35b)"
+    - LibreTexts, World History A/B (Mizzou Academy) 8.8 The Khanate of Chagatai (https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.08%3A_The_Khanate_of_Chagatai)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'The Mongols' (https://academics.hamilton.edu/central-asian-history/keller-the-mongols)
+- id: ca-nomads-and-oasis-cities-need-each-other
+  unit: region
+  era: 몽골·티무르 시대
+  from: 1227
+  to: 1500
+  topic: 생업·경제
+  title: 고기와 땔감을 유목민에게 기댄 오아시스, 모굴리스탄과 정주 지대
+  text: 아무다리야·시르다리야 오아시스 도시는 유목민 가축에서 고기·젖·양모와 땔감용 말린 똥을 얻었고, 곡물·채소를 키울 수 있는 곳이 두 강 남부뿐이라 초원 사람들은 정주 사회와의 교역으로 먹고 살았다. 인주 아래 정주 도시의 산물을 몽골 귀족이 나눠 받았고 처음 칸의 것이던 도시의 부는 시간이 가며 인주에 참여한 유목민에게도 돌아갔으나, 들쭉날쭉한 세금이 도시민을 짜증나게 했다. 칭기스 군대의 다수가 튀르크 부족이라 몽골은 소수 지배층이 되어 차가타이어를 익혔고 1333년 차가타이 가문이 이슬람을 받아들이자 종교 차이도 사라졌다. 14세기 차가타이 칸국은 서쪽 정주 무슬림 트란스옥시아나와 북동쪽 유목 모굴리스탄으로 갈라졌다.
+  heritage: []
+  sources:
+    - "Katie Campbell, 『Cities and the Mongol Conquest: Urban Change in Central Asia 1200-1400』(옥스퍼드대 박사논문, 2021), 2장 'Nomads and City Dwellers' (https://ora.ox.ac.uk/objects/uuid:78c64807-5c43-43d9-999b-06ed6943d35b)"
+    - Hamilton College, Central Asian History 강의 자료, Keller 'Introduction' (https://academics.hamilton.edu/central-asian-history/introduction)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'The Mongols' (https://academics.hamilton.edu/central-asian-history/keller-the-mongols)
+    - LibreTexts, World History A/B (Mizzou Academy) 8.8 The Khanate of Chagatai (https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.08%3A_The_Khanate_of_Chagatai)
+- id: ca-chagatai-chinggisid-rule-nomad-east
+  unit: country
+  entity: chagatai-khanate
+  modern:
+    - 우즈베키스탄
+    - 카자흐스탄
+    - 키르기스스탄
+  era: 차가타이 칸국
+  from: 1227
+  to: 1370
+  topic: 신분·가족
+  title: 칭기스 혈통만 칸이 되는 나라와 이중 행정
+  text: 차가타이 칸국에서는 칭기스 혈통만이 합법적 통치자라는 전통이 몽골 정복(1219~1225) 때 자리 잡아, 튀르크계도 1333년 차가타이 가문의 이슬람 개종과 몽골 지배층의 튀르크어(차가타이어) 학습을 거치며 이를 받아들였다. 칭기스 군대의 다수는 길에서 합류한 튀르크 부족이었고 이들이 정착해 주민과 섞이면서 이란계가 소수가 되어 튀르크화가 빨라졌다. 통치는 초원에는 몽골 관습법, 도시에는 샤리아를 두는 인주 이중 행정이었고 도시에서는 무슬림 관료제가 이어졌다. 칸국은 1340년대에 서쪽 트란스옥시아나와 동쪽 모굴리스탄 둘로 갈라졌고 차가타이 후손들은 중앙집권 왕국을 세우지 못했다.
+  heritage: []
+  sources:
+    - 미 의회도서관(Country Studies 판), Uzbekistan 'The Mongol Period'(https://www.loc.gov/item/97005110/)
+    - LibreTexts, World History A/B (Mizzou Academy) 8.8 The Khanate of Chagatai (https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.08%3A_The_Khanate_of_Chagatai)
+    - LibreTexts, World History A/B (Mizzou Academy) 8.10 Timur (https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.10%3A_Timur)
+    - Hamilton College, Central Asian History 강의 자료, Keller 'The Mongols' (https://academics.hamilton.edu/central-asian-history/keller-the-mongols)
+- id: ca-timurid-elite-women-property-patronage
+  unit: country
+  entity: timurid-empire
+  modern:
+    - 우즈베키스탄
+    - 아프가니스탄
+  era: 티무르 시대
+  from: 1370
+  to: 1507
+  topic: 신분·가족
+  title: 여성이 세운 모스크와 묘
+  text: 가우하르 샤드는 샤 루흐 치세 첫 20년 안에 샤 루흐와 함께 마슈하드 대모스크를 세웠고, 예술가·건축가·시인을 후원한 정실이었다. 그가 1457년 암살당했을 때 모스크는 골조만 끝난 상태였으며, 사마르칸트 샤히진다에는 티무르의 조카 투르칸 아고 묘와 누이 시린 비카 아가 묘가 있다.
+  heritage: []
+  sources:
+    - 위키백과, Gawhar Shad(https://en.wikipedia.org/wiki/Gawhar_Shad)
+    - 위키백과, Shah-i-Zinda(https://en.wikipedia.org/wiki/Shah-i-Zinda)
+    - 헤라트 시청(아프가니스탄), Ancient and Cultural Centers — Musalla of Herat(https://herat-m.gov.af/index.php/en/ancient-and-cultural-centers)
+- id: ca-herat-gawhar-shad-mosque-madrasa-public-space
+  unit: area
+  modern:
+    - 아프가니스탄
+  area: 헤라트(아프가니스탄 서부)
+  era: 티무르 시대
+  from: 1405
+  to: 1507
+  topic: 의식주
+  title: 학교와 무덤이 한데 어우러진 헤라트의 마드라사 단지
+  text: 바깥은 다색 유약 타일과 술루스 서체로, 안은 무카르나스 석고와 금·청금석 안료 그림으로 꾸몄고, 후세인 바이카라의 마드라사는 단지에서 가장 크고 화려해 서쪽 영묘에 그의 묘가 있다. 샤 루흐도 마드라사 북쪽 묘에 잠시 묻혔다가 사마르칸트 구르에미르로 옮겨졌으며, 마드라사 완공 연도는 자료마다 1431년이나 1417~1426년, 늦게는 1438년으로 갈린다.
+  heritage: []
+  sources:
+    - 위키백과, Musalla complex(https://en.wikipedia.org/wiki/Musalla_complex)
+    - 위키백과, Gawhar Shad(https://en.wikipedia.org/wiki/Gawhar_Shad)
+    - 헤라트 시청(아프가니스탄), Ancient and Cultural Centers — Musalla of Herat(https://herat-m.gov.af/index.php/en/ancient-and-cultural-centers)
+- id: ca-silk-road-sogdiana-caravan-merchants
+  unit: area
+  modern:
+    - 우즈베키스탄
+    - 타지키스탄
+  area: 소그디아나(우즈베키스탄·타지키스탄)
+  era: 실크로드 시대
+  from: 300
+  to: 750
+  topic: 생업·경제
+  title: 값나가는 물건을 소규모로 나른 소그드 상인
+  text: 소그드인은 지금의 남부 우즈베키스탄·서부 타지키스탄 일대(사마르칸트 근방)의 이란계로, 4~9세기 실크로드 상업에서 큰 몫을 했다. 1907년 둔황 서쪽 망루에서 나온 4세기 서한에는 은·아마포·가공 전 천·티베트산 사향·후추·'흰 것'(백연으로 추정)이 보이는데, 수량으로 보아 장사는 비교적 소규모였고 무게에 비해 값이 높은 물건 위주였다. 투르판 상단 세금 문서에서는 거래 대부분에 소그드 상인이 끼었고 일부는 사고판 쪽이 모두 소그드인이었으며, 포도·알팔파·사산 은그릇·유리를 들여와 종이·구리·비단과 바꿨다. 위구르 제국기에는 소그드 상인이 중국 비단을 서쪽에 팔아 주고 마니교를 전했으며 위구르는 행정·교역에서 이들에게 크게 기댔다.
+  heritage:
+    - wh-603
+  sources:
+    - 워싱턴대 Silk Road Seattle, 'The Sogdian Ancient Letters'(https://depts.washington.edu/silkroad/texts/sogdlet.html)
+    - 워싱턴대 Silk Road Seattle, 'The Uighurs'(https://depts.washington.edu/silkroad/exhibit/uighurs/essay.html)
+    - 위키백과(영어), Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+- id: ca-silk-road-sogdian-merchant-households
+  unit: area
+  modern:
+    - 우즈베키스탄
+    - 타지키스탄
+  area: 소그디아나(우즈베키스탄·타지키스탄)
+  era: 실크로드 시대
+  from: 300
+  to: 750
+  topic: 신분·가족
+  title: 버려진 소그드 여성과 중국에 눌러앉은 상인 공동체
+  text: 중국에 나간 소그드 상인 집안의 어려움은 편지에 남았다. 스타인이 1907년 옥문관 서쪽 망루에서 찾은 서한 1·3호(313~314년경)에서 미우나이는 딸 샤인과 함께 남편 나나이 다트에게 버려졌다며 어머니 차티스에게 돌아가게 해 달라고 호소했다. 모녀는 돈도 옷도 없이 사제의 자선에 기댔고 친척 아르티반과 파른쿤드는 모두 데려가지 않았으며, 샤인의 편지에는 파른쿤드가 빚을 남기고 달아나 모녀가 중국인의 하인이 되었다고 적혀 있다. 한편 중국에 눌러앉은 공동체는 규모가 커지면 조로아스터 사원을 짓고 지도자 살보(薩保)를 관직 체계에 넣었다.
+  heritage: []
+  sources:
+    - 워싱턴대 Silk Road Seattle, 'The Sogdian Ancient Letters'(https://depts.washington.edu/silkroad/texts/sogdlet.html)
+    - 위키백과(영어), Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+- id: ca-silk-road-gaochang-chinese-style-city
+  unit: country
+  entity: qu-gaochang
+  modern:
+    - 중화인민공화국
+  era: 고창국
+  from: 500
+  to: 639
+  topic: 의식주
+  title: 중국식 도시 고창, 소그드어로 '차이나타운'
+  text: 고창은 행정·언어·도시 설계·유교 사회가 중국식이라 소그드어로 '차이나타운'이라 불렸다. 460년 유연 지배 때 이미 한인이 1만 호 넘게 살았고, 유연이 한인 감백주를 왕으로 세운 뒤 501년에는 간쑤 금성(란저우) 출신 한인 취가가 왕이 되어 취씨 왕국(501~640)이 섰다. 629년경 국왕 취문태는 현장을 열렬히 맞았다. 640년 당이 병합해 서주를 두었고 한인·소그드인·토하라인이 살았으며, 투르판 무덤에서는 6세기 이전 만두와 7~8세기 훈툰이 나왔다.
+  heritage:
+    - wh-1442
+  sources:
+    - 위키백과(영어), Gaochang(https://en.wikipedia.org/wiki/Gaochang)
+    - 워싱턴대 Silk Road Seattle, 'The Oases of the Northern Tarim Basin'(https://depts.washington.edu/silkroad/exhibit/religion/buddhism/tarim/essay.html)
+    - 워싱턴대 Silk Road Seattle, 'The Uighurs'(https://depts.washington.edu/silkroad/exhibit/uighurs/essay.html)
+- id: ca-silk-road-gaochang-silver-contracts
+  unit: country
+  entity: qu-gaochang
+  modern:
+    - 중화인민공화국
+  era: 고창국
+  from: 500
+  to: 639
+  topic: 생업·경제
+  title: 소그드어가 통한 투르판 교역과 사산 은화
+  text: 투르판은 소그드어가 상인들 사이 공통어로 자리 잡은 교역 중심지였다. 소그드인은 농업·군 복무·그림·가죽 가공·철제품 판매 등에 종사했고, 당 지배기에는 소그드·중국 상인 교역의 큰 중심으로 여관이 많았으며 노예 거래도 활발했다. 아스타나 묘역에서 나온 소그드어 계약서는 중국 남성이 소그드 여성 노예를 산 기록이다. 소그드인의 가장 이른 상업 편지(4세기 초 감숙·둔황 일대)에는 은·아마포·사향·후추가 나와 값비싸고 가벼운 물건 중심의 소규모 거래였음을 보여 주며, 헵탈 조공으로 들어온 사산 은화가 비단길에 널리 퍼져 고창 경제에서도 은화 유통이 연구된다.
+  heritage: []
+  sources:
+    - 위키백과, Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+    - 워싱턴대학교 Silk Road Seattle, The Sogdian Ancient Letters(https://depts.washington.edu/silkroad/texts/sogdlet.html)
+    - 워싱턴대학교 Silk Road Seattle, Sogdiana(https://depts.washington.edu/silkroad/exhibit/sogdians/essay.html)
+- id: ca-silk-road-turfan-mazdean-community
+  unit: country
+  entity: qu-gaochang
+  modern:
+    - 중화인민공화국
+  era: 고창국
+  from: 442
+  to: 639
+  topic: 신앙·풍습
+  title: 투르판 소그드 공동체의 조로아스터 의례와 여러 종교
+  text: 소그드인은 4세기부터 투르판에 들어왔고, 651년 사산 멸망과 712년 사마르칸트 함락 뒤 이주가 늘었다. 주된 종교는 조로아스터교였을 가능성이 크며 사마르칸트·판자켄트 벽화의 불제단 앞 제사와 납골함이 근거다. 투르판 소그드 무덤은 중국식과 닮았지만 시신을 새가 뜯게 한 뒤 뼈를 납골함에 묻는 조로아스터 의례를 유지했고 최고신 아후라 마즈다 등에게 동물을 바쳤다. 소그드 상인이 마니교·네스토리우스교도 전해 고창(호초)에서 마니교 삽화 필사본 조각과 기독교 장면 그림이 나왔고, 위구르 제국 해체 뒤 선 고창 왕국(860경~1284)의 지배층은 불교를 따랐으나 마니교·네스토리우스교도 번성했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+    - 워싱턴대 Silk Road Seattle, 'The Oases of the Northern Tarim Basin'(https://depts.washington.edu/silkroad/exhibit/religion/buddhism/tarim/essay.html)
+    - 워싱턴대 Silk Road Seattle, 'The Uighurs'(https://depts.washington.edu/silkroad/exhibit/uighurs/essay.html)
+- id: ca-silk-road-turfan-slave-households
+  unit: area
+  modern:
+    - 중화인민공화국
+  area: 투르판 분지(신장)
+  era: 실크로드 시대
+  from: 500
+  to: 750
+  topic: 신분·가족
+  title: 시장 증명서가 필요했던 노예 거래
+  text: 중앙아시아 노예는 전쟁·습격·형벌·자기 매매·친족 매매로 생기고 신분이 대물림되었으며, 튀르크 유목 사회에서도 노예는 맨 아래층으로 대개 전쟁에서 사로잡혀 생겼다. 투르판에서는 한족과 소그드인이 정착해 살았고 당 지배기 소그드인은 대체로 마즈다교 신자였으며, 상단 세금 문서에서 소그드 상인이 상거래 대부분에 끼었다. 당나라 법은 이미 노예 신분인 사람을 팔 때 합법적으로 노예가 되었음을 보이는 증명서를 내도록 규제했다. 소그드 편지 가운데 하나는 둔황에서 3년을 버려진 여인이 쓴 것으로 옷도 돈도 없이 사제의 자선에 기대고 남편 친척들은 책임을 미뤘다고 하며, 다른 편지에는 빚 때문에 중국인의 하인이 되었다는 대목도 있다.
+  heritage: []
+  sources:
+    - 위키백과, Slavery in Asia(https://en.wikipedia.org/wiki/Slavery_in_Asia)
+    - 위키백과, Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+    - 위키백과, Turpan(https://en.wikipedia.org/wiki/Turpan)
+    - 워싱턴대학교 Silk Road Seattle, The Sogdian Ancient Letters(https://depts.washington.edu/silkroad/texts/sogdlet.html)
+    - LibreTexts(Mizzou Academy World History A/B), 8.5 Turkic Migrations(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/08%3A_Central_Asia/8.05%3A_Turkic_Migrations)
+- id: ca-silk-road-astana-paper-garments
+  unit: area
+  modern:
+    - 중화인민공화국
+  area: 투르판 분지(신장)
+  era: 실크로드 시대
+  from: 400
+  to: 750
+  topic: 신앙·풍습
+  title: 종이 신발과 모자를 신긴 아스타나의 무덤
+  text: 아스타나 묘지는 투르판 남동쪽 옛 고창성 곁에 있고, 4세기부터 8세기 전반까지 한족 이주민 후손의 무덤으로 쓰였다. 죽은 이 곁에는 종이와 비단으로 만든 신발·모자 모형, 인물·동물 인형, 악기를 부장 목록과 함께 넣었으며, 문서 조각 대부분은 버려진 문서로 만든 종이 신발·모자·허리띠·종이 관에서 나왔다. 비단도 출토되어, 332호 묘의 7세기 초 얼굴 덮개 비단에는 멧돼지 머리를 진주 테두리로 두른 무늬가 있고 177호 묘에서는 북량 왕족 저거분대(455년 사망)의 용·사슴·낙타·공작 무늬 비단이 나왔다. 551년으로 연대가 잡히는 소그드 풍 나뭇잎무늬 비단 조각도 있다.
+  heritage: []
+  sources:
+    - 위키백과, Astana Cemetery(https://en.wikipedia.org/wiki/Astana_Cemetery)
+    - Penn Museum, Expedition, Textiles from the Silk Road(https://www.penn.museum/sites/expedition/textiles-from-the-silk-road/)
+- id: ca-silk-road-kroraina-oasis-kingdom
+  unit: country
+  entity: tarim-oasis-states
+  modern:
+    - 중화인민공화국
+  era: 실크로드 시대
+  from: 200
+  to: 400
+  topic: 생업·경제
+  title: 로프노르 길목의 오아시스 왕국 크로라이나
+  text: 크로라이나(누란)는 타림 분지 로프노르 일대의 고대 오아시스 왕국으로, 기원전 77년 중국이 이름을 샨샨으로 바꾸었고 카로슈티 문서는 이 땅을 크로라이나(크로라위나)로 적었다. 왕의 정부는 로프노르 남서쪽 차클릭(뤄창) 일대에 있었다는 해석이 있다. 옥문관에서 로프노르 북쪽으로 가는 중로와 양관·미란을 거쳐 호탄으로 가는 남로가 이곳 길목에서 갈렸다. 3세기 문서의 공용어는 카로슈티로 적은 간다리 프라크리트로 쿠샨의 문화 유산과 간다라 이주민 덕으로 보며, 샨샨에 딸린 니야(정절)는 『한서』에 480호·3,360명·병사 500명으로 적혀 있다.
+  heritage: []
+  sources:
+    - 위키백과, Loulan(https://en.wikipedia.org/wiki/Loulan)
+    - University of Washington, Silk Road Seattle, 『후한서』 서역전 주석(https://depts.washington.edu/silkroad/texts/hhshu/notes1.html)
+- id: ca-silk-road-kucha-turfan-buddhism
+  unit: country
+  entity: tarim-oasis-states
+  modern:
+    - 중화인민공화국
+  era: 실크로드 시대
+  from: 300
+  to: 700
+  topic: 신앙·풍습
+  title: 절과 석굴로 가득한 쿠차·투르판
+  text: 쿠차는 성벽 세 겹에 외곽 마을마다 절·탑이 약 천 개라고 중국 기록에 적혔고, 사람들은 농사와 목축을 했다. 키질 석굴 벽화는 옷감 무늬에 인도·이란 양식이 섞이고 소그드 상인과 토하라인의 교역 장면도 담았다. 현장은 이곳에서 포도·석류와 음악 문화를 보았고, 쿠차 출신 구마라습(344~413)은 경전을 한문으로 옮겨 중국 불교에 큰 영향을 주었다.
+  heritage:
+    - wh-1442
+  sources:
+    - 워싱턴대 Silk Road Seattle, 'The Oases of the Northern Tarim Basin'(https://depts.washington.edu/silkroad/exhibit/religion/buddhism/tarim/essay.html)
+    - 위키백과(영어), Kucha(https://en.wikipedia.org/wiki/Kucha)
+    - 위키백과(영어), Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+- id: ca-silk-road-bamiyan-monastery-valley
+  unit: area
+  modern:
+    - 아프가니스탄
+  area: 바미안 계곡(아프가니스탄 힌두쿠시)
+  era: 실크로드 시대
+  from: 400
+  to: 750
+  topic: 신앙·풍습
+  title: 절벽에 파낸 바미안의 승원과 큰 불상
+  text: 바미안 절벽에는 약 55m와 약 38m의 입불상이 깎였고, 둘레에는 벽화로 꾸민 인공 동굴이 수십 개 있었으며 벽화에는 굽타·사산·토하라 양식이 섞였다. 630년 무렵 현장은 승원 10여 곳과 천 명 넘는 승려를 적었다. 727년 혜초는 바미안을 독립된 불교 국가로 기록했고, 불교 왕조는 970년까지 이어졌다.
+  heritage:
+    - wh-208
+  sources:
+    - 워싱턴대 Silk Road Seattle, 'Bamiyan and Buddhist Afghanistan'(https://depts.washington.edu/silkroad/cities/afghanistan/bamiyan.html)
+    - 위키백과(영어), Buddhas of Bamiyan(https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan)
+- id: ca-silk-road-hephthalite-camp-court
+  unit: country
+  entity: hephthalites
+  modern:
+    - 아프가니스탄
+    - 우즈베키스탄
+    - 타지키스탄
+  era: 에프탈
+  from: 460
+  to: 570
+  topic: 신분·가족
+  title: 야영지처럼 옮겨 다닌 에프탈 정부와 문자 없는 지배층
+  text: 에프탈의 정부는 명목상 수도(피안지켄트라는 기록, 쿤두즈 설도 있음)에 머물지 않고 야영지처럼 옮겨 다녔으며, 성이 있다는 말과 천막 생활이라는 말이 함께 전한다. 위나라 사절 송운과 승려 혜생은 이들에게 자기 문자가 없다고 적었고 동전에는 박트리아·팔라비 문자를 썼으며 박트리아어가 공용어 구실을 했다. 형제가 한 아내를 공유하는 일처다부가 가장 두드러진 풍습으로 전한다. 불교에는 일방적으로 적대적이지 않아 549년에는 네스토리우스 주교를 청했고, 전성기는 대략 450~570년이었으나 560년 무렵 튀르크와 사산이 연합해 제국을 무너뜨렸다.
+  heritage: []
+  sources:
+    - 워싱턴대 Silk Road Seattle, 'The Hephthalites'(https://depts.washington.edu/silkroad/exhibit/hephthalites/essay.html)
+    - 위키백과(영어), Hephthalites(https://en.wikipedia.org/wiki/Hephthalites)
+- id: ca-silk-road-kushan-pass-trade
+  unit: country
+  entity: kushan-empire
+  modern:
+    - 아프가니스탄
+    - 우즈베키스탄
+    - 타지키스탄
+  era: 쿠샨 제국
+  from: 30
+  to: 250
+  topic: 생업·경제
+  title: 로마·중국·인도양을 잇는 길목의 쿠샨
+  text: 쿠샨은 월지의 한 갈래로 박트리아에서 힌두쿠시를 넘어 간다라까지 세력을 뻗었고, 1~3세기 남아시아와 중앙아시아 사이의 교류를 크게 빠르게 했다. 인도양 해상 교역과 실크로드 상업을 인더스 계곡으로 이어 중국 비단이 로마로 갔다. 카니슈카의 동전에는 불교 이미지와 함께 이란·그리스·인도의 여러 신이 새겨졌고, 87~91년 사이에는 청혼을 거절당하자 7만 병력을 카슈가르로 보냈다.
+  heritage: []
+  sources:
+    - 위키백과, Kushan Empire(https://en.wikipedia.org/wiki/Kushan_Empire)
+    - 워싱턴대학교 Silk Road Seattle, The Kushans(https://depts.washington.edu/silkroad/exhibit/kushans/essay.html)
+- id: ca-silk-road-turk-sogdian-partnership
+  unit: area
+  modern:
+    - 우즈베키스탄
+    - 타지키스탄
+    - 카자흐스탄
+  area: 소그디아나·톡하리스탄과 북쪽 초원(우즈베키스탄·타지키스탄·카자흐스탄)
+  era: 실크로드 시대
+  from: 550
+  to: 740
+  topic: 생업·경제
+  title: 튀르크 카간의 후원 아래 번성한 소그드 상인
+  text: 소그드어는 제1튀르크 카간국 궁정 문서의 언어 가운데 하나였고, 7세기 중반 사마르칸트 아프라시압 궁전 벽화에는 튀르크와 중국의 사신이 함께 그려졌다. 6세기 후반 부구트 비문이 소그드 문자로 쓰였는데, 벽화 속 현지 왕이 튀르크 종주 아래였는지 당의 신하였는지는 학자들이 아직 다툰다.
+  heritage: []
+  sources:
+    - 위키백과, Sogdia(https://en.wikipedia.org/wiki/Sogdia)
+    - University of Washington, Silk Road Seattle, Wednesday University Lecture 5(https://depts.washington.edu/silkroad/lectures/wulec5.html)
+- id: ca-bmac-murghab-irrigated-farming
+  unit: area
+  modern:
+    - 투르크메니스탄
+  area: 마르기아나·무르가브 충적선상지(투르크메니스탄 남동부)
+  era: 초기 초원·오아시스
+  from: -2300
+  to: -1500
+  topic: 생업·경제
+  title: 사막 가운데 물길을 낸 무르가브의 농민
+  text: 무르가브강은 길이 852km로 동투르크메니스탄에서 가장 중요한 물줄기이고, 고누르 데페는 약 28헥타르(자료에 따라 55헥타르까지)가 성벽으로 둘러싸인 마르기아나 최대급 취락이었다. 아무다리야 삼각주에서는 안드로노보 유목민과 닮은 사람들이 관개 농사를 짓는 타자바기압 문화가 나타났고, BMAC 주민은 정착해 밀·보리를 농사지었다.
+  heritage: []
+  sources:
+    - 위키백과, Bactria–Margiana Archaeological Complex(https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex)
+    - 베를린 국립박물관(선사·고대사박물관) 전시 설명문, Margiana. A Bronze Age Kingdom in Turkmenistan(https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2018/04/04_MVF_180424_Margiana_Wall_Texts_EN.pdf)
+- id: ca-bmac-fortified-compounds-seals
+  unit: area
+  modern:
+    - 투르크메니스탄
+    - 우즈베키스탄
+    - 아프가니스탄
+  area: 마르기아나·박트리아(옥수스 문명, 투르크메니스탄·아프가니스탄 북부·우즈베키스탄 남부)
+  era: 초기 초원·오아시스
+  from: -2250
+  to: -1500
+  topic: 의식주
+  title: 성벽 두른 청동기 도시와 교류를 보여 주는 인장
+  text: 고누르 데페는 성벽이 도시를 주거·상업·장례 구역으로 갈랐고, 중심에는 탑 달린 벽이 에워싼 정방형 궁전 구역이 있었다. 이곳에서 엘람식 원통 인장과 코끼리·인더스 문자가 찍힌 하라파 인장이 나와 교류가 인더스에서 메소포타미아까지 뻗었음을 보여 준다. 다만 도시기를 기원전 2400년부터로 볼지 2250년 무렵 이후로 볼지는 학자들 사이에서 크게 갈린다.
+  heritage: []
+  sources:
+    - 위키백과, Bactria–Margiana Archaeological Complex(https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex)
+    - 베를린 국립박물관(선사·고대사박물관) 전시 설명문, Margiana. A Bronze Age Kingdom in Turkmenistan(https://www.smb.museum/fileadmin/website/Presse/Pressematerial/2018/04/04_MVF_180424_Margiana_Wall_Texts_EN.pdf)
+- id: ca-saka-mobile-herding-warriors
+  unit: area
+  modern:
+    - 카자흐스탄
+    - 러시아
+  area: 카자흐·남시베리아 초원(스키타이·사카 세계)
+  era: 초기 초원·오아시스
+  from: -800
+  to: -200
+  topic: 생업·경제
+  title: 말을 타고 가축과 살던 초원의 사카 사람들
+  text: 기원전 1천년기 중앙아시아·동투르키스탄 초원의 이란계 유목민을 현대 학계는 사카라 부르며, 아케메네스 페르시아는 초원 유목민을 통틀어 사카라 불러 세 유형으로 나눴다. 스키타이는 모두 말 위에서 활을 쏘는 데 익숙했고 왕의 장례 때 말을 죽여 함께 묻었다고 헤로도토스는 적었다. 헤로도토스는 이들이 농사가 아니라 가축으로 살며 마차가 유일한 집이라 했으나 정착 흔적도 있어 과장일 수 있다. 말 젖과 고기·치즈를 먹고 밀·기장 죽도 곁들였으며, 금이 많은 알타이에서는 나무 재갈에 금박을 입힌 유물이 나왔다.
+  heritage: []
+  sources:
+    - 위키백과, Scythians(https://en.wikipedia.org/wiki/Scythians)
+    - 위키백과, Arzhan culture(https://en.wikipedia.org/wiki/Arzhan_culture)
+    - Penn Museum, Expedition, Herodotus and the Scythians(https://www.penn.museum/sites/expedition/herodotus-and-the-scythians/)
+- id: ca-pazyryk-frozen-tombs
+  unit: area
+  modern:
+    - 러시아
+    - 카자흐스탄
+    - 몽골
+  area: 알타이 산지(러시아·카자흐스탄·몽골)
+  era: 초기 초원·오아시스
+  from: -600
+  to: -250
+  topic: 신앙·풍습
+  title: 얼어붙어 보존된 파지리크 고분
+  text: 알타이 산지 파지리크 고분은 여름 목초지로 쓰던 높은 골짜기에 있고 연대는 기원전 5~3세기(밖 글은 4세기 후반~3세기 초로 봄)이다. 관련 취락 유적이 알려지지 않아 순수한 유목 생활로 추정되며, 말은 재갈·안장·안장 깔개와 함께 묻혔다. 도굴된 무덤 속으로 스민 물이 얼고 돌무지의 그늘이 영구동토 덩어리를 만들어 유기물이 보존되었다. 토착 직물은 펠트와 평직 모직·식물 섬유였고 수입 직물은 파일 카펫(아케메네스 이란풍 무늬)·태피스트리·수놓은 비단이었으며, 5호분의 가장 크고 정교한 중국 비단은 무염 생견으로 전국 시대 후기 마산 출토 비단과 비교해 연대를 뒷받침한다.
+  heritage: []
+  sources:
+    - 위키백과, Pazyryk culture(https://en.wikipedia.org/wiki/Pazyryk_culture)
+    - 위키백과, Pazyryk burials(https://en.wikipedia.org/wiki/Pazyryk_burials)
+    - Penn Museum, Expedition, The Textiles from Pazyryk(https://www.penn.museum/sites/expedition/the-textiles-from-pazyryk/)
+- id: ca-pazyryk-pastures-log-houses-diet
+  unit: area
+  modern:
+    - 러시아
+    - 카자흐스탄
+    - 몽골
+  area: 알타이 산지(러시아·카자흐스탄·몽골)
+  era: 초기 초원·오아시스
+  from: -600
+  to: -250
+  topic: 생업·경제
+  title: 통나무집 같은 무덤방과 영구동토에 보존된 부장품
+  text: 파지리크 무덤은 구덩이에 통나무집 같은 목조 방을 짓고 파낸 흙을 쌓은 뒤 그 위에 돌을 덮었다. 돌무지가 햇볕을 막아 영구동토 층이 생겼고 무덤이 털린 뒤 방에 스민 지하수가 얼어, 시신·직물·모피·나무가 보존되었다. 부장품에는 재갈·안장을 갖춘 말과 천막 부재, 접이식 나무 탁자가 있었고 얼음 공주 무덤에는 말고기·양고기와 야크 뿔잔이 놓였다. 관련 취락이 없어 순수 유목 생활로 추정된다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Pazyryk culture(https://en.wikipedia.org/wiki/Pazyryk_culture)
+    - 위키백과(영어), Pazyryk burials(https://en.wikipedia.org/wiki/Pazyryk_burials)
+    - 위키백과(영어), Siberian Ice Maiden(https://en.wikipedia.org/wiki/Siberian_Ice_Maiden)
+    - 펜 박물관 Expedition, Rubinson, The Textiles from Pazyryk(https://www.penn.museum/sites/expedition/the-textiles-from-pazyryk/)
+- id: ca-greco-bactria-ai-khanoum-city
+  unit: country
+  entity: greco-bactrian-kingdom
+  modern:
+    - 아프가니스탄
+  era: 그리스-박트리아 시기
+  from: -250
+  to: -145
+  topic: 의식주
+  title: 옥수스강가의 그리스풍 도시 아이하눔
+  text: 아무다리야와 코크차강이 만나는 곳, 건너편이 가파른 절벽인 자리에 길이 약 2km, 너비 약 600m의 도시가 섰다. 신전·행정 궁전·열주 안뜰·김나지움과 약 5천 석 극장을 갖추었지만 성벽은 진흙 벽돌이었고, 하부 도시는 격자 계획 없이 들어섰으며 큰 주택은 남쪽 구역에만 모였다. 청금석 교역으로 부유했던 이 도시는 기원전 145~135년께 유목민에게 약탈당했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Ai-Khanoum(https://en.wikipedia.org/wiki/Ai-Khanoum)
+    - Livius.org, Ai Khanum(https://www.livius.org/articles/place/ai-khanum/)
+- id: ca-greco-bactria-ai-khanoum-temples
+  unit: country
+  entity: greco-bactrian-kingdom
+  modern:
+    - 아프가니스탄
+  era: 그리스-박트리아 시기
+  from: -250
+  to: -145
+  topic: 신앙·풍습
+  title: 그리스 영웅 사당과 동방식 신전이 함께한 도시
+  text: 그리스 도시는 성 안 매장을 보통 막았지만 창건자는 예외여서, 셀레우코스 기병 장교 키네아스는 시장 쪽 영웅 사당에 모셔졌다. 그런데 이름이 든 벽감 신전은 메소포타미아·아케메네스 계통 건축 특징을 보이고, 은판 한 장에는 키벨레와 헬리오스, 이란식 불 제단이 함께 새겨졌다. 일부 구역은 토착 성격이 강했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Ai-Khanoum(https://en.wikipedia.org/wiki/Ai-Khanoum)
+    - Livius.org, Ai Khanum(https://www.livius.org/articles/place/ai-khanum/)
+    - Livius.org, Ai Khanum, Inscription from Cineas’ monument(https://www.livius.org/pictures/afghanistan/ai-khanum/ai-khanum-inscription-from-cineas-monument/)

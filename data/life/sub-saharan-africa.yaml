@@ -1062,3 +1062,818 @@
     - "Library of Congress Federal Research Division, Ethiopia: A Country Study, 'The Aksumite State' 절(https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0_djvu.txt)"
     - 위키백과(영어), Kingdom of Aksum(https://en.wikipedia.org/wiki/Kingdom_of_Aksum)
     - 위키백과(영어), Beta Samati(https://en.wikipedia.org/wiki/Beta_Samati)
+- id: af-19c-zulu-amabutho-regiments
+  unit: country
+  entity: zulu
+  modern:
+    - 남아프리카 공화국
+  era: 줄루 왕국
+  from: 1816
+  to: 1840
+  topic: 신분·가족
+  title: 연령 연대(아마부투)로 짜인 왕국
+  text: 줄루 왕국은 젊은 남자를 연령 연대(아마부투)로 묶어 짠 나라였다. 왕국 곳곳에서 뽑힌 이들은 연대별로 편성되어 왕가 거점에 머물렀고 연대마다 왕의 소 떼가 배정되었으며, 연대가 해산하면 고향 공동체로 돌아갔다. 결혼도 왕의 허락이 있어야 했고, 왕은 여성 연대를 해산해 신부로 나눠 주었다. 샤카는 1816년 무렵 집권해 짧은 찌르기 창(이클와)을 들이고 연대를 상비군식으로 재편했지만, 할례 집단이 연대로 바뀐 것은 샤카가 태어나기 50년도 더 전부터였다.
+  heritage: []
+  sources:
+    - "South African History Online, 'The Mfecane: understanding a period of transformation in Southern Africa'(https://www.sahistory.org.za/article/mfecane-understanding-period-transformation-southern-africa)"
+    - South African History Online, 'Shaka Zulu'(https://sahistory.org.za/people/shaka-zulu)
+    - Jeff Peires, 'Shaka the Great', Historia 54(1) (2009)(https://scielo.org.za/pdf/hist/v54n1/10.pdf)
+- id: af-19c-trekker-ox-wagons-homes
+  unit: area
+  modern:
+    - 남아프리카 공화국
+  area: 트란스오렌지·나탈(남아프리카 내륙)
+  era: 보어인 이주(대이주)
+  from: 1835
+  to: 1854
+  topic: 의식주
+  title: 대이주의 규모와 출발지
+  text: 대이주 참가자는 출처에 따라 약 6천~1만 2천 명으로 갈리며, 당시 식민지 네덜란드어 사용자의 일부일 뿐이었다. 그레이엄스타운 등 케이프 동쪽 변경 도시에서 영국 지배를 벗어나 내륙으로 간 사람들의 이동이었다.
+  heritage: []
+  sources:
+    - 남아프리카 역사 온라인(SAHO), Great Trek 1835-1846(https://sahistory.org.za/article/great-trek-1835-1846)
+    - 남아프리카 역사 온라인(SAHO), December 16 and the Construction of Afrikaner Nationalism(https://sahistory.org.za/article/december-16-and-construction-afrikaner-nationalism)
+    - 위키백과(영어), Great Trek(https://en.wikipedia.org/wiki/Great_Trek)
+- id: af-19c-zanzibar-clove-plantations
+  unit: country
+  entity: sultanate-of-zanzibar
+  modern:
+    - 탄자니아
+  era: 오만·잔지바르 술탄 시기
+  from: 1810
+  to: 1873
+  topic: 생업·경제
+  title: 잔지바르의 노예와 인도 상인
+  text: 이슬람으로 개종한 원주민 시라지인은 노예로 삼을 수 없어 노동력은 본토에서 사들인 노예로 채웠다. 사이드 빈 술탄은 정향 농장 개발을 장려하고 인도 아대륙 상인의 정착도 권해, 잔지바르 상업은 점차 이들 손으로 넘어갔다. 웅구자·펨바·본토 영지에는 정향·코코넛 대농장 경제가 자리 잡고 노예 수입이 급증했다.
+  heritage: []
+  sources:
+    - 위키백과, Slavery in Zanzibar(https://en.wikipedia.org/wiki/Slavery_in_Zanzibar)
+    - 위키백과, Sultanate of Zanzibar(https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar)
+    - Michelle Liebst, 'Urban East African Slavery', The Palgrave Handbook of Global Slavery throughout History(https://link.springer.com/chapter/10.1007/978-3-031-13260-5_28)
+- id: af-19c-east-africa-caravan-ivory
+  unit: area
+  modern:
+    - 탄자니아
+  area: 동아프리카 해안과 내륙(탄자니아)
+  era: 스와힐리 해안과 대상 교역
+  from: 1800
+  to: 1880
+  topic: 생업·경제
+  title: 상아를 나르던 대상로와 인도 상인의 돈
+  text: 19세기 동아프리카에서는 노예와 상아가 대상로를 따라 오갔고, 타보라·우지지 같은 내륙 교역 도시가 그 길목에 생겨났다. 바가모요는 상아·노예 무역항으로, 모로고로·탕가니카 호수·우삼바라에서 짐꾼이 엄니를 날라 왔다. 남자 노예에게 짐꾼으로 대상에 끼는 일은 위험하지만 자유와 재물을 얻는 길이어서 주인이 막는 일은 드물었다. 밑천 없는 노예·상인은 인도 금융업자에게 빚을 졌고, 사이드 빈 술탄이 불러들인 인도 상인의 손으로 잔지바르 상업이 넘어갔으며, 니암웨지 왕 미람보는 상아·노예 대상을 굴려 힘을 쌓았다.
+  heritage: []
+  sources:
+    - 위키백과, Slavery in Zanzibar(https://en.wikipedia.org/wiki/Slavery_in_Zanzibar)
+    - 위키백과, Said bin Sultan(https://en.wikipedia.org/wiki/Said_bin_Sultan)
+    - 위키백과, Bagamoyo(https://en.wikipedia.org/wiki/Bagamoyo)
+    - 위키백과, Mirambo(https://en.wikipedia.org/wiki/Mirambo)
+    - Michelle Liebst, 'Urban East African Slavery', The Palgrave Handbook of Global Slavery throughout History(https://link.springer.com/chapter/10.1007/978-3-031-13260-5_28)
+- id: af-19c-zanzibar-enslaved-majority
+  unit: country
+  entity: sultanate-of-zanzibar
+  modern:
+    - 탄자니아
+  era: 오만·잔지바르 술탄 시기
+  from: 1830
+  to: 1897
+  topic: 신분·가족
+  title: 노예가 주민의 큰 몫을 차지한 섬
+  text: 잔지바르의 노예 인구는 1840~50년대에 정점이었고, 섬 주민 가운데 노예의 몫이 매우 컸다는 추산이 있다. 1873년 6월 술탄 바르가시는 프리어 조약에 따라 본토 노예 수입을 금지하고 스톤타운 공개 노예 시장을 닫았으나, 칙령은 첩을 제외했다가 1909년에야 포함했고 밀수는 펨바섬을 중심으로 이어졌다. 수요가 집안일을 할 여성과 아이 쪽으로 옮겨 가 도시 노예제는 오히려 자리를 지켰다. 1897년 술탄 후모드의 해방 칙령은 보상을 약속했지만 노예가 법정에서 자유를 신청해야 했고, 집 없는 해방 노예는 부랑죄로 잡힐 수 있었다.
+  heritage: []
+  sources:
+    - 위키백과, Slavery in Zanzibar(https://en.wikipedia.org/wiki/Slavery_in_Zanzibar)
+    - 위키백과, Barghash bin Said of Zanzibar(https://en.wikipedia.org/wiki/Barghash_bin_Said_of_Zanzibar)
+    - Michelle Liebst, 'Urban East African Slavery', The Palgrave Handbook of Global Slavery throughout History(https://link.springer.com/chapter/10.1007/978-3-031-13260-5_28)
+- id: af-19c-freetown-recaptives-krio
+  unit: country
+  entity: british-sierra-leone
+  modern:
+    - 시에라리온
+  era: 시에라리온 식민지
+  from: 1808
+  to: 1896
+  topic: 신분·가족
+  title: 프리타운의 마룬과 보호령
+  text: 자메이카 마룬은 19세기 초 영국이 시에라리온으로 옮겼고, 한 기록은 1800년 550명으로 적는다. 영국은 1896년 식민지 안쪽 땅에 보호령을 선포했다.
+  heritage: []
+  sources:
+    - 위키백과, Freetown(https://en.wikipedia.org/wiki/Freetown)
+    - 위키백과, Sierra Leone Creole people(https://en.wikipedia.org/wiki/Sierra_Leone_Creole_people)
+    - 위키백과, Fourah Bay College(https://en.wikipedia.org/wiki/Fourah_Bay_College)
+    - South African History Online, 'Sierra Leone'(https://sahistory.org.za/place/sierra-leone)
+- id: af-jenne-jeno-tell-walled-cluster
+  unit: area
+  modern:
+    - 말리
+  area: 중부 니제르 내륙 삼각주(말리)
+  era: 악숨·가나 시대
+  from: 400
+  to: 900
+  topic: 의식주
+  title: 함바르케톨로와 젠네-제노 성벽
+  text: 인근 함바르케톨로는 2세기에 생겨 9헥타르까지 자랐고 젠네-제노의 정점기에 맞붙기 시작했다. 젠네-제노의 흙벽돌 성벽은 600~800년경 이전에 둘렀다는 설과 1000년경에 최대였다는 설이 갈린다.
+  heritage:
+    - wh-116
+  sources:
+    - Roderick J. McIntosh·Susan Keech McIntosh, Forgotten Tells of Mali, Expedition 25권 2호(1983), Penn Museum(https://www.penn.museum/sites/expedition/forgotten-tells-of-mali/)
+    - 위키백과(영어), Djenné-Djeno(https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno)
+- id: af-jenne-jeno-rice-fish-cattle
+  unit: area
+  modern:
+    - 말리
+  area: 중부 니제르 내륙 삼각주(말리)
+  era: 악숨·가나 시대
+  from: 400
+  to: 900
+  topic: 생업·경제
+  title: 사하라 구리와 일찍 닿은 교역
+  text: 사하라의 구리는 기원후 400년경 1,000km를 넘어 닿았고 소금도 함께 왔겠지만 증거는 드물다. 3기 초 층에서 나온 구리 장신구는 사하라 교역이 생각보다 일찍 닿았음을 보여 준다.
+  heritage:
+    - wh-116
+  sources:
+    - Roderick J. McIntosh·Susan Keech McIntosh, Forgotten Tells of Mali, Expedition 25권 2호(1983), Penn Museum(https://www.penn.museum/sites/expedition/forgotten-tells-of-mali/)
+    - 위키백과(영어), Djenné-Djeno(https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno)
+- id: af-swahili-tumbe-shell-beads
+  unit: area
+  modern:
+    - 탄자니아
+  area: 펨바 섬 툼베(탄자니아)
+  era: 악숨·가나 시대
+  from: 600
+  to: 950
+  topic: 생업·경제
+  title: 집안 살림과 먼 교역을 함께한 툼베
+  text: 툼베는 펨바섬 북부의 7~10세기 스와힐리 마을로 넓이 20~30ha, 흙과 짚으로 지은 집이 있었고 먹거리가 여러 갈래였으며 현지 물건과 수입품이 함께 풍부했다. 첫 천년기 동아프리카 해안의 농사·고기잡이 마을 대부분은 수입품이 적었으나 툼베·웅구자 우쿠우·만다는 교역 비중이 높았고, 집안 단위로 꾸려져 위계는 크지 않았다. 중동에서 들어온 유리 구슬이 보이고 수입 그릇 조각을 갈아 만든 실감개가 나왔다. 구슬 가는 돌은 3,615점 나왔으나 조개 구슬은 한 점도 없어, 구슬이 잘 남지 않았거나 많이 만들어 해안 밖으로 팔렸다는 해석이 있다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tumbe(https://en.wikipedia.org/wiki/Tumbe)
+    - When Did the Swahili Become Maritime?, American Anthropologist 2015(https://pmc.ncbi.nlm.nih.gov/articles/PMC4368416/)
+    - Wynne-Jones, Material taxonomies and beads on the East African coast, seventh-fifteenth centuries AD, Azania 2024(https://eprints.whiterose.ac.uk/id/eprint/219890/)
+- id: af-limpopo-schroda-herds-ivory
+  unit: area
+  modern:
+    - 남아프리카 공화국
+  area: 림포포 중류 계곡(남아프리카 공화국)
+  era: 악숨·가나 시대
+  from: 900
+  to: 1100
+  topic: 생업·경제
+  title: 슈로다의 인구와 소
+  text: 슈로다는 인구가 약 500이고 지조의 중심지였을 듯하다. 지도자는 법정 벌금·조공·약탈로 소를 모았고, 1000년 뒤 레오퀘 층에서는 가축 비율이 줄고 야생동물 비율이 늘었으며 습한 시기에는 수수·기장 농사가 늘었다.
+  heritage:
+    - wh-1099
+  sources:
+    - Annie R. Antonites, Animal diversity and procurement strategies at Schroda, Limpopo Valley, South Africa, Koedoe 66권 2호(2024)(https://scielo.org.za/pdf/koedoe/v66n2/08.pdf)
+    - 위키백과(영어), Kingdom of Mapungubwe(https://en.wikipedia.org/wiki/Kingdom_of_Mapungubwe)
+- id: af-limpopo-zhizo-k2-identity
+  unit: area
+  modern:
+    - 남아프리카 공화국
+  area: 림포포 중류 계곡(남아프리카 공화국)
+  era: 악숨·가나 시대
+  from: 900
+  to: 1300
+  topic: 신분·가족
+  title: 지조 사람들과 K2 사람들
+  text: 지조 다수는 1000년 뒤 서쪽 보츠와나로 떠났다. K2는 인도양 교역 부가 쌓여 신분 서열 사회에서 계급 사회로 옮겨 갔고, 1200년께 습한 시기가 끝난 가뭄 속에 왕족이 마푼구브웨 언덕으로 옮겼다.
+  heritage:
+    - wh-1099
+  sources:
+    - Annie R. Antonites, Animal diversity and procurement strategies at Schroda, Limpopo Valley, South Africa, Koedoe 66권 2호(2024)(https://scielo.org.za/pdf/koedoe/v66n2/08.pdf)
+    - 위키백과(영어), Kingdom of Mapungubwe(https://en.wikipedia.org/wiki/Kingdom_of_Mapungubwe)
+- id: af-french-west-africa-indigenat-citizens
+  unit: area
+  modern:
+    - 세네갈
+    - 코트디부아르
+  area: 프랑스령 서아프리카(세네갈·코트디부아르 등)
+  era: 식민 시대
+  from: 1914
+  to: 1945
+  topic: 신분·가족
+  title: 신민과 시민 사이 — 원주민 법제와 제1차 세계대전 징집
+  text: 2차 대전 뒤까지 서아프리카 대부분 사람은 프랑스 시민이 아닌 '신민'이어서 법적 권리·재산권·이동·집회·투표권이 없었다. 예외는 세네갈 네 자치시(다카르·고레·생루이·뤼피스크) 출신으로, 프랑스 시민의 권리와 의무를 지녀 병사로 복무해도 본국 군대에 편입되었다. 세네갈 보병은 전쟁이 터졌을 때 이미 약 3만 1천 명이었고 1918년 말까지 16만 1천 명을 더 모집했으며, 서부전선에서 싸운 이는 약 13만 4천 명, 약 3만 명이 전사했다. 모집은 자원과 징집이 섞였고, 군 당국이 마을 추장에게 인원을 할당하자 추장들은 어리거나 약하고 가난한 젊은이를 내세우기도 했다.
+  heritage: []
+  sources:
+    - 위키백과, French West Africa(https://en.wikipedia.org/wiki/French_West_Africa)
+    - 위키백과, Senegalese Tirailleurs(https://en.wikipedia.org/wiki/Senegalese_Tirailleurs)
+    - 1914-1918-online 국제 제1차 세계대전 백과, 'Tirailleurs Sénégalais'(https://encyclopedia.1914-1918-online.net/article/tirailleurs-senegalais/)
+- id: af-kenya-white-highlands-land
+  unit: country
+  entity: british-kenya
+  modern:
+    - 케냐
+  era: 식민 시대
+  from: 1902
+  to: 1950
+  topic: 생업·경제
+  title: 백인 고원과 줄어든 아프리카인의 땅
+  text: 1902년 조례 아래 명의를 빌려 신청하는 편법이 판쳐 1905년 말 키쿠유 지역 백인 농장의 절반이 비어 있었다. 엘리엇은 인도인 정착을 저지대로 한정했지만 1904년 권한을 넘어 대토지 임대를 약속했다가 물러났다. 고원의 경계는 1930년대 말 법으로 처음 정해졌고 인종별 지정은 1960년대 초 토지 통제 규정으로 끝났다.
+  heritage: []
+  sources:
+    - 위키백과, White Highlands(https://en.wikipedia.org/wiki/White_Highlands)
+    - "Lotte Hughes, 'Moving the Maasai: A colonial misadventure'(옥스퍼드 대학 박사논문 2002)(https://ora.ox.ac.uk/objects/uuid:1eee21c4-035b-4ea9-8b0a-4079690c4f7d/files/me2ea1b2699cb29b8aab55e2d9bc9f668)"
+- id: af-kenya-hut-tax-kipande-carrier-corps
+  unit: country
+  entity: british-kenya
+  modern:
+    - 케냐
+  era: 식민 시대
+  from: 1914
+  to: 1950
+  topic: 신분·가족
+  title: 주종 조례·키판데와 마사이
+  text: 1906년 주종 조례와 이후 개정은 노동자보다 고용주를 보호했고, 1916년 조례를 어기면 최대 여섯 달 투옥될 수 있었다. 한 기록에 따르면 키판데는 1920년 조례로 15세 넘는 아프리카 남성이 목에 걸고 다니게 되었고, 젊은 마사이 남성에게는 1921~22년에야 적용되어 소극적 저항이 일었다.
+  heritage: []
+  sources:
+    - 위키백과, Kipande(https://en.wikipedia.org/wiki/Kipande)
+    - 위키백과, Hut tax(https://en.wikipedia.org/wiki/Hut_tax)
+    - 위키백과, Carrier Corps(https://en.wikipedia.org/wiki/Carrier_Corps)
+    - "Lotte Hughes, 'Moving the Maasai: A colonial misadventure'(옥스퍼드 대학 박사논문 2002)(https://ora.ox.ac.uk/objects/uuid:1eee21c4-035b-4ea9-8b0a-4079690c4f7d/files/me2ea1b2699cb29b8aab55e2d9bc9f668)"
+- id: af-south-africa-land-acts-tenants
+  unit: country
+  entity: south-africa
+  modern:
+    - 남아프리카 공화국
+  era: 연방 시기
+  from: 1913
+  to: 1960
+  topic: 생업·경제
+  title: 1913년 토지법과 소작인의 퇴거
+  text: 1913년 원주민 토지법은 처음엔 땅의 약 7%만 아프리카인 보호구로 지정했고(23년 뒤 13%까지 늘었다), 보호구 밖에서 아프리카인의 토지 구입·임차를 금지했다. 보호구 할당지는 팔거나 늘릴 수 없어 작아서 자급 농사도 어려웠고, 보호구 밖 농촌은 대규모 백인 농장에서 흑인 노동자가 혹독하게 일하는 땅이 되었다. 백인 땅에서는 분익·지대 소작이 폐지되고 노동 소작이나 임금 노동만 허용되었으나, 보호구가 이미 과밀해 퇴거 조항은 보류되었다. 플라체는 월 30실링에 아내·소까지 부려지는 조건을 거부해 농장을 떠나라는 통지를 받은 소작인의 사례를 책으로 알리고 영국에 가 항의했으나 소용없었다.
+  heritage: []
+  sources:
+    - "South African History Online, Control: 1910-1948(https://sahistory.org.za/article/control-1910-1948)"
+    - 위키백과(영어), Natives Land Act, 1913(https://en.wikipedia.org/wiki/Natives_Land_Act,_1913)
+- id: af-german-sw-africa-herero-nama-camps
+  unit: country
+  entity: german-south-west-africa
+  modern:
+    - 나미비아
+  era: 독일령 시기
+  from: 1904
+  to: 1915
+  topic: 신분·가족
+  title: 나마 봉기와 섬멸 명령
+  text: 나마는 처음엔 독일 편에서 싸우다 1904년 9월 봉기했고, 1905년 4월 22일 트로타의 두 번째 섬멸 명령은 나마를 겨냥하면서도 항복하면 수감하는 길을 열어 두었다. 수감자의 해골은 독일로 반출되었고, 섬멸 명령이 전멸의 뜻이었는지 몰아내려는 뜻이었는지는 논쟁이 있다.
+  heritage: []
+  sources:
+    - "Kronos 34호(2008), Streams of blood and streams of money: new perspectives on the annihilation of the Herero and Nama peoples of Namibia, 1904-1908(https://www.scielo.org.za/scielo.php?pid=S0259-01902008000100014&script=sci_arttext)"
+    - 위키백과(영어), Herero and Nama genocide(https://en.wikipedia.org/wiki/Herero_and_Nama_genocide)
+- id: af-northern-rhodesia-copperbelt-towns
+  unit: country
+  entity: northern-rhodesia
+  modern:
+    - 잠비아
+  era: 식민 시대
+  from: 1924
+  to: 1960
+  topic: 의식주
+  title: 구리 광산 도시의 분리된 주거
+  text: 1920년대 말 대규모 구리 광상이 발견되자 북로디지아는 백인 농장 식민 예정지에서 구리 수출지로 바뀌었고, 광산 개발은 앵글로 아메리칸과 로디지아 셀렉션 트러스트 두 회사가 독립 때까지 장악했다. 1924년 보호령으로 넘어가기 전까지 영국남아프리카회사는 이 지역을 주로 노동력 공급지로 취급했고, 1935년 광부 파업은 진압되어 사망자가 났다.
+  heritage: []
+  sources:
+    - 위키백과, History of Zambia(https://en.wikipedia.org/wiki/History_of_Zambia)
+    - 위키백과, Copperbelt Province(https://en.wikipedia.org/wiki/Copperbelt_Province)
+    - Jane L. Parpart, 'Labor strategies in Northern Rhodesian copper mines, 1926-1935'(보스턴 대학 아프리카연구센터 워킹페이퍼 23)(https://open.bu.edu/handle/2144/40422)
+- id: af-tanzania-ujamaa-villages
+  unit: country
+  entity: tanzania
+  modern:
+    - 탄자니아
+  era: 현대
+  from: 1970
+  to: 1981
+  topic: 생업·경제
+  title: 우자마아 마을의 크기와 집계
+  text: 이전의 자발적 우자마아 마을은 평균 360명 정도로 작았으나 새 마을은 훨씬 커서 기존 마을 다수가 큰 마을에 흡수되며 활동이 위축되었다. 집계를 부풀리려 기존 마을을 새로 세운 것처럼 기록하기도 했다.
+  heritage: []
+  sources:
+    - 위키백과, Ujamaa(https://en.wikipedia.org/wiki/Ujamaa)
+    - R. G. Abrahams 편, 『Villagers, villages and the state in modern Tanzania』, 케임브리지 아프리카연구센터(https://www.african.cam.ac.uk/sites/default/files/villagers.pdf)
+- id: af-rwanda-gacaca-villages
+  unit: country
+  entity: rwanda
+  modern:
+    - 르완다
+  era: 현대
+  from: 2002
+  to: 2010
+  topic: 신분·가족
+  title: 공터에서 열린 가차차 재판
+  text: 1994년 학살 뒤 감옥이 정원을 크게 넘자 르완다 정부는 전통 분쟁 해결 방식인 가차차를 되살렸다. 2002년 시범 재판이 시작되었고 주민이 선출한 9인 위원회가 재판관을 맡았으며, 재판은 주 1회 공터나 경기장, 빈 시장에서 열렸다. 전국에 1만 2천 곳 넘는 법정이 생겨 약 100만 명이 재판받았으나 변호인이 없었고, 자백하면 형이 가벼워져 거짓 자백이 나올 수 있었다. 증인으로 나선 생존자가 보복당했다는 보고도 있다.
+  heritage: []
+  sources:
+    - 위키백과, Gacaca court(https://en.wikipedia.org/wiki/Gacaca_court)
+    - "Hollie Nzitatira Brehm, 'Rwanda: how to deal with a million genocide suspects', The Conversation(https://theconversation.com/rwanda-how-to-deal-with-a-million-genocide-suspects-38642)"
+- id: af-tichitt-stone-compounds
+  unit: area
+  modern:
+    - 모리타니
+  area: 다르 티시트(모리타니 남동부)
+  era: 초기
+  from: -2000
+  to: -350
+  topic: 의식주
+  title: 티시트 마을의 위계와 연대
+  text: 터 크기를 따진 연구로 보아 정착지에는 여러 층의 위계가 있었고 다클레트 엘 아트루스 I이 지역의 중심이었다. 일부 마을은 둘레에 큰 공동 돌담을 둘렀고, 티시트에서 이어진 마른 돌 마을이 모리타니·말리에 여럿 있다. 연대는 기원전 2200~200년경으로 넓게 잡기도 하고 기원전 2천년기 후반의 번성으로 좁히기도 한다.
+  heritage: []
+  sources:
+    - 위키백과, Tichitt tradition(https://en.wikipedia.org/wiki/Tichitt_tradition)
+    - Gonzalo J. Linares-Matás, 'Spatial Organization and Socio-Economic Differentiation at the Dhar Tichitt Center of Dakhlet el Atrouss I (Southeastern Mauritania)', African Archaeological Review (2022)(https://link.springer.com/article/10.1007/s10437-022-09479-5)
+- id: af-napata-amun-temples
+  unit: country
+  entity: kush-napata
+  modern:
+    - 수단
+  era: 초기
+  from: -784
+  to: -656
+  topic: 신앙·풍습
+  title: 나파타의 신전과 묘지
+  text: 나파타에는 중요한 신전이 적어도 둘, 왕가 묘지가 둘 있었고 엘쿠루가 가장 이른 곳이었다. 아문 신녀 후계자로 지명된 아메니르디스를 카시타 왕의 딸로 적는 기록도 있고 피예의 친족으로 적는 기록도 있다. 피예의 이집트 정복 연대는 기원전 730~725년께로 본다.
+  heritage:
+    - wh-1073
+  sources:
+    - 위키백과(영어), Napata(https://en.wikipedia.org/wiki/Napata)
+    - 위키백과(영어), Kingdom of Kush(https://en.wikipedia.org/wiki/Kingdom_of_Kush)
+    - Livius.org, Napata(https://www.livius.org/articles/place/nubia/napata)
+    - Livius.org, 25th Dynasty (Nubians)(https://www.livius.org/articles/dynasty/25-dynasty-nubians)
+    - Penn Museum Expedition 35(2), The Achievements of Meroe, 1993(https://www.penn.museum/sites/expedition/art-and-industry/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 2.15 Nubia: The Kingdoms of Kerma and Kush(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.15:_Nubia-_The_Kingdoms_of_Kerma_and_Kush)"
+- id: af-meroe-iron-red-sea-trade
+  unit: country
+  entity: kush-napata
+  modern:
+    - 수단
+  era: 초기
+  from: -590
+  to: 350
+  topic: 생업·경제
+  title: 메로에의 수출품과 로마 교역
+  text: 수출품은 상아·노예·희귀 가죽·타조 깃털·구리·흑단과 직물·장신구였고, 로마와는 철 제품·금·상아·노예를 교역했다. 3~4세기 왕권이 약해지고 해체된 데에는 다른 나일 계곡 나라들과의 대외 교역 붕괴가 주요 원인으로 거론된다.
+  heritage:
+    - wh-1336
+  sources:
+    - 위키백과, Meroë(https://en.wikipedia.org/wiki/Mero%C3%AB)
+    - 위키백과, Kingdom of Kush(https://en.wikipedia.org/wiki/Kingdom_of_Kush)
+    - "Charlotte Miller(조지아 대학 시스템 GALILEO 열린 교재), Nubia: The Kingdoms of Kerma and Kush(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/02:_Early_Middle_Eastern_and_Northeast_African_Civilizations/2.15:_Nubia-_The_Kingdoms_of_Kerma_and_Kush)"
+    - Samia B. Dafa'alla, Art and Industry, Expedition 35(2), 펜실베이니아대 박물관(https://www.penn.museum/sites/expedition/art-and-industry/)
+- id: af-iron-smelting-origins
+  unit: region
+  modern: []
+  era: 초기
+  from: -1000
+  to: 300
+  topic: 생업·경제
+  title: 철을 언제 어디서 녹이기 시작했나
+  text: 사하라 이남 제철이 언제 시작되었는지는 논쟁 중이다. 확실한 이른 증거는 기원전 1천년기 초의 니제르, 세네갈 왈랄데, 나이지리아 조스 고원 등이고 수단 메로에의 슬래그는 기원전 514±73년으로 가장 이르게 보고되었고 나이지리아 타루가가 두 번째다. 철이 북쪽에서 전해졌는지 독자 발명인지도 갈리며 최근 연구는 독자 발명 쪽이고, 숯이 드물고 방사성탄소 보정곡선이 평탄해 연대 정밀도가 떨어진다. 철 기술은 반투어 사용자의 확산을 따라 농사와 함께 동·남부로 퍼졌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Iron metallurgy in Africa(https://en.wikipedia.org/wiki/Iron_metallurgy_in_Africa)
+    - Evolution of an Early and Long-Lasting Iron Smelting Technique at Didé West 1, Falémé Valley, Eastern Senegal, PubMed Central(https://pmc.ncbi.nlm.nih.gov/articles/PMC13654891/)
+    - Penn Museum Expedition 35(2), The Achievements of Meroe, 1993(https://www.penn.museum/sites/expedition/art-and-industry/)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 9.8 The Spread of Agriculture and Great Zimbabwe(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/09:_African_History_to_1500/9.08:_The_Spread_of_Agriculture_and_Great_Zimbabwe)"
+- id: af-nok-iron-tools
+  unit: area
+  modern:
+    - 나이지리아
+  area: 노크(나이지리아 중부 베누에·니제르 합류부 일대)
+  era: 초기
+  from: -900
+  to: 200
+  topic: 생업·경제
+  title: 노크의 철 제련과 도구
+  text: 노크 유적에서는 갈돌·돌도끼·돌 공이가 흔한 반면 날 있는 석기는 거의 없고, 조각상이 나온 자리에서 같은 시기의 철 제련로도 드러났다. 철 제련은 기원전 750~550년께 독자적으로 생겼을 수 있다는 설과 9~8세기 발명설이 있으며, 타루가의 기원전 5~3세기 탄소 14 값은 사하라 이남에서 두 번째로 이른 철 연대로 꼽힌다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Nok culture(https://en.wikipedia.org/wiki/Nok_culture)
+    - 위키백과(영어), Iron metallurgy in Africa(https://en.wikipedia.org/wiki/Iron_metallurgy_in_Africa)
+    - Penn Museum Expedition 35(2), The Achievements of Meroe, 1993(https://www.penn.museum/sites/expedition/art-and-industry/)
+    - Gustlin 부부, A World Perspective of Art Appreciation 5.4 Nok, 길라칸대학(https://human.libretexts.org/Courses/Gavilan_College/A_World_Perspective_of_Art_Appreciation_(Gustlin_and_Gustlin)_2.0/05:_The_Transition_of_Art_(400_BCE__200_CE)/5.04:_Nok_(700_BCE__300_BCE))
+    - "The Conversation(스페인어), Los Nok: el enigmático origen del arte africano(https://theconversation.com/los-nok-el-enigmatico-origen-del-arte-africano-170733)"
+- id: af-nok-terracotta
+  unit: area
+  modern:
+    - 나이지리아
+  area: 노크(나이지리아 중부)
+  era: 초기
+  from: -900
+  to: 200
+  topic: 신앙·풍습
+  title: 큰 머리의 노크 테라코타
+  text: 1970년대부터 도굴이 심해 조사 지역 유적의 90퍼센트 넘게 훼손되고 1000점 넘게 유출되었다. 기능은 조상상, 무덤 표지, 부적, 지붕 장식 등 가설이 갈리는데, 상 둘레에 사람 뼈가 없어 장례 미술은 아니라고 보는 이도 있다. 속이 빈 큰 상은 밀봉되면 굽는 중 터져서 눈·콧구멍·입에 구멍을 냈다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Nok culture(https://en.wikipedia.org/wiki/Nok_culture)
+    - Gustlin 부부, A World Perspective of Art Appreciation 5.4 Nok, 길라칸대학(https://human.libretexts.org/Courses/Gavilan_College/A_World_Perspective_of_Art_Appreciation_(Gustlin_and_Gustlin)_2.0/05:_The_Transition_of_Art_(400_BCE__200_CE)/5.04:_Nok_(700_BCE__300_BCE))
+    - "The Conversation(스페인어), Los Nok: el enigmático origen del arte africano(https://theconversation.com/los-nok-el-enigmatico-origen-del-arte-africano-170733)"
+- id: af-bantu-first-foods
+  unit: region
+  modern: []
+  era: 초기
+  from: -2000
+  to: 300
+  topic: 의식주
+  title: 얌과 기름야자, 반투어 사용자의 밥상
+  text: 반투어의 뿌리는 카메룬·나이지리아 일대의 어머니 언어이고, 반투 쪽 농민도 그 북쪽에서 왔다고 본다. 초기 사용자들은 마을에 살며 기름야자와 견과, 곡물을 키웠고 아마 얌도 재배했다. 염소와 뿔닭을 기르고 낚시용 배를 만들었으며 석기를 썼다. 중앙아프리카의 진주조 낟알은 약 2,300년 전 것부터 나오고, 동아프리카의 가장 이른 철 제련은 기원전 400~300년으로 보지만 철이 확증되기 전에도 농경은 있었다.
+  heritage: []
+  sources:
+    - 위키백과, Bantu expansion(https://en.wikipedia.org/wiki/Bantu_expansion)
+    - Charlotte Miller(조지아 대학 시스템 GALILEO 열린 교재), The Spread of Agriculture and Great Zimbabwe(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/09:_African_History_to_1500/9.08:_The_Spread_of_Agriculture_and_Great_Zimbabwe)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+    - Bleasdale 외, Isotopic and microbotanical insights into Iron Age agricultural reliance in the Central African rainforest, Communications Biology 2020(https://pmc.ncbi.nlm.nih.gov/articles/PMC7591565)
+    - John Alexander, Beyond the Nile, Expedition 35(2), 펜실베이니아대 박물관(https://www.penn.museum/sites/expedition/beyond-the-nile/)
+- id: af-bantu-expansion-seepage
+  unit: region
+  modern: []
+  era: 초기
+  from: -1500
+  to: 300
+  topic: 신분·가족
+  title: 정복이 아니라 스며든 이주
+  text: 줄루어와 코사어 같은 남부 반투어에는 산·코이코이 언어에서 들어온 클릭 자음이 있고, 피그미·코이산 같은 수렵채집민과 통혼도 흔해 언어·기술·의례·유전자가 오갔다. 움직이는 농민과 목축민·수렵채집민 사이의 경계에서는 때로 교역이, 때로 종속 관계가, 때로 같은 자원을 둔 다툼이 벌어졌다.
+  heritage: []
+  sources:
+    - 위키백과, Bantu expansion(https://en.wikipedia.org/wiki/Bantu_expansion)
+    - Charlotte Miller(조지아 대학 시스템 GALILEO 열린 교재), The Spread of Agriculture and Great Zimbabwe(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/09:_African_History_to_1500/9.08:_The_Spread_of_Agriculture_and_Great_Zimbabwe)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+    - South African History Online, The First Farmers in Southern Africa(https://sahistory.org.za/classroom/grade-5/first-farmers-southern-africa)
+    - South African History Online, African farmers in Southern Africa(https://sahistory.org.za/archive/african-farmers-southern-africa)
+- id: af-bantu-routes-sangha
+  unit: region
+  modern: []
+  era: 초기
+  from: -1500
+  to: 300
+  topic: 생업·경제
+  title: 동쪽과 서쪽, 두 갈래로 퍼진 농경민
+  text: 반투어 농민의 이동은 여러 갈래였다. 동쪽 흐름은 숲 북쪽 가장자리나 우방기 강을 따라 빅토리아 호 서쪽에 이르러 우레웨 토기 전통을 남겼고, 서쪽 흐름은 대서양 해안이나 콩고 수계를 따라 앙골라 중부로 내려갔는데 철 도구가 없어 속도가 매우 느렸다. 대호수에서 다시 갈라진 흐름은 동·남부로 퍼졌다. 농민은 연 강수량 400밀리미터 선 동쪽, 곡물 재배 한계인 그레이트케이 강 근방까지 정착했다.
+  heritage: []
+  sources:
+    - 위키백과, Bantu expansion(https://en.wikipedia.org/wiki/Bantu_expansion)
+    - John Alexander, Beyond the Nile, Expedition 35(2), 펜실베이니아대 박물관(https://www.penn.museum/sites/expedition/beyond-the-nile/)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+    - South African History Online, The First Farmers in Southern Africa(https://sahistory.org.za/classroom/grade-5/first-farmers-southern-africa)
+- id: af-south-hunter-herders
+  unit: area
+  modern:
+    - 남아프리카 공화국
+    - 나미비아
+    - 보츠와나
+  area: 남부 아프리카(남아프리카 공화국·나미비아·보츠와나)
+  era: 초기
+  from: 0
+  to: 300
+  topic: 생업·경제
+  title: 사냥꾼 곁에 들어온 양과 소
+  text: 남부 아프리카에 양과 소를 기르는 사람들이 들어온 때는 약 2,000~2,500년 전으로 본다. 보츠와나 북부의 일부 산 사람들이 살찐꼬리양과 긴뿔소를 얻어 목축민이 되었고 그 후손이 코이코이인데, 코이코이와 산은 사실상 같은 사람들로 생업만 다르다고 한다. 목축은 반투어 이주민보다 몇 세기 앞서 극남에 닿았고 철기 농민은 기원후 250년경부터 들어와 구슬·가죽을 받고 교역하며 통혼했다.
+  heritage: []
+  sources:
+    - 위키백과, Khoisan(https://en.wikipedia.org/wiki/Khoisan)
+    - 위키백과, Bantu expansion(https://en.wikipedia.org/wiki/Bantu_expansion)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+    - South African History Online, African farmers in Southern Africa(https://sahistory.org.za/archive/african-farmers-southern-africa)
+- id: af-south-khoisan-bantu-contact
+  unit: area
+  modern:
+    - 남아프리카 공화국
+    - 나미비아
+    - 보츠와나
+  area: 남부 아프리카(남아프리카 공화국·나미비아·보츠와나)
+  era: 초기
+  from: 100
+  to: 300
+  topic: 신분·가족
+  title: 코이산 사람과 반투 농경민의 만남
+  text: 코이산은 클릭 자음을 쓰는 사람들로, 가축을 치는 코이코이와 채집하는 산으로 나뉘나 사실상 같은 사람들이다. 반투 농민은 코이코이보다 큰 소 떼와 넓은 밭으로 인구를 모아 사회 층이 더 뚜렷해졌지만, 수수 중심이어서 칼라하리·나미비아 같은 건조 지대에서는 코이산이 더 큰 인구를 유지했다. 철기 유적에서 산·코이코이의 물건이 함께 나와 대체로 평화로운 공존으로 읽으며, 남부 반투어의 클릭 자음도 그 접촉을 보여 준다.
+  heritage: []
+  sources:
+    - 위키백과, Khoisan(https://en.wikipedia.org/wiki/Khoisan)
+    - 위키백과, Bantu expansion(https://en.wikipedia.org/wiki/Bantu_expansion)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+    - South African History Online, African farmers in Southern Africa(https://sahistory.org.za/archive/african-farmers-southern-africa)
+    - South African History Online, The First Farmers in Southern Africa(https://sahistory.org.za/classroom/grade-5/first-farmers-southern-africa)
+- id: af-slave-trade-raids-household-fear
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 신분·가족
+  title: 포획의 공포 속에서 바뀐 마을과 가정
+  text: 대서양을 건너 끌려간 아프리카인은 어림 1,000만~1,500만 명이고 그 약 3분의 2가 남성이었다. 포획은 세네감비아·황금해안·노예해안·앙골라에서는 주로 전쟁으로, 비아프라만에서는 습격과 납치로 이루어졌다. 잡힌 사람은 해안에 닿기까지 여러 번 팔렸고 길에서 수백만 명이 죽었으며, 마을 사람들은 노예 길에서 되도록 멀리 옮겨 갔다. 남성이 많이 빠진 일부 사회에서는 여성이 농사와 육체 노동을 더 맡고 일부다처가 늘었다고도 한다.
+  heritage: []
+  sources:
+    - 위키백과, Atlantic slave trade(https://en.wikipedia.org/wiki/Atlantic_slave_trade)
+    - 위키백과, Slavery in Africa(https://en.wikipedia.org/wiki/Slavery_in_Africa)
+    - "South African History Online, Grade 7 Term 2: The Transatlantic slave trade(https://sahistory.org.za/article/grade-7-term-2-transatlantic-slave-trade)"
+    - Locks 외(조지아 대학 시스템 GALILEO 열린 교재), Africa at the Outset of the Age of Discovery and the Trans-Atlantic Slave Trade(https://human.libretexts.org/Bookshelves/History/National_History/United_States_History_to_1877_(Locks_et_al.)/02:_The_Global_Context_-_Asia_Europe_and_Africa_in_the_Early_Modern_Era/2.04:_Africa_at_the_Outset_of_the_Age_of_Discovery_and_the_Trans-Atlantic_Slave_Trade)
+- id: af-early-modern-american-crops-maize-cassava
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 의식주
+  title: 옥수수와 카사바가 들어온 밭과 식탁
+  text: 1500년대 이후 아메리카에서 건너온 작물이 아프리카의 밭을 바꾸었다. 남부 아프리카의 밭에는 옥수수와 밀이 더해졌고, 아마존 북부 원산인 카사바는 16세기 포르투갈인이 들여와 점차 수수·기장을 밀어내고 가장 중요한 식량 작물이 되었다. 가뭄에 강하고 척박한 땅에서도 자라며, 땅속에 두었다가 필요한 만큼 캐면 되어 기근 대비 비축과 노동 일정 조절에 쓸모가 있었다. 서아프리카에서는 껍질을 벗겨 갈아 3일쯤 발효한 뒤 팜유에 볶아 가리를 만들어 독성을 줄였다.
+  heritage: []
+  sources:
+    - 위키백과, Columbian exchange(https://en.wikipedia.org/wiki/Columbian_exchange)
+    - 위키백과, Cassava(https://en.wikipedia.org/wiki/Cassava)
+    - Frontiers in Sustainable Food Systems 2023, 카사바 개량 연구 논문(https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2023.1202015/xml)
+    - South African History Online, The First Farmers in Southern Africa(https://sahistory.org.za/classroom/grade-5/first-farmers-southern-africa)
+- id: af-household-slavery-trans-saharan-trade
+  unit: region
+  era: 근세
+  from: 1500
+  to: 1800
+  topic: 신분·가족
+  title: 사하라 교역로와 노예
+  text: 사하라 종단 교역로는 일찍부터 서아프리카와 북쪽 이슬람 술탄국을 이었다. 송가이에서는 전쟁 포로가 노예로 팔렸고, 가내 노예 가운데는 높은 지위에 오른 이도 있었다.
+  heritage: []
+  sources:
+    - 위키백과, Slavery in Africa(https://en.wikipedia.org/wiki/Slavery_in_Africa)
+    - 위키백과, Trans-Saharan slave trade(https://en.wikipedia.org/wiki/Trans-Saharan_slave_trade)
+    - Locks 외(조지아 대학 시스템 GALILEO 열린 교재), Africa at the Outset of the Age of Discovery and the Trans-Atlantic Slave Trade(https://human.libretexts.org/Bookshelves/History/National_History/United_States_History_to_1877_(Locks_et_al.)/02:_The_Global_Context_-_Asia_Europe_and_Africa_in_the_Early_Modern_Era/2.04:_Africa_at_the_Outset_of_the_Age_of_Discovery_and_the_Trans-Atlantic_Slave_Trade)
+    - Charlotte Miller(조지아 대학 시스템 GALILEO 열린 교재), Africa 9.5 West African empires(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/09:_African_History_to_1500/9.04:_The_Western_Sudanic_States)
+    - South African History Online, Songhai, African Empire, 15-16th Century(https://sahistory.org.za/article/songhai-african-empire-15-16th-century)
+- id: af-songhai-niger-farmers-salt-cowrie
+  unit: country
+  entity: songhai-empire
+  modern:
+    - 말리
+    - 니제르
+  era: 송가이 제국
+  from: 1464
+  to: 1591
+  topic: 생업·경제
+  title: 니제르 강가의 농사와 금·소금·조가비 시장
+  text: 송가이 사람들은 니제르 강 중류 양안에 살며 카누로 짐을 날랐고, 경제의 두 축은 사헬 육상 교역과 강의 수운이었다. 귀족의 큰 영지와 마을 밭은 노예 노동으로 일궜으며, 손니 알리 때는 제방을 쌓아 관개와 수확을 늘렸다. 성벽 두른 수도 가오는 큰 시장으로 금·상아·노예를 내놓고 소금·옷감·말·구리를 받았는데, 금이 흔하고 소금이 귀해 금·소금 교환이 교역로의 뼈대였다. 별보배조개가 돈으로 쓰였고 교역 도시에는 카디를 두어 이슬람 법으로 재판했다.
+  heritage: []
+  sources:
+    - 위키백과, Songhai Empire(https://en.wikipedia.org/wiki/Songhai_Empire)
+    - South African History Online, Songhai, African Empire, 15-16th Century(https://sahistory.org.za/article/songhai-african-empire-15-16th-century)
+    - Charlotte Miller(조지아 대학 시스템 GALILEO 열린 교재), Africa 9.5 West African empires(https://socialsci.libretexts.org/Courses/Mizzou_Academy/World_History_A_B/09:_African_History_to_1500/9.04:_The_Western_Sudanic_States)
+- id: af-dahomey-whydah-guns-captives
+  unit: country
+  entity: dahomey
+  modern:
+    - 베냉
+  era: 다호메이 왕국
+  from: 1700
+  to: 1800
+  topic: 생업·경제
+  title: 총과 맞바꾼 포로, 와이다 항과 다호메이
+  text: 다호메이 경제는 노예 수출에 기댔다. 왕들은 전쟁과 습격으로 잡은 포로를 팔아 소총·화약·직물·별보배조개·담배·술을 얻었고 총으로 정복을 넓혔으며, 유럽과의 교역은 왕실이 독점했다. 아가자 왕이 알라다와 와이다를 차례로 정복해 대서양 해안 접근로를 확보했고 테그베수 왕 때 노예 무역이 왕 수입의 가장 큰 몫이 되었다. 유럽 무역 대리인은 항구 와이다에만 두고 내륙에는 소수만 들였으며, 모래톱 때문에 배는 접안하지 못해 카누로 연락했다.
+  heritage: []
+  sources:
+    - 위키백과, Dahomey(https://en.wikipedia.org/wiki/Dahomey)
+    - 위키백과, Ouidah(https://en.wikipedia.org/wiki/Ouidah)
+    - Barnes·Ben-Amos, Benin, Oyo, and Dahomey, Expedition 25(2), 펜실베이니아대 박물관(https://www.penn.museum/sites/expedition/benin-oyo-and-dahomey/)
+    - Locks 외(조지아 대학 시스템 GALILEO 열린 교재), Africa at the Outset of the Age of Discovery and the Trans-Atlantic Slave Trade(https://human.libretexts.org/Bookshelves/History/National_History/United_States_History_to_1877_(Locks_et_al.)/02:_The_Global_Context_-_Asia_Europe_and_Africa_in_the_Early_Modern_Era/2.04:_Africa_at_the_Outset_of_the_Age_of_Discovery_and_the_Trans-Atlantic_Slave_Trade)
+- id: af-oyo-wars-captives-trade-routes
+  unit: country
+  entity: oyo-empire
+  modern:
+    - 나이지리아
+    - 베냉
+  era: 오요 제국
+  from: 1650
+  to: 1800
+  topic: 생업·경제
+  title: 요루바 왕국 오요의 전쟁과 포로 교역
+  text: 18세기 나이지리아에서 나간 노예 대부분은 오요와 아로 연맹이 보냈고, 오요의 팽창은 대서양 노예 수출의 성장과 맞물렸다. 오요는 사하라 종단 교역의 남쪽 집산지로 소금·가죽·말·콜라 열매·상아·천·노예를 거래했다. 말은 현지에서 키울 수 없어 값이 비쌌고 체체파리 때문에 숲 가장자리에서는 기병 활용이 제한되었으나, 왕은 귀족회의 오요 메시와 별개로 무슬림 노예, 특히 하우사 출신 기병에 기댔다. 오요 메시가 왕을 견제해 여러 왕을 자살로 몰기도 했다.
+  heritage: []
+  sources:
+    - 위키백과, Oyo Empire(https://en.wikipedia.org/wiki/Oyo_Empire)
+    - 위키백과, Dahomey(https://en.wikipedia.org/wiki/Dahomey)
+    - "미 의회도서관 연방조사국, Nigeria: A Country Study(https://www.loc.gov/resource/frdcstdy.nigeriacountryst00metz_0/)"
+    - Barnes·Ben-Amos, Benin, Oyo, and Dahomey, Expedition 25(2), 펜실베이니아대 박물관(https://www.penn.museum/sites/expedition/benin-oyo-and-dahomey/)
+- id: af-swahili-coast-houses-imports-women
+  unit: area
+  modern:
+    - 소말리아
+    - 케냐
+    - 탄자니아
+    - 모잠비크
+  area: 스와힐리 해안(소말리아 남부·케냐·탄자니아·모잠비크 북부)
+  era: 근세
+  from: 1500
+  to: 1700
+  topic: 의식주
+  title: 산호석 집과 수입 자기의 스와힐리 도시
+  text: 스와힐리 도시의 소수 엘리트 가문은 산호석으로 여러 층의 석조 집을 짓고 수입 비단·면직물을 입고 수입 자기에 먹으며 페르시아 이주민의 후손임을 내세웠다. 대다수 시민은 장인·서기·선원으로, 흙벽돌 단층에 길쭉한 방 둘인 집이 흔했다. 송고 므나라에서는 석조 집과 흙벽 집이 함께 있었고 유리 구슬은 석조 집에서, 조개·토기 구슬은 흙벽 집에서 많이 나왔다. 노예 가사 노동자가 있어 엘리트 가정이 여성 격리를 더 철저히 할 수 있었을 것이라는 해석이 있다.
+  heritage:
+    - wh-144
+  sources:
+    - 위키백과(영어), Swahili coast(https://en.wikipedia.org/wiki/Swahili_coast)
+    - 위키백과(영어), Kilwa Sultanate(https://en.wikipedia.org/wiki/Kilwa_Sultanate)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 9.9 The Swahili City-States (East Africa)(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/09:_African_History_to_1500/9.09:_The_Swahili_City-States_(East_Africa))"
+    - "Rødland 외, No such thing as invisible people: toward an archaeology of slavery at the fifteenth-century Swahili site of Songo Mnara, Azania 2020(https://eprints.whiterose.ac.uk/id/eprint/168727/1/No_such_thing_as_invisible_people_toward_an_archaeology_of_slavery_at_the_fifteenth_century_Swahili_site_of_Songo_Mnara.pdf)"
+- id: af-swahili-coast-portugal-oman-slaves
+  unit: area
+  modern:
+    - 소말리아
+    - 케냐
+    - 탄자니아
+    - 모잠비크
+  area: 스와힐리 해안(소말리아 남부·케냐·탄자니아·모잠비크 북부)
+  era: 근세
+  from: 1500
+  to: 1750
+  topic: 신분·가족
+  title: 포르투갈과 오만 사이의 항구, 내륙에서 끌려온 사람들
+  text: 1505년 알메이다가 킬와에 약 500명의 병사를 상륙시켜 산티아고 요새를 세웠고, 포르투갈은 1515년께 소팔라와 킬와를 포함한 남동 해안 대부분을 지배했다. 그러나 세금 집행과 문화 영향은 모잠비크 북쪽에서는 매우 제한적이어서 인도양 교역은 대체로 이어졌다. 몸바사의 예수 요새는 1696~1698년 오만군의 긴 포위 끝에 함락되어 오만 지배가 시작되었다. 이 시기 노예는 대개 전쟁 포로여서 아라비아반도와 페르시아만 쪽으로 팔려 갔고, 교역 규모는 대서양보다 작았다.
+  heritage:
+    - wh-599
+  sources:
+    - 위키백과(영어), Kilwa Sultanate(https://en.wikipedia.org/wiki/Kilwa_Sultanate)
+    - 위키백과(영어), Fort Jesus(https://en.wikipedia.org/wiki/Fort_Jesus)
+    - 위키백과(영어), Portuguese Mozambique(https://en.wikipedia.org/wiki/Portuguese_Mozambique)
+    - 위키백과(영어), Swahili coast(https://en.wikipedia.org/wiki/Swahili_coast)
+    - "Berger 외, World History: Cultures, States, and Societies to 1500, 9.9 The Swahili City-States (East Africa)(https://human.libretexts.org/Bookshelves/History/World_History/Book:_World_History_-_Cultures_States_and_Societies_to_1500_(Berger_et_al.)/09:_African_History_to_1500/9.09:_The_Swahili_City-States_(East_Africa))"
+    - "Rødland 외, No such thing as invisible people: toward an archaeology of slavery at the fifteenth-century Swahili site of Songo Mnara, Azania 2020(https://eprints.whiterose.ac.uk/id/eprint/168727/1/No_such_thing_as_invisible_people_toward_an_archaeology_of_slavery_at_the_fifteenth_century_Swahili_site_of_Songo_Mnara.pdf)"
+- id: af-cape-khoikhoi-cattle-land-loss
+  unit: country
+  entity: cape-colony
+  modern:
+    - 남아프리카 공화국
+  era: 케이프 식민지
+  from: 1652
+  to: 1750
+  topic: 생업·경제
+  title: 소와 풀밭을 잃어 간 코이코이
+  text: 1652년 얀 판 리베크가 VOC의 보급 기지를 세운 뒤, 코이코이는 신선한 고기와 우유를 배에 팔았으나 낮은 임금과 가혹한 조건 때문에 노동은 거부했다. 네덜란드인은 땅을 사고팔 사유지로, 코이코이는 공동 방목지로 보아 갈등이 커졌고 1659~60년 제1차 전쟁에 이어 1673~77년 둘째 전쟁 뒤 VOC가 정복으로 땅을 차지했다. 1713년 천연두가 남은 코이코이의 90퍼센트를 죽였다고 추정하며, 사회가 무너진 사람들은 목동이나 농장 노동자가 되어 노예와 나란히 일했다.
+  heritage: []
+  sources:
+    - 위키백과, Dutch Cape Colony(https://en.wikipedia.org/wiki/Dutch_Cape_Colony)
+    - 위키백과, Khoekhoe(https://en.wikipedia.org/wiki/Khoekhoe)
+    - South African History Online, The establishment of the Cape and its impact on the Khoikhoi and the Dutch(https://sahistory.org.za/article/establishment-cape-and-its-impact-khoikhoi-and-dutch)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+- id: af-cape-burghers-slaves-farms
+  unit: country
+  entity: cape-colony
+  modern:
+    - 남아프리카 공화국
+  era: 케이프 식민지
+  from: 1652
+  to: 1750
+  topic: 신분·가족
+  title: 자유 시민 농장과 여러 곳에서 온 노예들
+  text: 1657년 VOC는 직원 아홉 명을 풀어 자유 시민으로 땅을 주고 12년간 세금을 면제했으나, 땅에는 VOC 저당이 걸렸고 작물은 회사가 정한 값으로 팔아야 했다. 1679년에는 독일·네덜란드 이주민에게, 1688년에는 위그노 수백 명에게 무료로 땅을 주어 정착을 북돋웠다. 일손이 모자라자 노예 수입을 100년 넘게 유지했고, 노예는 다호메이·마다가스카르·모잠비크·아시아에서 왔다. 1700년 케이프의 유럽인과 노예는 합쳐 약 3,000명이었다.
+  heritage: []
+  sources:
+    - 위키백과, Dutch Cape Colony(https://en.wikipedia.org/wiki/Dutch_Cape_Colony)
+    - "미 의회도서관 연방조사국, South Africa: A Country Study(https://www.loc.gov/resource/frdcstdy.southafricacount00byrn/)"
+    - South African History Online, The establishment of the Cape and its impact on the Khoikhoi and the Dutch(https://sahistory.org.za/article/establishment-cape-and-its-impact-khoikhoi-and-dutch)
+- id: af-mali-islam-and-pilgrimage
+  unit: country
+  entity: mali-empire
+  modern:
+    - 말리
+  era: 중세 제국
+  from: 1235
+  to: 1450
+  topic: 신앙·풍습
+  title: 무사의 모습과 이븐 바투타
+  text: 1375년 카탈루냐 지도첩은 무사를 금 왕좌에 앉아 금덩이를 든 모습으로 그렸다. 이븐 바투타는 말리에 억압이 없고 어디나 안전하다고 칭찬했다.
+  heritage:
+    - wh-119
+    - wh-116
+  sources:
+    - 위키백과(영어), Mali Empire(https://en.wikipedia.org/wiki/Mali_Empire)
+    - 남아프리카 역사 온라인(SAHO), The Mali Empire (c. 1235-1600 CE)(https://sahistory.org.za/article/summary-kingdom-mali-and-city-timbuktu-14th-century)
+    - "Lumen Learning(Charlotte Miller), World History to 1700, Chapter 9: African History to 1500(https://chem.libretexts.org/Courses/Lumen_Learning/Book%3A_World_History_to_1700_(Lumen)/05%3A_Middle_Ages/05.2%3A_Chapter_9%3A_African_History_to_1500)"
+- id: af-great-zimbabwe-stone-town
+  unit: area
+  modern:
+    - 짐바브웨
+  area: 그레이트 짐바브웨(짐바브웨)
+  era: 중세 제국
+  from: 1100
+  to: 1450
+  topic: 의식주
+  title: 그레이트 짐바브웨의 돌담 도시와 흙집 마을
+  text: 짐바브웨라는 이름은 쇼나어로 돌 건물을 뜻하지만, 이 도시의 돌담 안에 살던 왕족과 조언자는 200~300명에 그쳤다. 모르타르 없이 쌓은 마른 돌담 주거지가 문화권 곳곳에 1,000곳 넘게 있었고, 주민 대부분은 목조 틀에 진흙을 바른 집에서 지냈다. 전성기 인구는 학설에 따라 약 1만~2만 명으로 갈린다.
+  heritage:
+    - wh-364
+  sources:
+    - 위키백과(영어), Great Zimbabwe(https://en.wikipedia.org/wiki/Great_Zimbabwe)
+    - "South African History Online, Kingdoms of southern Africa: Great Zimbabwe(https://sahistory.org.za/article/kingdoms-southern-africa-great-zimbabwe)"
+    - PLOS ONE, Chirikure 외, What was the population of Great Zimbabwe (CE1000–1800)?(https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0178335)
+- id: af-great-zimbabwe-cattle-labor
+  unit: area
+  modern:
+    - 짐바브웨
+  area: 짐바브웨 고원(짐바브웨)
+  era: 중세 제국
+  from: 1100
+  to: 1450
+  topic: 신분·가족
+  title: 소 떼와 남녀의 마을 공간
+  text: 그레이트 짐바브웨의 지배층은 주식이자 재산인 소를 관리해 부를 쥐었고, 왕권은 지도자와 조상, 신 므와리를 잇는 정치·종교 이념으로 정당화되었다. 남부 아프리카의 중앙 소 떼 배치에서는 정착지 한가운데가 분쟁 해결·결정·소 우리가 있는 남자의 영역이고 바깥 둘레가 살림 구역인 여자의 영역이었다. 마푼구베에서는 낮은 신분이 중앙 소 우리를 살림 구역으로 둘러쌌고 높은 신분은 소 우리가 딸린 높은 구역에서 일반 주민과 떨어져 살았다. 곡식 창고는 땅에서 띄워 습기와 벌레를 피했다.
+  heritage:
+    - wh-364
+  sources:
+    - "South African History Online, Kingdoms of southern Africa: Great Zimbabwe(https://sahistory.org.za/article/kingdoms-southern-africa-great-zimbabwe)"
+    - "Afr Archaeol Rev(2025), Steyn & Antonites, Cultivating Complexity: Thirteenth Century AD Crop Systems and Wild Plant Utilization, South Africa(https://link.springer.com/content/pdf/10.1007/s10437-025-09628-6.pdf)"
+    - 위키백과(영어), Great Zimbabwe(https://en.wikipedia.org/wiki/Great_Zimbabwe)
+    - 위키백과(영어), Kingdom of Mapungubwe(https://en.wikipedia.org/wiki/Kingdom_of_Mapungubwe)
+- id: af-zimbabwe-plateau-gold-ivory
+  unit: area
+  modern:
+    - 짐바브웨
+    - 남아프리카 공화국
+  area: 짐바브웨 고원과 림포포 강 유역(짐바브웨·남아프리카 공화국)
+  era: 중세 제국
+  from: 1000
+  to: 1450
+  topic: 생업·경제
+  title: 고원의 금·상아와 인도양 수입품
+  text: 그레이트 짐바브웨 부의 큰 몫은 고원의 금을 인도양 쪽으로 보내는 교역에서 나왔다는 설이 유력하고, 이곳은 남부 아프리카 내륙과 동아프리카, 근동·극동을 잇는 거점으로 여겨진다. 마푼구베는 1280년 무렵 쇠퇴해 1300년 무렵 버려졌으나 이유는 분명하지 않다.
+  heritage:
+    - wh-364
+    - wh-144
+  sources:
+    - "South African History Online, Kingdoms of southern Africa: Great Zimbabwe(https://sahistory.org.za/article/kingdoms-southern-africa-great-zimbabwe)"
+    - PLOS ONE, Chirikure 외, What was the population of Great Zimbabwe (CE1000–1800)?(https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0178335)
+    - Afr Archaeol Rev(2025), Steyn & Antonites(https://link.springer.com/content/pdf/10.1007/s10437-025-09628-6.pdf)
+    - 위키백과(영어), Great Zimbabwe(https://en.wikipedia.org/wiki/Great_Zimbabwe)
+- id: af-swahili-stone-houses
+  unit: area
+  modern:
+    - 소말리아
+    - 케냐
+    - 탄자니아
+    - 모잠비크
+  area: 스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 의식주
+  title: 스와힐리 도시의 석조 주택과 수입 자기
+  text: 스와힐리 석조 도시 전통은 11세기에 시작되어 산호와 석회로 모스크·석조 주택·무덤을 지었다. 큰 집에는 정원과 과수원이 딸리고 문틀과 창살에 조각을 새겼으며, 수입 도자기·유리·구슬이 많이 나와 인도양 이슬람 교역망과의 연결을 보여 준다. 반면 일반 집은 오래도록 나무 틀에 흙을 바른 꼴이었다. 샹가에서는 약 780년부터 흙·나무 모스크가 있다가 약 1000년에 산호 금요 모스크로 바뀌었고, 14세기 킬와의 술탄과 부유한 상인들은 금요 모스크 보수를 두고 겨루며 영향력을 키웠다.
+  heritage:
+    - wh-144
+  sources:
+    - 위키백과(영어), Swahili coast(https://en.wikipedia.org/wiki/Swahili_coast)
+    - 화이트로즈 연구 저장소, Wynne-Jones & Fleisher, The Eastern African Coast, Oxford Handbook of Islamic Archaeology(2021)(https://eprints.whiterose.ac.uk/id/eprint/167641/)
+    - 화이트로즈 연구 저장소, Wynne-Jones 외, Dating Kilwa Kisiwani(https://eprints.whiterose.ac.uk/id/eprint/167167/)
+- id: af-swahili-monsoon-trade
+  unit: area
+  modern:
+    - 소말리아
+    - 케냐
+    - 탄자니아
+    - 모잠비크
+  area: 스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 생업·경제
+  title: 꿰맨 배와 금 길목을 쥔 킬와
+  text: 킬와는 11세기부터 내륙, 특히 짐바브웨 고원의 금이 인도양으로 가는 길목을 쥐고 번성했다. 스와힐리 배는 판자를 줄로 꿰매어 만든 꿰맨 배로, 이 기법은 서인도양에서 19세기까지 이어졌다. 13세기 모가디슈 배는 해마다 아덴·하드라마우트 항을 오가며 노예·흑단·상아·곡식·천을 실어 날랐고, 1336년에는 킬와에서 쌀을 실은 배가 아덴에 닿았다. 1331년 킬와에 들른 이븐 바투타는 건축의 아름다움과 술탄의 후함을 기록했으나, 1498년 희망봉을 돈 포르투갈이 킬와를 제압하고 금 교역을 돌려놓았다.
+  heritage:
+    - wh-144
+  sources:
+    - 위키백과(영어), Kilwa Sultanate(https://en.wikipedia.org/wiki/Kilwa_Sultanate)
+    - PMC(Fleisher 외), When Did the Swahili Become Maritime?(https://pmc.ncbi.nlm.nih.gov/articles/PMC4368416/)
+    - 화이트로즈 연구 저장소, Wynne-Jones 외, Dating Kilwa Kisiwani(https://eprints.whiterose.ac.uk/id/eprint/167167/)
+- id: af-swahili-marriage-faith
+  unit: area
+  modern:
+    - 소말리아
+    - 케냐
+    - 탄자니아
+    - 모잠비크
+  area: 스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 신분·가족
+  title: 아랍과 아프리카가 섞인 해안 사회와 이슬람
+  text: 15세기 케냐 음트와파 무덤의 DNA에는 아라비아와 아프리카 내륙 양쪽 계통이 섞여 있어, 사회가 아랍 대 아프리카 구도보다 복잡했음을 보여 준다. 킬와 연대기는 통치자를 시라즈 출신 페르시아 상인 왕자의 후손이라 적지만, 학계는 이를 비유로 보고 실제 페르시아인 정착이 아니라 해안 주민의 개종으로 이해한다. 샹가 모스크는 약 780년부터 이어져 약 1000년에는 남자 어른 대부분을 수용했고, 1331년 이븐 바투타 때 해안 도시 대부분은 수니 샤피이파였다. 스와힐리어는 반투어 계통이며 아랍어 차용어가 많다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Swahili people(https://en.wikipedia.org/wiki/Swahili_people)
+    - 화이트로즈 연구 저장소, Wynne-Jones & Fleisher, The Eastern African Coast, Oxford Handbook of Islamic Archaeology(2021)(https://eprints.whiterose.ac.uk/id/eprint/167641/)
+    - 화이트로즈 연구 저장소, Wynne-Jones 외, Dating Kilwa Kisiwani(https://eprints.whiterose.ac.uk/id/eprint/167167/)
+- id: af-swahili-enslaved-labor
+  unit: area
+  modern:
+    - 소말리아
+    - 케냐
+    - 탄자니아
+    - 모잠비크
+  area: 스와힐리 해안 도시들(소말리아 남부~모잠비크 북부)
+  era: 중세 제국
+  from: 1000
+  to: 1500
+  topic: 신분·가족
+  title: 해안 도시의 노예들
+  text: 동아프리카에서 노예가 반출된 기록은 적어도 9세기부터이며 이라크 잔지 반란이 그 증거로 꼽히고, 13세기 모가디슈와 남부 해안에서 아덴으로 가는 수출품에도 노예가 있었다. 그러나 18세기 이전 거래 규모는 비교적 작았고 수요는 18~19세기에 정점이었으며, 후기 1천년기 스와힐리 유적에서는 노예 거래의 고고학 흔적이 아직 나오지 않았다. 노예 대부분은 스와힐리 가정에 흡수되어 노예 첩의 자식은 아버지 혈통의 자유민으로 태어났고, 인도양 배의 선원 가운데에도 노예나 해방 노예가 적지 않았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Swahili coast(https://en.wikipedia.org/wiki/Swahili_coast)
+    - "Rødland 외, No such thing as invisible people: toward an archaeology of slavery at the fifteenth-century Swahili site of Songo Mnara, Azania 55(4)(2020)(https://eprints.whiterose.ac.uk/id/eprint/168727/)"
+    - PMC(Fleisher 외), When Did the Swahili Become Maritime?(https://pmc.ncbi.nlm.nih.gov/articles/PMC4368416/)

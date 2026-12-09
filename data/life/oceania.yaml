@@ -512,3 +512,383 @@
     - LibreTexts, 『Introduction to Archaeology』 「Rapa Nui」(https://socialsci.libretexts.org/Workbench/Introduction_to_Archaeology/03%3A_Part_III-_Interpretation/3.04%3A_Case_Studies/3.4.05%3A_Rapa_Nui)
     - 위키백과(영어), Tangata manu(https://en.wikipedia.org/wiki/Tangata_manu)
     - 위키백과(영어), Easter Island(https://en.wikipedia.org/wiki/Easter_Island)
+- id: oc-nsw-female-factory
+  unit: country
+  entity: new-south-wales
+  modern:
+    - 오스트레일리아
+  era: 죄수 식민지 시대
+  from: 1804
+  to: 1842
+  topic: 신분·가족
+  title: 여성 죄수와 파라마타 여성 공장
+  text: 파라마타 여성 공장은 병원과 작업장, 감옥을 겸한 건물로, 베 짜는 방이 있었으나 갈수록 감옥으로 보는 시각이 강해졌다. 1821년 2월 1일 옛 감옥에서 여성 109명과 아이 71명이 새 건물로 옮겨 갔고, 수용자는 1등급·2등급·3등급으로 나뉘어 3등급은 1825년부터 감옥 구역에서 따로 지냈다. 공사비는 4,778파운드였는데 담과 홍수 대비 공사로 약 1,200파운드가 더 들었고, 1846년 공장 안에는 여성 250명이 있었다.
+  heritage: []
+  sources:
+    - 파라마타 시 역사·유산 센터(Geoff Barker), The second Parramatta Female Factory 1818-1848(https://historyandheritage.cityofparramatta.nsw.gov.au/blog/2015/07/28/the-second-parramatta-female-factory-1818-1848)
+    - 위키백과(영어), Parramatta Female Factory(https://en.wikipedia.org/wiki/Parramatta_Female_Factory)
+- id: oc-nsw-missions-reserves
+  unit: country
+  entity: new-south-wales
+  modern:
+    - 오스트레일리아
+  era: 식민지 시대
+  from: 1883
+  to: 1914
+  topic: 신분·가족
+  title: 보호위원회가 좌우한 선주민 생활
+  text: 위원회가 선주민의 거주지·이동의 자유·개인 재정을 쥔 시기는 1883년부터 1969년까지였고, 그 사이 임금을 보류하고 기본 시민권을 제한했다. 1915년 개정으로 가족에게서 선주민 아이를 데려갈 완전한 권한과 보호구역 회수 권한이 더해졌다.
+  heritage: []
+  sources:
+    - The Conversation, Capturing the lived history of the Aborigines Protection Board while we still can(https://theconversation.com/capturing-the-lived-history-of-the-aborigines-protection-board-while-we-still-can-46259)
+    - 위키백과(영어), Aboriginal Protection Board(https://en.wikipedia.org/wiki/Aboriginal_Protection_Board)
+- id: oc-hawaii-plantation-camps
+  unit: country
+  entity: hawaiian-kingdom
+  modern:
+    - 미국
+  era: 하와이 왕국 후기
+  from: 1852
+  to: 1900
+  topic: 의식주
+  title: 사탕수수 농장의 민족별 캠프
+  text: 하와이 원주민 노동력이 질병으로 줄고 불만이 커지자 농장주들은 1850년대부터 중국 등 아시아에서 계약 노동자를 수천 명씩 들여왔다. 농장에서는 민족마다 작은 단층 가옥을 줄지어 지어 함께 살았고 한 무리를 '캠프'라 불렀으며, 화학자·장부 담당·가게 점원 같은 백인 직원은 일터 가까이에 따로 모여 살았다. 여러 말이 섞이며 노동자 사이에서 하와이 피진어가 생겼고, 민족을 섞은 인력 구성은 조직화를 막았으나 일본인 노동자는 1904~1905년 파업에서 임금 인상을 얻은 곳도 있었다.
+  heritage: []
+  sources:
+    - Isabel Anderson, The Spell of the Hawaiian Islands and the Philippines(https://www.gutenberg.org/cache/epub/41451/pg41451.txt)
+    - The Conversation, White landowners in Hawaii imported Russian workers in the early 1900s, to dilute the labor power of Asians in the islands(https://theconversation.com/white-landowners-in-hawaii-imported-russian-workers-in-the-early-1900s-to-dilute-the-labor-power-of-asians-in-the-islands-192387)
+    - 위키백과(영어), Sugar plantations in Hawaii(https://en.wikipedia.org/wiki/Sugar_plantations_in_Hawaii)
+- id: oc-hawaii-plantation-contracts
+  unit: country
+  entity: hawaiian-kingdom
+  modern:
+    - 미국
+  era: 하와이 왕국 후기
+  from: 1850
+  to: 1900
+  topic: 생업·경제
+  title: 중국인 계약 노동과 농장 인력의 변천
+  text: 계약이 끝난 뒤 남은 많은 중국인은 차이나타운 등에서 가게를 열었다. 하와이 원주민은 병으로 수가 줄었어도 1841년부터 낮은 임금과 가혹한 조건에 맞서 조직 활동을 했고, 1882년 중국인 배척법은 1898년 미국 합병 뒤 하와이에도 적용되었다.
+  heritage: []
+  sources:
+    - The Conversation, White landowners in Hawaii imported Russian workers in the early 1900s, to dilute the labor power of Asians in the islands(https://theconversation.com/white-landowners-in-hawaii-imported-russian-workers-in-the-early-1900s-to-dilute-the-labor-power-of-asians-in-the-islands-192387)
+    - 위키백과(영어), Chinese Hawaiians(https://en.wikipedia.org/wiki/Chinese_Hawaiians)
+- id: oc-samoa-village-copra
+  unit: area
+  modern:
+    - 사모아
+  area: 사모아 제도(사모아·미국령 사모아)
+  era: 식민지 시대
+  from: 1857
+  to: 1899
+  topic: 생업·경제
+  title: 코프라 교역과 사모아 가족 재산
+  text: 사모아에서는 재산이 개인이 아니라 가족의 것이었고 가족은 느슨한 공동 소유로 살았다. 섬들의 생계는 코프라에 달려 있어 상인들은 한정된 코프라를 두고 서로 헐뜯으며 다퉜다. 고데프루아가 파산한 뒤 남태평양 사업은 독일 상사 DHPG로 넘어갔는데, 자본 대부분이 우폴루섬에 묶여 있었다. 코프라 저당이 분쟁의 씨앗이라 외국인 지도자 브랜데이스는 이를 금지하고 빚을 가족, 마을, 지방 차례로 갚게 했다.
+  heritage: []
+  sources:
+    - Robert Louis Stevenson, A Footnote to History(https://www.gutenberg.org/cache/epub/536/pg536.txt)
+    - The Conversation, 1 in 3 Tuvaluans is bidding for a new 'climate visa' to Australia(https://theconversation.com/1-in-3-tuvaluans-is-bidding-for-a-new-climate-visa-to-australia-heres-why-everyone-may-ultimately-end-up-applying-259990)
+    - 위키백과(영어), History of Samoa(https://en.wikipedia.org/wiki/History_of_Samoa)
+- id: oc-aus-aboriginal-soldiers-home
+  unit: country
+  entity: aboriginal-australians
+  modern:
+    - 오스트레일리아
+  era: 양차 대전 사이~전후
+  from: 1914
+  to: 1949
+  topic: 신분·가족
+  title: 전선에 나갔다 돌아온 선주민 군인과 그 가족
+  text: 선주민은 두 차례 세계대전 모두에서 다른 오스트레일리아 군과 나란히 싸웠지만, 돌아와서는 시민으로 인정받지 못했다. 귀환 군인 정착 계획에서 선주민 지원자는 거의 모두 땅을 받지 못했고, 빅토리아 레이크 콘다 보호구역의 군그라마라 사람들은 오히려 땅에서 쫓겨났다. 코란데르크와 커메라궁자 보호구역에서도 선주민에게서 땅을 거둔 사례가 있다.
+  heritage: []
+  sources:
+    - The Conversation, Telling the forgotten stories of Indigenous servicemen in the first world war(https://theconversation.com/telling-the-forgotten-stories-of-indigenous-servicemen-in-the-first-world-war-114277)
+    - 위키백과(영어), Soldier settlement(https://en.wikipedia.org/wiki/Soldier_settlement)
+- id: oc-aus-suburban-quarter-acre
+  unit: country
+  entity: australia
+  modern:
+    - 오스트레일리아
+  era: 전후 호황기
+  from: 1950
+  to: 1970
+  topic: 의식주
+  title: 4분의 1에이커 땅에 지은 교외 주택
+  text: "'위대한 오스트레일리아의 꿈'은 정원이 딸린 4분의 1에이커 교외 터에 단독 주택을 갖는 것이었고, 힐스 호이스트와 바비큐가 그 상징이었다. 1945년 무렵엔 집이 모자라 직접 집을 짓거나 협동조합을 꾸리는 사람이 나왔다. 이후 멘지스 정부는 공공 주택보다 자가 소유를 밀어 세입자에게 집을 사도록 유인책을 줬고, 참전 군인 주택 지원과 싼 대출, 1964년 첫 집 구입 보조금이 뒤를 받쳤다. 멘지스 재임 동안 자기 집을 가진 비율은 가구의 약 절반에서 10가구 중 7가구 넘게 올랐다."
+  heritage: []
+  sources:
+    - The Conversation, Robert Menzies fostered Australia's love of home ownership, but the romance is souring(https://theconversation.com/robert-menzies-fostered-australias-love-of-home-ownership-but-the-romance-is-souring-276631)
+    - 위키백과(영어), Great Australian Dream(https://en.wikipedia.org/wiki/Great_Australian_Dream)
+- id: oc-aus-postwar-immigration
+  unit: country
+  entity: australia
+  modern:
+    - 오스트레일리아
+  era: 전후 호황기
+  from: 1947
+  to: 1973
+  topic: 신분·가족
+  title: 영국 밖 유럽에서 온 이주민과 '동화'의 시대
+  text: 일본이 쳐들어오기 직전까지 간 경험 끝에 오스트레일리아는 '인구를 늘려야 지킨다'며 이민 계획을 시작했고, 당시 인구는 약 700만 명이었다. 첫 이민 장관 캘웰은 유럽인 한 명당 영국인 열 명을 들이겠다고 약속했으나 배편이 없어 지키지 못하고 발트·폴란드·우크라이나 등 유럽 실향민 약 17만 명을 받았다. 멘지스 정부는 이탈리아·그리스, 뒤이어 터키로 대상을 넓혔고 1954년 네덜란드 이민자 5만 번째가 도착했다. 이민자는 '뉴 오스트레일리안'이라 불리며 튀지 않고 주류 사회에 섞이기를 기대받았다.
+  heritage: []
+  sources:
+    - The Conversation, Australia's post-war migration was a success, let's admit it(https://theconversation.com/australias-post-war-migration-was-a-success-lets-admit-it-28390)
+    - 위키백과(영어), Immigration to Australia(https://en.wikipedia.org/wiki/Immigration_to_Australia)
+    - 위키백과(영어), White Australia policy(https://en.wikipedia.org/wiki/White_Australia_policy)
+- id: oc-aus-multicultural-society
+  unit: country
+  entity: australia
+  modern:
+    - 오스트레일리아
+  era: 현대
+  from: 1973
+  to: 1996
+  topic: 신앙·풍습
+  title: 다문화 정책과 이주민 공동체
+  text: 1973년 이민 장관 앨 그래스비가 '다문화 사회의 미래'를 연설한 뒤 전화 통역과 영어 교육 센터, 소수민족 방송의 싹이 생겼다. 프레이저 정부는 1978년 갈발리 보고서를 받아들여 이민자 서비스와 소수민족 방송(SBS)을 영구히 세우고 아시아에서 약 20만 명을 받았는데, 그중 베트남 난민 신청자가 5만 6천 명 가까웠다. 호크 정부는 정책의 무게를 소수민족 권리에서 시민권 쪽으로 옮겼고, 1996년 선거 뒤 하워드 정부는 다문화주의의 '분열을 일으키는 면'을 끝내겠다고 해 공격받았다.
+  heritage: []
+  sources:
+    - The Conversation, Multicultural Australia was built under a Liberal prime minister. The current party should take heed(https://theconversation.com/multicultural-australia-was-built-under-a-liberal-prime-minister-the-current-party-should-take-heed-277732)
+    - 위키백과(영어), Multiculturalism in Australia(https://en.wikipedia.org/wiki/Multiculturalism_in_Australia)
+- id: oc-aus-aboriginal-child-removal
+  unit: country
+  entity: aboriginal-australians
+  modern:
+    - 오스트레일리아
+  era: 현대
+  from: 1910
+  to: 1997
+  topic: 신분·가족
+  title: 아이를 가족에게서 떼어 놓던 시대 ('도둑맞은 세대')
+  text: 대부분 아이는 종교·자선 시설에 맡겨져 남자는 농업 노동자, 여자는 가사 일꾼으로 훈련받았고, 많은 여자 아이가 위탁되거나 일부는 입양되었다. 서오스트레일리아 무어 강 정착지는 1951년 감리교 선교회가 되었고, 하워드 정부는 주 정부와 교회가 책임질 일이라며 5,400만 호주 달러 규모 대책을 내놓았다.
+  heritage: []
+  sources:
+    - The Conversation, The discovery of Indigenous children's bodies in Canada is horrific, but Australia has similar tragedies it's yet to reckon with(https://theconversation.com/the-discovery-of-indigenous-childrens-bodies-in-canada-is-horrific-but-australia-has-similar-tragedies-its-yet-to-reckon-with-164706)
+    - The Conversation, 30 years ago Australia confronted its Stolen Generation past(https://theconversation.com/30-years-ago-australia-confronted-its-stolen-generation-past-then-the-howard-government-blew-it-257447)
+    - The Conversation, Capturing the lived history of the Aborigines Protection Board while we still can(https://theconversation.com/capturing-the-lived-history-of-the-aborigines-protection-board-while-we-still-can-46259)
+    - 위키백과(영어), Stolen Generations(https://en.wikipedia.org/wiki/Stolen_Generations)
+- id: oc-pacific-remittances-households
+  unit: region
+  era: 현대
+  from: 1970
+  to: 2004
+  topic: 생업·경제
+  title: 섬 가계를 받치는 해외 송금
+  text: 많은 태평양 경제에서 이주는 구조의 일부이고, 2023년 송금이 GDP에서 차지한 비중은 통가 약 42퍼센트로 세계 최고, 사모아는 28퍼센트였다. 투발루 성인 남성 가운데 상당수는 외국 선적 상선, 대개 독일 소유 컨테이너선의 선원이었고 이들의 송금이 가족의 주요 소득원이었다. 그러나 선원 수는 필리핀과의 경쟁으로 일자리 구하기가 어려워지며 2000년대 이후 줄었다. 키리바시 선원도 외국 선적에서 번 돈을 보냈고, IMF는 세계 금융 위기가 송금 감소를 통해 키리바시를 때렸다고 보고했다.
+  heritage: []
+  sources:
+    - The Conversation, 1 in 3 Tuvaluans is bidding for a new 'climate visa' to Australia(https://theconversation.com/1-in-3-tuvaluans-is-bidding-for-a-new-climate-visa-to-australia-heres-why-everyone-may-ultimately-end-up-applying-259990)
+    - The Conversation, The Pacific islands 'tuna cartel' is boosting jobs by watching fish(https://theconversation.com/the-pacific-islands-tuna-cartel-is-boosting-jobs-by-watching-fish-38177)
+    - 위키백과(영어), Economy of Tuvalu(https://en.wikipedia.org/wiki/Economy_of_Tuvalu)
+    - 위키백과(영어), Economy of Kiribati(https://en.wikipedia.org/wiki/Economy_of_Kiribati)
+- id: oc-png-cash-crops-smallholders
+  unit: area
+  modern:
+    - 파푸아뉴기니
+  area: 파푸아뉴기니 마을 지대
+  era: 현대
+  from: 1950
+  to: 1985
+  topic: 생업·경제
+  title: 마을 사람들의 환금 작물 농사
+  text: 파푸아뉴기니 마을 사람들은 커피·카카오·코프라를 길러 팔았고, 커피가 주 수출 작물이었다. 코프라는 독일 식민자가 시작해 2차 대전 뒤 오스트레일리아 자본이 이어 갔으며, 독일 식민 정부는 값싼 현지 노동력으로 환금 작물을 키우려 부건빌에 첫 카카오나무를 심었다. 농장 부문 생산이 줄면서 소농이 나무 작물 생산의 큰 몫을 맡게 되었다. 카카오 소농은 해충과 1988~1998년 분쟁으로 큰 타격을 입었다가 2016년 2,500명 넘는 소농이 지원을 받았고, 기름야자는 꾸준히 늘어 지금은 주요 농업 수출품이다.
+  heritage: []
+  sources:
+    - The Conversation, A rare aid success story has brought riches to a hardscrabble corner of the Pacific. Will it last?(https://theconversation.com/a-rare-aid-success-story-has-brought-riches-to-a-hardscrabble-corner-of-the-pacific-will-it-last-233658)
+    - 위키백과(영어), Agriculture in Papua New Guinea(https://en.wikipedia.org/wiki/Agriculture_in_Papua_New_Guinea)
+    - 위키백과(영어), Economy of Papua New Guinea(https://en.wikipedia.org/wiki/Economy_of_Papua_New_Guinea)
+- id: oc-png-towns-settlements-enclaves
+  unit: country
+  entity: papua-new-guinea
+  modern:
+    - 파푸아뉴기니
+  era: 현대
+  from: 1975
+  to: 2010
+  topic: 의식주
+  title: 도시 정착촌과 광산·가스 지대
+  text: 파푸아뉴기니 인구 대부분은 시골의 관습 공동체에서 살고, 도시로는 수도 포트모르즈비와 라에·마운트하겐·마당·웨와크가 있다. 식민 당국이 한동안 비원주민 주거지를 따로 나누는 정책을 편 뒤, 포트모르즈비는 독립과 함께 수도로 확정되었다. 포트모르즈비 인구는 약 75만 명인데 절반 넘게가 비공식 정착촌에 살며 물·전기·땅·집을 스스로 마련해야 한다. 한편 오크테디 광산과 액화천연가스 수출이 시작되어 광물·석유·가스가 수출의 대부분을 차지하게 되었다.
+  heritage: []
+  sources:
+    - The Conversation, Aid to PNG and the Pacific should focus on fixing cities(https://theconversation.com/aid-to-png-and-the-pacific-should-focus-on-fixing-cities-18079)
+    - 위키백과(영어), Port Moresby(https://en.wikipedia.org/wiki/Port_Moresby)
+    - 위키백과(영어), Papua New Guinea(https://en.wikipedia.org/wiki/Papua_New_Guinea)
+- id: oc-samoa-migration-aiga
+  unit: country
+  entity: samoa
+  modern:
+    - 사모아
+  era: 현대
+  from: 1962
+  to: 2005
+  topic: 신분·가족
+  title: 독립 뒤 사모아 가족의 이주와 송금
+  text: 오클랜드의 사모아 공동체는 폰슨비·프리먼스베이·그레이린에서 시작해 갈수록 망게레·매시 같은 먼 교외로 옮겨 갔다. 2024년 법안은 1982년 시민권법으로 시민권을 잃은 75~100세 약 5,000명에게 시민권 경로를 열려 한다.
+  heritage: []
+  sources:
+    - "The Conversation, Dawn raids never died: why formal apologies and restoring NZ citizenship are still not enough(https://theconversation.com/dawn-raids-never-died-why-formal-apologies-and-restoring-nz-citizenship-are-still-not-enough-229797)"
+    - The Conversation, 1 in 3 Tuvaluans is bidding for a new 'climate visa' to Australia(https://theconversation.com/1-in-3-tuvaluans-is-bidding-for-a-new-climate-visa-to-australia-heres-why-everyone-may-ultimately-end-up-applying-259990)
+    - 위키백과(영어), Samoan New Zealanders(https://en.wikipedia.org/wiki/Samoan_New_Zealanders)
+    - 위키백과(영어), Samoa(https://en.wikipedia.org/wiki/Samoa)
+- id: oc-tonga-migration-kavenga
+  unit: country
+  entity: kingdom-of-tonga
+  modern:
+    - 통가 왕국
+  era: 현대
+  from: 1968
+  to: 2004
+  topic: 신앙·풍습
+  title: 해외로 흩어진 통가 가족과 송금
+  text: 통가는 영국 보호국이었으나 주권을 유지했다. 본국에 사는 사람보다 미국·뉴질랜드·오스트레일리아 등 해외에 사는 통가인이 더 많고, 2023년 해외 가족 송금이 GDP의 약 42퍼센트로 세계 최고였다(사모아는 28퍼센트). 송금은 2008년 금융 위기 뒤 줄어들었다.
+  heritage: []
+  sources:
+    - The Conversation, 1 in 3 Tuvaluans is bidding for a new 'climate visa' to Australia(https://theconversation.com/1-in-3-tuvaluans-is-bidding-for-a-new-climate-visa-to-australia-heres-why-everyone-may-ultimately-end-up-applying-259990)
+    - "The Conversation, Dawn raids never died: why formal apologies and restoring NZ citizenship are still not enough(https://theconversation.com/dawn-raids-never-died-why-formal-apologies-and-restoring-nz-citizenship-are-still-not-enough-229797)"
+    - 위키백과(영어), Tonga(https://en.wikipedia.org/wiki/Tonga)
+    - 위키백과(영어), Tongan New Zealanders(https://en.wikipedia.org/wiki/Tongan_New_Zealanders)
+- id: oc-sahul-sea-crossing
+  unit: area
+  modern:
+    - 오스트레일리아
+    - 파푸아뉴기니
+  area: 사훌(오스트레일리아·뉴기니가 이어진 옛 대륙)과 비스마르크 제도
+  era: 선사 시대
+  from: -63000
+  to: -30000
+  topic: 생업·경제
+  title: 바다를 건너 닿은 사훌과 비스마르크 섬들
+  text: 호주 선주민 전통은 조상이 늘 이곳에 있었다고 전하지만, 첫 이주자는 순다에서 월리시아 섬들을 거쳐 여러 번 바다를 건너야 했고 그 가운데 한 번은 100km에 가까웠다. 월리시아는 순다에도 사훌에도 육지로 이어진 적이 없었다. 계획된 항해인지 표류인지는 알 수 없으나, 출발 시기를 고르고 천천히 저으면 닿을 확률이 크게 높아져 마지막 구간은 뗏목으로 4~7일 노를 저었다는 추정이 있다. 첫 도착 연대는 맞서 있고, 파푸아뉴기니 이바네 계곡 유적에는 4만 9천~4만 4천 년 전에 사람이 살았다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Sahul(https://en.wikipedia.org/wiki/Sahul)
+    - 위키백과(영어), Prehistory of Australia(https://en.wikipedia.org/wiki/Prehistory_of_Australia)
+    - Bird 외, Early human settlement of Sahul was not an accident, Scientific Reports 2019(https://pmc.ncbi.nlm.nih.gov/articles/PMC6579762/)
+    - Bradshaw 외, Stochastic models support rapid peopling of Late Pleistocene Sahul, Nature Communications 2021(https://pmc.ncbi.nlm.nih.gov/articles/PMC8085232/)
+    - Cooper 외, When did Aboriginal people first arrive in Australia?, The Conversation 2018(https://theconversation.com/when-did-aboriginal-people-first-arrive-in-australia-100830)
+- id: oc-aus-tools-fire
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 오스트레일리아 북부와 대륙 전역
+  era: 선사 시대
+  from: -35000
+  to: -5000
+  topic: 의식주
+  title: 날 선 돌도끼와 불을 놓는 일
+  text: 가브른뭉에서 나온 날 간 돌도끼 조각은 약 3만 5천 년 전으로 2010년 보고되어 같은 종류 중 세계에서 가장 오래된 것으로 내세워졌다. 선주민은 체계적 곡물 재배 없이 수렵·채집과 자원 관리로 살았고, 정기적으로 불을 놓아 사냥을 돕고 식물·동물 구성을 조정하며 잡초를 없앴다. 리스 존스는 1969년 이를 식량 자원을 늘리는 '불 막대 농사'라 불렀으나, 불의 영향이 얼마나 컸는지는 지금도 논쟁 중이다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Fire-stick farming(https://en.wikipedia.org/wiki/Fire-stick_farming)
+    - 위키백과(영어), Gabarnmung(https://en.wikipedia.org/wiki/Gabarnmung)
+    - 위키백과(영어), Prehistory of Australia(https://en.wikipedia.org/wiki/Prehistory_of_Australia)
+    - Coughlan, Traditional fire-use, landscape transition, and the legacies of social theory past, Ambio 2015(PMC)(https://pmc.ncbi.nlm.nih.gov/articles/PMC4646858/)
+    - Fletcher 외, 태즈메이니아 선주민과 불·경관 관리, Frontiers in Environmental Archaeology 2024(CC BY)(https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2024.1386339/full)
+    - "Ross 외, Into the Past: A Step Towards a Robust Kimberley Rock Art Chronology, PLOS ONE 2016(CC BY)(https://pmc.ncbi.nlm.nih.gov/articles/PMC5006964/)"
+    - Vegetation History and Archaeobotany 2025, Nawarla Gabarnmang 꽃가루 연구(참고문헌에서 Geneste 외 2010 제목 확인)(https://link.springer.com/article/10.1007/s00334-025-01070-7)
+- id: oc-arnhem-rock-art
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 아넘랜드 서부·카카두(오스트레일리아 북부)
+  era: 선사 시대
+  from: -25000
+  to: 1000
+  topic: 신앙·풍습
+  title: 바위 그늘에 겹쳐 그린 그림과 조상의 땅
+  text: 아넘랜드 바위 그늘의 천장·벽·기둥에는 바라문디 물고기, 왈라비, 악어, 사람, 영적 존재가 겹쳐 그려졌고, 'X선 미술'은 동물의 등뼈·갈비뼈·콩팥 같은 속을 드러냈다. 제이원족 땅의 가브른뭉은 보존 좋은 암각화 화랑으로 알려졌으며, 연대가 확실한 가장 오랜 것은 발굴에서 나온 칠한 석판으로 약 2만 7천~2만 8천 년 전이다. 유럽 탐험가와 배·비행기를 그린 그림도 있어 가까운 과거까지 이 곳을 찾았음을 보여 준다.
+  heritage:
+    - wh-147
+  sources:
+    - 위키백과(영어), Gabarnmung(https://en.wikipedia.org/wiki/Gabarnmung)
+    - 위키백과(영어), Arnhem Land(https://en.wikipedia.org/wiki/Arnhem_Land)
+    - "Ross 외, Into the Past: A Step Towards a Robust Kimberley Rock Art Chronology, PLOS ONE 2016(CC BY)(https://pmc.ncbi.nlm.nih.gov/articles/PMC5006964/)"
+    - Vegetation History and Archaeobotany 2025, Nawarla Gabarnmang 꽃가루 연구 초록(https://link.springer.com/article/10.1007/s00334-025-01070-7)
+- id: oc-budj-bim-eel-aquaculture
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 부지 빔·콘다호 일대(빅토리아 남서부, 군디트마라 땅)
+  era: 선사 시대
+  from: -4600
+  to: 1000
+  topic: 생업·경제
+  title: 용암 지대에 돌로 쌓은 장어 양식장
+  text: 부지 빔은 약 3만 4천~3만 7천 년 전 분출한 용암류가 배수를 바꿔 넓은 습지가 된 곳이다. 군디트마라는 다를롯 개울물을 낮은 땅으로 끌어 보·둑·수로에 짧은지느러미장어를 가두는 양식 체계를 일궜고, 장어가 코럴해에서 번식하므로 못에 가두면 오랫동안 장어를 구할 수 있었다. 여성이 짠 큰 바구니를 보에 걸어 다 자란 장어만 골라 잡고 블랙우드 잎 연기로 훈제했다. 머둘던스 덫 수로 하나는 적어도 6,600년 전에 만들어져 세계에서 가장 오래된 돌벽 어살로 꼽히며, C 자 모양 현무암 구조물은 집터로 보인다.
+  heritage:
+    - wh-1577
+  sources:
+    - Ian J. McNiven, 'The detective work behind the Budj Bim eel traps World Heritage bid', The Conversation, 2017(https://theconversation.com/the-detective-work-behind-the-budj-bim-eel-traps-world-heritage-bid-71800)
+    - 위키백과(영어), Budj Bim(https://en.wikipedia.org/wiki/Budj_Bim)
+    - 위키백과(영어), Gunditjmara(https://en.wikipedia.org/wiki/Gunditjmara)
+- id: oc-tonga-tui-tonga-langi-state
+  unit: country
+  entity: tui-tonga
+  modern:
+    - 통가 왕국
+  era: 폴리네시아 사회
+  from: 1300
+  to: 1500
+  topic: 신분·가족
+  title: 투이 통가의 거대한 왕릉
+  text: 투이 통가는 먼 섬에 낮은 서열 추장을 보내 곱돗자리·깃털·백단·나무껍질천·카누·토기를 통가타푸로 거두었다. 라파하·헤케타 석기 가운데 도끼류의 약 66퍼센트가 피지·사모아 등에서 들어왔고 소시에테 제도(2,500km)산 도끼도 한 점 있어, 통가가 섬 사이 교류를 이끈 해양 국가였음을 보여 준다. 중심지는 헤케타(약 1300년)에서 라군가의 라파하로 옮겨 가장 넓게 뻗었고, 거기에 왕릉 랑이 27기가 모였는데 20톤 넘는 석판도 있었다. 평민은 작은 둔덕에 묻혔다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tuʻi Tonga Empire(https://en.wikipedia.org/wiki/Tu%CA%BBi_Tonga_Empire)
+    - 위키백과(영어), Muʻa (Tongatapu)(https://en.wikipedia.org/wiki/Mu%CA%BBa_(Tongatapu))
+    - Clark 외, Stone tools from the ancient Tongan state reveal prehistoric interaction centers in the Central Pacific, PNAS 2014(PMC)(https://pmc.ncbi.nlm.nih.gov/articles/PMC4115531/)
+    - Kinaston 외, Assessing Human Diet and Movement in the Tongan Maritime Chiefdom Using Isotopic Analyses, PLOS ONE 2015(CC BY)(https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0123156)
+- id: oc-polynesia-marae-tapu-mana
+  unit: region
+  era: 폴리네시아 사회
+  from: 1000
+  to: 1770
+  topic: 신앙·풍습
+  title: 마라에와 타푸, 마나
+  text: 마라에는 폴리네시아 사회의 공동·성스러운 장소로, 복원한 어원 *malaqe는 정리한 열린 터를 뜻한다. 연구자들은 열린 터가 점차 신성한 구조물로 발달했다고 보며 마라에·아후 같은 용어가 섬마다 달리 쓰인 점을 논의한다. 보통 직사각형으로 닦은 땅을 돌이나 나무 말뚝이 둘렀고 의례용 단을 둘 수 있었다. 마나는 높은 지위·신성·사회 질서·다산과 이어진 초자연 힘으로 머리카락·뼈·돌·고래 이빨·직물에 모인다고 여겨 금기(타푸)로 다스렸으며, 마오리에게 마라에는 지금도 집회·접대·장례·정치 모임의 터다.
+  heritage:
+    - wh-1529
+  sources:
+    - 위키백과(영어), Marae(https://en.wikipedia.org/wiki/Marae)
+    - Reidar Solsvik, 'Lexical Reconstruction of Polynesian Ritual Space', Bulletin of the Indo-Pacific Prehistory Association(https://journals.lib.washington.edu/index.php/BIPPA/article/download/11909/10535)
+    - Humanities LibreTexts, SmartHistory of Art 9.3 Polynesia(https://human.libretexts.org/Bookshelves/Art/SmartHistory_of_Art/09:_Oceania/9.03:_Polynesia)
+- id: oc-polynesia-tattoo-genealogy
+  unit: region
+  era: 폴리네시아 사회
+  from: 1000
+  to: 1770
+  topic: 신분·가족
+  title: 문신 모코와 몸의 무늬
+  text: 사모아에서 남자의 문신 페아는 무릎 위에서 갈비뼈까지, 여자의 말루는 무릎 아래에서 허벅지 위까지 새겼고, 이름난 시술자는 사제 계급 토후낭가에 들기도 했다. 문신한 전사의 머리는 전리품으로 보존했지만 문신 없는 머리는 홀대했으며, 시술로 생긴 금기는 오븐 셋을 데워 치르는 의례로 풀었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Tā moko(https://en.wikipedia.org/wiki/T%C4%81_moko)
+    - 위키백과(영어), Samoa(https://en.wikipedia.org/wiki/Samoa)
+    - Henry Usher Hall, 'Maori Wood Carving and Moko', The Museum Journal 11권 4호(1920), Penn Museum(https://www.penn.museum/sites/journal/877/)
+- id: oc-polynesia-wayfinding-star-compass
+  unit: region
+  era: 폴리네시아 사회
+  from: 1000
+  to: 1770
+  topic: 생업·경제
+  title: 별과 너울로 길을 찾는 항해
+  text: 하와이 별 나침반은 수평선을 32개 '집'으로 나눠 한 집을 11.25도로 삼았고, 섬 가까이에서는 육지 새와 구름 밑에 비치는 석호 빛으로 위치를 확인했다. 1976년 호쿨레아의 첫 타히티 항해는 마우 피아일루그가 이끌었고, 벤 피니는 이 복원선 사업으로 폴리네시아 항해 학회를 세워 전통 기법만으로 항해를 시험했다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Polynesian navigation(https://en.wikipedia.org/wiki/Polynesian_navigation)
+    - 폴리네시아 항해 학회(Polynesian Voyaging Society), Polynesian Wayfinding(https://hokulea.com/polynesian-wayfin)
+- id: oc-aboriginal-brewarrina-fish-traps
+  unit: area
+  modern:
+    - 오스트레일리아
+  area: 바원강 유역(뉴사우스웨일스·오스트레일리아)
+  era: 폴리네시아 사회
+  from: 1000
+  to: 1770
+  topic: 생업·경제
+  title: 강에 놓은 돌 그물, 브루어리나 어살
+  text: 브루어리나 어살은 2000년 주 유산, 2005년 국가유산에 올랐고 전통 관리자는 응엠바 와일완족이다. 창조 조상 바이아메가 두 아들 부마오마노위·긴다인다무이와 함께 강의 그물 무늬대로 쌓았다고 전하며, 1850~60년대 이후 정착민의 침입과 마을 조성으로 파손되어 온전히 쓰고 관리한 마지막 때도 아마 그 무렵이었다.
+  heritage: []
+  sources:
+    - 위키백과(영어), Brewarrina Aboriginal Fish Traps(https://en.wikipedia.org/wiki/Brewarrina_Aboriginal_Fish_Traps)
+    - 뉴사우스웨일스 주정부, Brewarrina Fish Traps (Baiame's Ngunnhu)(https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/brewarrina-fish-traps-baiames-ngunnhu)
