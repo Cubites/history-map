@@ -3,7 +3,7 @@ import { useMediaQuery } from '../lib/useMediaQuery.ts';
 import { formatYear } from '../lib/year.ts';
 import { useAppStore } from '../store/useAppStore.ts';
 import type { Entity, HistoryEvent } from '../schema/index.ts';
-import { lifeUnitLabel, type LifeBlock } from '../heritage/life.ts';
+import { CC_BY_SA_URL, isWikiDerived, lifeUnitLabel, type LifeBlock } from '../heritage/life.ts';
 import { ABOUT_LIST_MIN, Sentences, splitSentences, withYears } from './aboutText.tsx';
 
 /**
@@ -161,6 +161,15 @@ export function EntityTabs({
                 <Sentences sentences={t.features} className="tab-list" list />
               )}
               {eraRefs.length > 0 && <p className="tab-refs">근거 자료: {eraRefs.join(' · ')}</p>}
+              {era.blocks.some(isWikiDerived) && (
+                <p className="tab-refs">
+                  출처에 위키백과가 있는 글은 위키백과 기여자들의 글을 번역·요약해 고쳐 쓴 것으로{' '}
+                  <a href={CC_BY_SA_URL} target="_blank" rel="noopener noreferrer">
+                    CC BY-SA 4.0
+                  </a>{' '}
+                  라이선스를 따릅니다.
+                </p>
+              )}
             </div>
           )}
         </div>

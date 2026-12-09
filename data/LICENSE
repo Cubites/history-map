@@ -15,9 +15,46 @@ CC BY-NC-SA 4.0"
 Exception: files under base/ are derived from Natural Earth
 (https://www.naturalearthdata.com/), which is in the public domain.
 
+Exception (life blocks drawn from Wikipedia): a life block in life/ (built
+into public/heritage/life.json) whose "sources" field contains a Wikipedia
+article URL (*.wikipedia.org) is NOT under CC BY-NC-SA. Its text is
+licensed under the Creative Commons Attribution-ShareAlike 4.0 International
+License (CC BY-SA 4.0), which permits commercial use.
+
+  Original:   the Wikipedia article(s) linked in that block's "sources" field
+  Authors:    Wikipedia contributors (each article's page history lists them)
+  Changes:    translated into Korean, summarised, combined with facts from the
+              other sources listed in the same field, and rewritten by Cubites
+  Summary:    https://creativecommons.org/licenses/by-sa/4.0/
+  Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Attribution for such a block: "<block title>, History Map by Cubites
+(https://github.com/Cubites/history-map), adapted from Wikipedia
+(<article URLs from its sources field>), CC BY-SA 4.0". Credit the other
+sources in the same field as their own terms require. Life blocks without
+a Wikipedia URL stay under CC BY-NC-SA 4.0 like the rest of this directory.
+
 ---
 
 이 디렉터리의 역사 데이터(나라 정의, 관계, 사건 서술, 직접 그린 영토 폴리곤)는
 크리에이티브 커먼즈 저작자표시-비영리-동일조건변경허락 4.0 국제 라이선스
 (CC BY-NC-SA 4.0)를 따릅니다. base/ 아래의 Natural Earth 파생 데이터는
 퍼블릭 도메인입니다.
+
+예외(위키백과를 출처로 쓴 생활상 블럭): life/의 생활상 블럭(빌드하면
+public/heritage/life.json) 가운데 출처 칸(sources)에 위키백과 글 주소
+(*.wikipedia.org)가 있는 블럭은 CC BY-NC-SA가 아니라 크리에이티브 커먼즈
+저작자표시-동일조건변경허락 4.0 국제 라이선스(CC BY-SA 4.0, 상업 이용 허용)를
+따릅니다.
+
+  원문:     그 블럭 출처 칸의 위키백과 글 주소
+  저작자:   위키백과 기여자(각 글의 '역사' 쪽에 명단이 있음)
+  바꾼 점:  운영자가 한국어로 번역·요약하고, 같은 출처 칸의 다른 자료에서
+            얻은 사실과 합쳐 고쳐 씀
+  라이선스: https://creativecommons.org/licenses/by-sa/4.0/deed.ko
+
+이런 블럭을 옮길 때는 "<블럭 제목>, History Map by Cubites
+(https://github.com/Cubites/history-map), 위키백과(<출처 칸의 글 주소>)를
+고쳐 씀, CC BY-SA 4.0"처럼 밝히고, 같은 출처 칸의 다른 자료도 그 자료의
+조건대로 밝혀 주세요. 위키백과 주소가 없는 생활상 블럭은 이 디렉터리의 다른
+자료처럼 CC BY-NC-SA 4.0입니다.

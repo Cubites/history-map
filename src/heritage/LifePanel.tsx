@@ -6,7 +6,7 @@ import { useAppStore } from '../store/useAppStore.ts';
 import { Sentences, splitSentences } from '../panel/aboutText.tsx';
 import { scrollToPanelTop } from '../panel/scrollUnderHeader.ts';
 import { moveYearOf, useHeritage, type Heritage } from './heritage.ts';
-import { lifeAt, lifeUnitLabel, lifeYears, useLife, type LifeBlock } from './life.ts';
+import { CC_BY_SA_URL, isWikiDerived, lifeAt, lifeUnitLabel, lifeYears, useLife, type LifeBlock } from './life.ts';
 
 // 생활상 탭 (노션 「전세계 사료 추가」 2.1.1 "생활상 탭에 보이는 블럭"): 보는 해가 해 범위 안에 드는 블럭을, 권역 고르기를 따라
 // 단위 차례(권역 → 국가 → 지역)로 늘어놓는다. '전체'면 권역마다 작은 제목. 블럭 모양은 국가유산 줄(.event*)을 다시 쓴다.
@@ -147,6 +147,15 @@ function LifeDetails({ block: b, data }: { block: LifeBlock; data: StaticData })
         </ul>
       )}
       {b.sources.length > 0 && <div className="event-sources">근거 자료: {b.sources.join(' · ')}</div>}
+      {isWikiDerived(b) && (
+        <div className="event-sources">
+          이 글은 위키백과 기여자들의 글을 번역·요약해 고쳐 쓴 것으로{' '}
+          <a href={CC_BY_SA_URL} target="_blank" rel="noopener noreferrer">
+            CC BY-SA 4.0
+          </a>{' '}
+          라이선스를 따릅니다. 원문은 위 근거 자료의 위키백과 주소입니다.
+        </div>
+      )}
     </div>
   );
 }

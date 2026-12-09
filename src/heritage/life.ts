@@ -34,6 +34,11 @@ export interface LifeBlock {
   sources: string[];
 }
 
+/** 출처에 위키백과 글 주소가 있는 블럭 — 그 글은 CC BY-NC-SA가 아니라 CC BY-SA 4.0을 따른다(data/LICENSE '생활상 블럭의 예외') */
+const WIKIPEDIA_URL = /https?:\/\/(?:[\w-]+\.)*wikipedia\.org\//i;
+export const isWikiDerived = (b: Pick<LifeBlock, 'sources'>): boolean => b.sources.some((s) => WIKIPEDIA_URL.test(s));
+export const CC_BY_SA_URL = 'https://creativecommons.org/licenses/by-sa/4.0/deed.ko';
+
 const UNIT_ORDER: LifeUnit[] = ['region', 'country', 'area'];
 const TOPIC_ORDER: LifeTopic[] = ['의식주', '생업·경제', '신분·가족', '신앙·풍습'];
 const UNIT_LABEL: Record<LifeUnit, string> = { region: '권역', country: '국가', area: '지역' };
