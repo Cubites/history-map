@@ -1,0 +1,94 @@
+# 전쟁 보기 지점 정답표: balkan-wars (first·second). war-bk 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en·위키데이터).
+# 기대: 진영 id(ottoman·serbia·montenegro·greece·bulgaria·romania), none은 어느 진영도 아닌 땅(비움·전쟁 밖 나라).
+
+# first 1912-10-24
+- { name: "쿠마노보", at: [21.7181, 42.1358], war: balkan-wars, theater: first, date: "1912-10-24", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Kumanovo", from: "war-bk 구현", note: "10월 23~24일 전투 뒤 세르비아군 차지" }
+- { name: "프리슈티나", at: [21.1667, 42.6667], war: balkan-wars, theater: first, date: "1912-10-24", expect: serbia, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "세르비아 제3군이 10월 22일 차지" }
+- { name: "스코페", at: [21.4317, 41.9961], war: balkan-wars, theater: first, date: "1912-10-24", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Kumanovo", from: "war-bk 구현", note: "세르비아군은 10월 26일 들어감" }
+- { name: "크르클라렐리", at: [27.2253, 41.7347], war: balkan-wars, theater: first, date: "1912-10-24", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Kirk_Kilisse", from: "war-bk 구현", note: "10월 24일 불가리아군 차지" }
+- { name: "에디르네", at: [26.5556, 41.6769], war: balkan-wars, theater: first, date: "1912-10-24", expect: ottoman, url: "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)", from: "war-bk 구현", note: "11월 3일부터 포위" }
+- { name: "뤼레부르가즈", at: [27.3569, 41.4056], war: balkan-wars, theater: first, date: "1912-10-24", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas", from: "war-bk 구현", note: "10월 28일부터 전투" }
+- { name: "엘라소나", at: [22.1833, 39.8833], war: balkan-wars, theater: first, date: "1912-10-24", expect: greece, url: "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo", from: "war-bk 구현", note: "사란다포로 고개 남쪽" }
+- { name: "코자니", at: [21.7833, 40.3], war: balkan-wars, theater: first, date: "1912-10-24", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo", from: "war-bk 구현", note: "그리스군은 10월 25일 들어감" }
+- { name: "테살로니키", at: [22.9356, 40.6403], war: balkan-wars, theater: first, date: "1912-10-24", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Giannitsa", from: "war-bk 구현", note: "11월 9일 항복 전" }
+- { name: "베라네", at: [19.86, 42.84], war: balkan-wars, theater: first, date: "1912-10-24", expect: montenegro, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "림강 위쪽, 몬테네그로군 차지" }
+- { name: "비톨라", at: [21.3347, 41.0319], war: balkan-wars, theater: first, date: "1912-10-24", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Monastir", from: "war-bk 구현" }
+
+# first 1912-11-09
+- { name: "스코페", at: [21.4317, 41.9961], war: balkan-wars, theater: first, date: "1912-11-09", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Kumanovo", from: "war-bk 구현", note: "10월 26일 세르비아군 입성" }
+- { name: "프릴레프", at: [21.5528, 41.3444], war: balkan-wars, theater: first, date: "1912-11-09", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Prilep", from: "war-bk 구현", note: "11월 3~5일 전투 뒤 세르비아군 차지" }
+- { name: "비톨라", at: [21.3347, 41.0319], war: balkan-wars, theater: first, date: "1912-11-09", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Monastir", from: "war-bk 구현", note: "11월 19일 함락 전" }
+- { name: "테살로니키", at: [22.9356, 40.6403], war: balkan-wars, theater: first, date: "1912-11-09", expect: greece, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "11월 9일 그리스군에 항복" }
+- { name: "코자니", at: [21.7833, 40.3], war: balkan-wars, theater: first, date: "1912-11-09", expect: greece, url: "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo", from: "war-bk 구현" }
+- { name: "뤼레부르가즈", at: [27.3569, 41.4056], war: balkan-wars, theater: first, date: "1912-11-09", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas", from: "war-bk 구현", note: "11월 2일 오스만군이 차탈자 선으로 물러남" }
+- { name: "에디르네", at: [26.5556, 41.6769], war: balkan-wars, theater: first, date: "1912-11-09", expect: ottoman, url: "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)", from: "war-bk 구현", note: "포위된 요새(반지름 6km 원)" }
+- { name: "차탈자", at: [28.4631, 41.1417], war: balkan-wars, theater: first, date: "1912-11-09", expect: ottoman, url: "https://en.wikipedia.org/wiki/First_Battle_of_Çatalca", from: "war-bk 구현", note: "차탈자 방어선 안쪽" }
+- { name: "이오안니나", at: [20.8522, 39.6636], war: balkan-wars, theater: first, date: "1912-11-09", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Bizani", from: "war-bk 구현", note: "1913년 3월 6일 항복 전" }
+- { name: "프리즈렌", at: [20.7392, 42.2128], war: balkan-wars, theater: first, date: "1912-11-09", expect: serbia, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "코소보 전체 세르비아군 차지" }
+- { name: "페치", at: [20.2883, 42.6591], war: balkan-wars, theater: first, date: "1912-11-09", expect: montenegro, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "몬테네그로군 차지" }
+- { name: "테키르다으", at: [27.5153, 40.9778], war: balkan-wars, theater: first, date: "1912-11-09", expect: ottoman, url: "https://en.wikipedia.org/wiki/Tekirdağ", from: "war-bk 반영", note: "불가리아군이 11월 11일 차지(장면 날짜 뒤)" }
+- { name: "케샨", at: [26.6333, 40.8528], war: balkan-wars, theater: first, date: "1912-11-09", expect: ottoman, url: "https://en.wikipedia.org/wiki/Keşan", from: "war-bk 반영", note: "불가리아 하이라볼루 지대가 11월 14일 차지(장면 날짜 뒤)" }
+
+# first 1912-12-03
+- { name: "비톨라", at: [21.3347, 41.0319], war: balkan-wars, theater: first, date: "1912-12-03", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Monastir", from: "war-bk 구현", note: "11월 19일 세르비아군 차지" }
+- { name: "오흐리드", at: [20.8017, 41.1169], war: balkan-wars, theater: first, date: "1912-12-03", expect: serbia, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현" }
+- { name: "엘바산", at: [20.0806, 41.1111], war: balkan-wars, theater: first, date: "1912-12-03", expect: serbia, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "세르비아군이 알바니아 산지를 넘어 아드리아해로 감" }
+- { name: "이오안니나", at: [20.8522, 39.6636], war: balkan-wars, theater: first, date: "1912-12-03", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Bizani", from: "war-bk 구현", note: "그리스는 휴전에 들지 않고 포위를 이어 감" }
+- { name: "블로러", at: [19.4833, 40.4667], war: balkan-wars, theater: first, date: "1912-12-03", expect: none, url: "https://en.wikipedia.org/wiki/Provisional_Government_of_Albania", from: "war-bk 구현", note: "11월 28일 독립 선언, 어느 진영도 아님(비움)" }
+- { name: "슈코드라", at: [19.5119, 42.0681], war: balkan-wars, theater: first, date: "1912-12-03", expect: ottoman, url: "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912–1913)", from: "war-bk 구현", note: "포위된 요새(반지름 6km 원)" }
+- { name: "크산티", at: [24.8833, 41.1333], war: balkan-wars, theater: first, date: "1912-12-03", expect: bulgaria, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "크르잘리 지대가 11월 26일 항복" }
+- { name: "플로리나", at: [21.4, 40.7833], war: balkan-wars, theater: first, date: "1912-12-03", expect: greece, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현" }
+- { name: "케샨", at: [26.6333, 40.8528], war: balkan-wars, theater: first, date: "1912-12-03", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Bulair", from: "war-bk 구현", note: "갈리폴리반도 북쪽" }
+
+# first 1913-03-26
+- { name: "이오안니나", at: [20.8522, 39.6636], war: balkan-wars, theater: first, date: "1913-03-26", expect: greece, url: "https://en.wikipedia.org/wiki/Battle_of_Bizani", from: "war-bk 구현", note: "3월 6일 그리스군에 항복" }
+- { name: "에디르네", at: [26.5556, 41.6769], war: balkan-wars, theater: first, date: "1913-03-26", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)", from: "war-bk 구현", note: "3월 26일 함락" }
+- { name: "슈코드라", at: [19.5119, 42.0681], war: balkan-wars, theater: first, date: "1913-03-26", expect: ottoman, url: "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912–1913)", from: "war-bk 구현", note: "4월 23일 항복 전" }
+- { name: "지로카스트라", at: [20.1333, 40.0667], war: balkan-wars, theater: first, date: "1913-03-26", expect: greece, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "이오안니나 함락 뒤 북이피로스로 나아감" }
+- { name: "블로러", at: [19.4833, 40.4667], war: balkan-wars, theater: first, date: "1913-03-26", expect: none, url: "https://en.wikipedia.org/wiki/Provisional_Government_of_Albania", from: "war-bk 구현", note: "알바니아 임시 정부 지대(비움)" }
+- { name: "베라트", at: [19.9583, 40.7022], war: balkan-wars, theater: first, date: "1913-03-26", expect: none, url: "https://en.wikipedia.org/wiki/Provisional_Government_of_Albania", from: "war-bk 구현", note: "알바니아 임시 정부 지대(비움)" }
+- { name: "겔리볼루", at: [26.6703, 40.4139], war: balkan-wars, theater: first, date: "1913-03-26", expect: ottoman, url: "https://en.wikipedia.org/wiki/Battle_of_Bulair", from: "war-bk 구현", note: "불라이르 선 남쪽", tolerance: 2 }
+
+# first 1913-05-30
+- { name: "슈코드라", at: [19.5119, 42.0681], war: balkan-wars, theater: first, date: "1913-05-30", expect: none, url: "https://en.wikipedia.org/wiki/Siege_of_Scutari_(1912–1913)", from: "war-bk 구현", note: "5월 14일 국제 함대에 넘어감(비움)" }
+- { name: "두러스", at: [19.4458, 41.3133], war: balkan-wars, theater: first, date: "1913-05-30", expect: none, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "세르비아군이 알바니아 해안에서 물러남(비움)" }
+- { name: "코르처", at: [20.7667, 40.6167], war: balkan-wars, theater: first, date: "1913-05-30", expect: greece, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "그리스군이 쥔 남알바니아" }
+- { name: "에디르네", at: [26.5556, 41.6769], war: balkan-wars, theater: first, date: "1913-05-30", expect: bulgaria, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현" }
+- { name: "차탈자", at: [28.4631, 41.1417], war: balkan-wars, theater: first, date: "1913-05-30", expect: ottoman, url: "https://en.wikipedia.org/wiki/First_Balkan_War", from: "war-bk 구현", note: "엔오스-미디에 선 동쪽" }
+- { name: "비톨라", at: [21.3347, 41.0319], war: balkan-wars, theater: first, date: "1913-05-30", expect: serbia, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "도브리치", at: [27.8333, 43.5667], war: balkan-wars, theater: first, date: "1913-05-30", expect: none, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "1913년 바탕의 남도브루자는 전쟁 밖 루마니아 땅" }
+
+# second 1913-06-30
+- { name: "킬키스", at: [22.875, 40.9937], war: balkan-wars, theater: second, date: "1913-06-30", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Kilkis–Lachanas", from: "war-bk 구현", note: "7월 2~4일 전투 전" }
+- { name: "슈티프", at: [22.1936, 41.7375], war: balkan-wars, theater: second, date: "1913-06-30", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Bregalnica", from: "war-bk 구현" }
+- { name: "코차니", at: [22.4114, 41.9211], war: balkan-wars, theater: second, date: "1913-06-30", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Bregalnica", from: "war-bk 구현", note: "7월 7일 세르비아군 차지 전" }
+- { name: "테살로니키", at: [22.9356, 40.6403], war: balkan-wars, theater: second, date: "1913-06-30", expect: greece, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "에디르네", at: [26.5556, 41.6769], war: balkan-wars, theater: second, date: "1913-06-30", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "도브리치", at: [27.8333, 43.5667], war: balkan-wars, theater: second, date: "1913-06-30", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "루마니아 참전 전" }
+- { name: "스코페", at: [21.4317, 41.9961], war: balkan-wars, theater: second, date: "1913-06-30", expect: serbia, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+
+# second 1913-07-15
+- { name: "코차니", at: [22.4114, 41.9211], war: balkan-wars, theater: second, date: "1913-07-15", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Bregalnica", from: "war-bk 구현", note: "7월 7일 세르비아군 차지" }
+- { name: "슈티프", at: [22.1936, 41.7375], war: balkan-wars, theater: second, date: "1913-07-15", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Bregalnica", from: "war-bk 구현" }
+- { name: "킬키스", at: [22.875, 40.9937], war: balkan-wars, theater: second, date: "1913-07-15", expect: greece, url: "https://en.wikipedia.org/wiki/Battle_of_Kilkis–Lachanas", from: "war-bk 구현", note: "7월 4일 그리스군 차지" }
+- { name: "세레스", at: [23.55, 41.0833], war: balkan-wars, theater: second, date: "1913-07-15", expect: greece, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "카발라", at: [24.4, 40.9333], war: balkan-wars, theater: second, date: "1913-07-15", expect: greece, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "그리스 해군의 도움으로 차지" }
+- { name: "크산티", at: [24.8833, 41.1333], war: balkan-wars, theater: second, date: "1913-07-15", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "7월 26일 그리스군 차지 전" }
+- { name: "도브리치", at: [27.8333, 43.5667], war: balkan-wars, theater: second, date: "1913-07-15", expect: romania, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "루마니아군이 7월 10~11일 남도브루자 차지" }
+- { name: "실리스트라", at: [27.2606, 44.1172], war: balkan-wars, theater: second, date: "1913-07-15", expect: romania, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "뤼레부르가즈", at: [27.3569, 41.4056], war: balkan-wars, theater: second, date: "1913-07-15", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "엔오스-미디에 선 서쪽" }
+- { name: "크냐제바츠", at: [22.2575, 43.5675], war: balkan-wars, theater: second, date: "1913-07-15", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "불가리아 제1군이 7월 7일 차지" }
+- { name: "브라차", at: [23.55, 43.2], war: balkan-wars, theater: second, date: "1913-07-15", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "루마니아군은 7월 20일 들어감" }
+
+# second 1913-08-10
+- { name: "에디르네", at: [26.5556, 41.6769], war: balkan-wars, theater: second, date: "1913-08-10", expect: ottoman, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "7월 23일 오스만군 되찾음" }
+- { name: "크르클라렐리", at: [27.2253, 41.7347], war: balkan-wars, theater: second, date: "1913-08-10", expect: ottoman, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "브라차", at: [23.55, 43.2], war: balkan-wars, theater: second, date: "1913-08-10", expect: romania, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "플레벤", at: [24.6203, 43.4078], war: balkan-wars, theater: second, date: "1913-08-10", expect: romania, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현" }
+- { name: "소피아", at: [23.33, 42.7], war: balkan-wars, theater: second, date: "1913-08-10", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "루마니아 기병은 소피아 앞 브라즈데브나까지" }
+- { name: "벨로그라트치크", at: [22.6833, 43.6167], war: balkan-wars, theater: second, date: "1913-08-10", expect: serbia, url: "https://en.wikipedia.org/wiki/Siege_of_Vidin_(1913)", from: "war-bk 구현", note: "세르비아 티모크군" }
+- { name: "시미틀리", at: [23.1167, 41.8833], war: balkan-wars, theater: second, date: "1913-08-10", expect: greece, url: "https://en.wikipedia.org/wiki/Battle_of_Kresna_Gorge", from: "war-bk 구현", note: "7월 26일 그리스군 차지" }
+- { name: "블라고에브그라드", at: [23.0897, 42.0119], war: balkan-wars, theater: second, date: "1913-08-10", expect: bulgaria, url: "https://en.wikipedia.org/wiki/Battle_of_Kresna_Gorge", from: "war-bk 구현", note: "고르나주마야는 끝까지 불가리아가 지킴" }
+- { name: "크산티", at: [24.8833, 41.1333], war: balkan-wars, theater: second, date: "1913-08-10", expect: greece, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "7월 26일 그리스군 차지" }
+- { name: "코모티니", at: [25.4042, 41.1219], war: balkan-wars, theater: second, date: "1913-08-10", expect: greece, url: "https://en.wikipedia.org/wiki/Second_Balkan_War", from: "war-bk 구현", note: "7월 27일 그리스군 차지" }
+- { name: "코차니", at: [22.4114, 41.9211], war: balkan-wars, theater: second, date: "1913-08-10", expect: serbia, url: "https://en.wikipedia.org/wiki/Battle_of_Bregalnica", from: "war-bk 구현" }
