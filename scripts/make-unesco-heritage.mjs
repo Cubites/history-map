@@ -45,6 +45,8 @@ const out = sites.map((s) => {
     period: p ? { from: p.from, to: p.to ?? null, label: labelOf(p) } : null,
     links: { ko: s.links?.ko ?? null, en: s.links?.en ?? null },
     summary: s.summary?.ko ?? null,
+    // 설명글의 원문 위키백과 글 주소(CC BY-SA 4.0 표기용). 글이 없으면 넣지 않는다
+    ...(s.summary?.ko && s.summary.wiki?.length ? { summaryWiki: s.summary.wiki } : {}),
   };
 });
 

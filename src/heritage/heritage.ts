@@ -81,6 +81,8 @@ export interface Heritage {
   sources: HeritageSource[];
   /** 설명 글(있으면 펼친 줄에 보인다) */
   summary?: string;
+  /** 설명 글의 원문 위키백과 글 주소. 있으면 그 글은 CC BY-SA 4.0(data/LICENSE '세계유산 설명글의 예외') */
+  summaryWiki?: string[];
 }
 
 // ── 100년 구간 (2.1.1 "시간 단위") ─────────────────────────
@@ -198,6 +200,8 @@ export interface UnescoSite {
   links: { ko: string | null; en: string | null };
   /** 설명글(3~5문장). 쓸 사실이 모자라 비운 건과 선사 자료와 겹치는 건은 null */
   summary?: string | null;
+  /** 설명글의 원문 위키백과 글 주소(설명글이 있을 때만) */
+  summaryWiki?: string[];
 }
 
 function countriesOf(names: string[], index: Map<string, LoadedEntity>) {
@@ -281,6 +285,7 @@ function unescoToHeritage(site: UnescoSite, data: StaticData, index: Map<string,
       ...(site.links.en ? [{ label: '위키백과(영어)', url: site.links.en }] : []),
     ],
     summary: site.summary ?? undefined,
+    summaryWiki: site.summary ? site.summaryWiki : undefined,
   };
 }
 

@@ -20,6 +20,7 @@ import {
   type HeritagePlace,
 } from './heritage.ts';
 import { LifeTab } from './LifePanel.tsx';
+import { CC_BY_SA_URL } from './life.ts';
 
 // 국가유산 모드의 정보창 (2026-12-04, 사본 시험 — 노션 「전세계 사료 추가」 2.1.1 "나라를 고르지 않았을 때의 정보창"·"목록"·"나라마다 목록 둘").
 // 목록 줄은 사건 목록의 블럭 모양(styles.css .event*)을 다시 쓰고, 국가유산에만 있는 것은 .heritage*에 둔다
@@ -261,6 +262,13 @@ function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: 
   );
 }
 
+/** 위키백과 글 주소 → 화면 글("제목", 영어 밖은 "fr:제목") */
+const wikiTitle = (url: string) => {
+  const m = url.match(/^https?:\/\/([a-z-]+)\.wikipedia\.org\/wiki\/(.+)$/);
+  if (!m) return url;
+  const t = decodeURIComponent(m[2]).replace(/_/g, ' ');
+  return m[1] === 'en' ? t : `${m[1]}:${t}`;
+};
 const placeText = (p: HeritagePlace) => (p.at ? p.name : `${p.name} (좌표 없음)`);
 const samePlace = (a: HeritagePlace, b: HeritagePlace) => a === b || (a.name === b.name && a.at?.[0] === b.at?.[0] && a.at?.[1] === b.at?.[1]);
 
@@ -358,6 +366,25 @@ function HeritageDetails({ heritage: h, data, whole }: { heritage: Heritage; dat
               )}
             </span>
           ))}
+        </div>
+      )}
+      {/* 세계유산 설명글은 위키백과 글에서 사실을 뽑아 새로 쓴 것이라 CC BY-SA 4.0을 따른다(data/LICENSE '세계유산 설명글의 예외') */}
+      {sentences.length > 0 && h.summaryWiki && h.summaryWiki.length > 0 && (
+        <div className="event-sources">
+          이 설명글은 위키백과 기여자들의 글(
+          {h.summaryWiki.map((url, i) => (
+            <span key={url}>
+              {i > 0 && ' · '}
+              <a href={url} target="_blank" rel="noopener noreferrer">
+                {wikiTitle(url)}
+              </a>
+            </span>
+          ))}
+          )을 번역·요약해 고쳐 쓴 것으로{' '}
+          <a href={CC_BY_SA_URL} target="_blank" rel="noopener noreferrer">
+            CC BY-SA 4.0
+          </a>{' '}
+          라이선스를 따릅니다.
         </div>
       )}
     </div>

@@ -19,3 +19,9 @@
 | 자료 | 쓰임 | 이용 조건 |
 |------|------|-----------|
 | [위키백과](https://www.wikipedia.org/) | 출처 칸에 위키백과 글 주소가 있는 생활상 블럭(`data/life/`)의 글. 그 글을 한국어로 번역·요약하고 다른 출처의 사실과 합쳐 고쳐 씀. 원문 주소는 블럭마다 출처 칸(화면의 '근거 자료')에 있음 | 위키백과 기여자, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ko) — 이 블럭들은 CC BY-SA 4.0으로 냄([`data/LICENSE`](data/LICENSE)의 예외) |
+
+# 세계유산 설명글 출처
+
+| 자료 | 쓰임 | 이용 조건 |
+|------|------|-----------|
+| [위키백과](https://www.wikipedia.org/) | 국가유산 모드 세계유산 설명글(`public/heritage/unesco.json`의 summary). 위키백과 글에서 사실을 뽑아 위키백과 밖 열린 출처로 확인하고 한국어로 새로 씀. 원문 주소는 유산마다 summaryWiki 칸(화면에서는 근거 자료 아래 안내 줄)에 있음 | 위키백과 기여자, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ko) — 이 설명글은 CC BY-SA 4.0으로 냄([`data/LICENSE`](data/LICENSE)의 예외) |
