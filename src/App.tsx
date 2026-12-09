@@ -28,7 +28,7 @@ export default function App() {
               <MapYearControls data={data} />
               {/* 전쟁 보기의 상황 막대(2026-11-23): 연도 막대 자리(PC 지도 아래 가로, 휴대폰 지도 오른쪽 세로)에 번호 붙은 상황 눈금 */}
               <WarStepBar data={data} />
-              {/* 미니게임으로 가는 단추(2026-11-19): 지도 오른쪽 위의 게임패드 아이콘. 크기는 '주요 전쟁' 단추 높이의 2배(휴대폰 1.3배), styles.css .mg-launch.
+              {/* 미니게임으로 가는 단추(2026-11-19): 지도 오른쪽 위의 게임패드 아이콘. 크기는 '전쟁사' 단추 높이의 2배(휴대폰 1.3배), styles.css .mg-launch.
                   국가유산 모드에서는 숨긴다(2026-12-04) */}
               {!heritageMode && (
               <button type="button" className="mg-launch" aria-label="미니게임" title="미니게임" onClick={() => setGameOpen(true)}>

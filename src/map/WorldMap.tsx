@@ -223,7 +223,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
   const hoveredEventId = useAppStore(activeEventId);
   const frontDate = useAppStore((s) => s.frontDate);
   const warId = useAppStore((s) => s.warId);
-  /** 국가유산 모드(2026-12-04): "주요 전쟁" 단추·사건 화살표와 그 뜻 칸·전투 표시·전쟁 아이콘을 숨기고 국가유산 자리 표시(HeritageLayer)를 둔다 */
+  /** 국가유산 모드(2026-12-04): "전쟁사" 단추·사건 화살표와 그 뜻 칸·전투 표시·전쟁 아이콘을 숨기고 국가유산 자리 표시(HeritageLayer)를 둔다 */
   const heritageMode = useAppStore((s) => s.mapMode === 'heritage');
   const heritageId = useAppStore((s) => s.heritageId);
   const theaterId = useAppStore((s) => s.theaterId);
@@ -355,7 +355,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
             }),
     [data.events, data.wars, warId, heritageMode, year],
   );
-  // "주요 전쟁" 목록에 있는 전쟁 가운데 그 해에 진행 중인 것은 주 전장(전역의 marker)에 전쟁 아이콘을 둔다(2026-11-22, 누르면 전쟁 보기).
+  // "전쟁사" 목록에 있는 전쟁 가운데 그 해에 진행 중인 것은 주 전장(전역의 marker)에 전쟁 아이콘을 둔다(2026-11-22, 누르면 전쟁 보기).
   // 2026-10-27에 없앤 전쟁 표시 ⚔를 목록과 같은 규칙(권역·고른 나라)으로 되살린 것
   const warMarkers = useMemo(
     () => (warId || heritageMode ? [] : majorWars(data.wars, regionFilter, selectedId).filter(({ theater: t }) => t.from <= year && year <= t.to)),
@@ -1318,11 +1318,11 @@ export default function WorldMap({ data }: { data: StaticData }) {
       {/* 전쟁 보기의 이름·닫기(×, Esc)는 나라 정보 패널 자리의 전쟁 정보 패널에 있다(2026-11-21, panel/WarPanel.tsx). 전에는 지도 아래 가운데 '닫기' 띠 */}
       {/* 권역 단추(2026-10-18: 머리글 권역 필터를 없애고 이리로 옮김)(권역 고르기·자료 없는 해면 옮기기·그 권역으로 지도 이동).
           세계는 '전체'를 고르고 세계로 축소한다. 전쟁 보기 중에는 전역 단추가 그 자리에 오므로 숨긴다(2026-10-26) */}
-      {/* 지도 왼쪽 위 "주요 전쟁" 단추와 목록(2026-10-27, 지도의 전쟁 표시 ⚔ 대신). 전쟁 보기 중과 국가유산 모드(2026-12-04)에는 숨긴다 */}
+      {/* 지도 왼쪽 위 "전쟁사" 단추와 목록(2026-10-27, 지도의 전쟁 표시 ⚔ 대신). 전쟁 보기 중과 국가유산 모드(2026-12-04)에는 숨긴다 */}
       {!war && (
         <div className="map-top-left">
           {!heritageMode && <MajorEvents data={data} />}
-          {/* 사건 화살표 뜻(2026-10-28: 권역 단추 오른쪽에서 "주요 전쟁" 단추 오른쪽으로). 나라를 골랐을 때만. 국가유산 모드에는 사건 화살표가 없어 숨긴다 */}
+          {/* 사건 화살표 뜻(2026-10-28: 권역 단추 오른쪽에서 "전쟁사" 단추 오른쪽으로). 나라를 골랐을 때만. 국가유산 모드에는 사건 화살표가 없어 숨긴다 */}
           {selectedEntity && !heritageMode && (
             <div className="map-legend map-ui">
               <span><i className="legend-in" />영향을 받은 경우</span>

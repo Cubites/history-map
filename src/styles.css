@@ -249,14 +249,14 @@ button {
 .map-regions[data-closing] button:not([aria-pressed='true']) { animation: region-out 0.15s ease-in both; pointer-events: none; }
 @keyframes region-in { from { opacity: 0; transform: translateY(10px) scale(0.96); } }
 @keyframes region-out { to { opacity: 0; transform: translateY(8px) scale(0.96); } }
-/* 지도 왼쪽 위 "주요 전쟁" 단추와 그 아래 목록(2026-10-27, 지도의 전쟁 표시 ⚔ 대신). 목록이 길면 지도 높이 안에서 세로 스크롤. 휴대폰은 지도 위 검색창 아래 */
-/* 지도 왼쪽 위 묶음(2026-10-28): "주요 전쟁" 단추(+ 목록)와 그 오른쪽 사건 화살표 뜻 */
+/* 지도 왼쪽 위 "전쟁사" 단추와 그 아래 목록(2026-10-27, 지도의 전쟁 표시 ⚔ 대신). 목록이 길면 지도 높이 안에서 세로 스크롤. 휴대폰은 지도 위 검색창 아래 */
+/* 지도 왼쪽 위 묶음(2026-10-28): "전쟁사" 단추(+ 목록)와 그 오른쪽 사건 화살표 뜻 */
 .map-top-left { position: absolute; top: 12px; left: 12px; z-index: 6; display: flex; align-items: flex-start; gap: 8px; max-width: calc(100% - 90px); max-height: calc(100% - 24px); pointer-events: none; }
 .map-top-left > * { pointer-events: auto; }
 .major-events { position: relative; flex-shrink: 0; }
 /* 단추는 아래 목록과 같은 바탕(--control-bg)에 붉은 테두리·글자(--front-line). 둘 다 어두운 화면에서 바뀐다(2026-10-28).
    올리면·목록이 열리면 바탕에 붉은색을 조금 섞는다 */
-.major-events-toggle { height: 32px; padding: 0 12px; border: 1.5px solid var(--mode-events-ink); border-radius: 6px; --ui-bg: var(--control-bg); color: var(--mode-events-ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
+.major-events-toggle { display: inline-flex; align-items: center; white-space: nowrap; height: 32px; padding: 0 12px 0 10px; border: 1.5px solid var(--mode-events-ink); border-radius: 6px; --ui-bg: var(--control-bg); color: var(--mode-events-ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
 @media (hover: hover) { .major-events-toggle:hover { --ui-bg: color-mix(in srgb, var(--mode-events) 10%, var(--control-bg)); } }
 .major-events-toggle[aria-expanded='true'] { --ui-bg: color-mix(in srgb, var(--mode-events) 18%, var(--control-bg)); }
 .major-events-toggle:focus-visible { outline: 2px solid var(--mode-events-ink); outline-offset: 2px; }
@@ -266,7 +266,21 @@ button {
 .major-events-list button:hover, .major-events-list button:focus-visible { background: var(--highlight); outline: none; }
 .major-events-years { flex-shrink: 0; font-size: 12px; color: var(--muted); }
 .major-events-empty { padding: 6px 8px; font-size: 13px; color: var(--muted); }
-/* 오른쪽 아래 확대·축소 단추(+ 위, − 아래)와 그 아래 거리 축척을 세로로 쌓는다(2026-10-27: 조절 막대 없앰, 휴대폰에도 보임) */
+/* 2026-12-09: 단추 앞 범위 아이콘(지구·지도·깃발, 글자와 같은 크기), 목록 맨 위 안내 줄(전쟁 보기 아래 장면 막대를 줄인 그림 + 한 줄), 권역을 볼 때의 칸 제목 */
+.major-events-icon { width: 18px; height: 18px; flex-shrink: 0; margin-right: 6px; }
+.major-events-scope { margin-right: 0.28em; }
+/* 휴대폰: 가운데 사건·유산 전환 단추에 닿지 않게 줄인다(폭 375px에서 단추 약 103px). 폭 374px 이하(360px에서는 1px 차이로 붙음)는 범위 낱말을 빼고 아이콘 + "전쟁사"만 */
+@media (max-width: 400px) {
+  .major-events-toggle { font-size: 13px; padding: 0 8px 0 7px; }
+  .major-events-icon { width: 16px; height: 16px; margin-right: 4px; }
+}
+@media (max-width: 374px) { .major-events-scope { display: none; } }
+.major-events-hint { display: flex; align-items: center; gap: 8px; padding: 4px 8px 7px; margin-bottom: 2px; border-bottom: 1px solid var(--border); font-size: 12px; color: var(--muted); }
+.major-events-steps { display: inline-flex; align-items: center; flex-shrink: 0; color: var(--mode-events-ink); }
+.major-events-steps i { width: 7px; height: 7px; border: 1.5px solid currentColor; border-radius: 50%; box-sizing: border-box; }
+.major-events-steps i:first-child { background: currentColor; }
+.major-events-steps b { width: 6px; height: 1.5px; background: currentColor; }
+.major-events-group { padding: 7px 8px 2px; font-size: 12px; font-weight: 700; color: var(--muted); }/* 오른쪽 아래 확대·축소 단추(+ 위, − 아래)와 그 아래 거리 축척을 세로로 쌓는다(2026-10-27: 조절 막대 없앰, 휴대폰에도 보임) */
 .map-zoom-wrap {
   position: absolute;
   right: 12px;
@@ -829,7 +843,7 @@ button {
 .panel-claims .link-button { font-size: 12.5px; padding: 0; }
 
 /* 전투 장소 표시 (DESIGN.md §4.5): 전쟁 보기(⚔)보다 작고 가볍게 */
-/* 전쟁 아이콘(2026-11-22 되살림): "주요 전쟁" 목록의 전쟁이 그 해에 진행 중이면 주 전장에. 누르면 전쟁 보기 */
+/* 전쟁 아이콘(2026-11-22 되살림): "전쟁사" 목록의 전쟁이 그 해에 진행 중이면 주 전장에. 누르면 전쟁 보기 */
 .war-marker { cursor: pointer; pointer-events: auto; }
 .war-marker-disc { fill: var(--surface); stroke: var(--front-line); stroke-width: 1.5; }
 .war-marker:hover .war-marker-disc, .war-marker:focus-visible .war-marker-disc { fill: var(--front-line); }
@@ -870,7 +884,7 @@ button {
 .search-sub { color: var(--muted); font-size: 12px; }
 .search-empty { padding: 6px 10px; color: var(--muted); font-size: 13px; }
 @media (max-width: 768px) {
-  /* 화면 폭보다 살짝 작게. z-index 7: 결과 목록이 '주요 전쟁' 칸(.map-top-left, 6)과 아래 판(.panel.sheet, 6)보다 앞에 오게(2026-11-09) */
+  /* 화면 폭보다 살짝 작게. z-index 7: 결과 목록이 '전쟁사' 칸(.map-top-left, 6)과 아래 판(.panel.sheet, 6)보다 앞에 오게(2026-11-09) */
   .map-search { display: block; top: 8px; left: 8px; right: 8px; z-index: 7; }
   .map-top-left { top: 59px; left: 8px; max-width: calc(100% - 66px); max-height: calc(100% - 60px); } /* 검색창(8px + 높이) 아래, 오른쪽은 연도 막대 */
   .app:has(.panel.sheet) .map-top-left { max-height: calc(100% - 60px - var(--sheet-cover, 96px)); } /* 지도가 판 뒤까지 깔리므로 판이 가리는 높이만큼 */
@@ -898,7 +912,7 @@ button {
 .site-pin.on .battle-pin-label { fill: var(--front-line); }
 
 /* ── 지도 단추의 바탕 (2026-11-20, 2026-11-27 고침) ─────────────────
-   '주요 전쟁'·미니게임·권역(전역) 선택 단추의 바탕은 다른 지도 단추와 같은 90% 불투명(--control-bg)이다
+   '전쟁사'·미니게임·권역(전역) 선택 단추의 바탕은 다른 지도 단추와 같은 90% 불투명(--control-bg)이다
    (2026-11-19에 50% 투명 → 11-20에 불투명 → 11-27 운영자 지시로 검색 영역을 뺀 지도 단추를 모두 90%로 통일).
    목록을 펼친 동안에는 불투명(--control-solid)이 되고 접으면 다시 90%가 된다.
    올림(hover) 색은 마우스가 있는 기기에서만 — 터치 화면은 손을 뗀 뒤에도 올림 상태가 남아, 목록을 닫아도 단추 색이 돌아오지 않았다 */
@@ -916,14 +930,14 @@ button {
 /* ── 미니게임 (2026-11-17) ─────────────────────────
    본 지도 위에 덮어 띄우는 화면. 색은 위의 변수를 그대로 쓰고, 정답 색(--mg-ok)만 따로 둔다 */
 /* 미니게임으로 가는 단추 (2026-11-19): 지도 오른쪽 위의 정사각형 게임패드 단추(모서리 5px).
-   한 변은 '주요 전쟁' 단추(.major-events-toggle) 높이의 2배, 휴대폰은 1.3배. 그 단추 높이가 바뀌면 --mg-major-h도 함께 고친다 */
+   한 변은 '전쟁사' 단추(.major-events-toggle) 높이의 2배, 휴대폰은 1.3배. 그 단추 높이가 바뀌면 --mg-major-h도 함께 고친다 */
 .app-main { --mg-major-h: 32px; }
 .mg-launch { position: absolute; top: 12px; right: 12px; z-index: 4; width: calc(var(--mg-major-h) * 2); height: calc(var(--mg-major-h) * 2); padding: 0; display: grid; place-items: center; border: 1.5px solid var(--accent); border-radius: 5px; --ui-bg: var(--control-bg); color: var(--accent); cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
 .mg-launch svg { width: 62%; height: 62%; }
 .mg-launch:active { --ui-bg: color-mix(in srgb, var(--accent) 10%, var(--control-bg)); }
 @media (hover: hover) { .mg-launch:hover { --ui-bg: color-mix(in srgb, var(--accent) 10%, var(--control-bg)); } }
 @media (max-width: 768px) {
-  /* 휴대폰: 검색창 아래 '주요 전쟁'과 같은 높이, 지도 오른쪽 끝(전쟁 보기에서는 오른쪽 세로 상황 막대의 바로 위 — 막대 폭 50px·오른쪽 6px의 가운데 줄에 맞춤).
+  /* 휴대폰: 검색창 아래 '전쟁사'과 같은 높이, 지도 오른쪽 끝(전쟁 보기에서는 오른쪽 세로 상황 막대의 바로 위 — 막대 폭 50px·오른쪽 6px의 가운데 줄에 맞춤).
      단추가 들어간 만큼(단추 한 변) 그 세로 막대를 아래에서 시작하게 해 길이를 줄인다. 원래 막대의 top은 69px */
   .mg-launch { top: 59px; right: calc(31px - var(--mg-major-h) * 0.65); width: calc(var(--mg-major-h) * 1.3); height: calc(var(--mg-major-h) * 1.3); }
   .mg-launch svg { width: 68%; height: 68%; }
@@ -1282,7 +1296,7 @@ button {
 }
 
 /* ── 단추의 바탕 전용 칸 (2026-11-27) ─────────────────
-   '주요 전쟁'·미니게임·권역(전역)·연도 좌우 화살표 단추는 바탕색을 단추가 아니라 그 안의 칸(.ui-bg, 단추 글자 뒤에 깔림)이 갖는다.
+   '전쟁사'·미니게임·권역(전역)·연도 좌우 화살표 단추는 바탕색을 단추가 아니라 그 안의 칸(.ui-bg, 단추 글자 뒤에 깔림)이 갖는다.
    밝은 사이트를 스스로 어둡게 덧칠하는 브라우저(삼성 브라우저)가 '단추가 가진 바탕'만 회색으로, 단추 아닌 칸의 바탕은 거의 검정으로 바꿔서
    같은 색을 쓰는 지도 단추들의 색이 갈렸다. 위 규칙들의 --ui-bg가 이 칸의 색이다(전에는 background) */
 .major-events-toggle, .mg-launch, .map-controls button, .map-yearbox button { isolation: isolate; background: transparent; }
@@ -1293,10 +1307,10 @@ button {
 
 /* ── 사건 ↔ 국가유산 화면 토글 (2026-12-03, 사본 시험, map/ModeToggle.tsx) ─────────────────
    지도 위 가운데 알약 모양 단추 하나: [사건 (●━) 유산]. 동그란 손잡이가 왼쪽이면 사건 지도, 오른쪽이면 국가유산 화면.
-   높이는 '주요 전쟁' 단추와 같은 32px. 바탕은 다른 지도 단추처럼 안쪽 칸(.ui-bg)이 갖는다(삼성 브라우저 덧칠 대응).
+   높이는 '전쟁사' 단추와 같은 32px. 바탕은 다른 지도 단추처럼 안쪽 칸(.ui-bg)이 갖는다(삼성 브라우저 덧칠 대응).
    2026-12-03 운영자 지시: 토글을 감싸는 영역을 고른 쪽 색으로 꽉 채운다(손잡이 왼쪽 = 사건 남색, 오른쪽 = 유산 자주).
    색은 0.4초에 걸쳐 서서히 바뀐다. 글자·길 테두리·손잡이는 흰색(고른 쪽 이름은 진하게, 다른 쪽은 흐리게).
-   PC는 지도 맨 위, 휴대폰은 검색창 아래('주요 전쟁'과 같은 줄) */
+   PC는 지도 맨 위, 휴대폰은 검색창 아래('전쟁사'과 같은 줄) */
 :root { --mode-events: #3b5b8a; --mode-heritage: #7b4f8e; --mode-events-ink: var(--mode-events); --mode-heritage-ink: var(--mode-heritage); }
 @media (prefers-color-scheme: dark) {
   /* 어두운 화면의 글자·테두리(-ink)는 같은 계열의 밝은 색: 토글 색을 그대로 쓰면 어두운 바탕과 대비가 2.8:1뿐이라(2026-12-04 운영자 지시) */
@@ -1308,7 +1322,7 @@ button {
 .mode-toggle { --ui-bg: transparent; }
 .mode-toggle-paint { width: 100%; height: 100%; color: var(--mode-side); transition: color 0.4s ease, filter 0.15s ease; }
 /* 모드 색 통일(2026-12-04 운영자 지시): 사건 모드는 토글의 사건 색, 유산 모드는 토글의 유산 색.
-   사건 모드 — '주요 전쟁' 단추의 글자·테두리(위 .major-events-toggle 규칙이 --mode-events를 씀), 연도 막대 테두리.
+   사건 모드 — '전쟁사' 단추의 글자·테두리(위 .major-events-toggle 규칙이 --mode-events를 씀), 연도 막대 테두리.
    유산 모드 — 고른 권역 단추의 글자·테두리, 연도 막대 테두리, 막대 채움과 손잡이. .app의 data-mode는 App.tsx가 단다 */
 .app { --mode-color: var(--mode-events-ink); }
 .app[data-mode='heritage'] { --mode-color: var(--mode-heritage-ink); }
@@ -1332,11 +1346,11 @@ button {
 @media (max-width: 768px) {
   .mode-toggle { top: 59px; }
 }
-/* 왼쪽 위 묶음('주요 전쟁' + 나라를 골랐을 때의 사건 화살표 뜻)은 토글 왼쪽까지만 쓴다(토글 반폭 66px + 사이 20px).
-   자리가 모자라면(휴대폰, 지도가 좁은 PC) 화살표 뜻이 '주요 전쟁' 단추 아래 줄로 내려간다 */
+/* 왼쪽 위 묶음('전쟁사' + 나라를 골랐을 때의 사건 화살표 뜻)은 토글 왼쪽까지만 쓴다(토글 반폭 66px + 사이 20px).
+   자리가 모자라면(휴대폰, 지도가 좁은 PC) 화살표 뜻이 '전쟁사' 단추 아래 줄로 내려간다 */
 .map-top-left { flex-wrap: wrap; max-width: calc(50% - 86px); }
 .map-top-left > .map-legend { flex-shrink: 0; } /* 아래 줄에서는 묶음 폭보다 넓어도 글을 꺾지 않는다(토글 아래로 지나감) */
-/* 좁은 휴대폰(폭 320px 등): 안쪽 여백·간격을 줄여 왼쪽 '주요 전쟁' 단추와 닿지 않게 */
+/* 좁은 휴대폰(폭 320px 등): 안쪽 여백·간격을 줄여 왼쪽 '전쟁사' 단추와 닿지 않게 */
 @media (max-width: 359px) {
   .mode-toggle { gap: 6px; padding: 0 9px; }
 }

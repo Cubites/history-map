@@ -3,7 +3,7 @@ import type { WarTheater } from '../lib/wars.ts';
 import { formatYear } from '../lib/year.ts';
 
 /**
- * 평소 지도의 전쟁 아이콘 (DESIGN.md §4.5, 2026-10-27에 없앴다가 2026-11-22에 되살림). "주요 전쟁" 목록에 있는 전쟁 가운데 그 해에 진행 중인 것의 주 전장(전역의 marker)에 교차한 칼 모양 표시와 이름을 둔다.
+ * 평소 지도의 전쟁 아이콘 (DESIGN.md §4.5, 2026-10-27에 없앴다가 2026-11-22에 되살림). "전쟁사" 목록에 있는 전쟁 가운데 그 해에 진행 중인 것의 주 전장(전역의 marker)에 교차한 칼 모양 표시와 이름을 둔다.
  * 누르면 그 전역의 전쟁 보기가 열린다. 지도 위 SVG 층은 마우스를 통과시키므로 이 표시만 누를 수 있게 한다.
  */
 export function WarMarkerLayer({ items, projection, onOpen }: { items: WarTheater[]; projection: GeoProjection; onOpen: (item: WarTheater) => void }) {

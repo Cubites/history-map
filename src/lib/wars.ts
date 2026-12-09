@@ -11,13 +11,13 @@ export interface WarTheater {
 const inRange = (r: { from: number; to: number }, year: number) => r.from <= year && year <= r.to;
 
 /**
- * 세계적인 전쟁: 지도 왼쪽 위 "주요 전쟁" 목록에 어느 권역을 보든 늘 뜬다 (MajorEvents.tsx, 2026-10-27).
+ * 세계적인 전쟁: 지도 왼쪽 위 "전쟁사" 목록에 어느 권역을 보든 늘 뜬다 (MajorEvents.tsx, 2026-10-27).
  * 여기 없는 전쟁은 그 전쟁(전역)의 권역을 보고 있을 때만 뜬다. 세계적인 전쟁 보기를 새로 만들면 여기에 id를 더한다
  */
 export const WORLD_SCALE_WARS: ReadonlySet<string> = new Set(['world-war-1', 'world-war-2']);
 
 /**
- * "주요 전쟁" 목록에 넣을 전쟁과 들어갈 전역 (MajorEvents.tsx 목록과 지도의 전쟁 아이콘 WarMarkerLayer.tsx가 함께 쓴다, 시작 해 순).
+ * "전쟁사" 목록에 넣을 전쟁과 들어갈 전역 (MajorEvents.tsx 목록과 지도의 전쟁 아이콘 WarMarkerLayer.tsx가 함께 쓴다, 시작 해 순).
  * 세계적인 전쟁은 어느 권역을 보든 늘, 그 밖의 전쟁은 그 권역을 보고 있을 때만(세계를 보고 있으면 세계적인 전쟁만).
  * 나라를 골랐으면(2026-11-22) 그 나라가 관련된 전쟁(참전국이거나 진영의 대표 나라)만 남긴다: 권역을 보고 있으면 위 목록 가운데 그 나라의 전쟁,
  * 세계를 보고 있으면 권역과 상관없이 그 나라의 전쟁 전부(세계적인 전쟁만 남기면 임진왜란 같은 그 나라의 전쟁 보기에 들어갈 길이 없어진다).
