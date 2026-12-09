@@ -1,0 +1,128 @@
+# 전쟁 보기 지점 정답표: american-civil-war (main). war-cw 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en).
+# 기대: 진영 id(union·confederate). 경계에서 10km 넘게 떨어진 도시만 넣었다.
+
+# main 1861-07-21
+- { name: "리치먼드", at: [-77.4367, 37.5408], war: american-civil-war, theater: main, date: "1861-07-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Richmond,_Virginia", from: "war-cw 구현", note: "1861년 5월 남부 연합 수도" }
+- { name: "클락스버그", at: [-80.3444, 39.2806], war: american-civil-war, theater: main, date: "1861-07-21", expect: union, url: "https://en.wikipedia.org/wiki/Western_Virginia_campaign", from: "war-cw 구현", note: "매클렐런의 서부 버지니아 작전" }
+- { name: "그래프턴", at: [-80.0197, 39.3417], war: american-civil-war, theater: main, date: "1861-07-21", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Philippi_(1861)", from: "war-cw 구현", note: "6월 연방군이 철도 거점으로 씀" }
+- { name: "찰스턴(웨스트버지니아)", at: [-81.6326, 38.3498], war: american-civil-war, theater: main, date: "1861-07-21", expect: confederate, url: "https://en.wikipedia.org/wiki/West_Virginia_in_the_American_Civil_War", from: "war-cw 구현", note: "7월 말까지 와이즈의 남부군이 쥠" }
+- { name: "윈체스터", at: [-78.1667, 39.1833], war: american-civil-war, theater: main, date: "1861-07-21", expect: confederate, url: "https://en.wikipedia.org/wiki/First_Battle_of_Bull_Run", from: "war-cw 구현", note: "존스턴 군이 여기서 머내서스로 감" }
+- { name: "내슈빌", at: [-86.7744, 36.1622], war: american-civil-war, theater: main, date: "1861-07-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Nashville,_Tennessee", from: "war-cw 구현", note: "1862년 2월까지 남부 연합" }
+- { name: "렉싱턴(켄터키)", at: [-84.4969, 38.0464], war: american-civil-war, theater: main, date: "1861-07-21", expect: union, url: "https://en.wikipedia.org/wiki/Kentucky_in_the_American_Civil_War", from: "war-cw 구현", note: "켄터키는 중립을 내세웠으나 연방 쪽으로 칠함" }
+- { name: "스프링필드(미주리)", at: [-93.2983, 37.2153], war: american-civil-war, theater: main, date: "1861-07-21", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Wilson's_Creek", from: "war-cw 구현", note: "8월 10일 윌슨스크리크 전투 전까지 연방군" }
+- { name: "리틀록", at: [-92.2881, 34.7444], war: american-civil-war, theater: main, date: "1861-07-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Arkansas_in_the_American_Civil_War", from: "war-cw 구현", note: "5월 탈퇴" }
+- { name: "탈러쿼", at: [-94.9772, 35.9114], war: american-civil-war, theater: main, date: "1861-07-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Indian_Territory_in_the_American_Civil_War", from: "war-cw 구현", note: "체로키 국가 수도, 인디언 준주는 남부 연합으로 칠함" }
+
+# main 1862-05-01
+- { name: "내슈빌", at: [-86.7744, 36.1622], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Donelson", from: "war-cw 구현", note: "2월 25일 연방군 입성" }
+- { name: "머프리즈버러", at: [-86.3919, 35.8461], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/First_Battle_of_Murfreesboro", from: "war-cw 구현", note: "7월 13일 포러스트가 되찾기 전" }
+- { name: "헌츠빌", at: [-86.5608, 34.6933], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/Huntsville,_Alabama", from: "war-cw 구현", note: "4월 11일 미첼이 차지" }
+- { name: "코린스", at: [-88.5033, 34.9472], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Siege_of_Corinth", from: "war-cw 구현", note: "5월 30일까지 남부군" }
+- { name: "멤피스", at: [-90.0519, 35.1461], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/First_Battle_of_Memphis", from: "war-cw 구현", note: "6월 6일 함락 전" }
+- { name: "채터누가", at: [-85.3094, 35.0458], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Chattanooga_campaign", from: "war-cw 구현", note: "1863년 9월까지 남부군" }
+- { name: "녹스빌", at: [-83.9232, 35.9617], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Knoxville_campaign", from: "war-cw 구현", note: "1863년 9월까지 남부군" }
+- { name: "뉴올리언스", at: [-90.0783, 29.9761], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/Capture_of_New_Orleans", from: "war-cw 구현", note: "4월 25일 함대 도착, 5월 1일 육군 입성" }
+- { name: "윈체스터", at: [-78.1667, 39.1833], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/Jackson's_Valley_campaign", from: "war-cw 구현", note: "3월 12일 뱅크스가 차지" }
+- { name: "리치먼드", at: [-77.4367, 37.5408], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Peninsula_campaign", from: "war-cw 구현" }
+- { name: "노퍽", at: [-76.2853, 36.8469], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Norfolk,_Virginia", from: "war-cw 구현", note: "5월 10일 연방군 입성 전" }
+- { name: "뉴번", at: [-77.0722, 35.0958], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_New_Bern", from: "war-cw 구현", note: "3월 14일 번사이드가 차지" }
+- { name: "모빌", at: [-88.1011, 30.6675], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Mobile,_Alabama", from: "war-cw 구현", note: "1865년 4월까지 남부 연합" }
+- { name: "스톤턴", at: [-79.0764, 38.1581], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Jackson's_Valley_campaign", from: "war-cw 구현" }
+- { name: "찰스턴(웨스트버지니아)", at: [-81.6326, 38.3498], war: american-civil-war, theater: main, date: "1862-05-01", expect: union, url: "https://en.wikipedia.org/wiki/West_Virginia_in_the_American_Civil_War", from: "war-cw 구현", note: "9월 로링이 되찾기 전" }
+- { name: "서배너", at: [-81.0911, 32.0811], war: american-civil-war, theater: main, date: "1862-05-01", expect: confederate, url: "https://en.wikipedia.org/wiki/Sherman's_March_to_the_Sea", from: "war-cw 구현", note: "1864년 12월까지 남부 연합" }
+
+# main 1862-09-17
+- { name: "렉싱턴(켄터키)", at: [-84.4969, 38.0464], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Confederate_Heartland_Offensive", from: "war-cw 구현", note: "9월 1일 커비 스미스 입성" }
+- { name: "프랭크퍼트", at: [-84.8667, 38.2], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Confederate_Heartland_Offensive", from: "war-cw 구현", note: "9월 3일 남부군 입성" }
+- { name: "루이빌", at: [-85.7514, 38.2561], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Confederate_Heartland_Offensive", from: "war-cw 구현" }
+- { name: "볼링그린", at: [-86.4444, 36.9817], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Confederate_Heartland_Offensive", from: "war-cw 구현" }
+- { name: "멤피스", at: [-90.0519, 35.1461], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/First_Battle_of_Memphis", from: "war-cw 구현", note: "6월 6일 연방" }
+- { name: "코린스", at: [-88.5033, 34.9472], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Second_Battle_of_Corinth", from: "war-cw 구현", note: "5월 30일 연방" }
+- { name: "내슈빌", at: [-86.7744, 36.1622], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Nashville,_Tennessee", from: "war-cw 구현" }
+- { name: "채터누가", at: [-85.3094, 35.0458], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Chattanooga_campaign", from: "war-cw 구현" }
+- { name: "마틴스버그", at: [-77.9956, 39.4536], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Harpers_Ferry", from: "war-cw 구현", note: "9월 12일 연방군이 하퍼스페리로 물러남" }
+- { name: "찰스턴(웨스트버지니아)", at: [-81.6326, 38.3498], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/West_Virginia_in_the_American_Civil_War", from: "war-cw 구현", note: "9월 13일 로링 입성" }
+- { name: "클락스버그", at: [-80.3444, 39.2806], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/West_Virginia_in_the_American_Civil_War", from: "war-cw 구현" }
+- { name: "노퍽", at: [-76.2853, 36.8469], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Norfolk,_Virginia", from: "war-cw 구현", note: "5월 10일 연방" }
+- { name: "서퍽", at: [-76.6097, 36.7411], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Siege_of_Suffolk", from: "war-cw 구현" }
+- { name: "배턴루지", at: [-91.1786, 30.4475], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Baton_Rouge_(1862)", from: "war-cw 구현", note: "8월 하순 연방군 철수, 12월 다시 차지" }
+- { name: "잭슨(테네시)", at: [-88.8139, 35.6144], war: american-civil-war, theater: main, date: "1862-09-17", expect: union, url: "https://en.wikipedia.org/wiki/Jackson,_Tennessee", from: "war-cw 구현" }
+- { name: "이우카", at: [-88.1978, 34.8078], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Iuka", from: "war-cw 구현", note: "9월 14일 프라이스가 차지" }
+- { name: "머프리즈버러", at: [-86.3919, 35.8461], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/First_Battle_of_Murfreesboro", from: "war-cw 구현", note: "7월 13일 포러스트가 차지" }
+- { name: "윈체스터", at: [-78.1667, 39.1833], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Maryland_campaign", from: "war-cw 구현", note: "9월 2일 연방군 철수" }
+- { name: "리치먼드(켄터키)", at: [-84.2939, 37.7311], war: american-civil-war, theater: main, date: "1862-09-17", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Richmond", from: "war-cw 구현", note: "8월 30일 남부군 승리" }
+
+# main 1863-07-04
+- { name: "빅스버그", at: [-90.8775, 32.3525], war: american-civil-war, theater: main, date: "1863-07-04", expect: union, url: "https://en.wikipedia.org/wiki/Siege_of_Vicksburg", from: "war-cw 구현", note: "7월 4일 항복" }
+- { name: "잭슨(미시시피)", at: [-90.1847, 32.2989], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Jackson_expedition", from: "war-cw 구현", note: "7월 17일 다시 남부군이 버림" }
+- { name: "머프리즈버러", at: [-86.3919, 35.8461], war: american-civil-war, theater: main, date: "1863-07-04", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Stones_River", from: "war-cw 구현" }
+- { name: "털러호마", at: [-86.2133, 35.3686], war: american-civil-war, theater: main, date: "1863-07-04", expect: union, url: "https://en.wikipedia.org/wiki/Tullahoma_campaign", from: "war-cw 구현", note: "7월 3일 끝" }
+- { name: "채터누가", at: [-85.3094, 35.0458], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Chattanooga_campaign", from: "war-cw 구현" }
+- { name: "녹스빌", at: [-83.9232, 35.9617], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Knoxville_campaign", from: "war-cw 구현" }
+- { name: "윈체스터", at: [-78.1667, 39.1833], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Second_Battle_of_Winchester", from: "war-cw 구현", note: "6월 15일 남부군" }
+- { name: "마틴스버그", at: [-77.9956, 39.4536], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Gettysburg_campaign", from: "war-cw 구현" }
+- { name: "리치먼드", at: [-77.4367, 37.5408], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Gettysburg_campaign", from: "war-cw 구현" }
+- { name: "찰스턴(웨스트버지니아)", at: [-81.6326, 38.3498], war: american-civil-war, theater: main, date: "1863-07-04", expect: union, url: "https://en.wikipedia.org/wiki/West_Virginia_in_the_American_Civil_War", from: "war-cw 구현", note: "1862년 10월 연방군이 되찾음" }
+- { name: "리틀록", at: [-92.2881, 34.7444], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Little_Rock_campaign", from: "war-cw 구현", note: "9월 10일 연방 입성 전" }
+- { name: "내처즈", at: [-91.4033, 31.5603], war: american-civil-war, theater: main, date: "1863-07-04", expect: confederate, url: "https://en.wikipedia.org/wiki/Natchez,_Mississippi", from: "war-cw 구현", note: "7월 13일 연방군 입성 전" }
+- { name: "헬레나", at: [-90.5861, 34.5292], war: american-civil-war, theater: main, date: "1863-07-04", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Helena", from: "war-cw 구현", note: "7월 4일 연방군이 지킴" }
+- { name: "코린스", at: [-88.5033, 34.9472], war: american-civil-war, theater: main, date: "1863-07-04", expect: union, url: "https://en.wikipedia.org/wiki/Second_Battle_of_Corinth", from: "war-cw 구현" }
+
+# main 1863-11-25
+- { name: "채터누가", at: [-85.3094, 35.0458], war: american-civil-war, theater: main, date: "1863-11-25", expect: union, url: "https://en.wikipedia.org/wiki/Chattanooga_campaign", from: "war-cw 구현" }
+- { name: "그린빌", at: [-82.8197, 36.1681], war: american-civil-war, theater: main, date: "1863-11-25", expect: confederate, url: "https://en.wikipedia.org/wiki/Knoxville_campaign", from: "war-cw 구현" }
+- { name: "킹스턴", at: [-84.5086, 35.8808], war: american-civil-war, theater: main, date: "1863-11-25", expect: union, url: "https://en.wikipedia.org/wiki/Knoxville_campaign", from: "war-cw 구현" }
+- { name: "리틀록", at: [-92.2881, 34.7444], war: american-civil-war, theater: main, date: "1863-11-25", expect: union, url: "https://en.wikipedia.org/wiki/Little_Rock_campaign", from: "war-cw 구현", note: "9월 10일 연방" }
+- { name: "잭슨(미시시피)", at: [-90.1847, 32.2989], war: american-civil-war, theater: main, date: "1863-11-25", expect: confederate, url: "https://en.wikipedia.org/wiki/Jackson_expedition", from: "war-cw 구현" }
+- { name: "컬페퍼", at: [-77.9967, 38.4731], war: american-civil-war, theater: main, date: "1863-11-25", expect: union, url: "https://en.wikipedia.org/wiki/Bristoe_campaign", from: "war-cw 구현" }
+- { name: "프레더릭스버그", at: [-77.4708, 38.3018], war: american-civil-war, theater: main, date: "1863-11-25", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Mine_Run", from: "war-cw 구현" }
+- { name: "브라운즈빌", at: [-97.4844, 25.9303], war: american-civil-war, theater: main, date: "1863-11-25", expect: union, url: "https://en.wikipedia.org/wiki/Brownsville,_Texas", from: "war-cw 구현", note: "11월 6일 연방" }
+- { name: "캠던(아칸소)", at: [-92.8342, 33.5844], war: american-civil-war, theater: main, date: "1863-11-25", expect: confederate, url: "https://en.wikipedia.org/wiki/Camden_Expedition", from: "war-cw 구현" }
+- { name: "슈리브포트", at: [-93.7944, 32.4639], war: american-civil-war, theater: main, date: "1863-11-25", expect: confederate, url: "https://en.wikipedia.org/wiki/Shreveport,_Louisiana", from: "war-cw 구현", note: "1865년 5월까지 남부 연합" }
+- { name: "티보도", at: [-90.82, 29.7922], war: american-civil-war, theater: main, date: "1863-11-25", expect: union, url: "https://en.wikipedia.org/wiki/Thibodaux,_Louisiana", from: "war-cw 구현" }
+- { name: "클리블랜드(테네시)", at: [-84.8711, 35.1714], war: american-civil-war, theater: main, date: "1863-11-25", expect: confederate, url: "https://en.wikipedia.org/wiki/Chattanooga_campaign", from: "war-cw 구현" }
+
+# main 1864-09-02
+- { name: "애틀랜타", at: [-84.39, 33.7489], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Atlanta_campaign", from: "war-cw 구현", note: "9월 2일 연방 입성" }
+- { name: "매리에타", at: [-84.5406, 33.9533], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Atlanta_campaign", from: "war-cw 구현" }
+- { name: "롬", at: [-85.185, 34.26], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Rome,_Georgia", from: "war-cw 구현" }
+- { name: "메이컨", at: [-83.6517, 32.8347], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Macon,_Georgia", from: "war-cw 구현" }
+- { name: "리치먼드", at: [-77.4367, 37.5408], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Siege_of_Petersburg", from: "war-cw 구현" }
+- { name: "윈체스터", at: [-78.1667, 39.1833], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Third_Battle_of_Winchester", from: "war-cw 구현", note: "9월 19일 전투 전" }
+- { name: "모빌", at: [-88.1011, 30.6675], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Mobile_Bay", from: "war-cw 구현", note: "도시는 남부 연합" }
+- { name: "녹스빌", at: [-83.9232, 35.9617], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Knoxville_campaign", from: "war-cw 구현" }
+- { name: "그린빌", at: [-82.8197, 36.1681], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Greeneville,_Tennessee", from: "war-cw 구현" }
+- { name: "리틀록", at: [-92.2881, 34.7444], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Little_Rock_campaign", from: "war-cw 구현" }
+- { name: "캠던(아칸소)", at: [-92.8342, 33.5844], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Camden_Expedition", from: "war-cw 구현" }
+- { name: "플리머스", at: [-76.7486, 35.8586], war: american-civil-war, theater: main, date: "1864-09-02", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Plymouth_(1864)", from: "war-cw 구현", note: "4월 20일 남부군" }
+- { name: "뉴번", at: [-77.0722, 35.0958], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_New_Bern", from: "war-cw 구현" }
+- { name: "잭슨빌", at: [-81.6581, 30.3261], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Jacksonville,_Florida", from: "war-cw 구현" }
+- { name: "헌츠빌", at: [-86.5608, 34.6933], war: american-civil-war, theater: main, date: "1864-09-02", expect: union, url: "https://en.wikipedia.org/wiki/Huntsville,_Alabama", from: "war-cw 구현" }
+
+# main 1864-12-21
+- { name: "오거스타", at: [-81.975, 33.47], war: american-civil-war, theater: main, date: "1864-12-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Augusta,_Georgia", from: "war-cw 구현" }
+- { name: "메이컨", at: [-83.6517, 32.8347], war: american-civil-war, theater: main, date: "1864-12-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Macon,_Georgia", from: "war-cw 구현" }
+- { name: "밀레지빌", at: [-83.2333, 33.0878], war: american-civil-war, theater: main, date: "1864-12-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Sherman's_March_to_the_Sea", from: "war-cw 구현", note: "11월 23일 셔먼이 지나감" }
+- { name: "내슈빌", at: [-86.7744, 36.1622], war: american-civil-war, theater: main, date: "1864-12-21", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Nashville", from: "war-cw 구현" }
+- { name: "윈체스터", at: [-78.1667, 39.1833], war: american-civil-war, theater: main, date: "1864-12-21", expect: union, url: "https://en.wikipedia.org/wiki/Valley_campaigns_of_1864", from: "war-cw 구현" }
+- { name: "윌밍턴", at: [-77.8867, 34.21], war: american-civil-war, theater: main, date: "1864-12-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Wilmington", from: "war-cw 구현", note: "1865년 2월 22일까지 남부 연합" }
+- { name: "모빌", at: [-88.1011, 30.6675], war: american-civil-war, theater: main, date: "1864-12-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Mobile,_Alabama", from: "war-cw 구현" }
+- { name: "스트래즈버그", at: [-78.3586, 38.9906], war: american-civil-war, theater: main, date: "1864-12-21", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Fisher's_Hill", from: "war-cw 구현" }
+
+# main 1865-04-09
+- { name: "리치먼드", at: [-77.4367, 37.5408], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Richmond,_Virginia,_in_the_American_Civil_War", from: "war-cw 구현", note: "4월 3일 연방" }
+- { name: "피터즈버그", at: [-77.405, 37.23], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Third_Battle_of_Petersburg", from: "war-cw 구현", note: "4월 2~3일 연방" }
+- { name: "린치버그", at: [-79.1702, 37.4037], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Lynchburg,_Virginia", from: "war-cw 구현" }
+- { name: "댄빌", at: [-79.4044, 36.5872], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Danville,_Virginia", from: "war-cw 구현", note: "남부 연합 마지막 수도" }
+- { name: "찰스턴", at: [-79.9319, 32.8139], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Charleston,_South_Carolina", from: "war-cw 구현", note: "2월 18일 연방" }
+- { name: "윌밍턴", at: [-77.8867, 34.21], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Battle_of_Wilmington", from: "war-cw 구현", note: "2월 22일 연방" }
+- { name: "골즈버러", at: [-77.995, 35.3839], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Carolinas_campaign", from: "war-cw 구현", note: "3월 23일 셔먼 입성" }
+- { name: "롤리", at: [-78.7619, 35.8542], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Carolinas_campaign", from: "war-cw 구현", note: "4월 13일 셔먼 입성 전" }
+- { name: "컬럼비아(사우스캐롤라이나)", at: [-81.0347, 34.0006], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Capture_of_Columbia", from: "war-cw 구현", note: "2월 17일 셔먼이 지나감" }
+- { name: "모빌", at: [-88.1011, 30.6675], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Blakeley", from: "war-cw 구현", note: "4월 12일 함락 전" }
+- { name: "몽고메리", at: [-86.3, 32.3675], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Wilson's_Raid", from: "war-cw 구현", note: "4월 12일 연방 입성 전" }
+- { name: "탤러해시", at: [-84.2819, 30.4419], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Battle_of_Natural_Bridge", from: "war-cw 구현" }
+- { name: "슈리브포트", at: [-93.7944, 32.4639], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Shreveport,_Louisiana", from: "war-cw 구현" }
+- { name: "휴스턴", at: [-95.3653, 29.7567], war: american-civil-war, theater: main, date: "1865-04-09", expect: confederate, url: "https://en.wikipedia.org/wiki/Houston", from: "war-cw 구현" }
+- { name: "팜빌", at: [-78.3958, 37.2978], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Appomattox_campaign", from: "war-cw 구현" }
+- { name: "조지타운(사우스캐롤라이나)", at: [-79.2939, 33.3744], war: american-civil-war, theater: main, date: "1865-04-09", expect: union, url: "https://en.wikipedia.org/wiki/Georgetown,_South_Carolina", from: "war-cw 구현" }

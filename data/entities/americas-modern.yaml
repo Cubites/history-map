@@ -198,6 +198,26 @@
     refs: ["『고종실록』", "국사편찬위원회 『신편 한국사』"]
     foundingNote: 대륙 회의가 7월 4일 독립 선언서를 채택한 1776년을 시작으로 봄
 
+# 남북 전쟁 진영 항목 (2026-12-09 작업 war-cw). 땅을 그리지 않고 전쟁 보기(data/wars/am-06-american-civil-war.yaml)의 남부 연합 진영만 대표함
+- id: confederate-states
+  level: region
+  names: { ko: 남부 연합, en: Confederate States of America, native: Confederate States of America }
+  from: 1861
+  to: 1865
+  color: "#8a8378"
+  summary: 링컨이 대통령에 뽑힌 뒤 노예제를 지키려고 연방에서 탈퇴한 남부 열한 주가 세운 나라. 1861년 2월 몽고메리에서 헌법을 만들고 제퍼슨 데이비스를 대통령으로 뽑았으며, 5월 수도를 리치먼드로 옮김. 어느 나라에서도 정식 승인을 받지 못함
+  mapNote: 지도에는 땅을 그리지 않음. 남북 전쟁기 진영은 전쟁 보기에서만 나눔
+  endNote: 1865년 4월 리치먼드를 잃고 북버지니아군이 애퍼매톡스에서 항복했으며, 5월 데이비스가 붙잡히고 남은 군대도 차례로 항복해 무너짐
+  features:
+    - 처음 탈퇴한 일곱 주(사우스캐롤라이나·미시시피·플로리다·앨라배마·조지아·루이지애나·텍사스)에 1861년 4월 섬터 요새 포격 뒤 버지니아·아칸소·노스캐롤라이나·테네시가 더해짐
+    - 1863년 7월 빅스버그와 포트허드슨을 잃어 미시시피강 서쪽 땅과 끊어짐
+  startEvents: [us-civil-war-1861]
+  endEvents: [us-civil-war-1861]
+  basis:
+    type: primary_source
+    refs: ["James M. McPherson 『Battle Cry of Freedom』"]
+    foundingNote: 탈퇴한 주들이 몽고메리에서 임시 헌법을 채택한 1861년 2월부터
+
 # ══ M1 CA-M1 항목 (멕시코·중앙아메리카) ══
 # 1821-09-27 멕시코시티 입성·09-28 독립 선언(위키 en Mexican War of Independence). 1900~ MEX 32 통째
 - id: mexico
