@@ -1,0 +1,138 @@
+# 전쟁 보기 지점 정답표: mongol-conquests (jin-xixia·west·song). war-mg 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en).
+# 기대: 진영 id(mongol·xixia·jin·song·khwarazm·rus·hungary·abbasid), none은 어느 진영도 아닌 땅(그 장면에 싸우지 않는 나라), front는 전선 위(경계에서 tolerance km 안).
+
+# jin-xixia 1210-01-00
+- { name: "인촨(중흥부)", at: [106.225, 38.485], war: mongol-conquests, theater: jin-xixia, date: "1210-01-00", expect: xixia, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A", note: "1209년 포위를 버텨 냈고 1210년 1월 항복해 신하가 됨" }
+- { name: "장예(감주)", at: [100.4499, 38.9248], war: mongol-conquests, theater: jin-xixia, date: "1210-01-00", expect: xixia, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A", note: "1205년 습격을 받았으나 서하 땅" }
+- { name: "우웨이(서량부)", at: [102.638, 37.929], war: mongol-conquests, theater: jin-xixia, date: "1210-01-00", expect: xixia, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A" }
+- { name: "카라호토(흑수성)", at: [101.145, 41.765], war: mongol-conquests, theater: jin-xixia, date: "1210-01-00", expect: xixia, url: "https://en.wikipedia.org/wiki/Khara-Khoto", from: "war-mg 구현 A" }
+- { name: "베이징(중도)", at: [116.3975, 39.9067], war: mongol-conquests, theater: jin-xixia, date: "1210-01-00", expect: none, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "금은 1211년 전쟁 전이라 칠하지 않음" }
+
+# jin-xixia 1211-09-00
+- { name: "장베이(무주)", at: [114.75, 41.1667], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Yehuling_Campaign", from: "war-mg 구현 A", note: "야호령 전투 앞에 금군이 버리고 물러남" }
+- { name: "정란기(환주)", at: [115.992, 42.242], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Yehuling_Campaign", from: "war-mg 구현 A", note: "환주 자리. 금군이 버리고 물러남(『원사』는 1212년 정월에 깼다고 적음)" }
+- { name: "장자커우", at: [114.886, 40.769], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: jin, url: "https://en.wikipedia.org/wiki/Yehuling_Campaign", from: "war-mg 구현 A", note: "야호령 남쪽 분지, 선덕부 땅" }
+- { name: "다퉁(서경)", at: [113.367, 40.097], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "1212년 포위도 버텨 냄" }
+- { name: "쥐융관(거용관)", at: [116.0686, 40.2882], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: jin, url: "https://en.wikipedia.org/wiki/Juyong_Pass", from: "war-mg 구현 A" }
+- { name: "베이징(중도)", at: [116.3975, 39.9067], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A" }
+- { name: "인촨(중흥부)", at: [106.225, 38.485], war: mongol-conquests, theater: jin-xixia, date: "1211-09-00", expect: xixia, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A" }
+
+# jin-xixia 1215-06-01
+- { name: "베이징(중도)", at: [116.3975, 39.9067], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: mongol, url: "https://en.wikipedia.org/wiki/Sieges_of_Zhongdu", from: "war-mg 구현 A", note: "1215년 6월 1일 함락" }
+- { name: "쥐융관(거용관)", at: [116.0686, 40.2882], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "1213년 몽골군이 차지" }
+- { name: "닝청(북경 대정부)", at: [119.35, 41.5833], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: mongol, url: "https://en.wikipedia.org/wiki/Muqali", from: "war-mg 구현 A", note: "1215년 2월 무칼리에게 항복(『원사』 태조본기)" }
+- { name: "카이펑", at: [114.345, 34.795], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "1214년 금이 옮긴 도읍" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "1218년 무칼리가 얻기 전" }
+- { name: "정딩(진정)", at: [114.571, 38.146], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "금 장수 무선이 1220년까지 지킴" }
+- { name: "인촨(중흥부)", at: [106.225, 38.485], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: xixia, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A" }
+- { name: "아청(상경 회령부)", at: [126.974, 45.501], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: jin, url: "https://zh.wikipedia.org/wiki/蒲鲜万奴", from: "war-mg 반영", note: "포선만노는 1215년 10월에야 자립 — 6월에는 아직 금의 요동" }
+- { name: "지린시", at: [126.5497, 43.8381], war: mongol-conquests, theater: jin-xixia, date: "1215-06-01", expect: jin, url: "https://zh.wikipedia.org/wiki/蒲鲜万奴", from: "war-mg 반영", note: "랴오허 동쪽 금 땅(야율유가 근거지 밖)" }
+
+# jin-xixia 1227-08-00
+- { name: "인촨(중흥부)", at: [106.225, 38.485], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A", note: "1227년 여름 항복" }
+- { name: "우웨이(서량부)", at: [102.638, 37.929], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A", note: "1226년 항복" }
+- { name: "란저우", at: [103.8268, 36.0606], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", from: "war-mg 구현 A", note: "1227년 봄 수부타이가 타오강·란저우 일대를 얻음" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Dachangyuan", from: "war-mg 구현 A", note: "1218년 무칼리가 얻음 — 1227년까지 황허강 북쪽 거의 모두가 몽골" }
+- { name: "정딩(진정)", at: [114.571, 38.146], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Dachangyuan", from: "war-mg 구현 A", note: "1220년 무선이 항복" }
+- { name: "칭저우(익도)", at: [118.4796, 36.6853], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Dachangyuan", from: "war-mg 구현 A", note: "이전이 1226년 말(음력 12월) 몽골에 항복" }
+- { name: "카이펑", at: [114.345, 34.795], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: jin, url: "https://en.wikipedia.org/wiki/Siege_of_Kaifeng_(1232)", from: "war-mg 구현 A" }
+- { name: "시안", at: [108.9422, 34.2611], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "금군이 1231년에 버림" }
+- { name: "펑샹", at: [107.4206, 34.56], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "1231년 몽골군이 얻음" }
+- { name: "쉬저우", at: [117.187, 34.265], war: mongol-conquests, theater: jin-xixia, date: "1227-08-00", expect: jin, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A", note: "1233년에도 금군이 머문 곳" }
+
+# jin-xixia 1234-02-09
+- { name: "루난(채주)", at: [114.3624, 33.0071], war: mongol-conquests, theater: jin-xixia, date: "1234-02-09", expect: front, url: "https://en.wikipedia.org/wiki/Siege_of_Caizhou", from: "war-mg 구현 A", note: "이날 함락. 연 단위 금·송 경계가 채주 바로 남쪽을 지나 전선 위로 둠(거점 점으로도 적음)" }
+- { name: "카이펑", at: [114.345, 34.795], war: mongol-conquests, theater: jin-xixia, date: "1234-02-09", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Kaifeng_(1232)", from: "war-mg 구현 A", note: "1233년 5월 29일 몽골군 입성" }
+- { name: "상추(귀덕)", at: [115.656, 34.415], war: mongol-conquests, theater: jin-xixia, date: "1234-02-09", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Caizhou", from: "war-mg 구현 A", note: "애종이 1233년 8월 채주로 떠난 뒤" }
+- { name: "뤄양", at: [112.4539, 34.6197], war: mongol-conquests, theater: jin-xixia, date: "1234-02-09", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Jin_dynasty", from: "war-mg 구현 A" }
+- { name: "샹양", at: [112.122, 32.01], war: mongol-conquests, theater: jin-xixia, date: "1234-02-09", expect: song, url: "https://en.wikipedia.org/wiki/Siege_of_Caizhou", from: "war-mg 구현 A", note: "몽골과 함께 채주를 친 송의 땅" }
+- { name: "베이징(중도)", at: [116.3975, 39.9067], war: mongol-conquests, theater: jin-xixia, date: "1234-02-09", expect: mongol, url: "https://en.wikipedia.org/wiki/Sieges_of_Zhongdu", from: "war-mg 구현 A" }
+
+# west 1220-03-00
+- { name: "부하라", at: [64.4231, 39.7667], war: mongol-conquests, theater: west, date: "1220-03-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Bukhara", from: "war-mg 구현 B", note: "2월 10일 시가 항복" }
+- { name: "사마르칸트", at: [66.9758, 39.6547], war: mongol-conquests, theater: west, date: "1220-03-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Samarkand_(1220)", from: "war-mg 구현 B", note: "3월 포위·항복" }
+- { name: "오트라르", at: [68.3028, 42.8525], war: mongol-conquests, theater: west, date: "1220-03-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Otrar_Catastrophe", from: "war-mg 구현 B", note: "1219년 12월 ~ 1220년 2월 포위 끝에 함락" }
+- { name: "쾨네위르겐치(구르간지)", at: [59.152, 42.3257], war: mongol-conquests, theater: west, date: "1220-03-00", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Siege_of_Gurganj", from: "war-mg 구현 B", note: "1221년 4월 무렵 함락" }
+- { name: "메르브", at: [62.1925, 37.6628], war: mongol-conquests, theater: west, date: "1220-03-00", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Merv", from: "war-mg 구현 B", note: "1221년 봄 함락" }
+- { name: "니샤푸르", at: [58.7933, 36.2061], war: mongol-conquests, theater: west, date: "1220-03-00", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Siege_of_Nishapur_(1221)", from: "war-mg 구현 B", note: "1221년 4월 함락" }
+- { name: "테르메즈", at: [67.2833, 37.2167], war: mongol-conquests, theater: west, date: "1220-03-00", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Siege_of_Termez", from: "war-mg 구현 B", note: "1220년 가을 함락(연 단위 1220년 판은 몽골 땅이라 장면에 맞춰 고침)" }
+- { name: "이스파한", at: [51.6703, 32.6653], war: mongol-conquests, theater: west, date: "1220-03-00", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Isfahan", from: "war-mg 구현 B" }
+
+# west 1221-11-24
+- { name: "쾨네위르겐치(구르간지)", at: [59.152, 42.3257], war: mongol-conquests, theater: west, date: "1221-11-24", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Gurganj", from: "war-mg 구현 B", note: "1221년 4월 무렵 함락" }
+- { name: "메르브", at: [62.1925, 37.6628], war: mongol-conquests, theater: west, date: "1221-11-24", expect: mongol, url: "https://en.wikipedia.org/wiki/Merv", from: "war-mg 구현 B", note: "1221년 봄 함락(연 단위 1221년 판은 어느 나라에도 들지 않아 장면에서 몽골로 덮음)" }
+- { name: "니샤푸르", at: [58.7933, 36.2061], war: mongol-conquests, theater: west, date: "1221-11-24", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Nishapur_(1221)", from: "war-mg 구현 B" }
+- { name: "발흐", at: [66.898, 36.7581], war: mongol-conquests, theater: west, date: "1221-11-24", expect: mongol, url: "https://en.wikipedia.org/wiki/Balkh", from: "war-mg 구현 B", note: "1221년 초 함락" }
+- { name: "가즈니", at: [68.4233, 33.5492], war: mongol-conquests, theater: west, date: "1221-11-24", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_the_Indus", from: "war-mg 구현 B", note: "잘랄 앗딘이 버리고 인더스강으로 물러남" }
+- { name: "이스파한", at: [51.6703, 32.6653], war: mongol-conquests, theater: west, date: "1221-11-24", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Isfahan", from: "war-mg 구현 B", note: "이란 서부는 호라즘 왕족이 다스림" }
+- { name: "케르만", at: [57.0575, 30.2625], war: mongol-conquests, theater: west, date: "1221-11-24", expect: khwarazm, url: "https://en.wikipedia.org/wiki/Kerman", from: "war-mg 구현 B", note: "1222년 바라크 하지브가 쿠틀루그 칸 왕조를 엶" }
+
+# west 1240-12-06
+- { name: "키예프", at: [30.5233, 50.45], war: mongol-conquests, theater: west, date: "1240-12-06", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)", from: "war-mg 구현 B", note: "11월 28일 ~ 12월 6일 포위 끝에 함락" }
+- { name: "체르니히우", at: [31.2947, 51.4939], war: mongol-conquests, theater: west, date: "1240-12-06", expect: mongol, url: "https://en.wikipedia.org/wiki/Chernihiv", from: "war-mg 구현 B", note: "1239년 함락" }
+- { name: "블라디미르", at: [40.4058, 56.1286], war: mongol-conquests, theater: west, date: "1240-12-06", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Vladimir", from: "war-mg 구현 B", note: "1238년 2월 함락" }
+- { name: "랴잔", at: [39.7425, 54.63], war: mongol-conquests, theater: west, date: "1240-12-06", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Ryazan", from: "war-mg 구현 B", note: "랴잔 공국 땅(옛 랴잔은 1237년 12월 함락)" }
+- { name: "빌랴르", at: [50.3977, 54.9853], war: mongol-conquests, theater: west, date: "1240-12-06", expect: mongol, url: "https://en.wikipedia.org/wiki/Bilär", from: "war-mg 구현 B", note: "볼가 불가리아, 1236년 무너짐" }
+- { name: "스몰렌스크", at: [32.0453, 54.7828], war: mongol-conquests, theater: west, date: "1240-12-06", expect: rus, url: "https://en.wikipedia.org/wiki/Smolensk", from: "war-mg 구현 B", note: "몽골군의 공격을 받지 않음" }
+- { name: "할리치", at: [24.7286, 49.1247], war: mongol-conquests, theater: west, date: "1240-12-06", expect: rus, url: "https://en.wikipedia.org/wiki/Halych", from: "war-mg 구현 B", note: "갈리치아-볼히니아, 키예프 함락 뒤에 공격받음" }
+- { name: "볼로디미르", at: [24.3222, 50.8481], war: mongol-conquests, theater: west, date: "1240-12-06", expect: rus, url: "https://en.wikipedia.org/wiki/Volodymyr,_Ukraine", from: "war-mg 구현 B" }
+- { name: "노브고로드", at: [31.2667, 58.55], war: mongol-conquests, theater: west, date: "1240-12-06", expect: none, url: "https://en.wikipedia.org/wiki/Veliky_Novgorod", from: "war-mg 구현 B", note: "공격받지 않아 칠하지 않음" }
+
+# west 1241-04-11
+- { name: "키예프", at: [30.5233, 50.45], war: mongol-conquests, theater: west, date: "1241-04-11", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Kiev_(1240)", from: "war-mg 구현 B" }
+- { name: "모히", at: [20.9131, 47.9778], war: mongol-conquests, theater: west, date: "1241-04-11", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Mohi", from: "war-mg 구현 B", note: "이날 샤요강가 싸움에서 몽골군이 이김(티서강 동쪽 점령 선 안)" }
+- { name: "시비우(헤르만슈타트)", at: [24.1519, 45.7928], war: mongol-conquests, theater: west, date: "1241-04-11", expect: mongol, url: "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Hungary", from: "war-mg 구현 B", note: "레그니차와 같은 주에 헤르만슈타트 싸움" }
+- { name: "페슈트", at: [19.1, 47.5], war: mongol-conquests, theater: west, date: "1241-04-11", expect: hungary, url: "https://en.wikipedia.org/wiki/Pest,_Hungary", from: "war-mg 구현 B", note: "모히 전투 뒤에 함락" }
+- { name: "에스테르곰", at: [18.7403, 47.7856], war: mongol-conquests, theater: west, date: "1241-04-11", expect: hungary, url: "https://en.wikipedia.org/wiki/Esztergom", from: "war-mg 구현 B" }
+- { name: "크라쿠프", at: [19.9372, 50.0614], war: mongol-conquests, theater: west, date: "1241-04-11", expect: hungary, url: "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Poland", from: "war-mg 구현 B", note: "3월에 불탔으나 몽골군이 머물지 않고 지나감" }
+- { name: "브로츠와프", at: [17.0325, 51.11], war: mongol-conquests, theater: west, date: "1241-04-11", expect: hungary, url: "https://en.wikipedia.org/wiki/First_Mongol_invasion_of_Poland", from: "war-mg 구현 B", note: "몽골군이 포위를 끝내지 않고 레그니차로 감" }
+
+# west 1258-02-10
+- { name: "바그다드", at: [44.3661, 33.3153], war: mongol-conquests, theater: west, date: "1258-02-10", expect: mongol, url: "https://en.wikipedia.org/wiki/Siege_of_Baghdad", from: "war-mg 구현 B", note: "2월 10일 칼리프 항복" }
+- { name: "바쿠바", at: [44.6333, 33.75], war: mongol-conquests, theater: west, date: "1258-02-10", expect: mongol, url: "https://en.wikipedia.org/wiki/Baqubah", from: "war-mg 구현 B", note: "훌라구 본군의 길목" }
+- { name: "하마단", at: [48.5147, 34.7983], war: mongol-conquests, theater: west, date: "1258-02-10", expect: mongol, url: "https://en.wikipedia.org/wiki/Hamadan", from: "war-mg 구현 B" }
+- { name: "바스라", at: [47.81, 30.515], war: mongol-conquests, theater: west, date: "1258-02-10", expect: abbasid, url: "https://en.wikipedia.org/wiki/Basra", from: "war-mg 구현 B" }
+- { name: "와시트", at: [46.298, 32.188], war: mongol-conquests, theater: west, date: "1258-02-10", expect: abbasid, url: "https://en.wikipedia.org/wiki/Wasit", from: "war-mg 구현 B" }
+- { name: "모술", at: [43.1292, 36.3417], war: mongol-conquests, theater: west, date: "1258-02-10", expect: none, url: "https://en.wikipedia.org/wiki/Mosul", from: "war-mg 구현 B", note: "루울루 정권(몽골 편)이라 칠하지 않음" }
+
+# song 1236-11-00
+- { name: "샹양", at: [112.122, 32.01], war: mongol-conquests, theater: song, date: "1236-11-00", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Xiangyang", from: "war-mg 구현 C", note: "1236년 싸우지 않고 몽골에 넘어감(1239년 송이 되찾음)" }
+- { name: "청두", at: [104.0633, 30.66], war: mongol-conquests, theater: song, date: "1236-11-00", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "1236년 음력 10월 약탈당했으나 몽골이 굳게 쥔 것은 1241년부터 — 장면은 약탈을 화살표로만 둠" }
+- { name: "충칭", at: [106.5504, 29.5637], war: mongol-conquests, theater: song, date: "1236-11-00", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C" }
+- { name: "우한(악주)", at: [114.3404, 30.5619], war: mongol-conquests, theater: song, date: "1236-11-00", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C" }
+- { name: "항저우(임안)", at: [120.153, 30.267], war: mongol-conquests, theater: song, date: "1236-11-00", expect: song, url: "https://en.wikipedia.org/wiki/Hangzhou", from: "war-mg 구현 C" }
+
+# song 1259-08-11
+- { name: "청두", at: [104.0633, 30.66], war: mongol-conquests, theater: song, date: "1259-08-11", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "1241년부터 몽골이 쥠" }
+- { name: "난충(순경부)", at: [106.1106, 30.8372], war: mongol-conquests, theater: song, date: "1259-08-11", expect: mongol, url: "https://en.wikipedia.org/wiki/Sichuan_anti-Mongol_fortresses", from: "war-mg 구현 C", note: "청거성 1258년 함락" }
+- { name: "조어성", at: [106.315, 30.005], war: mongol-conquests, theater: song, date: "1259-08-11", expect: song, url: "https://en.wikipedia.org/wiki/Siege_of_Diaoyucheng", from: "war-mg 구현 C", note: "몽골군에 에워싸였으나 1279년까지 버팀" }
+- { name: "충칭", at: [106.5504, 29.5637], war: mongol-conquests, theater: song, date: "1259-08-11", expect: song, url: "https://en.wikipedia.org/wiki/Siege_of_Diaoyucheng", from: "war-mg 구현 C" }
+- { name: "샹양", at: [112.122, 32.01], war: mongol-conquests, theater: song, date: "1259-08-11", expect: song, url: "https://en.wikipedia.org/wiki/Battle_of_Xiangyang", from: "war-mg 구현 C", note: "1239년 송이 되찾고 1257년 공격도 버팀" }
+- { name: "쿤밍", at: [102.7094, 25.0464], war: mongol-conquests, theater: song, date: "1259-08-11", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "1253년 대리 정복 뒤 몽골 땅" }
+
+# song 1273-03-14
+- { name: "샹양", at: [112.122, 32.01], war: mongol-conquests, theater: song, date: "1273-03-14", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Xiangyang", from: "war-mg 구현 C", note: "1273년 3월 14일 여문환 항복" }
+- { name: "청두", at: [104.0633, 30.66], war: mongol-conquests, theater: song, date: "1273-03-14", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C" }
+- { name: "충칭", at: [106.5504, 29.5637], war: mongol-conquests, theater: song, date: "1273-03-14", expect: song, url: "https://en.wikipedia.org/wiki/Sichuan_anti-Mongol_fortresses", from: "war-mg 구현 C", note: "1278년 함락" }
+- { name: "조어성", at: [106.315, 30.005], war: mongol-conquests, theater: song, date: "1273-03-14", expect: song, url: "https://en.wikipedia.org/wiki/Siege_of_Diaoyucheng", from: "war-mg 구현 C" }
+- { name: "우한(악주)", at: [114.3404, 30.5619], war: mongol-conquests, theater: song, date: "1273-03-14", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "원군이 1274~1275년 겨울 여기서 창장강을 건넘" }
+- { name: "항저우(임안)", at: [120.153, 30.267], war: mongol-conquests, theater: song, date: "1273-03-14", expect: song, url: "https://en.wikipedia.org/wiki/Hangzhou", from: "war-mg 구현 C" }
+
+# song 1276-02-04
+- { name: "항저우(임안)", at: [120.153, 30.267], war: mongol-conquests, theater: song, date: "1276-02-04", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "1276년 2월 4일 송 조정 항복" }
+- { name: "난징(건강부)", at: [118.7789, 32.0608], war: mongol-conquests, theater: song, date: "1276-02-04", expect: mongol, url: "https://zh.wikipedia.org/wiki/丁家洲之战", from: "war-mg 구현 C", note: "1275년 3월 정가주 전투 뒤 보름 안에 항복" }
+- { name: "창저우", at: [119.974, 31.811], war: mongol-conquests, theater: song, date: "1276-02-04", expect: mongol, url: "https://zh.wikipedia.org/wiki/常州之战", from: "war-mg 구현 C", note: "1275년 음력 11월 18일 함락" }
+- { name: "창사(담주)", at: [112.939, 28.228], war: mongol-conquests, theater: song, date: "1276-02-04", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "1276년 1월 함락" }
+- { name: "난창(융흥부)", at: [115.858, 28.683], war: mongol-conquests, theater: song, date: "1276-02-04", expect: mongol, url: "https://zh.wikisource.org/wiki/宋史/卷47", from: "war-mg 반영", note: "『송사』 권47: 1275년 11월 유반이 융흥부를 들고 항복" }
+- { name: "푸저우(무주, 장시)", at: [116.358, 27.949], war: mongol-conquests, theater: song, date: "1276-02-04", expect: mongol, url: "https://zh.wikisource.org/wiki/宋史/卷47", from: "war-mg 반영", note: "『송사』 권47: 1275년 11월 시지도가 무주를 들고 항복" }
+- { name: "지안(길주)", at: [114.96681, 27.091243], war: mongol-conquests, theater: song, date: "1276-02-04", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 반영", note: "장시 남부, 임안 항복 때 송 땅" }
+- { name: "양저우(양주)", at: [119.4128, 32.3944], war: mongol-conquests, theater: song, date: "1276-02-04", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C", note: "이정지가 지킴, 1276년 늦게 함락" }
+- { name: "푸저우(복주)", at: [119.2964, 26.0743], war: mongol-conquests, theater: song, date: "1276-02-04", expect: song, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C" }
+- { name: "충칭", at: [106.5504, 29.5637], war: mongol-conquests, theater: song, date: "1276-02-04", expect: song, url: "https://en.wikipedia.org/wiki/Sichuan_anti-Mongol_fortresses", from: "war-mg 구현 C" }
+- { name: "광저우", at: [113.26, 23.13], war: mongol-conquests, theater: song, date: "1276-02-04", expect: song, url: "https://en.wikipedia.org/wiki/Guangzhou", from: "war-mg 구현 C" }
+
+# song 1279-03-19
+- { name: "광저우", at: [113.26, 23.13], war: mongol-conquests, theater: song, date: "1279-03-19", expect: mongol, url: "https://en.wikipedia.org/wiki/Battle_of_Yamen", from: "war-mg 구현 C", note: "송 땅은 애산의 함대뿐" }
+- { name: "푸저우(복주)", at: [119.2964, 26.0743], war: mongol-conquests, theater: song, date: "1279-03-19", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C" }
+- { name: "충칭", at: [106.5504, 29.5637], war: mongol-conquests, theater: song, date: "1279-03-19", expect: mongol, url: "https://en.wikipedia.org/wiki/Sichuan_anti-Mongol_fortresses", from: "war-mg 구현 C", note: "1278년 함락" }
+- { name: "항저우(임안)", at: [120.153, 30.267], war: mongol-conquests, theater: song, date: "1279-03-19", expect: mongol, url: "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", from: "war-mg 구현 C" }

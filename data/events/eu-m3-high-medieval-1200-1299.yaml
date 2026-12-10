@@ -346,6 +346,7 @@
     - { from: mongol-empire, to: volga-bulgaria, note: "볼가 불가리아 정복(1236)" }
   tags: [war]
   sources: ["Charles J. Halperin, Russia and the Golden Horde: The Mongol Impact on Medieval Russian History (1985)", "Janet Martin, Medieval Russia, 980–1584 (2판, 2007)", "니콜라스 V. 랴자놉스키·마크 D. 스타인버그, 『러시아의 역사』 상(조호연 옮김, 까치, 2011)", "세르히 플로히, 『유럽의 문 우크라이나: 독립과 생존을 위한 투쟁의 역사』(허승철 옮김, 한길사, 2022)"]
+  front: { war: mongol-conquests, theater: west, date: 1240-12-06 }
   places: [{ name: "볼가 불가리아(볼가르)", at: [49.05, 54.97], year: 1236 }, { name: "옛 랴잔(오늘의 스타랴야랴잔 유적)", at: [40.43, 54.4], year: 1237 }, { name: "블라디미르", at: [40.41, 56.13], year: 1238 }, { name: "코젤스크", at: [35.78, 54.03], year: 1238 }, { name: "키예프", at: [30.52, 50.45], year: 1240 }]
 
 - id: mindaugas-1236
@@ -392,6 +393,7 @@
     - { from: mongol-empire, to: hungary-kingdom, note: "모히 전투(1241)와 헝가리 평원 점령" }
   tags: [war]
   sources: ["Peter Jackson, The Mongols and the West, 1221–1410 (2005)", "Pál Engel, The Realm of St Stephen: A History of Medieval Hungary, 895–1526 (2001)", "Denis Sinor, 'The Mongols in the West', Journal of Asian History 33 (1999)"]
+  front: { war: mongol-conquests, theater: west, date: 1241-04-11 }
   places: [{ name: "크라쿠프", at: [19.94, 50.06], year: 1241 }, { name: "레그니차(리그니츠)", at: [16.16, 51.21], year: 1241 }, { name: "모히", at: [20.95, 47.97], year: 1241 }]
 
 - id: hanse-lubeck-1241

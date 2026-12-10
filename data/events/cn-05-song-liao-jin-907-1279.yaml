@@ -538,6 +538,7 @@
     - { from: mongol-empire, to: xixia, note: "서하 원정과 정복(1205~1227)" }
   tags: [war]
   sources: ["『원사』 태조본기", "『송사』 하국전", "Michal Biran, Chinggis Khan (Oneworld, 2007)", "Ruth W. Dunnell, The Great State of White and High: Buddhism and State Formation in Eleventh-Century Xia (University of Hawai'i Press, 1996)", "The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (Herbert Franke·Denis Twitchett 편, Cambridge University Press, 1994)"]
+  front: { war: mongol-conquests, theater: jin-xixia, date: 1210-01-00 }
 
 - id: mongol-jin-conquest-1211
   year: 1211
@@ -552,6 +553,7 @@
     - { from: song, to: jin, note: "몽골과 연합해 채주 공격(1233~1234)" }
   tags: [war]
   sources: ["『금사』 선종본기·애종본기", "『원사』 태조본기·태종본기", "Michal Biran, Chinggis Khan (Oneworld, 2007)", "Tao Jing-shen, The Jurchen in Twelfth-Century China: A Study of Sinicization (University of Washington Press, 1976)", "The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (Herbert Franke·Denis Twitchett 편, Cambridge University Press, 1994)"]
+  front: { war: mongol-conquests, theater: jin-xixia, date: 1211-09-00 }
   places: [{ name: 중도 포위, at: [116.36, 39.89], year: [1214, 1215] }, { name: 카이펑 포위, at: [114.31, 34.8], year: [1232, 1233] }, { name: 채주 포위, at: [114.36, 33.0], year: 1234 }]
 
 - id: mongol-song-wars-1235
@@ -566,6 +568,7 @@
     - { from: mongol-empire, to: song, note: "쓰촨·후베이 침공(1235~1259)" }
   tags: [war]
   sources: ["『송사』 이종본기·맹공전", "『원사』 헌종본기", "The Song-Yuan-Ming Transition in Chinese History (Paul Jakov Smith·Richard von Glahn 편, Harvard University Asia Center, 2003)", "The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (Herbert Franke·Denis Twitchett 편, Cambridge University Press, 1994)"]
+  front: { war: mongol-conquests, theater: song, date: 1236-11-00 }
   places: [{ name: 조어성 포위, at: [106.27, 29.98], year: 1259 }]
 
 - id: xiangyang-siege-1268
@@ -580,6 +583,7 @@
     - { from: yuan, to: song, note: "샹양 함락(1273)" }
   tags: [war]
   sources: ["『송사』 도종본기·여문환전", "『원사』 아주전·유정전", "The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (Herbert Franke·Denis Twitchett 편, Cambridge University Press, 1994)", "The Song-Yuan-Ming Transition in Chinese History (Paul Jakov Smith·Richard von Glahn 편, Harvard University Asia Center, 2003)"]
+  front: { war: mongol-conquests, theater: song, date: 1273-03-14 }
   places: [{ name: 샹양·판청 포위, at: [112.15, 32.04], year: 1268 }]
 
 - id: lin-an-yashan-1279
@@ -595,4 +599,5 @@
     - { from: yuan, to: song, note: "애산 해전 승리와 송 멸망(1279)" }
   tags: [war, politics]
   sources: ["『송사』 공제본기·문천상전·육수부전", "『원사』 백안전·세조본기", "The Cambridge History of China, vol. 6: Alien Regimes and Border States, 907–1368 (Herbert Franke·Denis Twitchett 편, Cambridge University Press, 1994)", "The Song-Yuan-Ming Transition in Chinese History (Paul Jakov Smith·Richard von Glahn 편, Harvard University Asia Center, 2003)"]
+  front: { war: mongol-conquests, theater: song, date: 1276-02-04 }
   places: [{ name: 애산 해전, at: [113.08, 22.27], year: 1279 }]

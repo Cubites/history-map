@@ -463,6 +463,7 @@
     - { from: mongol-empire, to: khwarazmian-empire, note: "호라즘 정복 (1219~1221)" }
   tags: [war, politics]
   sources: ["ʿAṭā-Malik Juvaynī, Taʾrīkh-i jahāngushā (영역: Genghis Khan: The History of the World Conqueror, John Andrew Boyle 옮김, Manchester University Press, 1958)", "Peter Jackson, The Mongols and the Islamic World: From Conquest to Conversion (Yale University Press, 2017)", "The Cambridge History of Iran, vol. 5: The Saljuq and Mongol Periods (J. A. Boyle 편, Cambridge University Press, 1968)"]
+  front: { war: mongol-conquests, theater: west, date: 1220-03-00 }
 
 - id: almohad-fall-1229
   year: 1229
@@ -511,3 +512,4 @@
     - { from: mongol-empire, to: abbasid-caliphate, note: "바그다드 함락, 칼리프 알무스타심의 처형 (1258)" }
   tags: [war, politics]
   sources: ["Peter Jackson, The Mongols and the Islamic World: From Conquest to Conversion (Yale University Press, 2017)", "ʿAṭā-Malik Juvaynī, Taʾrīkh-i jahāngushā (영역: Genghis Khan: The History of the World Conqueror, John Andrew Boyle 옮김, Manchester University Press, 1958)", "Rashīd al-Dīn, Jāmiʿ al-tawārīkh (영역: The Successors of Genghis Khan, John Andrew Boyle 옮김, Columbia University Press, 1971)"]
+  front: { war: mongol-conquests, theater: west, date: 1258-02-10 }
