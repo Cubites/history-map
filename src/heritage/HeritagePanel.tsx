@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react';
 import type { LoadedEntity, StaticData } from '../data/staticData.ts';
 import { focusTarget } from '../lib/events.ts';
-import { barEndYear, prehistoryStage } from '../lib/year.ts';
+import { barEndYear, formatYear, prehistoryStage } from '../lib/year.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
 import { useAppStore, type HeritageMakerFilter, type HeritageTab } from '../store/useAppStore.ts';
 import { CountryList } from '../panel/CountryList.tsx';
@@ -175,15 +175,31 @@ function HeritageList({
   );
 }
 
+/** "지금 해에 만드는 중" 망치 아이콘. 글자 높이(1em)에 맞추고, 마우스를 올리면 설명(label)이 뜬다 */
+function MakingIcon({ label }: { label: string }) {
+  return (
+    <span className="heritage-making" role="img" aria-label={label} title={label}>
+      <svg viewBox="0 0 16 16" aria-hidden>
+        <path d="M2.6 13.4 8.6 7.4" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" />
+        <path d="M8.4 1.9 14.1 7.6 11.6 10.1 5.9 4.4Z" fill="currentColor" stroke="currentColor" strokeWidth="0.8" strokeLinejoin="round" />
+      </svg>
+    </span>
+  );
+}
+
 /**
  * 국가유산 한 줄. 접혀 있을 때는 시기(표기 글, 사건의 연도 자리)와 이름, 만든 나라가 있으면 그 나라.
  * 누르면 펼치고(store.heritageId) 그 유산을 만든 시대(이동할 해)와 원래 자리로 지도를 옮긴다. 펼친 줄을 다시 누르면 접는다.
  * 전체 목록(whole, 연도 막대 오른쪽 끝 해)에서는 해를 옮기지 않고 자리만 옮긴다 — 해는 펼친 줄의 "이 시기로 이동"으로(2026-12-06 운영자 지시).
- * 귀속 구분은 블럭 왼쪽 띠의 색·모양으로 가른다(.heritage-attr-*)
+ * 귀속 구분은 블럭 왼쪽 띠의 색·모양으로 가른다(.heritage-attr-*).
+ * 지금 해에 만드는 중인 유산은 바탕(사건 모드의 지금 해 사건과 같은 색)에 더해 이름 앞에 망치 아이콘을 둔다 —
+ * 바탕색만으로는 뜻이 전해지지 않아서(2026-12-07 운영자 지시, 건물·사물 모두 망치 하나로)
  */
 function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: StaticData; whole: boolean }) {
   const expanded = useAppStore((s) => s.heritageId === h.id);
-  const current = useAppStore((s) => inMaking(h, s.year));
+  // 만드는 중이면 지금 해, 아니면 null — 해가 바뀌어도 만드는 중인 줄만 다시 그린다
+  const makingYear = useAppStore((s) => (inMaking(h, s.year) ? s.year : null));
+  const current = makingYear !== null;
   const openHeritage = useAppStore((s) => s.openHeritage);
   const setYear = useAppStore((s) => s.setYear);
   const focusPoint = useAppStore((s) => s.focusPoint);
@@ -252,6 +268,7 @@ function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: 
           </span>
         )}
         <span className="event-title">
+          {makingYear !== null && <MakingIcon label={`${formatYear(makingYear)}에 만드는 중`} />}
           {h.name}
           {maker && <span className="heritage-maker">{maker.names.ko}</span>}
         </span>

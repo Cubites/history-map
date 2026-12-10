@@ -1387,6 +1387,9 @@ button.life-tag { cursor: pointer; }
 /* 시기 표기 글은 길 수 있어(예: "1534년 에스파냐인이 건설, 16~18세기 식민 시기 건축") 연도 자리에서 줄을 바꾼다 */
 .heritage .event-year { white-space: normal; max-width: 42%; font-weight: 600; font-size: 13px; }
 .heritage-maker { margin-left: 6px; font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+/* 지금 해에 만드는 중 표시(망치). 유산 모드 자주색, 이름 글자 높이에 맞춘다 */
+.heritage-making { display: inline-block; width: 1em; height: 1em; margin-right: 0.3em; vertical-align: -0.14em; color: var(--mode-heritage-ink); }
+.heritage-making svg { display: block; width: 100%; height: 100%; }
 @media (hover: hover) { .heritage:hover { border-color: var(--accent); } }
 .heritage:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 /* 귀속 구분(노션 2.1.1): 블럭 왼쪽 띠 — 분명은 유산 모드 자주, 분쟁 중은 주황, 불명은 회색 점선. 조사하지 않은 것은 띠 없음 */
