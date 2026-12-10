@@ -73,6 +73,7 @@
     - { from: france, to: sardinia, note: "사보이아 병합 (1792.11), 니스 병합 (1793.1)" }
   tags: [politics, war]
   sources: ["「필니츠 선언」(1791)", "「1795년 프랑스 헌법(공화력 3년 헌법)」", "조르주 르페브르, 『프랑스 혁명』"]
+  front: { war: napoleonic-wars, theater: revolution, date: 1792-09-21 }
   places: [{ name: "발미", at: [4.77, 49.08] }]
 
 - id: campo-formio-1797
@@ -91,6 +92,7 @@
     - { from: france, to: holy-roman-empire, note: "라인강 왼쪽 기슭 획득 (1797~98)" }
   tags: [war, diplomacy]
   sources: ["「톨렌티노 조약」(1797)", "「캄포포르미오 조약」(1797)", "E. J. 홉스봄, 『혁명의 시대』"]
+  front: { war: napoleonic-wars, theater: revolution, date: 1797-10-17 }
   places: [{ name: "로디", at: [9.5, 45.31] }, { name: "아르콜레", at: [11.28, 45.36] }, { name: "리볼리", at: [10.81, 45.57] }]
 
 - id: irish-union-1798
@@ -167,6 +169,7 @@
     - { from: france, to: italy-napoleonic, note: "이탈리아 공화국을 왕국으로 바꾸고 나폴레옹이 왕을 겸함 (1805)" }
   tags: [war, diplomacy]
   sources: ["「프레스부르크 조약」(1805)", "「라인 동맹 규약」(1806)", "E. J. 홉스봄, 『혁명의 시대』"]
+  front: { war: napoleonic-wars, theater: empire, date: 1805-12-02 }
   places: [{ name: "트라팔가르 해전", at: [-6.25, 36.28] }, { name: "아우스터리츠", at: [16.88, 49.15] }]
 
 - id: continental-system-1806
@@ -183,6 +186,7 @@
     - { from: france, to: russia, note: "틸지트 조약, 대륙 봉쇄 참여" }
   tags: [war, diplomacy, economy]
   sources: ["「베를린 칙령」(1806)", "「틸지트 조약」(1807)", "피히테, 『독일 국민에게 고함』"]
+  front: { war: napoleonic-wars, theater: empire, date: 1806-10-14 }
   places: [{ name: "예나", at: [11.53, 50.94] }, { name: "아우어슈테트", at: [11.58, 51.1] }, { name: "프리틀란트", at: [21.01, 54.44] }]
 
 - id: russo-turkish-bucharest-1812
@@ -219,6 +223,7 @@
     - { from: prussia, to: duchy-of-warsaw, note: "분할로 얻은 폴란드 땅을 내줌 (1807)" }
   tags: [politics, war]
   sources: ["「라인 동맹 규약」(1806)", "「틸지트 조약」(1807)", "「퐁텐블로 조약」(1807)", "Michael Broers, Europe under Napoleon 1799–1815", "E. J. 홉스봄, 『혁명의 시대』"]
+  front: { war: napoleonic-wars, theater: empire, date: 1807-07-09 }
 
 - id: finnish-war-1808
   year: 1808
@@ -249,6 +254,7 @@
     - { from: austria, to: confederation-of-the-rhine, note: "잘츠부르크·인피어텔을 바이에른에 할양" }
   tags: [war, diplomacy]
   sources: ["「쇤브룬 조약」(1809)", "Michael Broers, Europe under Napoleon 1799–1815"]
+  front: { war: napoleonic-wars, theater: empire, date: 1809-07-06 }
   places: [{ name: 아스페른-에슬링, at: [16.5, 48.21] }, { name: 바그람, at: [16.56, 48.3] }]
 
 - id: napoleon-fall-1812
@@ -267,6 +273,7 @@
     - { from: russia, to: duchy-of-warsaw, note: "점령 (1813)" }
   tags: [war]
   sources: ["「퐁텐블로 조약」(1814)", "Dominic Lieven, Russia Against Napoleon", "E. J. 홉스봄, 『혁명의 시대』"]
+  front: { war: napoleonic-wars, theater: empire, date: 1812-09-14 }
   places: [{ name: "보로디노", at: [35.82, 55.52] }, { name: "라이프치히", at: [12.37, 51.34] }, { name: "워털루", at: [4.41, 50.68] }]
 
 # ── 빈 체제와 자유주의·민족주의 (1814 ~ 1849) ─────────

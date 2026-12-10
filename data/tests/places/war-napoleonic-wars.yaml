@@ -1,0 +1,172 @@
+# 전쟁 보기 지점 정답표: napoleonic-wars (revolution·empire). war-np 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en).
+# 기대: 진영 id(france·coalition·russia), none은 어느 진영도 아닌 땅(중립·강화 뒤 나라), front는 전선 위(경계에서 tolerance km 안).
+
+# revolution 1792-09-21
+- { name: "베르됭", at: [5.3876, 49.162], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_First_Coalition", from: "war-np 구현", note: "9월 2일 프로이센군에 항복" }
+- { name: "롱위", at: [5.7606, 49.52], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: coalition, url: "https://en.wikipedia.org/wiki/Longwy", from: "war-np 구현", note: "8월 23일 프로이센군에 항복" }
+- { name: "발미", at: [4.7744, 49.0853], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: front, url: "https://en.wikipedia.org/wiki/Battle_of_Valmy", from: "war-np 구현", note: "프랑스군 진지, 서쪽 라륀 고지가 프로이센군" }
+- { name: "생트메누", at: [4.9, 49.0833], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Valmy", from: "war-np 구현" }
+- { name: "메스", at: [6.1778, 49.1203], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Valmy", from: "war-np 구현", note: "켈레르만의 군이 출발한 곳" }
+- { name: "브뤼셀", at: [4.3525, 50.8467], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Jemappes", from: "war-np 구현", note: "오스트리아령 네덜란드(11월 프랑스군 진입 전)" }
+- { name: "샹베리", at: [5.9118, 45.57], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: coalition, url: "https://en.wikipedia.org/wiki/Duchy_of_Savoy", from: "war-np 구현", note: "사르데냐 땅, 9월 22일부터 프랑스군 침공" }
+- { name: "토리노", at: [7.6761, 45.0792], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: coalition, url: "https://en.wikipedia.org/wiki/Kingdom_of_Sardinia", from: "war-np 구현" }
+- { name: "마인츠", at: [8.2736, 49.9994], war: napoleonic-wars, theater: revolution, date: "1792-09-21", expect: none, url: "https://en.wikipedia.org/wiki/Siege_of_Mainz_(1793)", from: "war-np 구현", note: "제국 전쟁 선포(1793-03) 전 — 신성 로마 제국 영방은 칠하지 않음" }
+
+# revolution 1793-09-08
+- { name: "발랑시엔", at: [3.5233, 50.3581], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Valenciennes_(1793)", from: "war-np 구현", note: "7월 28일 함락" }
+- { name: "콩데쉬르레스코", at: [3.5914, 50.45], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Condé_(1793)", from: "war-np 구현", note: "7월 12일 함락" }
+- { name: "르케누아", at: [3.6383, 50.2497], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Le_Quesnoy_(1793)", from: "war-np 구현", note: "8월 28일부터 포위, 9월 13일 항복 — 장면 때는 수비대가 버팀(구멍)" }
+- { name: "모뵈주", at: [3.9734, 50.2775], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Le_Quesnoy_(1793)", from: "war-np 구현" }
+- { name: "됭케르크", at: [2.3775, 51.0383], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Dunkirk_(1793)", from: "war-np 구현", note: "포위되었으나 함락되지 않음" }
+- { name: "툴롱", at: [5.9306, 43.1258], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Toulon_(1793)", from: "war-np 구현", note: "8월 28일 영국·스페인 함대 입항" }
+- { name: "페르피냥", at: [2.8956, 42.6986], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Peyrestortes", from: "war-np 구현" }
+- { name: "세레", at: [2.7522, 42.4892], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Peyrestortes", from: "war-np 구현", note: "스페인군이 쥔 루시용 남부" }
+- { name: "마인츠", at: [8.2736, 49.9994], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Mainz_(1793)", from: "war-np 구현", note: "7월 23일 동맹군이 되찾음" }
+- { name: "브뤼셀", at: [4.3525, 50.8467], war: napoleonic-wars, theater: revolution, date: "1793-09-08", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Neerwinden_(1793)", from: "war-np 구현" }
+
+# revolution 1795-04-05
+- { name: "쾰른", at: [6.9528, 50.9364], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: france, url: "https://en.wikipedia.org/wiki/Cologne", from: "war-np 구현", note: "1794년 10월 프랑스군 점령" }
+- { name: "코블렌츠", at: [7.5978, 50.3597], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: france, url: "https://en.wikipedia.org/wiki/Koblenz", from: "war-np 구현" }
+- { name: "마인츠", at: [8.2736, 49.9994], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: coalition, url: "https://en.wikipedia.org/wiki/Mainz", from: "war-np 구현", note: "포위 속에 동맹군이 버팀" }
+- { name: "룩셈부르크", at: [6.13, 49.6114], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Luxembourg_(1794–1795)", from: "war-np 구현", note: "6월 7일 항복 전" }
+- { name: "브뤼셀", at: [4.3525, 50.8467], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Fleurus_(1794)", from: "war-np 구현" }
+- { name: "피게레스", at: [2.965, 42.2667], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_the_Black_Mountain", from: "war-np 구현", note: "1794년 11월 함락" }
+- { name: "로세스", at: [3.1831, 42.2631], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Roses_(1794–1795)", from: "war-np 구현", note: "2월 4일 스페인 수비대 철수" }
+- { name: "지로나", at: [2.8211, 41.9844], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Pyrenees", from: "war-np 구현" }
+- { name: "산세바스티안", at: [-1.9856, 43.3214], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Pyrenees", from: "war-np 구현", note: "1794년 8월 프랑스군 점령" }
+- { name: "팜플로나", at: [-1.65, 42.8167], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Pyrenees", from: "war-np 구현" }
+- { name: "바스티아", at: [9.4503, 42.7008], war: napoleonic-wars, theater: revolution, date: "1795-04-05", expect: coalition, url: "https://en.wikipedia.org/wiki/Anglo-Corsican_Kingdom", from: "war-np 구현", note: "영국 보호 아래 코르시카 왕국" }
+
+# revolution 1797-10-17
+- { name: "베로나", at: [10.9928, 45.4386], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: france, url: "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio", from: "war-np 구현", note: "옛 베네치아 본토, 프랑스군이 1798년 1월 오스트리아에 넘길 때까지 머묾" }
+- { name: "우디네", at: [13.2333, 46.0667], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: france, url: "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio", from: "war-np 구현" }
+- { name: "파도바", at: [11.8733, 45.4078], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: france, url: "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio", from: "war-np 구현" }
+- { name: "트리에스테", at: [13.7703, 45.6503], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: none, url: "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio", from: "war-np 구현", note: "강화한 오스트리아 땅은 칠하지 않음" }
+- { name: "밀라노", at: [9.19, 45.4669], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Lodi", from: "war-np 구현", note: "치살피나 공화국" }
+- { name: "제노바", at: [8.9339, 44.4072], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_First_Coalition", from: "war-np 구현", note: "리구리아 공화국" }
+- { name: "런던", at: [-0.1275, 51.5072], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_First_Coalition", from: "war-np 구현", note: "동맹에 남은 영국" }
+- { name: "빈", at: [16.3725, 48.2083], war: napoleonic-wars, theater: revolution, date: "1797-10-17", expect: none, url: "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio", from: "war-np 구현" }
+
+# revolution 1799-08-15
+- { name: "밀라노", at: [9.19, 45.4669], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Novi_(1799)", from: "war-np 구현", note: "4월 말 러시아·오스트리아군 입성" }
+- { name: "만토바", at: [10.7917, 45.1564], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Mantua_(1799)", from: "war-np 구현", note: "7월 말 프랑스 수비대 항복" }
+- { name: "알레산드리아", at: [8.6167, 44.9167], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Novi_(1799)", from: "war-np 구현" }
+- { name: "제노바", at: [8.9339, 44.4072], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Novi_(1799)", from: "war-np 구현", note: "프랑스군이 리구리아로 물러나 버팀" }
+- { name: "취리히", at: [8.5411, 47.3744], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: coalition, url: "https://en.wikipedia.org/wiki/First_Battle_of_Zurich", from: "war-np 구현", note: "6월 1차 취리히 전투 뒤 오스트리아군" }
+- { name: "베른", at: [7.4475, 46.9481], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: france, url: "https://en.wikipedia.org/wiki/First_Battle_of_Zurich", from: "war-np 구현", note: "헬베티아 공화국" }
+- { name: "로마", at: [12.4828, 41.8933], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: france, url: "https://en.wikipedia.org/wiki/Roman_Republic_(1798–1799)", from: "war-np 구현", note: "로마 공화국, 9월 말 프랑스군 철수 전" }
+- { name: "나폴리", at: [14.2486, 40.8358], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Parthenopean_Republic", from: "war-np 구현", note: "6월 파르테노페아 공화국 무너짐" }
+- { name: "카이로", at: [31.2358, 30.0444], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: france, url: "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria", from: "war-np 구현" }
+- { name: "알렉산드리아", at: [29.8925, 31.1975], war: napoleonic-wars, theater: revolution, date: "1799-08-15", expect: france, url: "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria", from: "war-np 구현" }
+
+# revolution 1800-06-15
+- { name: "밀라노", at: [9.19, 45.4669], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Marengo", from: "war-np 구현", note: "6월 2일 프랑스군 입성" }
+- { name: "마렝고", at: [8.6775, 44.8856], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Marengo", from: "war-np 구현", note: "전투 뒤 프랑스군이 들판을 쥠" }
+- { name: "알레산드리아", at: [8.6167, 44.9167], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Convention_of_Alessandria", from: "war-np 구현", note: "협정으로 넘기기로 한 요새" }
+- { name: "제노바", at: [8.9339, 44.4072], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Genoa_(1800)", from: "war-np 구현", note: "6월 4일 오스트리아군에 항복" }
+- { name: "토리노", at: [7.6761, 45.0792], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Convention_of_Alessandria", from: "war-np 구현" }
+- { name: "이브레아", at: [7.8833, 45.4667], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Fort_Bard", from: "war-np 구현", note: "예비군의 진로" }
+- { name: "만토바", at: [10.7917, 45.1564], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Convention_of_Alessandria", from: "war-np 구현", note: "민초강 동쪽" }
+- { name: "울름", at: [9.9911, 48.3986], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Höchstädt_(1800)", from: "war-np 구현", note: "크라이의 오스트리아군 진지" }
+- { name: "슈토카흐", at: [9.0114, 47.8514], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: france, url: "https://en.wikipedia.org/wiki/Battles_of_Stockach_and_Engen", from: "war-np 구현", note: "5월 3일 프랑스군 차지" }
+- { name: "카이로", at: [31.2358, 30.0444], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Heliopolis_(1800)", from: "war-np 구현" }
+- { name: "취리히", at: [8.5411, 47.3744], war: napoleonic-wars, theater: revolution, date: "1800-06-15", expect: france, url: "https://en.wikipedia.org/wiki/Second_Battle_of_Zurich", from: "war-np 구현", note: "헬베티아 공화국" }
+
+# empire 1805-12-02
+- { name: "빈", at: [16.3725, 48.2083], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Third_Coalition", from: "war-np 구현", note: "11월 13일 프랑스군 입성" }
+- { name: "브르노", at: [16.6083, 49.1925], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Austerlitz", from: "war-np 구현", note: "전투 앞 나폴레옹의 본영 쪽" }
+- { name: "올로모우츠", at: [17.2508, 49.5939], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Austerlitz", from: "war-np 구현", note: "러시아·오스트리아 연합군이 출발한 곳" }
+- { name: "린츠", at: [14.2864, 48.3058], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: france, url: "https://en.wikipedia.org/wiki/Ulm_campaign", from: "war-np 구현" }
+- { name: "인스브루크", at: [11.3933, 47.2683], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Third_Coalition", from: "war-np 구현", note: "11월 7일 네의 군단 입성" }
+- { name: "밀라노", at: [9.19, 45.4669], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Caldiero_(1805)", from: "war-np 구현", note: "이탈리아 왕국" }
+- { name: "류블랴나", at: [14.5061, 46.0514], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Third_Coalition", from: "war-np 구현", note: "카르니올라, 오스트리아 땅" }
+- { name: "나폴리", at: [14.2486, 40.8358], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: coalition, url: "https://en.wikipedia.org/wiki/Anglo-Russian_occupation_of_Naples", from: "war-np 구현", note: "영국·러시아군 상륙" }
+- { name: "하노버", at: [9.7167, 52.3667], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: coalition, url: "https://en.wikipedia.org/wiki/Hanover_Expedition", from: "war-np 구현", note: "프랑스군이 비운 뒤 동맹군 진입" }
+- { name: "뮌헨", at: [11.575, 48.1375], war: napoleonic-wars, theater: empire, date: "1805-12-02", expect: none, url: "https://en.wikipedia.org/wiki/Ulm_campaign", from: "war-np 구현", note: "신성 로마 제국 영방 묶음은 칠하지 않음" }
+# empire 1806-10-14
+- { name: "예나", at: [11.5861, 50.9272], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Jena–Auerstedt", from: "war-np 구현" }
+- { name: "나움부르크", at: [11.8167, 51.15], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Jena–Auerstedt", from: "war-np 구현", note: "10월 12일 다부 군단 차지" }
+- { name: "에르푸르트", at: [11.0289, 50.9781], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Jena–Auerstedt", from: "war-np 구현", note: "10월 16일 항복 전 프로이센 땅" }
+- { name: "라이프치히", at: [12.375, 51.34], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현", note: "프로이센 편 작센" }
+- { name: "드레스덴", at: [13.74, 51.05], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현", note: "프로이센 편 작센" }
+- { name: "베를린", at: [13.405, 52.52], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현" }
+- { name: "하노버", at: [9.7167, 52.3667], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현", note: "프로이센이 차지한 하노버" }
+- { name: "뮌헨", at: [11.575, 48.1375], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Third_Coalition", from: "war-np 구현", note: "라인 동맹 회원국 바이에른" }
+- { name: "카셀", at: [9.4979, 51.3158], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: none, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현", note: "중립 헤센-카셀(11월 프랑스군 점령 전)" }
+- { name: "나폴리", at: [14.2486, 40.8358], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: france, url: "https://en.wikipedia.org/wiki/Invasion_of_Naples_(1806)", from: "war-np 구현", note: "조제프의 나폴리 왕국" }
+- { name: "팔레르모", at: [13.3517, 38.1111], war: napoleonic-wars, theater: empire, date: "1806-10-14", expect: coalition, url: "https://en.wikipedia.org/wiki/Invasion_of_Naples_(1806)", from: "war-np 구현", note: "시칠리아로 옮긴 부르봉 왕실" }
+# empire 1807-07-09
+- { name: "바르샤바", at: [21.0111, 52.23], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: france, url: "https://en.wikipedia.org/wiki/Treaties_of_Tilsit", from: "war-np 구현", note: "바르샤바 공국" }
+- { name: "단치히", at: [18.6453, 54.3475], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: france, url: "https://en.wikipedia.org/wiki/Treaties_of_Tilsit", from: "war-np 구현", note: "자유시 단치히" }
+- { name: "드레스덴", at: [13.74, 51.05], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: france, url: "https://en.wikipedia.org/wiki/Treaties_of_Tilsit", from: "war-np 구현", note: "1806년 12월 라인 동맹에 든 작센" }
+- { name: "함부르크", at: [10.0, 53.55], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현", note: "1806년 11월부터 프랑스군 점령" }
+- { name: "베를린", at: [13.405, 52.52], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: none, url: "https://en.wikipedia.org/wiki/Treaties_of_Tilsit", from: "war-np 구현", note: "이날 강화한 프로이센은 칠하지 않음" }
+- { name: "틸지트", at: [21.8864, 55.0808], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: none, url: "https://en.wikipedia.org/wiki/Treaties_of_Tilsit", from: "war-np 구현", note: "프로이센 땅" }
+- { name: "쾨니히스베르크", at: [20.4531, 54.7003], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Friedland", from: "war-np 구현" }
+- { name: "빌뉴스", at: [25.28, 54.6872], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: none, url: "https://en.wikipedia.org/wiki/Treaties_of_Tilsit", from: "war-np 구현", note: "7월 7일 강화한 러시아는 칠하지 않음" }
+- { name: "슈트랄준트", at: [13.0819, 54.3092], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Stralsund_(1807)", from: "war-np 구현", note: "스웨덴령 포메른" }
+- { name: "팔레르모", at: [13.3517, 38.1111], war: napoleonic-wars, theater: empire, date: "1807-07-09", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Fourth_Coalition", from: "war-np 구현" }
+# empire 1809-07-06
+- { name: "빈", at: [16.3725, 48.2083], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Fifth_Coalition", from: "war-np 구현", note: "5월 13일 프랑스군 입성" }
+- { name: "도이치바그람", at: [16.5667, 48.3], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: front, url: "https://en.wikipedia.org/wiki/Battle_of_Wagram", from: "war-np 구현", note: "전투 끝 무렵 프랑스군이 차지한 마을" }
+- { name: "브라티슬라바", at: [17.1097, 48.1439], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Fifth_Coalition", from: "war-np 구현", note: "오스트리아군 다리목" }
+- { name: "죄르", at: [17.6344, 47.6842], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Fifth_Coalition", from: "war-np 구현", note: "6월 14일 전투 뒤 프랑스군" }
+- { name: "인스브루크", at: [11.3933, 47.2683], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Tyrolean_Rebellion", from: "war-np 구현", note: "호퍼의 티롤 민병" }
+- { name: "쿠프슈타인", at: [12.1667, 47.5833], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: france, url: "https://en.wikipedia.org/wiki/Tyrolean_Rebellion", from: "war-np 구현", note: "바이에른 수비대가 버틴 요새" }
+- { name: "크라쿠프", at: [19.9372, 50.0614], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Austro-Polish_War", from: "war-np 구현", note: "7월 15일 폴란드군 입성 전" }
+- { name: "루블린", at: [22.5667, 51.25], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: france, url: "https://en.wikipedia.org/wiki/Austro-Polish_War", from: "war-np 구현", note: "5월 14일 폴란드군 차지" }
+- { name: "마드리드", at: [-3.7033, 40.4169], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: france, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현" }
+- { name: "사라고사", at: [-0.8833, 41.65], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: france, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "2월 함락" }
+- { name: "세비야", at: [-5.995, 37.3886], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "스페인 중앙 정부" }
+- { name: "코임브라", at: [-8.4139, 40.2028], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현" }
+- { name: "지로나", at: [2.8211, 41.9844], war: napoleonic-wars, theater: empire, date: "1809-07-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "12월까지 포위 속에 버팀" }
+# empire 1812-09-14
+- { name: "모스크바", at: [37.6178, 55.7558], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/French_invasion_of_Russia", from: "war-np 구현", note: "9월 14일 입성" }
+- { name: "스몰렌스크", at: [32.0453, 54.7828], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/French_invasion_of_Russia", from: "war-np 구현", note: "8월 함락" }
+- { name: "빌뉴스", at: [25.28, 54.6872], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/French_invasion_of_Russia", from: "war-np 구현" }
+- { name: "리가", at: [24.1064, 56.9489], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Riga_(1812)", from: "war-np 구현", note: "러시아군이 지킴" }
+- { name: "보브루이스크", at: [29.2333, 53.15], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: russia, url: "https://en.wikipedia.org/wiki/French_invasion_of_Russia", from: "war-np 구현", note: "러시아군 요새" }
+- { name: "칼루가", at: [36.2833, 54.55], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: russia, url: "https://en.wikipedia.org/wiki/French_invasion_of_Russia", from: "war-np 구현" }
+- { name: "바르샤바", at: [21.0111, 52.23], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/French_invasion_of_Russia", from: "war-np 구현", note: "바르샤바 공국" }
+- { name: "베를린", at: [13.405, 52.52], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "프랑스 편 프로이센" }
+- { name: "마드리드", at: [-3.7033, 40.4169], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Salamanca", from: "war-np 구현", note: "8월 12일 웰링턴 입성" }
+- { name: "부르고스", at: [-3.7067, 42.35], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Burgos", from: "war-np 구현", note: "9월 19일 포위 전 프랑스 수비대" }
+- { name: "발렌시아", at: [-0.3764, 39.47], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: france, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "쉬셰의 프랑스군" }
+- { name: "세비야", at: [-5.995, 37.3886], war: napoleonic-wars, theater: empire, date: "1812-09-14", expect: coalition, url: "https://en.wikipedia.org/wiki/Siege_of_Cádiz", from: "war-np 구현", note: "8월 27일 프랑스군 철수" }
+# empire 1813-10-19
+- { name: "라이프치히", at: [12.375, 51.34], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Leipzig", from: "war-np 구현", note: "이날 동맹군 입성" }
+- { name: "드레스덴", at: [13.74, 51.05], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "11월 11일 항복 전 프랑스 수비대" }
+- { name: "뮌헨", at: [11.575, 48.1375], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Hanau", from: "war-np 구현", note: "10월 8일 동맹 쪽으로 돌아선 바이에른" }
+- { name: "슈투트가르트", at: [9.18, 48.7775], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Hanau", from: "war-np 구현", note: "11월 초까지 프랑스 편 뷔르템베르크" }
+- { name: "카셀", at: [9.4979, 51.3158], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "베스트팔렌 왕국" }
+- { name: "함부르크", at: [10.0, 53.55], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Hamburg", from: "war-np 구현", note: "다부의 프랑스군" }
+- { name: "단치히", at: [18.6453, 54.3475], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Danzig_(1813)", from: "war-np 구현", note: "포위 속 프랑스 수비대" }
+- { name: "바르샤바", at: [21.0111, 52.23], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: russia, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "러시아군 점령" }
+- { name: "베를린", at: [13.405, 52.52], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현" }
+- { name: "빈", at: [16.3725, 48.2083], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현" }
+- { name: "팜플로나", at: [-1.65, 42.8167], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "10월 31일 항복 전 프랑스 수비대" }
+- { name: "마드리드", at: [-3.7033, 40.4169], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Vitoria", from: "war-np 구현" }
+- { name: "레리다", at: [0.6333, 41.6167], war: napoleonic-wars, theater: empire, date: "1813-10-19", expect: france, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "프랑스 수비대" }
+# empire 1814-04-06
+- { name: "파리", at: [2.3522, 48.8567], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Paris_(1814)", from: "war-np 구현", note: "3월 31일 동맹군 입성" }
+- { name: "퐁텐블로", at: [2.7025, 48.4097], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: france, url: "https://en.wikipedia.org/wiki/Treaty_of_Fontainebleau_(1814)", from: "war-np 구현", note: "나폴레옹이 퇴위한 곳" }
+- { name: "리옹", at: [4.835, 45.7675], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "3월 21일 오스트리아군 입성" }
+- { name: "보르도", at: [-0.58, 44.84], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Peninsular_War", from: "war-np 구현", note: "3월 12일 영국군 입성" }
+- { name: "툴루즈", at: [1.444, 43.6045], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Toulouse_(1814)", from: "war-np 구현", note: "4월 10일 전투 전 술트가 지킴" }
+- { name: "메스", at: [6.1778, 49.1203], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "프랑스 수비대가 버틴 요새" }
+- { name: "밀라노", at: [9.19, 45.4669], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_the_Mincio_River_(1814)", from: "war-np 구현", note: "외젠의 이탈리아 왕국" }
+- { name: "베로나", at: [10.9928, 45.4386], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_the_Mincio_River_(1814)", from: "war-np 구현", note: "민초강 동쪽 오스트리아군" }
+- { name: "제노바", at: [8.9339, 44.4072], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: france, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현", note: "4월 18일 항복 전" }
+- { name: "함부르크", at: [10.0, 53.55], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Hamburg", from: "war-np 구현", note: "5월까지 다부가 지킴" }
+- { name: "브뤼셀", at: [4.3525, 50.8467], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: coalition, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현" }
+- { name: "바르샤바", at: [21.0111, 52.23], war: napoleonic-wars, theater: empire, date: "1814-04-06", expect: russia, url: "https://en.wikipedia.org/wiki/War_of_the_Sixth_Coalition", from: "war-np 구현" }
+# empire 1815-06-18
+- { name: "워털루 싸움터", at: [4.4122, 50.6781], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: front, url: "https://en.wikipedia.org/wiki/Battle_of_Waterloo", from: "war-np 구현" }
+- { name: "브뤼셀", at: [4.3525, 50.8467], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Waterloo", from: "war-np 구현" }
+- { name: "샤를루아", at: [4.4475, 50.4081], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Ligny", from: "war-np 구현", note: "6월 15일 프랑스군 차지" }
+- { name: "리니", at: [4.5747, 50.5119], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Ligny", from: "war-np 구현" }
+- { name: "와브르", at: [4.6, 50.7167], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: front, url: "https://en.wikipedia.org/wiki/Battle_of_Waterloo", from: "war-np 구현", note: "프로이센군 후위가 지킴, 남쪽은 그루시" }
+- { name: "파리", at: [2.3522, 48.8567], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: france, url: "https://en.wikipedia.org/wiki/Hundred_Days", from: "war-np 구현" }
+- { name: "빈", at: [16.3725, 48.2083], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: coalition, url: "https://en.wikipedia.org/wiki/Hundred_Days", from: "war-np 구현" }
+- { name: "나폴리", at: [14.2486, 40.8358], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: coalition, url: "https://en.wikipedia.org/wiki/Battle_of_Tolentino", from: "war-np 구현", note: "5월 부르봉 복귀" }
+- { name: "모스크바", at: [37.6178, 55.7558], war: napoleonic-wars, theater: empire, date: "1815-06-18", expect: russia, url: "https://en.wikipedia.org/wiki/Hundred_Days", from: "war-np 구현" }
