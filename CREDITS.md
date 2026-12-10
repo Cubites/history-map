@@ -24,4 +24,4 @@
 
 | 자료 | 쓰임 | 이용 조건 |
 |------|------|-----------|
-| [위키백과](https://www.wikipedia.org/) | 국가유산 모드 세계유산 설명글(`public/heritage/unesco.json`의 summary). 위키백과 글에서 사실을 뽑아 위키백과 밖 열린 출처로 확인하고 한국어로 새로 씀. 원문 주소는 유산마다 summaryWiki 칸(화면에서는 근거 자료 아래 안내 줄)에 있음 | 위키백과 기여자, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ko) — 이 설명글은 CC BY-SA 4.0으로 냄([`data/LICENSE`](data/LICENSE)의 예외) |
+| [위키백과](https://www.wikipedia.org/) | 국가유산 모드 세계유산 설명글(`public/heritage/unesco.json`의 summary). 위키백과 글을 한국어로 번역·요약해 새로 씀(대부분의 사실은 위키백과 밖 열린 출처로도 확인). 원문 주소는 유산마다 summaryWiki 칸(화면에서는 근거 자료 아래 안내 줄)에 있음 | 위키백과 기여자, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ko) — 이 설명글은 CC BY-SA 4.0으로 냄([`data/LICENSE`](data/LICENSE)의 예외) |
