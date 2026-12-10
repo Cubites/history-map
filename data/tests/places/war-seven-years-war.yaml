@@ -1,0 +1,198 @@
+# 전쟁 보기 지점 정답표: seven-years-war (europe·north-america·india). war-sy 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en).
+# 기대: 진영 id(prussia·britain·france·austria·russia), none은 어느 진영도 아닌 땅(그 장면에 싸우지 않는 나라), front는 전선 위(경계에서 tolerance km 안).
+# 구현 A가 europe 부분, 구현 B가 north-america 부분, 구현 C가 india 부분을 더한다.
+
+# europe 1756-10-16
+- { name: "드레스덴", at: [13.74, 51.05], war: seven-years-war, theater: europe, date: "1756-10-16", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Pirna", from: "war-sy 구현 A", note: "09-09 프로이센군 입성" }
+- { name: "피르나", at: [13.9403, 50.9622], war: seven-years-war, theater: europe, date: "1756-10-16", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Pirna", from: "war-sy 구현 A", note: "작센군 진지, 10월 중순 항복" }
+- { name: "라이프치히", at: [12.375, 51.34], war: seven-years-war, theater: europe, date: "1756-10-16", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Pirna", from: "war-sy 구현 A" }
+- { name: "프라하", at: [14.4214, 50.0875], war: seven-years-war, theater: europe, date: "1756-10-16", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Lobositz", from: "war-sy 구현 A" }
+- { name: "브레슬라우(브로츠와프)", at: [17.0325, 51.11], war: seven-years-war, theater: europe, date: "1756-10-16", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Breslau_(1757)", from: "war-sy 구현 A" }
+- { name: "로보지츠(로보시체)", at: [14.0333, 50.5128], war: seven-years-war, theater: europe, date: "1756-10-16", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Lobositz", from: "war-sy 구현 A", note: "10-01 싸움 뒤 프로이센군은 곧 작센으로 물러남" }
+- { name: "하노버", at: [9.7167, 52.3667], war: seven-years-war, theater: europe, date: "1756-10-16", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck", from: "war-sy 구현 A", note: "1757년에야 싸움에 듦 — 칠하지 않음" }
+- { name: "토르가우", at: [13.0056, 51.5603], war: seven-years-war, theater: europe, date: "1756-10-16", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Pirna", from: "war-sy 구현 A" }
+
+# europe 1757-12-05
+- { name: "로이텐(루티니아)", at: [16.7525, 51.1522], war: seven-years-war, theater: europe, date: "1757-12-05", expect: front, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A", note: "전투 마을 — 그날 낮까지 오스트리아 진지(경계 가까움)" }
+- { name: "브레슬라우(브로츠와프)", at: [17.0325, 51.11], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Breslau_(1757)", from: "war-sy 구현 A", note: "11-25 프로이센 수비대 항복, 12-19~20 되찾음" }
+- { name: "슈바이드니츠(시비드니차)", at: [16.4833, 50.85], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A", note: "11월 오스트리아군이 함락, 1758-04 되찾음" }
+- { name: "리그니츠(레그니차)", at: [16.1603, 51.2083], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A", note: "12-28 되찾음 전" }
+- { name: "글로가우(그워구프)", at: [16.0803, 51.6589], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A" }
+- { name: "글라츠(크워츠코)", at: [16.655, 50.4386], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A", note: "프로이센 요새(1760-07-26 함락 전)" }
+- { name: "노이마르크트(시로다실롱스카)", at: [16.5833, 51.15], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A", note: "12-04 프로이센군이 들어감" }
+- { name: "브리크(브제크)", at: [17.4833, 50.8667], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Leuthen", from: "war-sy 구현 A" }
+- { name: "드레스덴", at: [13.74, 51.05], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Rossbach", from: "war-sy 구현 A" }
+- { name: "라이프치히", at: [12.375, 51.34], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Rossbach", from: "war-sy 구현 A" }
+- { name: "하노버", at: [9.7167, 52.3667], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Convention_of_Klosterzeven", from: "war-sy 구현 A", note: "하스텐베크(07-26) 뒤 프랑스군, 1758-03 물러남" }
+- { name: "첼레", at: [10.0825, 52.6256], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Convention_of_Klosterzeven", from: "war-sy 구현 A" }
+- { name: "슈타데", at: [9.4764, 53.6008], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Convention_of_Klosterzeven", from: "war-sy 구현 A", note: "클로스터체벤 협정 뒤 하노버군이 남은 요새" }
+- { name: "브라운슈바이크", at: [10.5167, 52.2667], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Convention_of_Klosterzeven", from: "war-sy 구현 A" }
+- { name: "카셀", at: [9.4979, 51.3158], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck", from: "war-sy 구현 A" }
+- { name: "민덴", at: [8.9167, 52.2883], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck", from: "war-sy 구현 A" }
+- { name: "베젤", at: [6.6178, 51.6586], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck", from: "war-sy 구현 A", note: "클레베의 프로이센 요새 — 1757년 봄부터 프랑스군" }
+- { name: "엠덴", at: [7.2061, 53.3669], war: seven-years-war, theater: europe, date: "1757-12-05", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Hastenbeck", from: "war-sy 구현 A", note: "동프리슬란트(프로이센) — 7월 프랑스군 점령" }
+- { name: "쾨니히스베르크(칼리닌그라드)", at: [20.4531, 54.7003], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Gross-J%C3%A4gersdorf", from: "war-sy 구현 A", note: "그로스예거스도르프 뒤 러시아군이 물러나 프로이센" }
+- { name: "메멜(클라이페다)", at: [21.135, 55.7125], war: seven-years-war, theater: europe, date: "1757-12-05", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Memel_(1757)", from: "war-sy 구현 A", note: "07월 러시아군 함락" }
+- { name: "안클람", at: [13.6833, 53.85], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Pomeranian_War", from: "war-sy 구현 A", note: "스웨덴군이 9월에 넘어옴(1758-01 되찾김 전)" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Pomeranian_War", from: "war-sy 구현 A" }
+- { name: "프렌츨라우", at: [13.8667, 53.3167], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Pomeranian_War", from: "war-sy 구현 A" }
+- { name: "베를린", at: [13.405, 52.52], war: seven-years-war, theater: europe, date: "1757-12-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Pomeranian_War", from: "war-sy 구현 A" }
+- { name: "슈트랄준트", at: [13.0819, 54.3092], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Pomeranian_War", from: "war-sy 구현 A", note: "스웨덴령 포메른" }
+- { name: "힐데스하임", at: [9.95, 52.15], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Reichsarmee", from: "war-sy 구현 A", note: "가톨릭 주교령 — 제국 쪽" }
+- { name: "뮌스터", at: [7.6256, 51.9625], war: seven-years-war, theater: europe, date: "1757-12-05", expect: austria, url: "https://en.wikipedia.org/wiki/Reichsarmee", from: "war-sy 구현 A" }
+
+# europe 1759-08-12
+- { name: "쿠너스도르프(쿠노비체)", at: [14.6333, 52.35], war: seven-years-war, theater: europe, date: "1759-08-12", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf", from: "war-sy 구현 A", note: "전투 마을 — 러시아·오스트리아 진지" }
+- { name: "프랑크푸르트(오데르)", at: [14.5517, 52.3419], war: seven-years-war, theater: europe, date: "1759-08-12", expect: russia, url: "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf", from: "war-sy 구현 A", note: "07-31 러시아군 점령" }
+- { name: "퀴스트린(코스트신)", at: [14.6667, 52.5883], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf", from: "war-sy 구현 A", note: "프로이센 요새" }
+- { name: "쾨니히스베르크(칼리닌그라드)", at: [20.4531, 54.7003], war: seven-years-war, theater: europe, date: "1759-08-12", expect: russia, url: "https://en.wikipedia.org/wiki/Third_Silesian_War", from: "war-sy 구현 A", note: "1758-01-22 러시아군 입성" }
+- { name: "메멜(클라이페다)", at: [21.135, 55.7125], war: seven-years-war, theater: europe, date: "1759-08-12", expect: russia, url: "https://en.wikipedia.org/wiki/Third_Silesian_War", from: "war-sy 구현 A" }
+- { name: "틸지트(소베츠크)", at: [21.8864, 55.0808], war: seven-years-war, theater: europe, date: "1759-08-12", expect: russia, url: "https://en.wikipedia.org/wiki/Third_Silesian_War", from: "war-sy 구현 A" }
+- { name: "드레스덴", at: [13.74, 51.05], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Maxen", from: "war-sy 구현 A", note: "09-04 프로이센 수비대 항복 전" }
+- { name: "토르가우", at: [13.0056, 51.5603], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Maxen", from: "war-sy 구현 A", note: "8월 하순 제국군 손에 들어가기 전" }
+- { name: "비텐베르크", at: [12.6484, 51.8671], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Maxen", from: "war-sy 구현 A" }
+- { name: "하노버", at: [9.7167, 52.3667], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Minden", from: "war-sy 구현 A" }
+- { name: "민덴", at: [8.9167, 52.2883], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Minden", from: "war-sy 구현 A", note: "08-01 전투 뒤 동맹군이 되찾음" }
+- { name: "카셀", at: [9.4979, 51.3158], war: seven-years-war, theater: europe, date: "1759-08-12", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Minden", from: "war-sy 구현 A", note: "민덴에서 진 프랑스군이 물러난 곳" }
+- { name: "마르부르크", at: [8.7708, 50.81], war: seven-years-war, theater: europe, date: "1759-08-12", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Minden", from: "war-sy 구현 A" }
+- { name: "베젤", at: [6.6178, 51.6586], war: seven-years-war, theater: europe, date: "1759-08-12", expect: france, url: "https://en.wikipedia.org/wiki/Wesel", from: "war-sy 구현 A" }
+- { name: "베를린", at: [13.405, 52.52], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf", from: "war-sy 구현 A" }
+- { name: "콜베르크(코워브제크)", at: [15.5761, 54.1761], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A" }
+- { name: "브레슬라우(브로츠와프)", at: [17.0325, 51.11], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Glatz", from: "war-sy 구현 A" }
+- { name: "글라츠(크워츠코)", at: [16.655, 50.4386], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Glatz", from: "war-sy 구현 A" }
+- { name: "괴팅겐", at: [9.9356, 51.5339], war: seven-years-war, theater: europe, date: "1759-08-12", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Minden", from: "war-sy 구현 A" }
+
+# europe 1762-01-05
+- { name: "콜베르크(코워브제크)", at: [15.5761, 54.1761], war: seven-years-war, theater: europe, date: "1762-01-05", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A", note: "1761-12-16 러시아군에 항복" }
+- { name: "쾨슬린(코샬린)", at: [16.1772, 54.1911], war: seven-years-war, theater: europe, date: "1762-01-05", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A" }
+- { name: "슈톨프(스우프스크)", at: [17.0292, 54.4658], war: seven-years-war, theater: europe, date: "1762-01-05", expect: russia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A" }
+- { name: "슈타르가르트", at: [15.0333, 53.3333], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Kolberg_(Seven_Years%27_War)", from: "war-sy 구현 A" }
+- { name: "쾨니히스베르크(칼리닌그라드)", at: [20.4531, 54.7003], war: seven-years-war, theater: europe, date: "1762-01-05", expect: russia, url: "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1762)", from: "war-sy 구현 A" }
+- { name: "글라츠(크워츠코)", at: [16.655, 50.4386], war: seven-years-war, theater: europe, date: "1762-01-05", expect: austria, url: "https://en.wikipedia.org/wiki/Siege_of_Glatz", from: "war-sy 구현 A", note: "1760-07-26 오스트리아군 함락" }
+- { name: "슈바이드니츠(시비드니차)", at: [16.4833, 50.85], war: seven-years-war, theater: europe, date: "1762-01-05", expect: austria, url: "https://en.wikipedia.org/wiki/Siege_of_Schweidnitz_(1762)", from: "war-sy 구현 A", note: "1761-10-01 라우돈의 기습, 1762-10-09 되찾김 전" }
+- { name: "란데스후트(카미엔나구라)", at: [16.0333, 50.7833], war: seven-years-war, theater: europe, date: "1762-01-05", expect: austria, url: "https://en.wikipedia.org/wiki/Siege_of_Schweidnitz_(1762)", from: "war-sy 구현 A" }
+- { name: "브레슬라우(브로츠와프)", at: [17.0325, 51.11], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Schweidnitz_(1762)", from: "war-sy 구현 A" }
+- { name: "드레스덴", at: [13.74, 51.05], war: seven-years-war, theater: europe, date: "1762-01-05", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Torgau", from: "war-sy 구현 A", note: "1759-09-04부터 오스트리아" }
+- { name: "피르나", at: [13.9403, 50.9622], war: seven-years-war, theater: europe, date: "1762-01-05", expect: austria, url: "https://en.wikipedia.org/wiki/Battle_of_Torgau", from: "war-sy 구현 A" }
+- { name: "마이센", at: [13.4833, 51.1667], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Torgau", from: "war-sy 구현 A", note: "하인리히 왕자의 프로이센군 쪽" }
+- { name: "라이프치히", at: [12.375, 51.34], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Torgau", from: "war-sy 구현 A" }
+- { name: "토르가우", at: [13.0056, 51.5603], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Battle_of_Torgau", from: "war-sy 구현 A" }
+- { name: "카셀", at: [9.4979, 51.3158], war: seven-years-war, theater: europe, date: "1762-01-05", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Cassel_(1762)", from: "war-sy 구현 A", note: "1762-11-01 동맹군이 되찾기 전" }
+- { name: "괴팅겐", at: [9.9356, 51.5339], war: seven-years-war, theater: europe, date: "1762-01-05", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Cassel_(1762)", from: "war-sy 구현 A", note: "1760-07부터 프랑스군" }
+- { name: "하노버", at: [9.7167, 52.3667], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Cassel_(1762)", from: "war-sy 구현 A" }
+- { name: "베젤", at: [6.6178, 51.6586], war: seven-years-war, theater: europe, date: "1762-01-05", expect: france, url: "https://en.wikipedia.org/wiki/Wesel", from: "war-sy 구현 A" }
+- { name: "베를린", at: [13.405, 52.52], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1762)", from: "war-sy 구현 A" }
+- { name: "민덴", at: [8.9167, 52.2883], war: seven-years-war, theater: europe, date: "1762-01-05", expect: prussia, url: "https://en.wikipedia.org/wiki/Siege_of_Cassel_(1762)", from: "war-sy 구현 A" }
+
+# europe 1763-02-15
+- { name: "브레슬라우(브로츠와프)", at: [17.0325, 51.11], war: seven-years-war, theater: europe, date: "1763-02-15", expect: prussia, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A" }
+- { name: "슈바이드니츠(시비드니차)", at: [16.4833, 50.85], war: seven-years-war, theater: europe, date: "1763-02-15", expect: prussia, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A", note: "1762-10-09 프로이센이 되찾음" }
+- { name: "콜베르크(코워브제크)", at: [15.5761, 54.1761], war: seven-years-war, theater: europe, date: "1763-02-15", expect: prussia, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A", note: "1762년 러시아가 돌려줌" }
+- { name: "쾨니히스베르크(칼리닌그라드)", at: [20.4531, 54.7003], war: seven-years-war, theater: europe, date: "1763-02-15", expect: prussia, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A" }
+- { name: "프라하", at: [14.4214, 50.0875], war: seven-years-war, theater: europe, date: "1763-02-15", expect: austria, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A" }
+- { name: "드레스덴", at: [13.74, 51.05], war: seven-years-war, theater: europe, date: "1763-02-15", expect: none, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A", note: "작센은 강화 뒤 칠하지 않음" }
+- { name: "하노버", at: [9.7167, 52.3667], war: seven-years-war, theater: europe, date: "1763-02-15", expect: none, url: "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg", from: "war-sy 구현 A" }
+
+# north-america 1754-07-04
+- { name: "피츠버그(뒤켄 요새)", at: [-80.0109, 40.4416], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: france, url: "https://en.wikipedia.org/wiki/Fort_Duquesne", from: "war-sy 구현 B", note: "04-17 영국 쪽 요새를 빼앗아 세움" }
+- { name: "네세서티 요새", at: [-79.5872, 39.8142], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Necessity", from: "war-sy 구현 B", note: "07-03 워싱턴 항복, 이튿날 민병대가 떠남" }
+- { name: "이리(프레스크일 요새)", at: [-80.085, 42.1294], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: france, url: "https://en.wikipedia.org/wiki/Fort_Presque_Isle", from: "war-sy 구현 B", note: "1753년 프랑스가 세움" }
+- { name: "컴벌랜드 요새(윌스크리크)", at: [-78.7653, 39.6511], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_Cumberland_(Maryland)", from: "war-sy 구현 B", note: "워싱턴의 민병대가 물러난 곳" }
+- { name: "크라운포인트(생프레데리크 요새)", at: [-73.4311, 44.0292], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: france, url: "https://en.wikipedia.org/wiki/Fort_Saint-Fr%C3%A9d%C3%A9ric", from: "war-sy 구현 B", note: "1734년부터 프랑스 요새(뉴욕 항목 안)" }
+- { name: "올버니", at: [-73.7572, 42.6525], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: britain, url: "https://en.wikipedia.org/wiki/Albany,_New_York", from: "war-sy 구현 B" }
+- { name: "오스위고 요새", at: [-76.5142, 43.4617], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_Oswego", from: "war-sy 구현 B", note: "1756-08-14 함락 전" }
+- { name: "퀘벡", at: [-71.2081, 46.8139], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham", from: "war-sy 구현 B", note: "강가 좌표라 경계 허용 3km", tolerance: 3 }
+- { name: "루이스버그", at: [-59.985, 45.8925], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: france, url: "https://en.wikipedia.org/wiki/Fortress_of_Louisbourg", from: "war-sy 구현 B", note: "일루아얄(1758-07-26 함락 전)" }
+- { name: "핼리팩스", at: [-63.5906, 44.6475], war: seven-years-war, theater: north-america, date: "1754-07-04", expect: britain, url: "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia", from: "war-sy 구현 B" }
+
+# north-america 1757-08-09
+- { name: "윌리엄헨리 요새", at: [-73.7111, 43.4203], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Fort_William_Henry", from: "war-sy 구현 B", note: "이날 항복, 프랑스군이 허물고 8월 중순 물러남" }
+- { name: "에드워드 요새", at: [-73.5847, 43.2683], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_Edward_(village),_New_York", from: "war-sy 구현 B", note: "항복한 수비대가 물러난 곳" }
+- { name: "타이컨더로가(카리용 요새)", at: [-73.3875, 43.8417], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Carillon", from: "war-sy 구현 B", note: "1755년 프랑스가 세움" }
+- { name: "크라운포인트(생프레데리크 요새)", at: [-73.4311, 44.0292], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Fort_Saint-Fr%C3%A9d%C3%A9ric", from: "war-sy 구현 B" }
+- { name: "피츠버그(뒤켄 요새)", at: [-80.0109, 40.4416], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Fort_Duquesne", from: "war-sy 구현 B", note: "1758-11-24 프랑스군이 불태우고 떠나기 전" }
+- { name: "키타닝", at: [-79.5214, 40.82], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_the_Monongahela", from: "war-sy 구현 B", note: "모논가헬라 패배 뒤 앨러게니 산줄기 서쪽은 프랑스 쪽" }
+- { name: "컴벌랜드 요새(윌스크리크)", at: [-78.7653, 39.6511], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_Cumberland_(Maryland)", from: "war-sy 구현 B" }
+- { name: "올버니", at: [-73.7572, 42.6525], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: britain, url: "https://en.wikipedia.org/wiki/Albany,_New_York", from: "war-sy 구현 B" }
+- { name: "루이스버그", at: [-59.985, 45.8925], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Fortress_of_Louisbourg", from: "war-sy 구현 B" }
+- { name: "핼리팩스", at: [-63.5906, 44.6475], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: britain, url: "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia", from: "war-sy 구현 B" }
+- { name: "나이아가라 요새", at: [-79.0631, 43.2628], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Niagara", from: "war-sy 구현 B", note: "1759-07-26 항복 전" }
+- { name: "킹스턴(프롱트나크 요새)", at: [-76.4786, 44.2333], war: seven-years-war, theater: north-america, date: "1757-08-09", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Frontenac", from: "war-sy 구현 B", note: "1758-08-27 함락 전" }
+
+# north-america 1759-09-18
+- { name: "퀘벡", at: [-71.2081, 46.8139], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham", from: "war-sy 구현 B", note: "이날 항복. 강가 좌표라 경계 허용 3km", tolerance: 3 }
+- { name: "레비", at: [-71.2403, 46.7581], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham", from: "war-sy 구현 B", note: "7월부터 영국군 포대" }
+- { name: "몬트리올", at: [-73.5542, 45.5089], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: france, url: "https://en.wikipedia.org/wiki/Montreal_campaign", from: "war-sy 구현 B", note: "1760-09-08 항복 전" }
+- { name: "트루아리비에르", at: [-72.5433, 46.3431], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: france, url: "https://en.wikipedia.org/wiki/Montreal_campaign", from: "war-sy 구현 B", note: "강가 좌표라 경계 허용 3km", tolerance: 3 }
+- { name: "나이아가라 요새", at: [-79.0631, 43.2628], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Niagara", from: "war-sy 구현 B", note: "07-26 항복" }
+- { name: "타이컨더로가(카리용 요새)", at: [-73.3875, 43.8417], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_Ticonderoga_(1759)", from: "war-sy 구현 B", note: "07-26~27 프랑스군이 허물고 떠남" }
+- { name: "크라운포인트(생프레데리크 요새)", at: [-73.4311, 44.0292], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_Saint-Fr%C3%A9d%C3%A9ric", from: "war-sy 구현 B", note: "07-31 프랑스군이 허물고 떠남" }
+- { name: "일오누아", at: [-73.2644, 45.1231], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: france, url: "https://en.wikipedia.org/wiki/%C3%8Ele_aux_Noix", from: "war-sy 구현 B", note: "1760-08까지 프랑스" }
+- { name: "피츠버그(피트 요새)", at: [-80.0109, 40.4416], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Forbes_Expedition", from: "war-sy 구현 B", note: "1758-11 포브스 원정" }
+- { name: "루이스버그", at: [-59.985, 45.8925], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Louisbourg_(1758)", from: "war-sy 구현 B", note: "1758-07-26 항복" }
+- { name: "디트로이트", at: [-83.0478, 42.3281], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: france, url: "https://en.wikipedia.org/wiki/Fort_Pontchartrain_du_D%C3%A9troit", from: "war-sy 구현 B", note: "1760-11-29 영국군 들어오기 전" }
+- { name: "킹스턴(프롱트나크 요새)", at: [-76.4786, 44.2333], war: seven-years-war, theater: north-america, date: "1759-09-18", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Fort_Frontenac", from: "war-sy 구현 B", note: "1758-08 영국군이 허물고 떠남" }
+
+# north-america 1762-08-13
+- { name: "아바나", at: [-82.3589, 23.1367], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Havana", from: "war-sy 구현 B", note: "이날 항복" }
+- { name: "모로성", at: [-82.3567, 23.1505], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Havana", from: "war-sy 구현 B", note: "07-30 함락" }
+- { name: "마탄사스", at: [-81.5753, 23.0511], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Havana", from: "war-sy 구현 B", note: "스페인령 쿠바(프랑스 편)" }
+- { name: "산티아고데쿠바", at: [-75.8294, 20.0217], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Havana", from: "war-sy 구현 B" }
+- { name: "몬트리올", at: [-73.5542, 45.5089], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Montreal_campaign", from: "war-sy 구현 B", note: "1760-09-08 항복" }
+- { name: "퀘벡", at: [-71.2081, 46.8139], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Montreal_campaign", from: "war-sy 구현 B", note: "강가 좌표라 경계 허용 3km", tolerance: 3 }
+- { name: "디트로이트", at: [-83.0478, 42.3281], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_Pontchartrain_du_D%C3%A9troit", from: "war-sy 구현 B", note: "1760-11-29 영국군" }
+- { name: "뉴올리언스", at: [-90.0783, 29.9761], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Treaty_of_Fontainebleau_(1762)", from: "war-sy 구현 B", note: "11-03 퐁텐블로 밀약 전" }
+- { name: "세인트존스", at: [-52.7119, 47.5614], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Signal_Hill", from: "war-sy 구현 B", note: "06-27 프랑스군 점령, 09-18 영국이 되찾음" }
+- { name: "플래센티아", at: [-53.9611, 47.2458], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_Signal_Hill", from: "war-sy 구현 B" }
+- { name: "세인트오거스틴", at: [-81.3042, 29.8892], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Spanish_Florida", from: "war-sy 구현 B", note: "스페인령 플로리다(프랑스 편)" }
+- { name: "핼리팩스", at: [-63.5906, 44.6475], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: britain, url: "https://en.wikipedia.org/wiki/Halifax,_Nova_Scotia", from: "war-sy 구현 B" }
+- { name: "산토도밍고", at: [-69.9, 18.48], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Havana", from: "war-sy 반영 R1", note: "스페인령(1762-01-04 영국의 대스페인 선전 포고부터 프랑스 편)" }
+- { name: "메리다", at: [-89.62, 20.97], war: seven-years-war, theater: north-america, date: "1762-08-13", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Havana", from: "war-sy 반영 R1", note: "스페인령 유카탄(프랑스 편)" }
+
+# india 1757-06-23
+- { name: "캘커타", at: [88.37, 22.5675], war: seven-years-war, theater: india, date: "1757-06-23", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Calcutta", from: "war-sy 구현 C", note: "1757-01-02 되찾음" }
+- { name: "찬데르나고르", at: [88.38, 22.87], war: seven-years-war, theater: india, date: "1757-06-23", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_Chandannagar", from: "war-sy 구현 C", note: "03-23 영국 점령" }
+- { name: "마드라스(세인트조지 요새)", at: [80.2869, 13.0797], war: seven-years-war, theater: india, date: "1757-06-23", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Madras", from: "war-sy 구현 C" }
+- { name: "포트 세인트 데이비드", at: [79.7811, 11.7403], war: seven-years-war, theater: india, date: "1757-06-23", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_St._David", from: "war-sy 구현 C", note: "1758년 프랑스가 빼앗기 전" }
+- { name: "퐁디셰리", at: [79.829, 11.934], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Pondicherry_(1760)", from: "war-sy 구현 C" }
+- { name: "카리칼", at: [79.8319, 10.9327], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Karaikal", from: "war-sy 구현 C" }
+- { name: "마술리파트남", at: [81.1302, 16.1813], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Masulipatam", from: "war-sy 구현 C", note: "부시의 북부 시르카르(1759-04-07 영국)" }
+- { name: "라자문드리", at: [81.7784, 17.0091], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Northern_Circars", from: "war-sy 구현 C" }
+- { name: "엘루루", at: [81.1031, 16.7117], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Northern_Circars", from: "war-sy 구현 C" }
+- { name: "스리카쿨람(치카콜)", at: [83.9, 18.3], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Northern_Circars", from: "war-sy 구현 C" }
+- { name: "진지 요새", at: [79.3948, 12.2501], war: seven-years-war, theater: india, date: "1757-06-23", expect: france, url: "https://en.wikipedia.org/wiki/Gingee_Fort", from: "war-sy 구현 C" }
+- { name: "무르시다바드", at: [88.27, 24.18], war: seven-years-war, theater: india, date: "1757-06-23", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Plassey", from: "war-sy 구현 C", note: "벵골 나와브 땅 — 칠하지 않음" }
+- { name: "플라시", at: [88.25, 23.8], war: seven-years-war, theater: india, date: "1757-06-23", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Plassey", from: "war-sy 구현 C", note: "전투 자리 — 나와브 땅" }
+- { name: "아르코트", at: [79.3238, 12.9047], war: seven-years-war, theater: india, date: "1757-06-23", expect: none, url: "https://en.wikipedia.org/wiki/Carnatic_wars", from: "war-sy 구현 C" }
+- { name: "옹골", at: [80.049, 15.506], war: seven-years-war, theater: india, date: "1757-06-23", expect: none, url: "https://en.wikipedia.org/wiki/Northern_Circars", from: "war-sy 구현 C", note: "군들라캄마강 남쪽 — 카르나타카" }
+
+# india 1760-01-22
+- { name: "캘커타", at: [88.37, 22.5675], war: seven-years-war, theater: india, date: "1760-01-22", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Calcutta", from: "war-sy 구현 C" }
+- { name: "바루이푸르(24개 파르가나)", at: [88.4323, 22.3607], war: seven-years-war, theater: india, date: "1760-01-22", expect: britain, url: "https://en.wikipedia.org/wiki/24_Parganas", from: "war-sy 구현 C", note: "1757-12 회사 지주권" }
+- { name: "찬데르나고르", at: [88.38, 22.87], war: seven-years-war, theater: india, date: "1760-01-22", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_Chandannagar", from: "war-sy 구현 C" }
+- { name: "마드라스(세인트조지 요새)", at: [80.2869, 13.0797], war: seven-years-war, theater: india, date: "1760-01-22", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Madras", from: "war-sy 구현 C" }
+- { name: "마술리파트남", at: [81.1302, 16.1813], war: seven-years-war, theater: india, date: "1760-01-22", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Masulipatam", from: "war-sy 구현 C", note: "1759-04-07 영국" }
+- { name: "포트 세인트 데이비드", at: [79.7811, 11.7403], war: seven-years-war, theater: india, date: "1760-01-22", expect: france, url: "https://en.wikipedia.org/wiki/Fort_St._David", from: "war-sy 구현 C", note: "1758년 프랑스가 빼앗음, 1760년 영국이 되찾음" }
+- { name: "퐁디셰리", at: [79.829, 11.934], war: seven-years-war, theater: india, date: "1760-01-22", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Pondicherry_(1760)", from: "war-sy 구현 C" }
+- { name: "카리칼", at: [79.8319, 10.9327], war: seven-years-war, theater: india, date: "1760-01-22", expect: france, url: "https://en.wikipedia.org/wiki/Karaikal", from: "war-sy 구현 C" }
+- { name: "진지 요새", at: [79.3948, 12.2501], war: seven-years-war, theater: india, date: "1760-01-22", expect: france, url: "https://en.wikipedia.org/wiki/Gingee_Fort", from: "war-sy 구현 C" }
+- { name: "라자문드리", at: [81.7784, 17.0091], war: seven-years-war, theater: india, date: "1760-01-22", expect: none, url: "https://en.wikipedia.org/wiki/Northern_Circars", from: "war-sy 구현 C", note: "1759년 뒤 니잠 관할 — 칠하지 않음" }
+- { name: "무르시다바드", at: [88.27, 24.18], war: seven-years-war, theater: india, date: "1760-01-22", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Plassey", from: "war-sy 구현 C" }
+- { name: "와디와시", at: [79.62, 12.5], war: seven-years-war, theater: india, date: "1760-01-22", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Wandiwash", from: "war-sy 구현 C", note: "영국 요새(포위 속 버팀 표시) — 둘레 땅은 칠하지 않음" }
+- { name: "아르코트", at: [79.3238, 12.9047], war: seven-years-war, theater: india, date: "1760-01-22", expect: none, url: "https://en.wikipedia.org/wiki/Carnatic_wars", from: "war-sy 구현 C" }
+
+# india 1761-01-15
+- { name: "퐁디셰리", at: [79.829, 11.934], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Pondicherry_(1760)", from: "war-sy 구현 C", note: "이날 항복" }
+- { name: "카리칼", at: [79.8319, 10.9327], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Karaikal", from: "war-sy 구현 C", note: "1760-04-05 영국" }
+- { name: "포트 세인트 데이비드", at: [79.7811, 11.7403], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Fort_St._David", from: "war-sy 구현 C", note: "1760년 영국이 되찾음" }
+- { name: "마드라스(세인트조지 요새)", at: [80.2869, 13.0797], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Madras", from: "war-sy 구현 C" }
+- { name: "캘커타", at: [88.37, 22.5675], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Calcutta", from: "war-sy 구현 C" }
+- { name: "찬데르나고르", at: [88.38, 22.87], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Battle_of_Chandannagar", from: "war-sy 구현 C" }
+- { name: "마술리파트남", at: [81.1302, 16.1813], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Siege_of_Masulipatam", from: "war-sy 구현 C" }
+- { name: "진지 요새", at: [79.3948, 12.2501], war: seven-years-war, theater: india, date: "1761-01-15", expect: france, url: "https://en.wikipedia.org/wiki/Gingee_Fort", from: "war-sy 구현 C", note: "1761년 영국 — 이날은 아직 프랑스" }
+- { name: "와디와시", at: [79.62, 12.5], war: seven-years-war, theater: india, date: "1761-01-15", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Wandiwash", from: "war-sy 구현 C" }
+- { name: "부르드완", at: [87.8667, 23.2333], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Burdwan_Raj", from: "war-sy 반영 R2", note: "1760-09-27 미드나포르·치타공과 함께 회사에 넘어감" }
+- { name: "미드나포르", at: [87.319, 22.424], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Midnapore_district", from: "war-sy 반영 R2", note: "1760년 부르드완·치타공과 함께 넘어감" }
+- { name: "치타공", at: [91.8325, 22.335], war: seven-years-war, theater: india, date: "1761-01-15", expect: britain, url: "https://en.wikipedia.org/wiki/Burdwan_Raj", from: "war-sy 반영 R2", note: "1760-09-27 할양" }

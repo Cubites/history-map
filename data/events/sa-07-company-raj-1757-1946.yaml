@@ -27,6 +27,7 @@
     - { from: company-india, to: bengal-nawabs, note: "플라시 전투로 시라지 웃다울라를 무너뜨리고 미르 자파르를 나와브로 세움 (1757)" }
   tags: [war, politics]
   sources: ["P. J. Marshall, Bengal: The British Bridgehead: Eastern India 1740–1828 (Cambridge University Press, 1987)", "Sushil Chaudhury, From Prosperity to Decline: Eighteenth Century Bengal (Manohar, 1995)", "William Dalrymple, The Anarchy: The East India Company, Corporate Violence, and the Pillage of an Empire (Bloomsbury, 2019)"]
+  front: { war: seven-years-war, theater: india, date: 1757-06-23 }
   places: [{ name: 플라시 전투, at: [88.25, 23.78], year: 1757 }]
 
 - id: third-carnatic-war-1757
@@ -41,6 +42,7 @@
     - { from: company-india, to: french-india, note: "퐁디셰리를 점령해 프랑스 세력을 꺾음 (1761)" }
   tags: [war, politics, diplomacy]
   sources: ["P. J. Marshall, Bengal: The British Bridgehead: Eastern India 1740–1828 (Cambridge University Press, 1987)", "C. A. Bayly, Indian Society and the Making of the British Empire (Cambridge University Press, 1988)", "Thomas R. Metcalf·Barbara D. Metcalf, A Concise History of Modern India (Cambridge University Press, 2012)"]
+  front: { war: seven-years-war, theater: india, date: 1760-01-22 }
 
 - id: durrani-panipat-1757
   year: 1757

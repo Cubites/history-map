@@ -141,6 +141,7 @@
   subjects: [new-france-canada, virginia-colony, uk, france]
   tags: [war, politics]
   sources: ["Fred Anderson, Crucible of War: The Seven Years' War and the Fate of Empire in British North America, 1754–1766 (Alfred A. Knopf, 2000)", "Alan Taylor, American Colonies (Viking, 2001)", "W. J. Eccles, The French in North America, 1500–1783 (Michigan State University Press, 1998)"]
+  front: { war: seven-years-war, theater: north-america, date: 1754-07-04 }
   places: [{ name: 모논가헬라 전투, at: [-79.89, 40.39], year: 1755 }]
 
 - id: acadian-expulsion-1755
@@ -165,6 +166,7 @@
   subjects: [new-france-canada, uk, france]
   tags: [war, politics]
   sources: ["Fred Anderson, Crucible of War: The Seven Years' War and the Fate of Empire in British North America, 1754–1766 (Alfred A. Knopf, 2000)", "W. J. Eccles, The French in North America, 1500–1783 (Michigan State University Press, 1998)", "C. P. Stacey, Quebec, 1759: The Siege and the Battle (Macmillan, 1959)"]
+  front: { war: seven-years-war, theater: north-america, date: 1759-09-18 }
   places: [{ name: 아브라함 평원 전투, at: [-71.22, 46.80], year: 1759 }]
 
 - id: carlos-iii-1759
@@ -190,6 +192,7 @@
     - { from: france, to: spanish-louisiana, note: "1762년 퐁텐블로 비밀 조약으로 미시시피강 서쪽 루이지애나와 뉴올리언스를 넘김" }
   tags: [war, diplomacy]
   sources: ["Fred Anderson, Crucible of War: The Seven Years' War and the Fate of Empire in British North America, 1754–1766 (Alfred A. Knopf, 2000)", "Gilbert C. Din and John E. Harkins, The New Orleans Cabildo: Colonial Louisiana's First City Government, 1769–1803 (Louisiana State University Press, 1996)", "Allan J. Kuethe, Cuba, 1753–1815: Crown, Military, and Society (University of Tennessee Press, 1986)"]
+  front: { war: seven-years-war, theater: north-america, date: 1762-08-13 }
   places: [{ name: 아바나 포위전, at: [-82.35, 23.14], year: 1762 }]
 
 - id: paris-1763

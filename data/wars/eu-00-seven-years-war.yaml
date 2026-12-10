@@ -1,0 +1,312 @@
+# 7년 전쟁 (DESIGN.md §4.5). 2026-12-10 작업 war-sy
+# 전역 셋: europe(유럽 1756~1763 — 3차 슐레지엔 전쟁·포메른 전쟁·서부 독일의 영국·하노버 대 프랑스)·north-america(북아메리카·카리브 1754~1762 — 프렌치-인디언 전쟁)·
+#   india(인도 1756~1761 — 벵골과 3차 카르나타카 전쟁).
+# 진영 다섯: 프로이센과 동맹국(대표 프로이센, 하노버·브라운슈바이크·헤센-카셀 같은 프로이센 편 영방도 같은 색)·영국(유럽 밖의 영국 식민지·동인도 회사 땅도 같은 색)·
+#   프랑스와 동맹국(누벨프랑스·루이지애나·프랑스령 인도, 1762년부터 스페인)·오스트리아와 동맹국(합스부르크 군주국, 제국 전쟁을 선포한 신성 로마 제국 영방 묶음,
+#   1757-09~1762-05의 스웨덴)·러시아 제국(1757~1762-05, 나라색 그대로 — 전역 범위 밖의 평소 색과 이어짐).
+#   프랑스를 유럽에서도 오스트리아와 따로 둔 까닭은 북아메리카·인도에서 영국과 싸운 쪽과 같은 진영이어야 해서다.
+# 그리는 법(나폴레옹 전쟁 꼴): 장면마다 그 날짜에 싸우는 나라만 진영 색으로 칠한다(entities = 그 해 나라 영토). 중립국(네덜란드 공화국·덴마크-노르웨이·
+#   러시아군이 지나간 폴란드-리투아니아·오스만 제국)과 강화로 빠진 나라는 칠하지 않아 평소 영토로 보인다. 그 위에 군이 실제로 쥔 남의 땅과
+#   연 단위 영토(그해 말 모습)가 장면 날짜와 어긋나는 땅을 geojson(seven-years-war/<전역>/<날짜>-<진영>.geojson)으로 덮는다.
+#   점령 geojson은 생성기 scripts/wars/seven-years-war/gen.mjs가 만든다(npm run gen:wars). 경유점은 '그 날짜에 어느 도시·요새를 누가 쥐었나'를 이은 어림이고,
+#   지명 좌표는 위키백과 API, 점령·함락 날짜는 위키백과 전투·포위전·조약 문서로 확인했다(지도 그림을 따라 그리지 않음). 포위되어 버틴 요새는 holds 점.
+#   휩쓸고 떠난 땅(1757·1760년 베를린 습격, 원주민의 습격)은 칠하지 않고 화살표로 보인다.
+# 신성 로마 제국(영방 묶음 항목 하나 — 하노버·작센·헤센-카셀·브라운슈바이크가 따로 없음)은 제국 전쟁 선포(1757-01-17)부터 오스트리아 쪽으로 칠하되,
+#   프로이센 편 영방(하노버 선제후국·브라운슈바이크-볼펜뷔텔·샤움부르크-리페·헤센-카셀)과 프로이센군이 점령한 작센 선제후국(1756-09~1763)은
+#   생성기가 떼어 내 프로이센 쪽(프랑스군이 점령한 동안은 프랑스 쪽)으로 덮는다. 1756년 장면은 제국 선포 전이라 묶음을 칠하지 않고 작센 점령만 칠한다.
+# 원주민 연맹(이로쿼이 연맹 등)과 인도의 토후국(벵골·카르나타카 나와브, 하이데라바드 등)은 칠하지 않는다(편이 장면마다 갈림 — 전투 점·화살표·글로 보임).
+#   인도에서는 영국·프랑스 회사 땅만 칠하고, 도형이 없는 회사 땅은 생성기가 만든다.
+# 해전(라고스·키브롱만)과 이베리아(1762년 스페인의 포르투갈 침공), 영국의 프랑스 해안 습격은 그리지 않는다.
+# 날짜는 양력(그레고리력, 영국은 1752년에 채택). 러시아 쪽 사료의 율리우스력 날짜는 양력으로 바꿔 적는다.
+
+id: seven-years-war
+name: 7년 전쟁
+calendar: gregorian
+factions:
+  # 진영 색은 나라색(프로이센 #5f6f8f·프랑스 #6d7fb8·영국 #7a6fa8·스웨덴 #6f96c4)이 서로 가까워 따로 정했다.
+  # 진영 짝끼리, 이웃 나라색, 전선 빨강(#b0231b·#ff6b5e)과 ΔE76 25 이상(값은 결정 SY-18)
+  - { id: prussia, name: 프로이센과 동맹국, entity: prussia, color: "#384868" }
+  - { id: britain, name: 영국, entity: uk, color: "#683040" }
+  - { id: france, name: 프랑스와 동맹국, entity: france, color: "#2870e0" }
+  - { id: austria, name: 오스트리아와 동맹국, entity: habsburg-monarchy, color: "#f2e3a0" }
+  # 러시아 진영은 색을 따로 정하지 않고 러시아 제국의 나라색을 쓴다(전역 범위 밖의 평소 영토 색과 이어지게)
+  - { id: russia, name: 러시아 제국, entity: russia }
+# 참전국. 편을 바꾸거나 중간에 빠진 나라는 기간을 적는다
+participants:
+  - { entity: prussia, faction: prussia, from: 1756-08-29, to: 1763-02-15 }
+  - { entity: uk, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: massachusetts-bay, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: connecticut-colony, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: new-hampshire, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: province-of-new-york, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: province-of-new-jersey, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: province-of-pennsylvania, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: maryland-colony, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: virginia-colony, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: north-carolina, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: south-carolina, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: province-of-georgia, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: nova-scotia, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: newfoundland, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  # 카리브의 영국 식민지(자메이카·바하마)와 프랑스 식민지(생도맹그)도 북아메리카 전역에서 칠한다(결정 SY-25)
+  - { entity: jamaica, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: bahamas, faction: britain, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: habsburg-monarchy, faction: austria, from: 1756-08-29, to: 1763-02-15 }
+  - { entity: holy-roman-empire, faction: austria, from: 1757-01-17, to: 1763-02-15 }
+  - { entity: france, faction: france, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: new-france-canada, faction: france, from: 1754-05-28, to: 1760-09-08 }
+  - { entity: french-louisiana, faction: france, from: 1754-05-28, to: 1763-02-10 }
+  - { entity: ile-royale, faction: france, from: 1754-05-28, to: 1758-07-26 }
+  - { entity: saint-domingue, faction: france, from: 1754-05-28, to: 1763-02-10 }
+  # 프랑스령 인도는 영국의 대프랑스 선전 포고(1756-05-17)부터 퐁디셰리 항복까지
+  - { entity: french-india, faction: france, from: 1756-05-17, to: 1761-01-15 }
+  # 러시아군은 1757년 6월 메멜 포위로 싸움을 시작했다. 상트페테르부르크 조약(1762-05-05)으로 강화
+  - { entity: russia, faction: russia, from: 1757-06-00, to: 1762-05-05 }
+  - { entity: sweden-kingdom, faction: austria, from: 1757-09-13, to: 1762-05-22 }
+  # 스페인은 영국의 선전 포고(1762-01-04)로 프랑스 편에 들었다
+  - { entity: spain, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  - { entity: cuba-captaincy-general, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  - { entity: spanish-florida, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  # 북미 상자 안의 다른 스페인 식민지도 같은 날부터(검토 R1 — 싸우는 나라의 식민지는 칠함, 결정 SY-25)
+  - { entity: santo-domingo-captaincy, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  - { entity: yucatan-captaincy, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  - { entity: guatemala-captaincy, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  - { entity: new-spain-viceroyalty, faction: france, from: 1762-01-04, to: 1763-02-10 }
+  # 포르투갈은 스페인군이 국경을 넘은 날(1762-05-05)부터
+  - { entity: portugal, faction: britain, from: 1762-05-05, to: 1763-02-10 }
+sources:
+  - "「후베르투스부르크 조약」(1763)·「파리 조약」(1763)·「상트페테르부르크 조약」(1762)·「함부르크 조약」(1762)"
+  - "토머스 칼라일, 『History of Friedrich II of Prussia』"
+  - "J. W. 폰 아르헨홀츠, 『Geschichte des siebenjährigen Krieges』"
+  - "프랜시스 파크먼, 『Montcalm and Wolfe』"
+  - "줄리언 코벳, 『England in the Seven Years' War』"
+  - "로버트 옴, 『A History of the Military Transactions of the British Nation in Indostan』"
+  - "G. B. 맬리슨, 『History of the French in India』"
+  - "위키백과 「Seven Years' War」·「Third Silesian War」·「Pomeranian War」·「French and Indian War」·「Third Carnatic War」"
+  - "위키백과 각 전투·포위전 문서"
+  - "위키데이터 좌표"
+
+theaters:
+  - id: europe
+    name: 유럽 (1756~1763)
+    # 평소 지도의 전쟁 표시 위치 (작센·슐레지엔 사이)
+    marker: [14.5, 51.2]
+    # 라인강 하류(베젤)·민덴에서 동프로이센(메멜)까지, 보헤미아·모라비아를 넣음. 이베리아·영국 해협은 넣지 않음
+    bounds: [[3.0, 45.5], [25.0, 56.0]]
+    battles:
+      - { name: 로보지츠 전투, at: [14.0333, 50.5128], date: 1756-10-01, summary: "엘베강 가 로보지츠에서 프리드리히 2세와 브라운의 오스트리아군이 맞붙은, 이 전쟁의 첫 육상 회전입니다. 오스트리아군이 물러섰으나 피르나의 작센군을 구할 다른 길을 찾았고, 프로이센군도 보헤미아 깊숙이 들어가지 못한 채 피르나가 항복한 뒤 작센으로 돌아갔습니다." }
+      - { name: 프라하 전투, at: [14.55, 50.0833], date: 1757-05-06, winner: prussia, summary: "6주 동안의 프라하 포위가 이 싸움에서 비롯되었습니다. 프로이센군이 동쪽 슈테르보홀리 들판에서 오스트리아군을 성안으로 몰아넣었으나, 슈베린 원수가 전사하는 등 1만 4천 명 넘게 잃었습니다." }
+      - { name: 콜린 전투, at: [15.1219, 50.0289], date: 1757-06-18, winner: austria, summary: "프리드리히 2세가 처음으로 회전에서 진 싸움입니다. 콜린 서쪽 고지에 자리 잡은 다운의 오스트리아군이 프로이센군의 공격을 차례로 막아 냈고, 프로이센은 프라하 포위를 풀고 보헤미아를 떠났습니다." }
+      - { name: 그로스예거스도르프 전투, at: [21.48, 54.62], date: 1757-08-30, winner: russia, summary: "쾨니히스베르크가 러시아군에 문을 연 것은 이 싸움에서 다섯 달 가까이 지난 1758년 1월이었습니다. 이날 수가 적은 레발트의 프로이센군을 꺾은 아프락신은 그 사이 군을 되돌린 책임으로 사령관 자리에서 밀려났고, 도시에 들어간 것은 후임 페르모르의 군이었습니다." }
+      - { name: 로스바흐 전투, at: [11.8944, 51.2694], date: 1757-11-05, winner: prussia, summary: "작센 땅 로스바흐에서 프리드리히 2세가 자기 군의 두 배 가까운 수비즈의 프랑스군과 제국군을 기병 돌격과 포격으로 흩어 놓았습니다. 프로이센군의 손실은 몇백 명에 그쳤고, 이 뒤로 프랑스군은 프로이센 본토 쪽으로 다시 오지 않고 하노버 전선에 머물렀습니다." }
+      - { name: 로이텐 전투, at: [16.7525, 51.1522], date: 1757-12-05, winner: prussia, summary: "로스바흐에서 13일 동안 행군해 온 프리드리히 2세가 브레슬라우 서쪽에서 훨씬 많은 로트링겐 공 카를과 다운의 오스트리아군을 무너뜨렸습니다. 12월 19~20일 브레슬라우 수비대가 항복하면서 가을에 빼앗겼던 슐레지엔 대부분이 다시 프로이센 손에 들어왔습니다." }
+      - { name: 초른도르프 전투, at: [14.6544, 52.6719], date: 1758-08-25, summary: "퀴스트린을 포위하던 페르모르의 러시아군과 프리드리히 2세가 오데르강 동쪽 초른도르프에서 하루 종일 싸웠습니다. 양쪽 모두 큰 피해를 입고 저마다 이겼다고 했으나, 러시아군은 며칠 뒤 그 자리를 떠났습니다." }
+      - { name: 호흐키르히 전투, at: [14.57, 51.1486], date: 1758-10-14, winner: austria, summary: "다운의 오스트리아군이 바우첸 동쪽에 머물던 프로이센 진지를 새벽 어둠 속에 덮쳐 프리드리히 2세를 물러나게 했습니다. 다운이 끝까지 뒤쫓지 않아, 프로이센군은 그해 가을 작센과 슐레지엔의 요새를 지켜 냈습니다." }
+      - { name: 민덴 전투, at: [8.8909, 52.3278], date: 1759-08-01, winner: prussia, summary: "영국·하노버·헤센 등으로 이루어진 브라운슈바이크 공 페르디난트의 동맹군이 베저강 가 민덴 앞에서 콩타드의 프랑스·작센군을 꺾었습니다. 7천 명 안팎을 잃은 프랑스군은 남쪽 카셀로 물러났고, 그해 다시 하노버로 들어오지 못했습니다." }
+      - { name: 쿠너스도르프 전투, at: [14.6333, 52.35], date: 1759-08-12, winner: russia, summary: "5만 명 남짓을 이끌고 나선 프리드리히 2세의 곁에 싸움이 끝난 밤 남은 병사는 3천 명 안팎이었습니다. 프랑크푸르트(오데르) 동쪽 언덕을 지킨 살티코프의 러시아군과 라우돈의 오스트리아군이 이긴 뒤에도 더 밀고 들어오지 않아, 흩어졌던 프로이센 병사들은 며칠 사이 다시 모여들었습니다." }
+      - { name: 리그니츠 전투, at: [16.1881, 51.225], date: 1760-08-15, winner: prussia, summary: "슐레지엔의 리그니츠 둘레에서 프로이센군을 에워싸려던 오스트리아군의 계획이 어긋나, 먼저 다가온 라우돈의 군단만 홀로 싸우다 물러났습니다. 가까이 있던 다운의 본군은 이 소식을 듣고 싸움에 끼어들지 않았습니다." }
+      - { name: 토르가우 전투, at: [12.925, 51.575], date: 1760-11-03, winner: prussia, summary: "엘베강 가 토르가우 서쪽 쥐프티츠 고지에 진을 친 다운의 오스트리아군을 프리드리히 2세와 치텐이 두 방향에서 쳐서 밤늦게 몰아냈습니다. 이긴 쪽의 피해가 더 컸으나, 이 싸움으로 프로이센은 드레스덴 둘레를 뺀 작센 대부분을 지켰습니다." }
+      - { name: 프라이베르크 전투, at: [13.3428, 50.9119], date: 1762-10-29, winner: prussia, summary: "하인리히 왕자의 프로이센군이 프라이베르크 앞에서 오스트리아·제국군을 물리친, 이 전쟁의 마지막 큰 회전입니다. 이 싸움 뒤 작센에서 밀린 오스트리아는 강화 협상으로 돌아섰습니다." }
+    snapshots:
+      - date: 1756-10-16
+        title: 피르나의 작센군 항복
+        summary: 작센 선제후국 전체가 프로이센 쪽 색으로 바뀌었습니다. 프리드리히 2세는 8월 29일 작센 국경을 넘어 9월 9일 드레스덴에 들어갔고, 엘베강 위쪽 피르나 진지에 갇힌 작센군 약 1만 8천은 10월 1일 로보지츠에서 오스트리아군이 길을 뚫지 못하자 10월 중순 항복했습니다. 프랑스와 영국은 5월부터 전쟁 중이었으나 아직 이 싸움터에 군을 보내지 않았습니다.
+        areas:
+          - { faction: austria, entities: [habsburg-monarchy] }
+          - { faction: prussia, entities: [prussia] }
+          - { faction: france, entities: [france] }
+          - { faction: britain, entities: [uk] }
+          - { faction: prussia, geojson: seven-years-war/europe/1756-10-16-prussia.geojson }
+        arrows:
+          - { faction: prussia, path: [[11.64, 52.13], [12.38, 51.34], [13.48, 51.17], [13.74, 51.05]], label: 프리드리히 2세의 본군 (마그데부르크에서) }
+          - { faction: prussia, path: [[13.94, 50.96], [13.95, 50.72], [14.03, 50.51]], label: 로보지츠로 나간 프로이센군 }
+          - { faction: austria, path: [[14.4, 50.3], [14.13, 50.48], [14.03, 50.51]], label: 브라운의 오스트리아군 }
+          - { faction: austria, path: [[14.05, 50.53], [14.3, 50.75], [14.12, 50.93]], label: 피르나를 구하러 간 오스트리아 별동대 }
+
+      - date: 1757-12-05
+        title: 로스바흐와 로이텐
+        summary: 프로이센이 사방에서 밀려든 적에 둘러싸인 모습입니다. 서쪽에서는 7월 하스텐베크에서 이긴 프랑스군이 9월 클로스터체벤 협정 뒤 하노버·브라운슈바이크·헤센-카셀을 차지했고, 동프로이센에 들어왔던 러시아군은 8월 그로스예거스도르프에서 이기고도 메멜만 남긴 채 물러났으며, 스웨덴군은 포메른으로 내려왔습니다. 슐레지엔에서는 오스트리아군이 11월 슈바이드니츠와 브레슬라우를 얻었으나, 11월 5일 로스바흐에서 프랑스·제국군을 흩은 프리드리히 2세가 이날 로이텐에서 오스트리아 본군을 무너뜨렸습니다.
+        areas:
+          - { faction: austria, entities: [habsburg-monarchy, holy-roman-empire, sweden-kingdom] }
+          - { faction: prussia, entities: [prussia] }
+          - { faction: france, entities: [france] }
+          - { faction: britain, entities: [uk] }
+          - { faction: russia, entities: [russia] }
+          - { faction: prussia, geojson: seven-years-war/europe/1757-12-05-prussia.geojson }
+          - { faction: austria, geojson: seven-years-war/europe/1757-12-05-austria.geojson }
+          - { faction: france, geojson: seven-years-war/europe/1757-12-05-france.geojson }
+          - { faction: russia, geojson: seven-years-war/europe/1757-12-05-russia.geojson }
+        arrows:
+          - { faction: prussia, path: [[11.89, 51.27], [12.38, 51.34], [14.42, 51.18], [15.57, 51.27], [16.37, 51.27], [16.75, 51.15]], label: 프리드리히 2세 (로스바흐에서 슐레지엔으로) }
+          - { faction: austria, path: [[17.03, 51.11], [16.8, 51.15]], label: 로트링겐 공 카를과 다운의 오스트리아군 }
+          - { faction: austria, path: [[14.99, 51.15], [14.33, 51.76], [13.4, 52.52]], label: 하디크의 베를린 습격 (10월) }
+          - { faction: france, path: [[6.62, 51.66], [8.92, 52.29], [9.43, 52.08], [9.72, 52.37], [9.48, 53.6]], label: 프랑스군 (하스텐베크에서 이기고 슈타데까지) }
+          - { faction: russia, path: [[21.48, 54.62], [21.89, 55.08], [22.6, 55.6]], label: 아프락신의 러시아군 (물러남) }
+
+      - date: 1759-08-12
+        title: 쿠너스도르프의 패배
+        summary: 동프로이센 전체가 러시아 쪽 색으로 칠해져 있습니다. 1758년 1월 22일 쾨니히스베르크에 들어간 러시아군은 이듬해 여름 오데르강까지 나아갔고, 이날 쿠너스도르프에서 라우돈의 오스트리아 군단과 함께 프리드리히 2세의 군을 무너뜨렸습니다. 서쪽에서는 8월 1일 민덴에서 페르디난트 공의 동맹군이 이겨 하노버를 지켰고, 프랑스군은 헤센-카셀로 물러났습니다. 작센에는 제국군이 들어와 이날 라이프치히를 얻었으나, 드레스덴은 아직 프로이센 수비대가 지키고 있습니다(9월 4일 항복).
+        areas:
+          - { faction: austria, entities: [habsburg-monarchy, holy-roman-empire, sweden-kingdom] }
+          - { faction: prussia, entities: [prussia] }
+          - { faction: france, entities: [france] }
+          - { faction: britain, entities: [uk] }
+          - { faction: russia, entities: [russia] }
+          - { faction: prussia, geojson: seven-years-war/europe/1759-08-12-prussia.geojson }
+          - { faction: austria, geojson: seven-years-war/europe/1759-08-12-austria.geojson }
+          - { faction: france, geojson: seven-years-war/europe/1759-08-12-france.geojson }
+          - { faction: russia, geojson: seven-years-war/europe/1759-08-12-russia.geojson }
+        arrows:
+          - { faction: russia, path: [[16.93, 52.41], [15.63, 52.08], [14.85, 52.25], [14.63, 52.35]], label: 살티코프의 러시아군 (7월 팔치히 승리 뒤) }
+          - { faction: austria, path: [[15.0, 51.15], [14.73, 51.95], [14.6, 52.3]], label: 라우돈의 오스트리아 군단 }
+          - { faction: prussia, path: [[14.95, 51.75], [14.6, 52.55], [14.63, 52.38]], label: 프리드리히 2세의 군 (오데르강을 건너) }
+          - { faction: prussia, path: [[8.89, 52.33], [9.36, 52.1], [9.5, 51.45]], label: 페르디난트 공의 동맹군 (민덴 승리 뒤 추격) }
+          - { faction: austria, path: [[11.03, 50.6], [11.82, 51.15], [12.38, 51.34]], label: 제국군 (작센으로) }
+
+      - date: 1762-01-05
+        title: 옐리자베타 여제의 죽음
+        summary: 연합국이 프로이센 땅을 가장 넓게 쥐었을 때입니다. 러시아는 동프로이센에 더해 1761년 12월 16일 콜베르크를 얻고 포메른 동부에서 겨울을 났으며, 오스트리아는 글라츠(1760년 7월)와 슈바이드니츠(1761년 10월)를 차지한 데다 드레스덴도 1759년부터 쥐고 있었고, 프랑스군은 헤센-카셀과 괴팅겐에 머물렀습니다. 이날 러시아의 옐리자베타 여제가 죽고 프리드리히 2세를 우러르던 표트르 3세가 뒤를 이으면서, 5월에 러시아와 스웨덴이 잇따라 강화해 전쟁에서 빠졌습니다.
+        areas:
+          - { faction: austria, entities: [habsburg-monarchy, holy-roman-empire, sweden-kingdom] }
+          - { faction: prussia, entities: [prussia] }
+          - { faction: france, entities: [france, spain] }
+          - { faction: britain, entities: [uk] }
+          - { faction: russia, entities: [russia] }
+          - { faction: prussia, geojson: seven-years-war/europe/1762-01-05-prussia.geojson }
+          - { faction: austria, geojson: seven-years-war/europe/1762-01-05-austria.geojson }
+          - { faction: france, geojson: seven-years-war/europe/1762-01-05-france.geojson }
+          - { faction: russia, geojson: seven-years-war/europe/1762-01-05-russia.geojson }
+        arrows:
+          - { faction: russia, path: [[16.18, 54.19], [15.85, 54.15], [15.58, 54.18]], label: 루미얀체프의 러시아군 (콜베르크 포위) }
+          - { faction: austria, path: [[16.66, 50.44], [16.55, 50.65], [16.48, 50.85]], label: 라우돈의 슈바이드니츠 기습 (1761년 10월) }
+          - { faction: prussia, path: [[17.06, 50.78], [17.03, 51.11]], label: 프리드리히 2세 (브레슬라우에서 겨울을 남) }
+          - { faction: france, path: [[8.77, 50.81], [9.5, 51.32], [9.94, 51.53]], label: 브로이의 프랑스군 }
+
+      - date: 1763-02-15
+        title: 후베르투스부르크 조약
+        summary: 지도가 전쟁 앞 국경으로 돌아갔습니다. 이날 프로이센·오스트리아·작센이 후베르투스부르크 성에서 맺은 조약으로 오스트리아와 작센은 슐레지엔을 되찾으려던 뜻을 접었고, 몇 주 안에 프로이센군은 작센에서, 오스트리아군은 글라츠에서 물러났습니다. 닷새 앞서 영국·프랑스·스페인은 「파리 조약」을 맺었습니다.
+        areas:
+          - { faction: austria, entities: [habsburg-monarchy] }
+          - { faction: prussia, entities: [prussia] }
+        arrows:
+          - { faction: prussia, path: [[13.74, 51.05], [13.0, 51.56], [12.65, 51.87]], label: 작센에서 물러나는 프로이센군 }
+          - { faction: austria, path: [[16.66, 50.44], [16.16, 50.42]], label: 글라츠에서 물러나는 오스트리아군 }
+
+  - id: north-america
+    name: 북아메리카·카리브 (1754~1762)
+    # 화면 권역 필터: 아메리카 식민지 시대 파일과 같은 권역 (결정 SY-17 — 북아메리카로 가는 키가 없어 라틴아메리카 필터에 뜸)
+    region: americas-colonial
+    marker: [-76.0, 42.5]
+    # 오하이오강 상류·오대호·세인트로렌스강·케이프브레턴섬에서 쿠바·소앤틸리스 제도까지
+    bounds: [[-96.0, 13.0], [-52.0, 50.5]]
+    battles:
+      - { name: 네세서티 요새 전투, at: [-79.5872, 39.8142], date: 1754-07-03, winner: france, summary: "그레이트메도스에 급히 세운 울타리 요새에서 22세의 조지 워싱턴이 버지니아 민병대를 이끌고 하루를 버티다 항복했습니다. 프랑스군이 무기를 지닌 채 떠나도록 허락하면서 오하이오강 상류에는 영국 쪽 거점이 하나도 남지 않았습니다." }
+      - { name: 모논가헬라 전투, at: [-79.8686, 40.4036], date: 1755-07-09, winner: france, summary: "수가 더 적은 프랑스군과 원주민 전사들이 숲에 흩어져 쏘아 대는 동안 줄지어 선 영국 정규군이 오도 가도 못한 채 무너졌고, 사령관 브래독은 물러나는 길에 숨졌습니다. 영국의 첫 오하이오 원정은 이렇게 뒤켄 요새에 닿지도 못하고 끝났습니다." }
+      - { name: 오스위고 요새 전투, at: [-76.5142, 43.4617], date: 1756-08-14, winner: france, summary: "북아메리카에 갓 부임한 몽칼름이 처음 거둔 큰 승리로, 온타리오호 남쪽 기슭의 영국 요새들이 며칠 만에 무너졌습니다. 프랑스군은 1,700명가량의 포로와 대포 120여 문을 거두고 요새를 허문 채 떠났고, 1758년 8월 영국군이 호수를 건너 프롱트나크 요새를 칠 때까지 이 호수에서는 프랑스가 앞섰습니다." }
+      - { name: 윌리엄헨리 요새 포위전, at: [-73.7111, 43.4203], date: 1757-08-09, winner: france, summary: "항복한 수비대가 에드워드 요새로 떠나던 길에 프랑스 편 원주민 전사들이 약속을 어기고 행렬을 덮쳐, 많은 사람이 죽거나 사로잡혔습니다. 2천 명 가까운 원주민 전사를 거느린 몽칼름의 군은 3일부터 조지호 남쪽 끝의 이 요새를 에워싸 이날 먼로의 항복을 받았고, 요새를 허문 뒤 북쪽으로 돌아갔습니다." }
+      - { name: 카리용 전투, at: [-73.3875, 43.8417], date: 1758-07-08, winner: france, summary: "방벽 뒤의 프랑스군은 4백 명 안팎을 잃었으나, 그 앞 비탈에서 쓰러진 영국군은 2천 명이 넘었습니다. 네 배쯤 되는 군을 이끈 애버크롬비가 포병이 닿기도 전에 몽칼름의 통나무 방벽을 보병으로만 거듭 들이친 탓으로, 카리용 요새는 이듬해 여름 프랑스군이 스스로 비울 때까지 그대로 남았습니다." }
+      - { name: 루이스버그 포위전, at: [-59.9703, 45.9214], date: 1758-07-26, winner: britain, summary: "케이프브레턴섬의 요새 도시가 영국 육군과 함대에 7주 가까이 에워싸인 끝에 항복했습니다. 바다로 오던 프랑스의 구원군은 봉쇄에 막혔고, 세인트로렌스강 어귀의 관문이 열리면서 이듬해 영국 함대가 퀘벡까지 거슬러 오를 수 있었습니다." }
+      - { name: 아브라함 평원 전투, at: [-71.2208, 46.7997], date: 1759-09-13, winner: britain, summary: "석 달 동안 퀘벡을 에워싸고도 성벽을 넘지 못하던 울프의 영국군이 밤사이 도시 서쪽 벼랑 위에 진을 치자, 몽칼름이 성 밖으로 나와 맞서다 짧은 싸움 끝에 무너졌습니다. 두 사령관 모두 이 싸움의 상처로 죽었고, 닷새 뒤 퀘벡이 항복했습니다." }
+      - { name: 아바나 포위전, at: [-82.3747, 23.0964], date: 1762-08-13, winner: britain, summary: "6월 초 상륙한 영국군이 모로성을 내려다보는 언덕에 포대를 놓고 7월 30일 성을 떨어뜨린 뒤, 이날 아바나와 항구에 갇힌 스페인 함대의 항복을 받았습니다. 우기와 함께 번진 병으로 영국군도 수천 명을 잃었고, 도시는 강화 뒤 스페인에 돌아갔습니다." }
+    snapshots:
+      - date: 1754-07-04
+        title: 네세서티 요새 항복
+        summary: 펜실베이니아 서부의 오하이오강 상류가 프랑스 쪽 색으로 덮여 있습니다. 프랑스는 1753년 이리호 남쪽에 프레스크일·르뵈프 요새를 세운 데 이어 4월 강이 만나는 오하이오 분기점에서 영국 쪽이 짓던 요새를 빼앗아 뒤켄 요새를 쌓았습니다. 5월 28일 주몽빌을 죽인 충돌로 싸움이 시작되었고, 7월 3일 네세서티 요새에서 항복한 워싱턴의 민병대는 이날 산맥 동쪽으로 돌아갔습니다. 샹플랭호 남쪽의 생프레데리크 요새(크라운포인트)도 1730년대부터 프랑스가 쥐고 있었습니다.
+        areas:
+          - { faction: britain, entities: [massachusetts-bay, connecticut-colony, new-hampshire, province-of-new-york, province-of-new-jersey, province-of-pennsylvania, maryland-colony, virginia-colony, north-carolina, south-carolina, province-of-georgia, nova-scotia, newfoundland, jamaica, bahamas] }
+          - { faction: france, entities: [new-france-canada, french-louisiana, ile-royale, saint-domingue] }
+          - { faction: france, geojson: seven-years-war/north-america/1754-07-04-france.geojson }
+        arrows:
+          - { faction: france, path: [[-80.09, 42.13], [-79.98, 41.94], [-79.83, 41.4], [-80.01, 40.44]], label: 프랑스군 (4월 이리호에서 오하이오 분기점으로) }
+          - { faction: france, path: [[-80.01, 40.44], [-79.89, 40.02], [-79.59, 39.81]], label: 프랑스군과 원주민 전사 (6월 말 네세서티 요새로) }
+          - { faction: britain, path: [[-78.77, 39.65], [-79.2, 39.76], [-79.55, 39.8]], label: 워싱턴의 버지니아 민병대 (윌스크리크에서) }
+
+      - date: 1757-08-09
+        title: 윌리엄헨리 요새 항복
+        summary: 프랑스 쪽 색이 가장 남쪽까지 내려온 때입니다. 1755년 브래독 원정이 모논가헬라에서 무너진 뒤 앨러게니 산줄기 서쪽은 프랑스와 그 편 원주민이 쥐었고, 1756년 8월 몽칼름은 온타리오호 기슭의 오스위고 요새를 빼앗아 허물었습니다. 이날에는 조지호 남쪽 끝의 윌리엄헨리 요새가 항복해, 샹플랭호에서 허드슨강 상류로 내려가는 길목이 에드워드 요새 앞까지 프랑스 손에 들어왔습니다. 루이스버그와 케이프브레턴섬도 아직 프랑스 땅입니다.
+        areas:
+          - { faction: britain, entities: [massachusetts-bay, connecticut-colony, new-hampshire, province-of-new-york, province-of-new-jersey, province-of-pennsylvania, maryland-colony, virginia-colony, north-carolina, south-carolina, province-of-georgia, nova-scotia, newfoundland, jamaica, bahamas] }
+          - { faction: france, entities: [new-france-canada, french-louisiana, ile-royale, saint-domingue] }
+          - { faction: france, geojson: seven-years-war/north-america/1757-08-09-france.geojson }
+        arrows:
+          - { faction: france, path: [[-73.39, 43.84], [-73.55, 43.62], [-73.71, 43.42]], label: 몽칼름의 프랑스군 (카리용에서 조지호를 따라) }
+          - { faction: france, path: [[-76.48, 44.23], [-76.6, 43.85], [-76.51, 43.46]], label: 몽칼름의 오스위고 공격 (1756년 8월) }
+          - { faction: france, path: [[-79.52, 40.82], [-78.6, 40.55], [-77.7, 40.45]], label: 프랑스 편 원주민의 펜실베이니아 변경 습격 }
+
+      - date: 1759-09-18
+        title: 퀘벡 항복
+        summary: 누벨프랑스의 남쪽 가장자리가 걷혀 나간 모습입니다. 1758년 영국은 7월 루이스버그를 얻고 8월 프롱트나크 요새를 무너뜨렸으며, 11월 프랑스군이 뒤켄 요새를 불태우고 떠나 오하이오강 상류가 영국 손에 들어왔습니다. 1759년 7월 하순에는 나이아가라 요새가 항복하고 샹플랭호의 카리용·생프레데리크 요새도 비워졌습니다. 9월 13일 아브라함 평원에서 진 프랑스군이 물러난 뒤 이날 퀘벡이 항복했고, 몬트리올과 오대호 서쪽 요새는 아직 프랑스 쪽입니다. 카리브해에서는 5월 과들루프가 영국에 항복했습니다.
+        areas:
+          - { faction: britain, entities: [massachusetts-bay, connecticut-colony, new-hampshire, province-of-new-york, province-of-new-jersey, province-of-pennsylvania, maryland-colony, virginia-colony, north-carolina, south-carolina, province-of-georgia, nova-scotia, newfoundland, jamaica, bahamas] }
+          - { faction: france, entities: [new-france-canada, french-louisiana, saint-domingue] }
+          - { faction: britain, geojson: seven-years-war/north-america/1759-09-18-britain.geojson }
+        arrows:
+          - { faction: britain, path: [[-59.98, 45.89], [-60.0, 47.3], [-63.5, 48.8], [-66.5, 49.4], [-69.0, 48.4], [-70.95, 46.94], [-71.21, 46.81]], label: 울프의 영국군 (6월 루이스버그에서 세인트로렌스강으로) }
+          - { faction: britain, path: [[-73.58, 43.27], [-73.55, 43.62], [-73.39, 43.84], [-73.43, 44.03]], label: 애머스트의 영국군 (7월 샹플랭호로) }
+          - { faction: britain, path: [[-73.94, 42.81], [-75.46, 43.21], [-76.51, 43.46], [-78.0, 43.4], [-79.06, 43.26]], label: 영국군과 이로쿼이 전사 (오스위고를 거쳐 나이아가라로) }
+          - { faction: britain, path: [[-78.5, 40.02], [-79.24, 40.24], [-80.01, 40.44]], label: 포브스의 영국군 (1758년 11월 뒤켄 요새로) }
+
+      - date: 1762-08-13
+        title: 아바나 항복
+        summary: 누벨프랑스 캐나다 전체가 영국 쪽 색으로 바뀌었고, 쿠바·플로리다와 멕시코·중앙아메리카·산토도밍고의 스페인 땅은 프랑스 편으로 전쟁에 든 스페인의 땅으로 칠해져 있습니다. 1760년 9월 8일 몬트리올이 세 방향에서 다가온 영국군에 항복하면서 캐나다가 영국 손에 넘어갔습니다. 1762년 1월 스페인이 프랑스 편에 서자 영국은 2월 마르티니크를 얻은 데 이어 6월부터 아바나를 에워싸 이날 항복을 받았습니다. 뉴펀들랜드의 세인트존스는 6월 27일 기습해 온 프랑스 원정대가 쥐고 있다가 9월 영국군이 되찾았습니다. 미시시피강 서쪽의 루이지애나는 아직 프랑스 땅입니다.
+        areas:
+          - { faction: britain, entities: [massachusetts-bay, connecticut-colony, new-hampshire, province-of-new-york, province-of-new-jersey, province-of-pennsylvania, maryland-colony, virginia-colony, north-carolina, south-carolina, province-of-georgia, nova-scotia, newfoundland, jamaica, bahamas] }
+          - { faction: france, entities: [french-louisiana, saint-domingue, cuba-captaincy-general, spanish-florida, santo-domingo-captaincy, yucatan-captaincy, guatemala-captaincy, new-spain-viceroyalty] }
+          - { faction: britain, geojson: seven-years-war/north-america/1762-08-13-britain.geojson }
+          - { faction: france, geojson: seven-years-war/north-america/1762-08-13-france.geojson }
+        arrows:
+          - { faction: britain, path: [[-76.51, 43.46], [-75.44, 44.74], [-74.5, 45.1], [-73.55, 45.51]], label: 애머스트의 영국군 (1760년 몬트리올로) }
+          - { faction: britain, path: [[-59.55, 13.1], [-60.6, 14.2], [-61.07, 14.6]], label: 영국군의 마르티니크 원정 (1~2월) }
+          - { faction: britain, path: [[-72.5, 20.3], [-77.5, 22.5], [-80.5, 23.3], [-82.36, 23.15]], label: 포콕과 앨버말의 원정대 (6월 6일 아바나 앞바다에) }
+          - { faction: france, path: [[-48.5, 47.0], [-51.0, 47.3], [-52.71, 47.56]], label: 프랑스 원정대 (6월 27일 세인트존스를 빼앗음) }
+
+  - id: india
+    name: 인도 (1756~1761)
+    # 화면 권역 필터: 남아시아 식민지 시대 파일과 같은 권역
+    region: south-asia-colonial
+    marker: [83.0, 17.0]
+    # 벵골(캘커타·플라시)에서 코로만델 해안(마드라스·퐁디셰리)까지, 북부 시르카르 포함
+    bounds: [[76.0, 8.0], [92.5, 25.5]]
+    battles:
+      - { name: 플라시 전투, at: [88.25, 23.8], date: 1757-06-23, winner: britain, summary: "무르시다바드로 올라가던 클라이브의 회사군 약 3천 명이 후글리강 가에서 몇 배나 많은 벵골 나와브 시라지 웃다울라의 군과 마주쳤습니다. 미리 클라이브와 손잡은 총사령관 미르 자파르가 자기 군을 움직이지 않으면서 나와브군은 흩어졌고, 회사는 그를 새 나와브로 세워 벵골의 주인을 정하는 세력이 되었습니다." }
+      - { name: 마드라스 포위전, at: [80.2869, 13.0797], date: 1759-02-16, winner: britain, summary: "랠리가 이끈 프랑스군이 두 달 가까이 세인트조지 요새에 포를 쏘았으나 성벽을 넘지 못했고, 2월 16일 병력을 실은 영국 배들이 앞바다에 나타나자 포위를 풀고 남쪽으로 물러났습니다. 돈과 보급이 바닥난 프랑스군은 이 실패 뒤로 다시 크게 밀고 나가지 못했습니다." }
+      - { name: 와디와시 전투, at: [79.62, 12.5], date: 1760-01-22, winner: britain, summary: "프랑스군이 되찾으려고 에워싼 와디와시 요새를 구하러 온 에어 쿠트의 영국군이 요새 앞 들판에서 랠리의 군을 무너뜨렸습니다. 바다와 본국의 뒷받침을 잃은 프랑스군은 이 싸움 뒤 카르나타카의 요새들을 하나씩 내주고 퐁디셰리로 몰렸습니다." }
+      - { name: 퐁디셰리 포위전, at: [79.829, 11.934], date: 1761-01-15, winner: britain, summary: "인도에서 프랑스 동인도 회사가 영국과 겨룰 힘은 이 항복으로 끝났습니다. 넉 달 남짓 포위를 견딘 퐁디셰리를 넘겨준 랠리는 뒷날 이 패배의 책임을 지고 1766년 파리에서 처형되었고, 영국군이 성벽을 허문 도시는 「파리 조약」에 따라 프랑스에 돌아갔습니다." }
+    snapshots:
+      - date: 1757-06-23
+        title: 플라시 전투
+        summary: 영국 동인도 회사의 땅은 캘커타·찬데르나고르·마드라스·포트 세인트 데이비드 둘레의 작은 점들뿐이고, 프랑스 쪽은 퐁디셰리와 함께 부시가 하이데라바드 니잠에게서 받은 북부 시르카르의 긴 해안 띠를 쥐고 있습니다. 1756년 6월 벵골 나와브에게 빼앗긴 캘커타를 마드라스에서 온 클라이브와 왓슨이 1월 2일 되찾았고, 3월 23일에는 프랑스 상관 찬데르나고르까지 차지했습니다. 이날 플라시에서 나와브의 군을 흩어 놓은 회사는 미르 자파르를 새 나와브로 세웠습니다. 나와브와 니잠 같은 인도 군주들의 땅은 어느 쪽 색으로도 칠하지 않았습니다.
+        areas:
+          - { faction: france, entities: [french-india] }
+          - { faction: britain, geojson: seven-years-war/india/1757-06-23-britain.geojson }
+          - { faction: france, geojson: seven-years-war/india/1757-06-23-france.geojson }
+        arrows:
+          - { faction: britain, path: [[80.29, 13.08], [84.0, 17.2], [87.4, 20.8], [88.1, 22.0], [88.37, 22.57]], label: 클라이브와 왓슨의 원정대 (마드라스에서 배로) }
+          - { faction: britain, path: [[88.38, 22.87], [88.13, 23.65], [88.25, 23.8]], label: 클라이브의 회사군 (6월 찬데르나고르에서 플라시로) }
+          - { faction: france, path: [[88.27, 24.18], [88.25, 23.8]], label: 나와브군과 함께 싸운 프랑스 포병 (무르시다바드에서) }
+
+      - date: 1760-01-22
+        title: 와디와시 전투
+        summary: 북부 시르카르의 프랑스 띠가 사라지고, 영국 쪽에는 마술리파트남과 캘커타 남쪽 24개 파르가나가 더해졌습니다. 1758년 4월 퐁디셰리에 온 랠리는 6월 포트 세인트 데이비드를 빼앗았으나 겨울의 마드라스 포위에 실패했고, 그가 부시를 남쪽으로 불러들인 사이 벵골에서 배로 온 포드의 원정대가 1759년 4월 7일 마술리파트남을 빼앗았습니다. 그 뒤 니잠이 영국 편에 서면서 영국은 마술리파트남 항구만 직접 쥐고 나머지 시르카르는 니잠에게 맡겼습니다. 이날 프랑스군이 에워싼 와디와시 요새 앞에서 에어 쿠트가 랠리를 꺾었습니다.
+        areas:
+          - { faction: france, entities: [french-india] }
+          - { faction: france, geojson: seven-years-war/india/1760-01-22-france.geojson }
+          - { faction: britain, geojson: seven-years-war/india/1760-01-22-britain.geojson }
+        holds:
+          - { name: 와디와시 요새, at: [79.62, 12.5], faction: britain }
+        arrows:
+          - { faction: britain, path: [[79.7, 12.83], [79.66, 12.66], [79.62, 12.52]], label: 에어 쿠트의 영국군 (칸치푸람에서) }
+          - { faction: france, path: [[79.83, 11.93], [79.65, 12.23], [79.61, 12.47]], label: 랠리의 프랑스군 (와디와시 요새를 에워쌈) }
+          - { faction: britain, path: [[88.1, 22.0], [86.5, 20.0], [84.5, 18.4], [83.29, 17.69], [82.3, 16.9], [81.13, 16.18]], label: 포드의 원정대 (1758년 가을 벵골에서 북부 시르카르로) }
+          - { faction: france, path: [[80.27, 13.06], [79.99, 12.68], [79.75, 12.3]], label: 마드라스에서 물러나는 랠리 (1759년 2월) }
+
+      - date: 1761-01-15
+        title: 퐁디셰리 항복
+        summary: 프랑스 쪽 색은 내륙의 진지 요새 하나만 남았습니다. 와디와시 뒤 영국군은 카르나타카의 요새들을 차례로 손에 넣고 1760년 4월 5일 카리칼을 빼앗았으며, 프랑스군이 버리고 간 포트 세인트 데이비드도 되찾았습니다. 9월부터 땅과 바다 양쪽으로 막힌 퐁디셰리가 이날 항복하면서 인도에서 프랑스 회사의 세력은 무너졌고, 진지 요새도 그해 안에 영국 손에 들어갔습니다. 벵골에서는 1760년 9월 미르 카심이 나와브 자리를 얻는 대가로 내준 부르드완·미드나포르·치타공이 회사 땅에 더해졌습니다. 서해안의 프랑스 상관 마헤는 이 지도 범위 밖에 있습니다.
+        areas:
+          - { faction: britain, geojson: seven-years-war/india/1761-01-15-britain.geojson }
+          - { faction: france, geojson: seven-years-war/india/1761-01-15-france.geojson }
+        arrows:
+          - { faction: britain, path: [[79.62, 12.5], [79.65, 12.23], [79.78, 11.99]], label: 에어 쿠트의 영국군 (퐁디셰리를 땅에서 에워쌈) }
+          - { faction: britain, path: [[80.35, 11.6], [80.1, 11.8], [79.87, 11.93]], label: 영국 함대 (퐁디셰리 바다 봉쇄) }
+          - { faction: britain, path: [[80.25, 10.85], [79.86, 10.93]], label: 카리칼 공격 (1760년 4월) }
