@@ -208,6 +208,67 @@
 
 # ── 6번 묶음 (1592 ~ 1876) ──
 
+- id: dashun
+  level: region
+  names: { ko: 대순, hanja: 大順, en: Shun }
+  from: 1644
+  to: 1645
+  color: "#5f7a3a"
+  summary: 명 말 농민 반란을 이끈 이자성이 1644년 시안에서 세운 나라. 그해 베이징을 차지해 명을 무너뜨렸으나 산해관 싸움에 진 뒤 한 해 남짓 만에 흩어짐
+  mapNote: 지도에는 땅을 그리지 않음. 명청 교체기 진영은 전쟁 보기에서만 나눔
+  endNote: 1645년 시안을 잃고 후베이 쪽으로 밀려난 뒤 그해 이자성이 죽으면서 무너짐
+  features:
+    - 1644년 음력 정월 시안에서 나라 이름을 대순, 연호를 영창으로 정함
+    - 1644년 4월 25일 베이징에 들어갔고, 숭정제는 그날 궁궐 뒷산에서 목숨을 끊음
+    - 5월 27일 산해관에서 오삼계와 청의 연합군에 크게 진 뒤 베이징을 버리고 서쪽으로 물러남
+  startEvents: [li-zicheng-1628]
+  endEvents: [li-zicheng-1628]
+  basis:
+    type: primary_source
+    refs: ["『명사』 유적전 이자성", "『청사고』 세조본기"]
+    foundingNote: 이자성이 시안에서 대순을 세운 1644년을 시작으로 봄
+
+- id: daxi
+  level: region
+  names: { ko: 대서, hanja: 大西, en: Xi }
+  from: 1644
+  to: 1647
+  color: "#5b4a7a"
+  summary: 명 말 반란군 우두머리 장헌충이 청두를 도읍으로 삼아 세운 나라. 1644년 말 그가 황제를 칭한 뒤 두 해 가까이 쓰촨 분지의 고을들을 다스림
+  mapNote: 지도에는 땅을 그리지 않음. 명청 교체기 진영은 전쟁 보기에서만 나눔
+  endNote: 1647년 1월 2일 장헌충이 시충 둘레 봉황산에서 청군의 화살에 맞아 죽으며 끝남. 그 군사들은 손가망·이정국 아래 구이저우·윈난에서 다시 세력을 이룸
+  features:
+    - 1643년 우창을 차지한 장헌충이 1644년 말 청두에서 황제에 오름
+    - 1646년 청군이 쓰촨으로 내려오자 청두를 버리고 북쪽으로 나섬
+    - 남은 대서군은 1650년대에 영력제와 손잡고 청에 맞섬
+  startEvents: [southern-ming-1644]
+  endEvents: [southern-ming-1644]
+  basis:
+    type: primary_source
+    refs: ["『명사』 유적전 장헌충", "『청사고』 세조본기"]
+    foundingNote: 장헌충이 청두에서 대서를 세운 1644년을 시작으로 봄
+
+- id: southern-ming
+  level: region
+  names: { ko: 남명, hanja: 南明, en: Southern Ming }
+  from: 1644
+  to: 1662
+  color: "#663a30"
+  summary: 1644년 베이징을 잃은 뒤 명 황족이 강남과 남부에서 잇달아 세운 정권들. 홍광·융무·소무·영력 황제와 노왕이 청에 맞섰으나 1662년 영력제가 죽으며 끝남
+  mapNote: 지도에는 땅을 그리지 않음. 명청 교체기 진영은 전쟁 보기에서만 나눔
+  endNote: 1662년 버마에서 청으로 넘겨진 영력제가 쿤밍에서 죽으며 끝남. 타이완의 정씨 정권은 그 뒤에도 영력 연호를 씀
+  features:
+    - 1644년 난징에 홍광 정권이 섰으나 1645년 여름 청군에 난징을 잃음
+    - 1645~1646년 푸젠의 융무제, 저장의 노왕, 광저우의 소무제가 따로따로 섬
+    - 1648~1649년 장시·광둥의 장수들이 청에서 돌아서며 잠시 땅을 되찾음
+    - 1659년 영력제가 쿤밍을 잃고 버마로 들어감
+  startEvents: [southern-ming-1644]
+  endEvents: [southern-ming-1644]
+  basis:
+    type: primary_source
+    refs: ["『명사』 제왕전", "『청사고』 세조본기"]
+    foundingNote: 복왕 주유숭이 난징에서 감국에 오른 1644년을 시작으로 봄
+
 - id: qing
   level: polity
   names: { ko: 청, hanja: 淸, en: Qing }

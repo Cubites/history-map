@@ -1,0 +1,116 @@
+# 전쟁 보기 지점 정답표: ming-qing-transition (liaodong·conquest). war-mq 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en·zh).
+# 기대: 진영 id(qing·ming·southern-ming·shun·daxi), none은 어느 진영도 아닌 땅(그 장면에 싸우지 않는 나라), front는 전선 위(경계에서 tolerance km 안).
+# 구현 A가 liaodong 부분, 구현 B·C가 conquest 부분을 더한다.
+
+# liaodong 1619-04-15
+- { name: "허투알라", at: [124.858, 41.702], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: qing, url: "https://en.wikipedia.org/wiki/Hetu_Ala", from: "war-mq 구현 A", note: "후금의 도읍. 저장소 hugeum 1616 판 밖이라 생성기가 덮음" }
+- { name: "푸순", at: [123.957, 41.881], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Sarh%C5%AB", from: "war-mq 구현 A", note: "1618년 후금이 깨뜨리고 물러났고, 1619년 두송의 서로군이 비어 있던 성을 지나감" }
+- { name: "칭허", at: [124.2254, 41.4546], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Sarh%C5%AB", from: "war-mq 구현 A", note: "1618년 후금이 깨뜨리고 물러남(변장 안쪽)" }
+- { name: "카이위안", at: [124.038, 42.546], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Kaiyuan", from: "war-mq 구현 A", note: "1619년 7월 함락 전" }
+- { name: "톄링", at: [123.726, 42.2237], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Tieling", from: "war-mq 구현 A", note: "1619년 9월 함락 전" }
+- { name: "선양", at: [123.4281, 41.8025], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Sarh%C5%AB", from: "war-mq 구현 A", note: "두송의 서로군이 떠난 곳" }
+- { name: "예허(예허성)", at: [124.5314, 42.9446], war: ming-qing-transition, theater: liaodong, date: "1619-04-15", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Tieling", from: "war-mq 반영", note: "1619년 9월 톄링 함락 직후 병합 전, 명의 보호를 받은 독립 부족 — 어느 진영도 아님(결정 MQ-37). 좌표는 zh 「叶赫满族镇」" }
+
+# liaodong 1621-05-00
+- { name: "선양", at: [123.4281, 41.8025], war: ming-qing-transition, theater: liaodong, date: "1621-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A" }
+- { name: "랴오양", at: [123.176, 41.279], war: ming-qing-transition, theater: liaodong, date: "1621-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A" }
+- { name: "하이청", at: [122.6852, 40.8824], war: ming-qing-transition, theater: liaodong, date: "1621-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A", note: "요하 동쪽 성들이 랴오양 함락 뒤 항복" }
+- { name: "광닝(베이전)", at: [121.8, 41.6], war: ming-qing-transition, theater: liaodong, date: "1621-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Guangning", from: "war-mq 구현 A", note: "1622년 함락 전, 명의 요서 거점" }
+- { name: "진저우", at: [121.148, 41.129], war: ming-qing-transition, theater: liaodong, date: "1621-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Jinzhou", from: "war-mq 구현 A" }
+
+# liaodong 1626-02-00
+- { name: "영원(싱청 옛 성)", at: [120.7075, 40.6208], war: ming-qing-transition, theater: liaodong, date: "1626-02-00", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Ningyuan", from: "war-mq 구현 A", note: "원숭환이 지켜 냄" }
+- { name: "산해관", at: [119.7542, 40.0094], war: ming-qing-transition, theater: liaodong, date: "1626-02-00", expect: ming, url: "https://en.wikipedia.org/wiki/Shanhai_Pass", from: "war-mq 구현 A" }
+- { name: "선양", at: [123.4281, 41.8025], war: ming-qing-transition, theater: liaodong, date: "1626-02-00", expect: qing, url: "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)", from: "war-mq 구현 A", note: "1625년 후금의 도읍" }
+- { name: "랴오양", at: [123.176, 41.279], war: ming-qing-transition, theater: liaodong, date: "1626-02-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A" }
+- { name: "진저우", at: [121.148, 41.129], war: ming-qing-transition, theater: liaodong, date: "1626-02-00", expect: ming, url: "https://zh.wikipedia.org/wiki/宁远之战", from: "war-mq 구현 A", note: "고제가 비웠으나 후금도 지키지 않음 — 바탕의 명 땅(결정 MQ-21)" }
+
+# liaodong 1636-05-15
+- { name: "선양", at: [123.4281, 41.8025], war: ming-qing-transition, theater: liaodong, date: "1636-05-15", expect: qing, url: "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)", from: "war-mq 구현 A", note: "홍타이지가 황제에 오른 곳" }
+- { name: "푸신", at: [121.67, 42.022], war: ming-qing-transition, theater: liaodong, date: "1636-05-15", expect: qing, url: "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)", from: "war-mq 구현 A", note: "1635년 차하르 복속 뒤 내몽골 동부" }
+- { name: "진저우", at: [121.148, 41.129], war: ming-qing-transition, theater: liaodong, date: "1636-05-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "조대수가 지킴(1642년 항복)" }
+- { name: "영원(싱청 옛 성)", at: [120.7075, 40.6208], war: ming-qing-transition, theater: liaodong, date: "1636-05-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Ningyuan", from: "war-mq 구현 A" }
+- { name: "베이징", at: [116.3975, 39.9067], war: ming-qing-transition, theater: liaodong, date: "1636-05-15", expect: ming, url: "https://en.wikipedia.org/wiki/Jisi_Incident", from: "war-mq 구현 A" }
+
+# liaodong 1642-05-00
+- { name: "진저우", at: [121.148, 41.129], war: ming-qing-transition, theater: liaodong, date: "1642-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "1642년 4월 조대수 항복" }
+- { name: "탑산", at: [120.9339, 40.8468], war: ming-qing-transition, theater: liaodong, date: "1642-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "음력 4월(양력 5월) 함락. 좌표는 zh 「塔山乡」" }
+- { name: "이저우(의주)", at: [121.239, 41.533], war: ming-qing-transition, theater: liaodong, date: "1642-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "청군의 진저우 포위 거점" }
+- { name: "영원(싱청 옛 성)", at: [120.7075, 40.6208], war: ming-qing-transition, theater: liaodong, date: "1642-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "산해관 밖에 명이 남긴 마지막 성" }
+- { name: "산해관", at: [119.7542, 40.0094], war: ming-qing-transition, theater: liaodong, date: "1642-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Shanhai_Pass", from: "war-mq 구현 A" }
+
+# conquest 1644-04-25
+- { name: "베이징", at: [116.3975, 39.9067], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: shun, url: "https://en.wikipedia.org/wiki/Li_Zicheng", from: "war-mq 구현 B", note: "4월 24일 대순군 입성" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: shun, url: "https://zh.wikipedia.org/wiki/大順_(政權)", from: "war-mq 구현 B", note: "1644년 봄 이자성 본군이 지나며 차지" }
+- { name: "시안", at: [108.9422, 34.2611], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: shun, url: "https://en.wikipedia.org/wiki/Shun_dynasty", from: "war-mq 구현 B", note: "대순을 세운 곳" }
+- { name: "샹양", at: [112.122, 32.01], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: shun, url: "https://en.wikipedia.org/wiki/Li_Zicheng", from: "war-mq 구현 B", note: "1643년 이자성이 차지" }
+- { name: "산해관", at: [119.7542, 40.0094], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Shanhai_Pass", from: "war-mq 구현 B", note: "오삼계가 4월 26일 지나 베이징으로 감. 장성 바깥 선에서 약 6km" }
+- { name: "지난", at: [117.0207, 36.6702], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: ming, url: "https://zh.wikipedia.org/wiki/大順_(政權)", from: "war-mq 구현 B", note: "산둥에 대순 관리가 온 것은 베이징 함락 뒤" }
+- { name: "우창", at: [114.3404, 30.5619], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "좌양옥의 명군" }
+- { name: "완현(완저우)", at: [108.4086, 30.8076], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: daxi, url: "https://zh.wikipedia.org/wiki/张献忠", from: "war-mq 구현 B", note: "장헌충이 물이 불어 석 달 머문 곳" }
+- { name: "충칭", at: [106.5504, 29.5637], war: ming-qing-transition, theater: conquest, date: "1644-04-25", expect: ming, url: "https://en.wikipedia.org/wiki/Zhang_Xianzhong", from: "war-mq 구현 B", note: "1644년 7월 25일 함락 전" }
+
+# conquest 1644-06-06
+- { name: "베이징", at: [116.3975, 39.9067], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shanhai_Pass", from: "war-mq 구현 B", note: "6월 6일 청군 입성" }
+- { name: "톈진", at: [117.2054, 39.1336], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B" }
+- { name: "바오딩", at: [115.464, 38.874], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: shun, url: "https://en.wikipedia.org/wiki/Battle_of_Shanhai_Pass", from: "war-mq 구현 B", note: "이자성의 퇴각로" }
+- { name: "타이위안", at: [112.5497, 37.8704], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: shun, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B" }
+- { name: "지난", at: [117.0207, 36.6702], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: shun, url: "https://zh.wikipedia.org/wiki/大順_(政權)", from: "war-mq 구현 B", note: "대순 관리가 아직 있음(여름에 쫓겨남)" }
+- { name: "쉬저우", at: [117.187, 34.265], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "1645년 5월 초 청에 떨어지기 전 남명 쪽" }
+- { name: "난징", at: [118.7789, 32.0608], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 B", note: "6월 5일 복왕 입성" }
+- { name: "완현(완저우)", at: [108.4086, 30.8076], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: daxi, url: "https://zh.wikipedia.org/wiki/张献忠", from: "war-mq 구현 B" }
+- { name: "충칭", at: [106.5504, 29.5637], war: ming-qing-transition, theater: conquest, date: "1644-06-06", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Zhang_Xianzhong", from: "war-mq 구현 B", note: "1644년 7월 25일 함락 전" }
+
+# conquest 1645-06-08
+- { name: "난징", at: [118.7789, 32.0608], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: qing, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 B", note: "6월 8일 항복" }
+- { name: "양저우", at: [119.4128, 32.3944], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: qing, url: "https://en.wikipedia.org/wiki/Yangzhou_massacre", from: "war-mq 구현 B" }
+- { name: "시안", at: [108.9422, 34.2611], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: qing, url: "https://en.wikipedia.org/wiki/Li_Zicheng", from: "war-mq 구현 B", note: "1645년 2월 이자성이 버림" }
+- { name: "샹양", at: [112.122, 32.01], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: qing, url: "https://zh.wikipedia.org/wiki/大順_(政權)", from: "war-mq 구현 B" }
+- { name: "쑤저우", at: [120.6194, 31.3], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "난징 함락 뒤 한 달 안에 청이 차지" }
+- { name: "항저우", at: [120.153, 30.267], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 B", note: "7월 6일 함락 전" }
+- { name: "우후", at: [118.4331, 31.3526], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "6월 15일 황득공 진영에서 홍광제가 붙잡히기 전" }
+- { name: "청두", at: [104.0633, 30.66], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: daxi, url: "https://en.wikipedia.org/wiki/Zhang_Xianzhong", from: "war-mq 구현 B", note: "대서의 도읍" }
+- { name: "창사", at: [112.939, 28.228], war: ming-qing-transition, theater: conquest, date: "1645-06-08", expect: southern-ming, url: "https://zh.wikipedia.org/wiki/何騰蛟", from: "war-mq 구현 B" }
+
+# conquest 1647-01-20
+- { name: "광저우", at: [113.26, 23.13], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: qing, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 B", note: "1월 20일 이성동이 차지. 서쪽 선에서 약 28km" }
+- { name: "푸저우", at: [119.2964, 26.0743], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "1646년 10월 17일 함락" }
+- { name: "간저우", at: [114.933, 25.831], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "1646년 11월 함락" }
+- { name: "창사", at: [112.939, 28.228], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: southern-ming, url: "https://zh.wikipedia.org/wiki/何騰蛟", from: "war-mq 구현 B", note: "1647년 음력 3월 공유덕의 공격 전" }
+- { name: "계림", at: [110.296, 25.275], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 B" }
+- { name: "자오칭", at: [112.47, 23.05], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 B", note: "영력제가 즉위한 곳" }
+- { name: "청두", at: [104.0633, 30.66], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: none, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "대서가 버리고 청이 아직 들어오지 않은 빈 땅" }
+- { name: "쿤밍", at: [102.7094, 25.0464], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: none, url: "https://zh.wikipedia.org/wiki/沐天波", from: "war-mq 구현 B", note: "사정주가 쥠(1647년 음력 3월 대서군이 몰아냄)" }
+- { name: "시충", at: [105.9, 30.9961], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: qing, url: "https://en.wikipedia.org/wiki/Zhang_Xianzhong", from: "war-mq 구현 B", note: "1월 2일 장헌충 전사" }
+- { name: "충칭", at: [106.5504, 29.5637], war: ming-qing-transition, theater: conquest, date: "1647-01-20", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 B", note: "명 장수 증영이 지킴(뒤에 대서군이 빼앗음)" }
+
+# conquest 1650-11-28
+- { name: "광저우", at: [113.26, 23.13], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: qing, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 C", note: "1650년 11월 24일 상가희가 차지" }
+- { name: "계림", at: [110.296, 25.275], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: qing, url: "https://zh.wikipedia.org/wiki/瞿式耜", from: "war-mq 구현 C", note: "음력 11월 6일(양력 11월 28일) 함락, 구식사 사로잡힘" }
+- { name: "우저우", at: [111.279, 23.4767], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 C", note: "영력제가 난닝으로 떠나기 전 머문 곳" }
+- { name: "난닝", at: [108.3275, 22.8167], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Southern_Ming", from: "war-mq 구현 C", note: "영력제가 옮겨 간 곳" }
+- { name: "쿤밍", at: [102.7094, 25.0464], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: daxi, url: "https://zh.wikipedia.org/wiki/孙可望", from: "war-mq 구현 C", note: "1647년 대서군이 들어감" }
+- { name: "구이양", at: [106.63, 26.647], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: daxi, url: "https://zh.wikipedia.org/wiki/孙可望", from: "war-mq 구현 C" }
+- { name: "창사", at: [112.939, 28.228], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C", note: "1649년 청이 후난을 되찾음" }
+- { name: "난창", at: [115.858, 28.683], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: qing, url: "https://zh.wikipedia.org/wiki/尚可喜", from: "war-mq 구현 C", note: "1649년 청이 되찾음" }
+- { name: "샤먼", at: [118.0889, 24.4796], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: southern-ming, tolerance: 3, url: "https://zh.wikipedia.org/wiki/鄭成功", from: "war-mq 구현 C", note: "1650년 가을 정성공이 차지. 문서 좌표가 섬 서쪽 끝이라 저장소의 거친 섬 모양 밖 약 1km — tolerance 3" }
+- { name: "청두", at: [104.0633, 30.66], war: ming-qing-transition, theater: conquest, date: "1650-11-28", expect: none, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C", note: "청은 북쪽 바오닝만 지킨 빈 땅" }
+
+# conquest 1659-01-25
+- { name: "쿤밍", at: [102.7094, 25.0464], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: qing, url: "https://zh.wikipedia.org/wiki/李定国", from: "war-mq 구현 C", note: "음력 정월 3일 청군 입성" }
+- { name: "구이양", at: [106.63, 26.647], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C" }
+- { name: "다리", at: [100.3003, 25.6808], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: southern-ming, url: "https://zh.wikipedia.org/wiki/李定国", from: "war-mq 구현 C", note: "영력제의 퇴각로" }
+- { name: "영창(바오산)", at: [99.161, 25.112], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: southern-ming, url: "https://zh.wikipedia.org/wiki/李定国", from: "war-mq 구현 C", note: "영력제가 1월 26일 이른 곳" }
+- { name: "텅충", at: [98.4833, 25.0167], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: southern-ming, url: "https://zh.wikipedia.org/wiki/磨盘山之战", from: "war-mq 구현 C" }
+- { name: "싱산", at: [110.747, 31.348], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C", note: "기동 13가 이래형의 마오루산 산채" }
+- { name: "샤먼", at: [118.0889, 24.4796], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: southern-ming, tolerance: 3, url: "https://zh.wikipedia.org/wiki/鄭成功", from: "war-mq 구현 C" }
+- { name: "충칭", at: [106.5504, 29.5637], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C", note: "1658년까지 청이 쓰촨을 모두 차지" }
+- { name: "계림", at: [110.296, 25.275], war: ming-qing-transition, theater: conquest, date: "1659-01-25", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C" }
+
+# conquest 1662-06-01
+- { name: "쿤밍", at: [102.7094, 25.0464], war: ming-qing-transition, theater: conquest, date: "1662-06-01", expect: qing, url: "https://zh.wikipedia.org/wiki/永历帝", from: "war-mq 구현 C", note: "영력제가 죽은 곳" }
+- { name: "텅충", at: [98.4833, 25.0167], war: ming-qing-transition, theater: conquest, date: "1662-06-01", expect: qing, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C" }
+- { name: "안핑(젤란디아 성)", at: [120.1605, 23.0011], war: ming-qing-transition, theater: conquest, date: "1662-06-01", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia", from: "war-mq 구현 C", note: "1662년 2월 1일 네덜란드 항복" }
+- { name: "샤먼", at: [118.0889, 24.4796], war: ming-qing-transition, theater: conquest, date: "1662-06-01", expect: southern-ming, tolerance: 3, url: "https://zh.wikipedia.org/wiki/鄭成功", from: "war-mq 구현 C", note: "정경이 지킴(1663년에 잃음)" }
+- { name: "싱산", at: [110.747, 31.348], war: ming-qing-transition, theater: conquest, date: "1662-06-01", expect: southern-ming, url: "https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing", from: "war-mq 구현 C", note: "기동 13가는 1664년까지 버팀" }
+- { name: "난징", at: [118.7789, 32.0608], war: ming-qing-transition, theater: conquest, date: "1662-06-01", expect: qing, url: "https://en.wikipedia.org/wiki/Koxinga", from: "war-mq 구현 C", note: "1659년 정성공이 에워쌌다 물러남" }

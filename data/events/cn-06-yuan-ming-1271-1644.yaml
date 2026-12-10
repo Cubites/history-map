@@ -427,6 +427,7 @@
     - { from: hugeum, to: ming, note: "랴오양·선양 점령과 요동 장악 (1621)" }
   tags: [war, politics]
   sources: ["『청태조실록』", "『명사』 웅정필전", "『명사』 원숭환전", "The Cambridge History of China, vol. 9, Part 1: The Ch'ing Empire to 1800 (Willard J. Peterson 편, Cambridge University Press, 2002)", "Mark C. Elliott, The Manchu Way: The Eight Banners and Ethnic Identity in Late Imperial China (Stanford University Press, 2001)"]
+  front: { war: ming-qing-transition, theater: liaodong, date: 1626-02-00 }
   places: [{ name: 영원성 전투, at: [120.73, 40.61], year: 1626 }]
 
 - id: chongzhen-yuan-chonghuan-1627
@@ -447,6 +448,7 @@
     ko: "명 말의 농민 반란과 이자성의 베이징 점령(1628~1644)"
   summary:
     ko: "17세기 전반 소빙기의 추위로 가뭄과 메뚜기, 역병이 겹쳐 특히 산시(陝西) 북부에서 굶주림이 심했다. 명은 요동 방어비를 메우려고 요향·초향·연향 같은 임시 세금을 더했고, 숭정제는 역참을 줄여 많은 역졸을 해고했다. 1628년 산시(陝西) 북부에서 굶주린 농민이 들고일어났고, 역참에서 일하던 이자성이 1630년 무렵 합류했다. 고영상이 ‘틈왕’이라 불렸는데 1636년 그가 사로잡혀 죽은 뒤 이자성이 ‘틈왕’을 이었다. 반란군은 산시·허난·후베이 일대를 떠돌며 명군과 싸웠고, 1641년 뤄양을 함락해 만력제가 아끼던 아들 복왕 주상순을 죽였다(「만력제의 국본 논쟁과 광세의 폐해(1586~1601)」(앞의 사건)). 1642년 카이펑을 에워싸는 과정에서 황허강 제방이 터져 도시가 물에 잠겨 인명 피해가 컸는데, 명군과 이자성군 가운데 누가 제방을 터뜨렸는지는 사료가 엇갈린다. 1643년 이자성은 샹양에서 신순왕을 칭하고 시안을 차지했으며, 1644년 정월 시안에서 나라 이름을 대순으로 정하고 연호를 영창으로 했다. 그는 산시(山西)를 거쳐 베이징으로 진격해 음력 3월 19일(양력 4월 25일) 베이징을 함락했고, 숭정제는 징산에서 목을 매 죽었다. 산해관을 지키던 오삼계가 청의 도르곤에게 도움을 청했고, 1644년 음력 4월 22일(양력 5월 27일) 산해관에서 이자성군은 오삼계·청 연합군에게 패했다. 이자성은 베이징으로 돌아와 음력 4월 29일(양력 6월 3일) 즉위식을 올린 뒤 서쪽으로 물러났다(「명의 멸망과 청의 중국 지배」(뒤의 사건)). 이자성의 반란군은 ‘토지를 고르게 나눈다’, ‘세금을 면제한다’는 구호로 농민의 지지를 얻었다고 한다. 그러나 점령지에서는 약탈과 부유층에 대한 가혹한 처벌이 이어져 반감을 사기도 했다. 베이징 점령 뒤에는 명의 관료와 환관에게서 은을 거두는 고문 징수로 민심을 잃었다. 이자성은 그 뒤 오래 버티지 못했고 죽음의 경위는 분명하지 않다."
-  subjects: [ming, qing]
+  subjects: [ming, qing, dashun]
   tags: [war, society]
   sources: ["『명사』 유적전 이자성", "『명사』 장렬제본기", "The Cambridge History of China, vol. 7: The Ming Dynasty, 1368–1644, Part 1 (Frederick W. Mote·Denis Twitchett 편, Cambridge University Press, 1988)"]
+  front: { war: ming-qing-transition, theater: conquest, date: 1644-04-25 }
