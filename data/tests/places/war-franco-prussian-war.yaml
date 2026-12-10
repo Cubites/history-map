@@ -1,0 +1,126 @@
+# 전쟁 보기 지점 정답표: franco-prussian-war (france 전역). war-fp 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en).
+# 기대: 진영 id(germany·france). 포위되어 버틴 요새는 점령지의 구멍(반지름 4~13km) 가운데라 france.
+# 근거 주소는 그 장면의 점령·함락 날짜를 확인한 문서(전투·포위전·연표·점령 문서, 마지막 장면은 가조약 원문).
+
+# france 1870-08-06
+- { name: "비상부르", at: [7.95, 49.04], war: franco-prussian-war, date: "1870-08-06", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Wissembourg_(1870)", from: "war-fp 구현" }
+- { name: "뵈르트", at: [7.7464, 48.9397], war: franco-prussian-war, date: "1870-08-06", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Wörth", from: "war-fp 구현" }
+- { name: "사베른", at: [7.36, 48.74], war: franco-prussian-war, date: "1870-08-06", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Wörth", from: "war-fp 구현", note: "마크마옹 군이 물러난 쪽" }
+- { name: "메스", at: [6.1778, 49.1203], war: franco-prussian-war, date: "1870-08-06", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Spicheren", from: "war-fp 구현" }
+- { name: "스트라스부르", at: [7.7458, 48.5833], war: franco-prussian-war, date: "1870-08-06", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Strasbourg", from: "war-fp 구현" }
+- { name: "자르브뤼켄", at: [7, 49.2333], war: franco-prussian-war, date: "1870-08-06", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Spicheren", from: "war-fp 구현", note: "독일 땅(08-02 프랑스군이 잠깐 고지를 쥠)" }
+
+# france 1870-08-18
+- { name: "낭시", at: [6.1846, 48.6936], war: franco-prussian-war, date: "1870-08-18", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Gravelotte", from: "war-fp 구현" }
+- { name: "퐁타무송", at: [6.0547, 48.9053], war: franco-prussian-war, date: "1870-08-18", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Gravelotte", from: "war-fp 구현" }
+- { name: "아게노", at: [7.79, 48.82], war: franco-prussian-war, date: "1870-08-18", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Wörth", from: "war-fp 구현", note: "08-07 독일군 입성" }
+- { name: "메스", at: [6.1778, 49.1203], war: franco-prussian-war, date: "1870-08-18", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Gravelotte", from: "war-fp 구현", note: "바젠 군이 갇힌 요새(10-27 항복)" }
+- { name: "스트라스부르", at: [7.7458, 48.5833], war: franco-prussian-war, date: "1870-08-18", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Strasbourg", from: "war-fp 구현", note: "08-14부터 포위(09-28 항복)" }
+- { name: "툴", at: [5.8917, 48.675], war: franco-prussian-war, date: "1870-08-18", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Toul", from: "war-fp 구현", note: "08-16부터 포위(09-23 항복)" }
+- { name: "베르됭", at: [5.3876, 49.162], war: franco-prussian-war, date: "1870-08-18", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Verdun_(1870)", from: "war-fp 구현" }
+- { name: "에피날", at: [6.4512, 48.1744], war: franco-prussian-war, date: "1870-08-18", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "티옹빌", at: [6.1692, 49.3589], war: franco-prussian-war, date: "1870-08-18", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "마르스라투르", at: [5.8867, 49.0997], war: franco-prussian-war, date: "1870-08-18", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Mars-la-Tour", from: "war-fp 구현" }
+
+# france 1870-09-02
+- { name: "스당", at: [4.9388, 49.7034], war: franco-prussian-war, date: "1870-09-02", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Sedan", from: "war-fp 구현" }
+- { name: "샬롱", at: [4.365, 48.9575], war: franco-prussian-war, date: "1870-09-02", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Beaumont", from: "war-fp 구현" }
+- { name: "랭스", at: [4.0347, 49.2628], war: franco-prussian-war, date: "1870-09-02", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현", note: "09-04~05 독일군 입성 전" }
+- { name: "메지에르", at: [4.7161, 49.7719], war: franco-prussian-war, date: "1870-09-02", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Sedan", from: "war-fp 구현", note: "1871-01-02 항복 전" }
+- { name: "메스", at: [6.1778, 49.1203], war: franco-prussian-war, date: "1870-09-02", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Metz_(1870)", from: "war-fp 구현" }
+- { name: "베르됭", at: [5.3876, 49.162], war: franco-prussian-war, date: "1870-09-02", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Verdun_(1870)", from: "war-fp 구현" }
+- { name: "바르르뒤크", at: [5.1603, 48.7719], war: franco-prussian-war, date: "1870-09-02", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Beaumont", from: "war-fp 구현" }
+- { name: "에피날", at: [6.4512, 48.1744], war: franco-prussian-war, date: "1870-09-02", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "파리", at: [2.3522, 48.8567], war: franco-prussian-war, date: "1870-09-02", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)", from: "war-fp 구현" }
+
+# france 1870-09-28
+- { name: "랭스", at: [4.0347, 49.2628], war: franco-prussian-war, date: "1870-09-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "라옹", at: [3.6206, 49.5644], war: franco-prussian-war, date: "1870-09-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "베르사유", at: [2.1203, 48.8047], war: franco-prussian-war, date: "1870-09-28", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)", from: "war-fp 구현" }
+- { name: "파리", at: [2.3522, 48.8567], war: franco-prussian-war, date: "1870-09-28", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)", from: "war-fp 구현" }
+- { name: "스트라스부르", at: [7.7458, 48.5833], war: franco-prussian-war, date: "1870-09-28", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Strasbourg", from: "war-fp 구현" }
+- { name: "툴", at: [5.8917, 48.675], war: franco-prussian-war, date: "1870-09-28", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Toul", from: "war-fp 구현" }
+- { name: "수아송", at: [3.3236, 49.3817], war: franco-prussian-war, date: "1870-09-28", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현", note: "10-16 항복 전" }
+- { name: "오를레앙", at: [1.909, 47.9025], war: franco-prussian-war, date: "1870-09-28", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현", note: "09-24 프랑스군이 비웠으나 독일군은 10-11에 들어감" }
+- { name: "메스", at: [6.1778, 49.1203], war: franco-prussian-war, date: "1870-09-28", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Metz_(1870)", from: "war-fp 구현" }
+- { name: "아미앵", at: [2.299, 49.892], war: franco-prussian-war, date: "1870-09-28", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Amiens_(1870)", from: "war-fp 구현" }
+- { name: "루앙", at: [1.0886, 49.4428], war: franco-prussian-war, date: "1870-09-28", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+
+# france 1870-10-27
+- { name: "오를레앙", at: [1.909, 47.9025], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Artenay", from: "war-fp 구현" }
+- { name: "샤토됭", at: [1.3387, 48.0717], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Châteaudun", from: "war-fp 구현" }
+- { name: "샤르트르", at: [1.484, 48.456], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "메스", at: [6.1778, 49.1203], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Metz_(1870)", from: "war-fp 구현" }
+- { name: "에피날", at: [6.4512, 48.1744], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "브줄", at: [6.1558, 47.6231], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://fr.wikipedia.org/wiki/Batailles_de_Dijon_(1870-1871)", from: "war-fp 구현" }
+- { name: "수아송", at: [3.3236, 49.3817], war: franco-prussian-war, date: "1870-10-27", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "파리", at: [2.3522, 48.8567], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)", from: "war-fp 구현" }
+- { name: "디종", at: [5.0167, 47.3167], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://fr.wikipedia.org/wiki/Batailles_de_Dijon_(1870-1871)", from: "war-fp 구현", note: "10-30~31 독일군이 들어가기 전" }
+- { name: "벨포르", at: [6.85, 47.64], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Belfort", from: "war-fp 구현", note: "11-03 포위 시작 전" }
+- { name: "투르", at: [0.6892, 47.3936], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현" }
+- { name: "아미앵", at: [2.299, 49.892], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Amiens_(1870)", from: "war-fp 구현" }
+- { name: "라페르", at: [3.3664, 49.6625], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현", note: "11-27 항복 전" }
+- { name: "베르됭", at: [5.3876, 49.162], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Verdun_(1870)", from: "war-fp 구현" }
+- { name: "랑그르", at: [5.3339, 47.8633], war: franco-prussian-war, date: "1870-10-27", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+
+# france 1870-12-04
+- { name: "오를레앙", at: [1.909, 47.9025], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Orléans_(December_1870)", from: "war-fp 구현", note: "11-09 쿨미에 뒤 프랑스가 되찾았다가 이날 다시 잃음" }
+- { name: "아미앵", at: [2.299, 49.892], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Amiens_(1870)", from: "war-fp 구현" }
+- { name: "디종", at: [5.0167, 47.3167], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://fr.wikipedia.org/wiki/Batailles_de_Dijon_(1870-1871)", from: "war-fp 구현", note: "10-31부터 독일군(12월 중순 비움)" }
+- { name: "베르됭", at: [5.3876, 49.162], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Verdun_(1870)", from: "war-fp 구현" }
+- { name: "티옹빌", at: [6.1692, 49.3589], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "라페르", at: [3.3664, 49.6625], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "몽타르지", at: [2.7333, 47.9978], war: franco-prussian-war, date: "1870-12-04", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Beaune-la-Rolande", from: "war-fp 구현" }
+- { name: "루앙", at: [1.0886, 49.4428], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://fr.wikipedia.org/wiki/Guerre_franco-allemande_de_1870", from: "war-fp 구현", note: "12-05~06 독일군 입성 전" }
+- { name: "페론", at: [2.9325, 49.9292], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Péronne", from: "war-fp 구현", note: "12-27 포위 시작 전" }
+- { name: "벨포르", at: [6.85, 47.64], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Belfort", from: "war-fp 구현" }
+- { name: "파리", at: [2.3522, 48.8567], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)", from: "war-fp 구현" }
+- { name: "투르", at: [0.6892, 47.3936], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현" }
+- { name: "르망", at: [0.1984, 48.0077], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Le_Mans", from: "war-fp 구현" }
+- { name: "브장송", at: [6.02, 47.24], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "랑그르", at: [5.3339, 47.8633], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "메지에르", at: [4.7161, 49.7719], war: franco-prussian-war, date: "1870-12-04", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현", note: "포위 중" }
+
+# france 1871-01-28
+- { name: "르망", at: [0.1984, 48.0077], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_Le_Mans", from: "war-fp 구현" }
+- { name: "투르", at: [0.6892, 47.3936], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Histoire_de_Tours", from: "war-fp 구현", note: "1871-01-08 독일군 입성(03-06까지)" }
+- { name: "루앙", at: [1.0886, 49.4428], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Guerre_franco-allemande_de_1870", from: "war-fp 구현" }
+- { name: "생캉탱", at: [3.2864, 49.8486], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://en.wikipedia.org/wiki/Battle_of_St._Quentin_(1871)", from: "war-fp 구현" }
+- { name: "페론", at: [2.9325, 49.9292], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Péronne", from: "war-fp 구현" }
+- { name: "메지에르", at: [4.7161, 49.7719], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "알랑송", at: [0.0931, 48.4306], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "돌", at: [5.4906, 47.0931], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현", note: "01-21 독일군" }
+- { name: "스트라스부르", at: [7.7458, 48.5833], war: franco-prussian-war, date: "1871-01-28", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Strasbourg", from: "war-fp 구현" }
+- { name: "파리", at: [2.3522, 48.8567], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Paris_(1870–1871)", from: "war-fp 구현" }
+- { name: "벨포르", at: [6.85, 47.64], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Belfort", from: "war-fp 구현" }
+- { name: "비치", at: [7.43, 49.0525], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Bitche", from: "war-fp 구현", note: "독일 제국 판 안에서 버틴 요새(03-26 떠남)" }
+- { name: "르아브르", at: [0.2, 49.52], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현", note: "지도 해안선이 거칠어 시가지 동쪽 끝 점" }
+- { name: "라발", at: [-0.7689, 48.0733], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "디종", at: [5.0167, 47.3167], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Batailles_de_Dijon_(1870-1871)", from: "war-fp 구현", note: "가리발디 군이 지킴(02-01 떠남)" }
+- { name: "브장송", at: [6.02, 47.24], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+- { name: "퐁타를리에", at: [6.3556, 46.9067], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://en.wikipedia.org/wiki/Armistice_of_Versailles", from: "war-fp 구현", note: "동부군이 몰린 곳(휴전에서 빠짐)" }
+- { name: "아브빌", at: [1.8358, 50.1058], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현" }
+- { name: "릴", at: [3.0583, 50.6278], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현" }
+- { name: "지베", at: [4.825, 50.1389], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현" }
+- { name: "랑그르", at: [5.3339, 47.8633], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현", note: "끝까지 버팀" }
+- { name: "캉", at: [-0.3636, 49.1814], war: franco-prussian-war, date: "1871-01-28", expect: france, url: "https://fr.wikipedia.org/wiki/Chronologie_de_la_guerre_franco-allemande_de_1870-1871", from: "war-fp 구현" }
+
+# france 1871-05-10
+- { name: "스트라스부르", at: [7.7458, 48.5833], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://en.wikipedia.org/wiki/Treaty_of_Frankfurt_(1871)", from: "war-fp 구현" }
+- { name: "메스", at: [6.1778, 49.1203], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://en.wikipedia.org/wiki/Treaty_of_Frankfurt_(1871)", from: "war-fp 구현" }
+- { name: "비치", at: [7.43, 49.0525], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://en.wikipedia.org/wiki/Siege_of_Bitche", from: "war-fp 구현" }
+- { name: "아미앵", at: [2.299, 49.892], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "랭스", at: [4.0347, 49.2628], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "디종", at: [5.0167, 47.3167], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://fr.wikipedia.org/wiki/Batailles_de_Dijon_(1870-1871)", from: "war-fp 구현", note: "1871-10-28까지 독일군" }
+- { name: "벨포르", at: [6.85, 47.64], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현", note: "프랑스 땅으로 남았으나 담보로 독일군 주둔(가조약 3조)" }
+- { name: "낭시", at: [6.1846, 48.6936], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "파리", at: [2.3522, 48.8567], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "베르사유", at: [2.1203, 48.8047], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "오를레앙", at: [1.909, 47.9025], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현", note: "가조약 3조로 비운 데파르트망" }
+- { name: "르망", at: [0.1984, 48.0077], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "투르", at: [0.6892, 47.3936], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "샤르트르", at: [1.484, 48.456], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "르아브르", at: [0.2, 49.52], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikipedia.org/wiki/Occupation_de_la_France_par_l'Allemagne_de_1870_%C3%A0_1873", from: "war-fp 구현", note: "지도 해안선이 거칠어 시가지 동쪽 끝 점" }
+- { name: "브장송", at: [6.02, 47.24], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현" }
+- { name: "에브뢰", at: [1.15, 49.02], war: franco-prussian-war, date: "1871-05-10", expect: france, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현", note: "센강 왼쪽 기슭 — 비움" }
+- { name: "루앙", at: [1.0886, 49.4428], war: franco-prussian-war, date: "1871-05-10", expect: germany, url: "https://fr.wikisource.org/wiki/Trait%C3%A9_pr%C3%A9liminaire_de_paix_du_26_f%C3%A9vrier_1871_(Malte-Brun)", from: "war-fp 구현", note: "센강 오른쪽 기슭 — 계속 점령" }

@@ -1,0 +1,220 @@
+# 프로이센-프랑스 전쟁 (DESIGN.md §4.5). 2026-12-10 작업 war-fp
+# 전역 하나: france(프랑스 1870~1871 — 국경 전투부터 프랑크푸르트 조약까지 프랑스 북동부 싸움터). 해전·알제리·해외는 그리지 않는다.
+# 진영 둘: 프로이센과 독일 연방 국가들(1870년 장면은 북독일 연방과 남독일 국가들, 1871-01-18 제국 선포 뒤 장면은 독일 제국)·프랑스
+#   (제2제정, 1870-09-04 뒤 국민 방위 정부 — 같은 나라 항목이 이어지므로 새 항목·새 진영을 만들지 않음).
+# 그리는 법(나폴레옹 전쟁·7년 전쟁 꼴): 장면마다 싸우는 두 나라만 진영 색으로 칠한다(entities = 그 해 나라 영토). 중립국(벨기에·룩셈부르크·스위스·
+#   오스트리아-헝가리·이탈리아)은 칠하지 않아 평소 영토로 보인다. 그 위에 독일군이 실제로 쥔 프랑스 땅을 geojson(franco-prussian-war/france/<날짜>-<진영>.geojson)으로
+#   덮는다. 점령 geojson은 생성기 scripts/wars/franco-prussian-war/gen.mjs가 만든다(npm run gen:wars). 경유점은 '그 날짜에 어느 도시·요새를 누가 쥐었나'를
+#   이은 어림이고, 지명 좌표는 위키백과 API, 점령·함락·탈환 날짜는 위키백과 전투·포위전·조약 문서와 가조약 원문으로 확인했다(지도 그림을 따라 그리지 않음).
+#   포위되어 버틴 요새(메스·스트라스부르·파리·벨포르·비치 등)는 점령지에 구멍으로 두고 holds 점을 단다. 휩쓸고 지나간 기병 정찰은 칠하지 않는다.
+# 연 단위 판 쓰는 법: 연 단위 영토는 그해 말 모습이다. 1870년 장면은 1870 판(북독일 연방·남독일 국가들, 알자스-로렌을 가진 프랑스),
+#   1871년 장면은 1871 판(알자스-로렌을 가진 독일 제국, 그것을 뺀 프랑스)을 쓴다. 1871-01-28 장면에서 알자스-로렌은 이미 독일군 점령지라 어느 판이든
+#   같은 진영 색이고, 아직 버틴 비치 요새만 프랑스 쪽 원으로 덮는다. 프로이센 왕국(prussia)은 이 무렵 도형이 없어(북독일 연방 안) 칠하지 않고 참전국 목록에만 둔다.
+# 파리 코뮌(1871-03-18~05-28)은 이 전쟁의 진영이 아니라 칠하지 않는다(마지막 장면의 파리는 프랑스 진영).
+# 날짜는 양력(그레고리력, 두 나라 모두).
+
+id: franco-prussian-war
+name: 프로이센-프랑스 전쟁
+calendar: gregorian
+factions:
+  # 진영 색은 나라색(북독일 연방·독일 제국 #5f6f8f, 프랑스 #6d7fb8)이 서로 아주 가까워 따로 정했다(7년 전쟁의 프로이센·프랑스 진영 색과 같음).
+  # 진영 짝끼리, 이웃 중립국 나라색, 전선 빨강(#b0231b·#ff6b5e)과 ΔE76 25 이상(값은 결정 FP-17)
+  - { id: germany, name: 프로이센과 독일 연방 국가들, entity: north-german-confederation, color: "#384868" }
+  - { id: france, name: 프랑스, entity: france, color: "#2870e0" }
+# 참전국. 북독일 연방·남독일 국가들은 독일 제국 선포(1871-01-18)까지, 그 뒤는 독일 제국
+participants:
+  - { entity: north-german-confederation, faction: germany, from: 1870-07-19, to: 1871-01-18 }
+  # 바이에른·뷔르템베르크·바덴·헤센 대공국은 동맹 조약에 따라 7월 중순 동원해 프랑스의 선전 포고 때부터 함께 싸웠다
+  - { entity: south-german-states, faction: germany, from: 1870-07-19, to: 1871-01-18 }
+  - { entity: german-empire, faction: germany, from: 1871-01-18, to: 1871-05-10 }
+  # 프로이센 왕국은 이 무렵 도형이 없으나(북독일 연방 안) 프로이센을 고르면 이 전쟁이 걸리게 둔다
+  - { entity: prussia, faction: germany, from: 1870-07-19, to: 1871-05-10 }
+  - { entity: france, faction: france, from: 1870-07-19, to: 1871-05-10 }
+sources:
+  - "「베르사유 휴전 협정」(1871)·「베르사유 가조약」(1871)·「프랑크푸르트 조약」(1871)"
+  - "위키백과 「Franco-Prussian War」·「Siege of Paris (1870–1871)」·「Siege of Metz (1870)」·「Armistice of Versailles」·「Treaty of Frankfurt (1871)」"
+  - "위키백과 「Chronologie de la guerre franco-allemande de 1870-1871」·「Occupation de la France par l'Allemagne de 1870 à 1873」·「Deutsch-Französischer Krieg」"
+  - "위키백과 각 전투·포위전 문서"
+  - "위키백과 좌표"
+
+theaters:
+  - id: france
+    name: 프랑스 (1870~1871)
+    # 평소 지도의 전쟁 표시 위치 (샹파뉴 — 메스와 파리 사이)
+    marker: [4.6, 49.2]
+    # 라발·르망·투르(서쪽)에서 마인츠·카를스루에(라인강)까지, 남쪽은 리젠강·퐁타를리에·쥐라, 북쪽은 아미앵·생캉탱·스당과 벨기에
+    bounds: [[-1.5, 46.2], [9.0, 51.3]]
+    battles:
+      - { name: 비상부르 전투, at: [7.95, 49.0167], date: 1870-08-04, winner: germany, summary: "8월 4일 라우터강 가 비상부르에서 프랑스군 한 사단이 세 군단에 가까운 독일군에게 대비 없이 얻어맞았고, 사단장 아벨 두에는 전사했습니다. 독일군이 국경을 넘어 치른 첫 싸움이던 이 전투가 이틀 뒤 뵈르트 전투로 이어졌습니다." }
+      - { name: 뵈르트 전투, at: [7.7333, 48.9389], date: 1870-08-06, winner: germany, summary: "자우어강을 사이에 두고 하루 내내 이어진 싸움 끝에 마크마옹의 군단이 무너져 보주산맥 너머로 흩어졌습니다. 프로이센 왕세자가 이끈 제3군에는 바이에른·뷔르템베르크·바덴 부대가 함께 있었고, 이 패배로 알자스 북부가 독일군 손에 들어갔습니다." }
+      - { name: 슈피헤른 전투, at: [6.971, 49.2066], date: 1870-08-06, winner: germany, summary: "몰트케가 계획하지 않은 공격이었습니다. 자르브뤼켄 남쪽 고지를 지키던 프로사르 군단은 오후까지 버텼으나 저녁에 포르바크를 내주고 물러났고, 이 뒤 프랑스군은 메스 쪽으로 모였습니다." }
+      - { name: 마르스라투르 전투, at: [5.8725, 49.1031], date: 1870-08-16, winner: germany, summary: "바젠이 베르됭으로 빠져나갈 길은 8월 16일 마르스라투르에서 막혔습니다. 독일군은 군단 하나뿐이었는데도 기병 여단의 희생적인 돌격과 늦게 닿은 지원군으로 라인군 전체를 붙잡았고, 프랑스군은 메스 가까이로 물러났습니다." }
+      - { name: 그라블로트-생프리바 전투, at: [6.0167, 49.15], date: 1870-08-18, winner: germany, summary: "양쪽 합쳐 30만 명 가까이가 메스 서쪽 고지에서 맞붙은, 이 전쟁에서 가장 큰 싸움이었습니다. 생프리바 비탈에서 크게 다친 근위 군단 대신 작센 군단이 북쪽 끝을 돌아 프랑스군 오른쪽 날개를 꺾자, 바젠의 라인군은 메스 요새 안으로 물러나 갇혔습니다." }
+      - { name: 보몽 전투, at: [5.0581, 49.5392], date: 1870-08-30, winner: germany, summary: "메스를 구하러 북쪽으로 돌던 샬롱군의 한 군단이 뫼즈강 가 보몽에서 쉬던 중에 공격받아 흩어졌습니다. 마크마옹의 군은 강을 건너 북쪽 스당 쪽으로 몰렸습니다." }
+      - { name: 스당 전투, at: [4.9456, 49.6986], date: 1870-09-01, winner: germany, summary: "이틀 만에 프랑스 황제가 포로가 된 이 싸움에서 독일 두 군이 스당 요새 둘레를 남김없이 에워싸 고지에서 포격을 퍼부었고, 바제유에서는 바이에른군과 프랑스 해병대가 집집마다 맞섰습니다. 9월 2일 나폴레옹 3세가 10만 명 넘는 장병과 함께 항복해 제2제정이 무너지는 계기가 되었습니다." }
+      - { name: 스트라스부르 포위전, at: [7.7506, 48.5848], date: 1870-08-14, winner: germany, summary: "울리크 장군의 수비대가 9월 28일 항복해, 알자스의 중심 도시는 6주 남짓한 포위 끝에 독일 손에 들어갔습니다. 포위군은 베르더가 이끄는 바덴군 중심의 약 4만이었고, 8월 하순 포격으로 미술관과 옛 도서관의 귀중한 장서가 불탔습니다." }
+      - { name: 메스 포위전, at: [6.1778, 49.1203], date: 1870-08-19, winner: germany, summary: "8월 19일부터 70일 가까이 이어진 포위 끝에 10월 27일 바젠의 라인군이 통째로 포로가 되었습니다. 8월 31일 누아스빌과 10월 7일 벨뷔에서 두 번 뚫고 나가려 했으나 모두 실패했고, 포위가 풀리자 묶여 있던 독일 두 군이 겨울의 루아르와 북부 전선으로 옮겨 갈 수 있었습니다." }
+      - { name: 파리 포위전, at: [2.3518, 48.8566], date: 1870-09-19, winner: germany, summary: "국민 방위 정부가 1871년 1월 28일 휴전에 서명하면서 파리의 넉 달 남짓한 포위가 끝났습니다. 갇힌 시민은 기구와 비둘기로 바깥과 소식을 주고받았고, 샹피니와 뷔장발 출격은 모두 실패했으며, 1월에는 시가지에 포탄이 떨어지고 굶주림이 한계에 이르렀습니다." }
+      - { name: 쿨미에 전투, at: [1.65, 47.9167], date: 1870-11-09, winner: france, summary: "새로 꾸린 루아르군이 오를레앙 서쪽에서 폰 데어 탄의 바이에른 군단을 밀어낸, 이 전쟁에서 드문 프랑스의 승리입니다. 바이에른군이 오를레앙을 비우고 물러나 도시는 한 달 가까이 다시 프랑스 손에 들어왔습니다." }
+      - { name: 벨포르 포위전, at: [6.8628, 47.6379], date: 1870-11-03, summary: "당페르로슈로 대령의 수비대가 11월 초부터 103일 동안 포격을 견뎌, 벨포르는 함락되지 않은 채 휴전을 맞았습니다. 1871년 2월 18일 정부 명령에 따라 무장을 갖춘 채 요새를 나왔고, 강화 때 벨포르 둘레는 알자스에서 떨어져 프랑스에 남았습니다." }
+      - { name: 아미앵 전투, at: [2.5208, 49.8675], date: 1870-11-27, winner: germany, summary: "메스에서 서쪽으로 온 만토이펠의 제1군이 빌레르브르토뇌 둘레에서 북부의 프랑스군을 물리쳤습니다. 이튿날 독일군이 아미앵에 들어가 솜강 쪽 길과 노르망디로 가는 길을 쥐었습니다." }
+      - { name: 본라롤랑드 전투, at: [2.4333, 48.0667], date: 1870-11-28, winner: germany, summary: "프로이센 여단 셋이 지킨 작은 마을 하나가 루아르군 오른쪽 날개의 진로를 막았습니다. 병력이 크게 앞섰는데도 대부분 갓 징집된 병사였던 약 6만의 프랑스군은 11월 28일 마을을 빼앗지 못하고 물러났고, 파리로 가는 길은 열리지 않았습니다." }
+      - { name: 샹피니 전투, at: [2.5156, 48.8172], date: 1870-11-30, winner: germany, summary: "파리 수비군이 마른강을 건너 동남쪽으로 나선 가장 큰 출격으로, 12월 1일 하루 휴전해 주검을 묻을 만큼 피해가 컸습니다. 뒤크로의 군은 추위 속에 고지를 지키지 못하고 12월 3~4일 강을 다시 건너 성안으로 돌아갔습니다." }
+      - { name: 루아니-푸프리 전투, at: [1.7339, 48.1239], date: 1870-12-02, winner: germany, summary: "오를레앙 북쪽 보스 평원에서 루아르군 왼쪽 날개가 메클렌부르크 대공의 군에 막혔습니다. 이 패배로 파리 구원 계획이 꺾였고, 이틀 뒤 오를레앙이 다시 독일군 손에 넘어갔습니다." }
+      - { name: 르망 전투, at: [0.1969, 48.0042], date: 1871-01-10, winner: germany, summary: "사흘 동안 사르트강 동쪽 고지에서 샹지의 제2 루아르군과 프리드리히 카를 왕자의 군이 싸워, 1월 12일 르망이 독일군에 넘어갔습니다. 샹지는 라발 쪽으로 물러났고 프랑스 서부의 저항은 사실상 끝났습니다." }
+      - { name: 리젠 전투, at: [6.8, 47.5], date: 1871-01-15, winner: germany, summary: "1월 15일부터 사흘 동안 부르바키의 동부군 11만 남짓이 에리쿠르 둘레 리젠강에서 베르더의 독일군 4만여를 밀어붙였으나 주 방어선을 넘지 못했습니다. 벨포르를 풀어 주지 못하고 혹한 속에 물러난 동부군은 쫓기다 스위스 국경까지 몰렸습니다." }
+      - { name: 생캉탱 전투, at: [3.2864, 49.8486], date: 1871-01-19, winner: germany, summary: "1871년 1월 19일 파리 안팎의 마지막 시도가 같은 날 모두 실패했습니다. 뷔장발로 나선 수비군은 꺾였고, 북쪽 생캉탱에서는 페데르브의 북부군이 괴벤의 군에 크게 져 흩어지면서, 바깥에서 수도를 구할 길은 사실상 끊겼습니다." }
+    snapshots:
+      - date: 1870-08-06
+        title: 국경 전투
+        summary: 프랑스 북동쪽 국경 두 곳에 독일군 색이 처음 번졌습니다. 알자스 북쪽에서는 8월 4일 비상부르를 빼앗은 프로이센 왕세자의 제3군이 이날 뵈르트에서 마크마옹의 군단을 무너뜨렸고, 자르강 쪽에서는 같은 날 슈피헤른 고지의 프랑스 군단이 포르바크를 내주고 물러났습니다. 7월 19일 선전 포고를 전한 프랑스는 8월 2일 자르브뤼켄 쪽으로 잠깐 나섰을 뿐, 먼저 동원을 마친 북독일 연방과 남독일 나라들의 군에 국경에서부터 밀렸습니다.
+        areas:
+          - { faction: germany, entities: [north-german-confederation, south-german-states] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1870-08-06-germany.geojson }
+        arrows:
+          - { faction: germany, path: [[7.95, 49.25], [7.95, 49.04], [7.75, 48.94]], label: 프로이센 왕세자의 제3군 }
+          - { faction: germany, path: [[7.0, 49.4], [7.0, 49.23], [6.92, 49.18]], label: 자르브뤼켄에서 나선 독일군 }
+          - { faction: france, path: [[7.72, 48.94], [7.6, 48.88], [7.36, 48.74]], label: 사베른 쪽으로 물러난 마크마옹 군 }
+          - { faction: france, path: [[6.92, 49.17], [6.71, 49.1], [6.4, 49.11]], label: 메스 쪽으로 물러난 프로사르 군단 }
+
+      - date: 1870-08-18
+        title: 그라블로트-생프리바
+        summary: 로렌 동부와 알자스 북부가 독일군 손에 들어가고, 프랑스의 라인군은 메스 요새 둘레에 작은 섬처럼 남았습니다. 바젠은 서쪽 베르됭으로 빠져나가려다 8월 16일 마르스라투르에서 길이 막혔고, 이날 메스 서쪽 고지에서 이 전쟁 가장 큰 싸움을 치른 끝에 요새 쪽으로 물러났습니다. 스트라스부르는 8월 중순부터 바덴군이 주축인 포위군에 둘러싸였고, 툴·비치·팔스부르도 포위 속에 버텼습니다.
+        areas:
+          - { faction: germany, entities: [north-german-confederation, south-german-states] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1870-08-18-germany.geojson }
+        arrows:
+          - { faction: germany, path: [[6.05, 48.91], [5.95, 49.03], [5.89, 49.1]], label: 모젤강을 건너 서쪽으로 간 프로이센 제2군 }
+          - { faction: germany, path: [[5.95, 49.27], [6.04, 49.19]], label: 생프리바로 돌아 들어간 작센 군단 }
+          - { faction: france, path: [[5.88, 49.1], [6.03, 49.11], [6.15, 49.12]], label: 메스로 물러난 바젠의 라인군 }
+          - { faction: germany, path: [[8.2, 48.9], [7.95, 48.75], [7.78, 48.62]], label: 스트라스부르를 에워싼 베르더의 포위군 }
+        holds:
+          - { name: 메스, at: [6.18, 49.12], faction: france }
+          - { name: 스트라스부르, at: [7.75, 48.58], faction: france }
+          - { name: 툴, at: [5.89, 48.68], faction: france }
+          - { name: 비치, at: [7.43, 49.05], faction: france }
+          - { name: 팔스부르, at: [7.26, 48.77], faction: france }
+
+      - date: 1870-09-02
+        title: 스당 항복
+        summary: 점령지가 마른강 가 샬롱을 지나 벨기에 국경 앞 스당까지 길게 뻗었습니다. 메스를 구하러 북쪽으로 돌아가던 마크마옹의 샬롱군은 8월 30일 보몽에서 밀린 뒤 스당 요새 둘레에 갇혔고, 이날 나폴레옹 3세가 10만 명 넘는 장병과 함께 항복했습니다. 메스의 바젠 군은 8월 31일 동쪽 누아스빌로 뚫고 나가려다 막혀 여전히 갇혀 있었고, 로렌의 다른 요새들도 독일군 점령지 안에서 버텼습니다.
+        areas:
+          - { faction: germany, entities: [north-german-confederation, south-german-states] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1870-09-02-germany.geojson }
+        arrows:
+          - { faction: france, path: [[4.37, 48.96], [4.03, 49.26], [4.37, 49.51], [4.94, 49.7]], label: 메스를 구하러 돌아간 마크마옹의 샬롱군 }
+          - { faction: germany, path: [[5.39, 49.0], [5.1, 49.4], [5.06, 49.54], [4.99, 49.68]], label: 작센 왕세자의 마스군 }
+          - { faction: germany, path: [[4.9, 48.95], [4.75, 49.3], [4.85, 49.6], [4.88, 49.69]], label: 프로이센 왕세자의 제3군 }
+          - { faction: france, path: [[6.18, 49.12], [6.29, 49.14]], label: 누아스빌로 나선 바젠 군 }
+        holds:
+          - { name: 메스, at: [6.18, 49.12], faction: france }
+          - { name: 스트라스부르, at: [7.75, 48.58], faction: france }
+          - { name: 툴, at: [5.89, 48.68], faction: france }
+          - { name: 베르됭, at: [5.39, 49.16], faction: france }
+          - { name: 티옹빌, at: [6.17, 49.36], faction: france }
+          - { name: 비치, at: [7.43, 49.05], faction: france }
+          - { name: 롱위, at: [5.76, 49.52], faction: france }
+          - { name: 몽메디, at: [5.37, 49.52], faction: france }
+          - { name: 팔스부르, at: [7.26, 48.77], faction: france }
+
+      - date: 1870-09-28
+        title: 스트라스부르 항복
+        summary: 점령지가 마른강을 따라 파리까지 이어지고, 수도는 9월 19일부터 독일군 포위선 안에 고립되었습니다. 9월 4일 파리에서 공화정이 선포되어 국민 방위 정부가 싸움을 이어 갔고, 정부 일부는 투르로 옮겨 파리 밖 지방을 맡았습니다. 동쪽에서는 9월 23일 툴이, 이날 스트라스부르가 항복해 독일군의 철도 보급로가 넓어졌습니다.
+        areas:
+          - { faction: germany, entities: [north-german-confederation, south-german-states] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1870-09-28-germany.geojson }
+        arrows:
+          - { faction: germany, path: [[4.94, 49.7], [4.03, 49.26], [3.4, 49.04], [2.89, 48.96], [2.55, 48.95]], label: 파리 북쪽을 에워싼 마스군 }
+          - { faction: germany, path: [[4.37, 48.96], [3.4, 48.88], [2.9, 48.7], [2.45, 48.66], [2.12, 48.8]], label: 파리 남쪽과 베르사유로 간 제3군 }
+          - { faction: france, path: [[1.95, 48.1], [1.91, 47.9], [1.9, 47.75]], label: 오를레앙을 비우고 루아르강 남쪽으로 물러난 프랑스군 }
+        holds:
+          - { name: 파리, at: [2.35, 48.86], faction: france }
+          - { name: 메스, at: [6.18, 49.12], faction: france }
+          - { name: 수아송, at: [3.32, 49.38], faction: france }
+          - { name: 베르됭, at: [5.39, 49.16], faction: france }
+          - { name: 티옹빌, at: [6.17, 49.36], faction: france }
+          - { name: 비치, at: [7.43, 49.05], faction: france }
+          - { name: 롱위, at: [5.76, 49.52], faction: france }
+          - { name: 몽메디, at: [5.37, 49.52], faction: france }
+          - { name: 팔스부르, at: [7.26, 48.77], faction: france }
+
+      - date: 1870-10-27
+        title: 메스 항복
+        summary: 독일군 색이 루아르강 가 오를레앙과 손강 위쪽 그레까지 내려왔습니다. 바이에른 군단이 10월 11일 오를레앙에 들어가고 샤토됭(10월 18일)과 샤르트르를 차지했으며, 동쪽에서는 베르더 군이 보주산맥을 넘어 에피날·브줄로 나아갔습니다. 이날 식량이 떨어진 바젠이 메스 요새와 라인군을 통째로 넘겨, 로렌에서 버티는 곳은 베르됭·티옹빌·비치·팔스부르 같은 요새만 남았습니다.
+        areas:
+          - { faction: germany, entities: [north-german-confederation, south-german-states] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1870-10-27-germany.geojson }
+        arrows:
+          - { faction: germany, path: [[2.16, 48.43], [1.88, 48.08], [1.91, 47.92]], label: 오를레앙으로 간 폰 데어 탄의 바이에른 군단 }
+          - { faction: germany, path: [[1.91, 47.95], [1.34, 48.07], [1.48, 48.45]], label: 샤토됭·샤르트르로 간 독일군 }
+          - { faction: germany, path: [[6.45, 48.17], [6.16, 47.62], [5.59, 47.45]], label: 보주를 넘은 베르더 군 }
+        holds:
+          - { name: 파리, at: [2.35, 48.86], faction: france }
+          - { name: 베르됭, at: [5.39, 49.16], faction: france }
+          - { name: 티옹빌, at: [6.17, 49.36], faction: france }
+          - { name: 비치, at: [7.43, 49.05], faction: france }
+          - { name: 랑그르, at: [5.33, 47.86], faction: france }
+          - { name: 롱위, at: [5.76, 49.52], faction: france }
+          - { name: 몽메디, at: [5.37, 49.52], faction: france }
+          - { name: 팔스부르, at: [7.26, 48.77], faction: france }
+          - { name: 뇌브리자크, at: [7.53, 48.02], faction: france }
+
+      - date: 1870-12-04
+        title: 오를레앙을 다시 잃음
+        summary: 11월 9일 쿨미에에서 이겨 되찾았던 오를레앙이 이날 다시 독일군 쪽 색으로 바뀌었습니다. 파리를 구하려던 루아르군은 본라롤랑드(11월 28일)와 루아니(12월 2일)에서 막혀 둘로 갈라졌고, 같은 무렵 파리 수비군이 마른강 건너로 나선 출격(샹피니)도 실패했습니다. 북쪽에서는 메스에서 온 만토이펠의 제1군이 아미앵을 얻어 노르망디 쪽으로 향했고, 동쪽에서는 디종이 독일군 손에 있는 가운데 벨포르가 11월 초부터 포위되어 있었습니다.
+        areas:
+          - { faction: germany, entities: [north-german-confederation, south-german-states] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1870-12-04-germany.geojson }
+        arrows:
+          - { faction: germany, path: [[1.73, 48.12], [1.88, 48.04], [1.91, 47.92]], label: 오를레앙을 되찾은 독일군 }
+          - { faction: france, path: [[1.9, 47.89], [1.63, 47.78]], label: 서쪽으로 물러난 루아르군 }
+          - { faction: france, path: [[1.95, 47.89], [2.4, 47.75], [2.63, 47.69]], label: 동쪽으로 물러난 루아르군 }
+          - { faction: germany, path: [[6.18, 49.12], [5.2, 49.4], [4.0, 49.5], [2.3, 49.89]], label: 메스에서 아미앵으로 간 만토이펠의 제1군 }
+          - { faction: france, path: [[2.52, 48.82], [2.38, 48.83]], label: 샹피니에서 파리로 돌아간 뒤크로 군 }
+        holds:
+          - { name: 파리, at: [2.35, 48.86], faction: france }
+          - { name: 벨포르, at: [6.85, 47.64], faction: france }
+          - { name: 비치, at: [7.43, 49.05], faction: france }
+          - { name: 랑그르, at: [5.33, 47.86], faction: france }
+          - { name: 메지에르, at: [4.72, 49.77], faction: france }
+          - { name: 롱위, at: [5.76, 49.52], faction: france }
+          - { name: 몽메디, at: [5.37, 49.52], faction: france }
+          - { name: 팔스부르, at: [7.26, 48.77], faction: france }
+
+      - date: 1871-01-28
+        title: 파리 항복과 휴전
+        summary: 점령지가 가장 넓어진 모습으로, 1월 18일 베르사유 궁전에서 선포된 독일 제국의 색이 알자스-로렌까지 덮었습니다. 서쪽에서는 1월 8일 투르가, 1월 12일 르망이 독일군에 넘어갔고, 북쪽에서는 1월 19일 생캉탱 싸움으로 페데르브의 북부군이 흩어졌으며, 같은 날 파리의 마지막 출격(뷔장발)도 꺾였습니다. 넉 달 넘게 버틴 파리가 이날 휴전에 서명했지만 동부군이 싸우던 두·쥐라·코트도르는 휴전에서 빠졌고, 벨포르와 비치에서는 아직 프랑스군이 버텼습니다.
+        areas:
+          - { faction: germany, entities: [german-empire] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1871-01-28-germany.geojson }
+          - { faction: france, geojson: franco-prussian-war/france/1871-01-28-france.geojson }
+        arrows:
+          - { faction: germany, path: [[1.91, 47.9], [1.07, 47.79], [0.2, 48.0]], label: 르망으로 간 프리드리히 카를 왕자의 군 }
+          - { faction: germany, path: [[2.3, 49.89], [2.93, 49.9], [3.28, 49.85]], label: 생캉탱으로 간 괴벤의 군 }
+          - { faction: france, path: [[5.59, 47.45], [6.43, 47.55], [6.76, 47.58]], label: 벨포르를 구하러 간 부르바키의 동부군 }
+          - { faction: france, path: [[6.76, 47.58], [6.36, 47.35], [6.02, 47.24], [6.36, 46.91]], label: 퐁타를리에로 몰린 동부군 }
+          - { faction: germany, path: [[5.13, 47.8], [5.49, 47.09], [5.88, 46.95]], label: 동부군의 뒤를 끊은 만토이펠의 남군 }
+        holds:
+          - { name: 파리, at: [2.35, 48.86], faction: france }
+          - { name: 벨포르, at: [6.85, 47.64], faction: france }
+          - { name: 비치, at: [7.43, 49.05], faction: france }
+          - { name: 랑그르, at: [5.33, 47.86], faction: france }
+          - { name: 브장송, at: [6.02, 47.24], faction: france }
+
+      - date: 1871-05-10
+        title: 프랑크푸르트 조약
+        summary: 알자스와 로렌 북동부가 독일 제국 땅이 되고, 센강 동쪽의 프랑스 북동부에는 여전히 독일군이 머문 모습입니다. 2월 26일 베르사유 가조약에 따라 독일군은 센강 왼쪽 기슭과 루아르 쪽 데파르트망에서 물러났고, 이날 프랑크푸르트에서 맺은 조약은 새 국경과 50억 프랑 배상금을 정하며 돈을 치를 때까지 점령을 남기도록 했습니다. 2월 18일 명령을 받고 문을 연 벨포르는 프랑스 땅으로 남았으나 담보로 독일군이 머물렀고, 파리에서는 3월 18일부터 「파리 코뮌」과 정부군의 싸움이 이어지고 있었습니다.
+        areas:
+          - { faction: germany, entities: [german-empire] }
+          - { faction: france, entities: [france] }
+          - { faction: germany, geojson: franco-prussian-war/france/1871-05-10-germany.geojson }
+        arrows:
+          - { faction: germany, path: [[0.2, 48.0], [1.5, 48.5], [2.8, 49.05]], label: 센강 동쪽으로 물러난 독일군 }
+          - { faction: germany, path: [[1.91, 47.9], [2.7, 48.4], [3.6, 48.8]], label: 루아르에서 물러난 독일군 }

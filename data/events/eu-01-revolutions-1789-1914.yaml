@@ -666,6 +666,7 @@
     - { from: south-german-states, to: france, note: "남독일 나라들의 참전" }
   tags: [war]
   sources: ["「엠스 전보」(1870)", "Michael Howard, The Franco-Prussian War"]
+  front: { war: franco-prussian-war, theater: france, date: 1870-09-02 }
   places: [{ name: "스당", at: [4.94, 49.7] }, { name: "메스", at: [6.18, 49.12] }, { name: "파리 포위", at: [2.35, 48.86] }]
 
 - id: german-empire-1871
@@ -680,6 +681,7 @@
     - { from: german-empire, to: france, note: "알자스-로렌 할양, 배상금 50억 프랑" }
   tags: [politics, diplomacy]
   sources: ["「프랑크푸르트 조약」(1871)", "「독일 제국 헌법」(1871)", "「사회주의자 탄압법」(1878)"]
+  front: { war: franco-prussian-war, theater: france, date: 1871-01-28 }
 
 - id: paris-commune-1871
   year: 1871
