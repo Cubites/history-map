@@ -1,34 +1,30 @@
-# 명청 교체 전쟁 (DESIGN.md §4.5). 2026-12-10 작업 war-mq
-# 전역 둘: liaodong(명·후금 전쟁, 1618~1642 — 요동·요서)·conquest(청의 중국 정복, 1644~1662 — 산해관에서 윈난·광둥·타이완 서해안까지).
-# 진영 다섯(나라마다 하나): 후금·청·명·남명·대순(이자성)·대서(장헌충). 후금·청 진영은 1635년까지 hugeum, 1636년부터 qing을 칠한다(같은 색).
+# 청의 중국 정복 (DESIGN.md §4.5). 2026-12-10 작업 war-mq, 2026-12-11 명청 교체 전쟁 보기를 두 전쟁 보기로 나눔(기간이 겹치지 않는 전쟁은 다른 전쟁 보기)
+# 1644~1662 — 산해관에서 윈난·광둥·타이완 서해안까지. 앞선 명·후금 전쟁(1618~1642)은 cn-06-ming-hugeum-war.yaml.
+# 진영 다섯(나라마다 하나): 청·명·남명·대순(이자성)·대서(장헌충).
 #   남명은 1644년 베이징을 잃은 뒤 명 황족이 남쪽에서 세운 정권들(홍광·융무·노왕·소무·영력)과 그 편에 선 정성공 등을 한 진영으로 묶었다.
 #   대서 진영은 장헌충이 죽은 뒤 손가망·이정국이 이끈 대서군이 영력제와 손잡기 전까지 포함한다.
 # 그리는 법(몽골의 정복 전쟁 꼴): 장면마다 그 날짜에 싸우는 나라만 진영 색으로 칠한다(entities = 그 해 나라 영토). 싸움 밖의 나라(조선·몽골 등)는
 #   칠하지 않아 평소 영토로 보인다. 그 위에 군이 실제로 쥔 남의 땅과, 연 단위 영토(그해 말 모습)가 장면 날짜와 어긋나는 땅만
-#   geojson(ming-qing-transition/<전역>/<날짜>-<진영>.geojson)으로 덮는다. 휩쓸고 떠난 땅(약탈·원정)은 칠하지 않고 화살표로 보인다.
-#   점령 geojson은 생성기 scripts/wars/ming-qing-transition/gen.mjs가 만든다(npm run gen:wars). 경유점은 '그 날짜에 어느 성·도시를 누가 쥐었나'를 이은 어림이고,
+#   geojson(qing-conquest-of-china/conquest/<날짜>-<진영>.geojson)으로 덮는다. 휩쓸고 떠난 땅(약탈·원정)은 칠하지 않고 화살표로 보인다.
+#   점령 geojson은 생성기 scripts/wars/ming-qing-transition/gen.mjs가 명·후금 전쟁과 함께 만든다(npm run gen:wars, 장면은 conquest.mjs). 경유점은 '그 날짜에 어느 성·도시를 누가 쥐었나'를 이은 어림이고,
 #   지명 좌표는 위키백과 API, 함락·항복 날짜는 위키백과 전쟁·전투 문서로 확인했다(지도 그림을 따라 그리지 않음).
 # 연 단위 국경에서는 명이 1644년 한 해로 끝나고 청이 1644년부터 중국 전체를 덮으며, 대순·대서·남명은 그리지 않는다.
 #   그래서 대순·대서·남명의 땅은 이 전쟁 보기의 점령 도형으로만 보이고(새 항목 셋은 땅 없는 항목), 1644년 뒤 장면의 청 땅은 그 해 청 영토에서 그 땅들을 뺀 것이다.
-# 요하 서쪽 요서는 1622년 광닝 함락 뒤 명이 영원 밖 성들을 비운 때가 있으나 후금도 지키지 않아 칠하지 않으므로 바탕의 명 땅으로 보인다(1626년 장면).
-# 조선이 겪은 1627·1636~1637년 침입은 「정묘호란」·「병자호란」 전쟁 보기가 맡으므로 이 전쟁에는 조선 진영을 두지 않는다.
-#   사르후 전투에서 강홍립의 조선군이 명 편으로 싸우다 항복한 일은 전투 글에만 적었다. 몽골(차하르 등)도 진영을 두지 않는다.
 # 날짜는 양력(위키백과 en이 『명사』·『청실록』의 음력을 환산해 적은 날짜). 양력을 확인하지 못한 일은 날을 00으로 적는다.
 
-id: ming-qing-transition
-name: 명청 교체 전쟁
+id: qing-conquest-of-china
+name: 청의 중국 정복
 calendar: gregorian
 factions:
-  # 후금·청·명은 나라색 그대로(명 #b5564a는 전선 빨강 #b0231b와 색차 25.2라 따로 주지 않음). 새 항목 셋은 항목 색이 진영 색이다:
+  # 청·명은 나라색 그대로(명 #b5564a는 전선 빨강 #b0231b와 색차 25.2라 따로 주지 않음). 새 항목 셋은 항목 색이 진영 색이다:
   #   남명 #663a30(명과 같은 붉은 갈색 계열, 명과 28.8)·대순 #5f7a3a(올리브)·대서 #5b4a7a(보라) — 모든 진영 짝·이웃 나라·전선 빨강과 색차 25 이상
-  - { id: qing, name: 후금·청, entity: qing }
+  - { id: qing, name: 청, entity: qing }
   - { id: ming, name: 명, entity: ming }
   - { id: southern-ming, name: 남명, entity: southern-ming }
   - { id: shun, name: 대순(이자성), entity: dashun }
   - { id: daxi, name: 대서(장헌충), entity: daxi }
-# 참전국. 후금은 1636년 국호를 청으로 바꾸었으므로 두 항목을 기간을 나눠 같은 진영으로 적는다
+# 참전국
 participants:
-  - { entity: hugeum, faction: qing, from: 1618-05-07, to: 1636-05-15 }
   - { entity: qing, faction: qing, from: 1636-05-15, to: 1662-06-01 }
   - { entity: ming, faction: ming, from: 1618-05-07, to: 1644-04-25 }
   - { entity: southern-ming, faction: southern-ming, from: 1644-06-00, to: 1662-06-01 }
@@ -37,99 +33,13 @@ participants:
   - { entity: daxi, faction: daxi, from: 1644-00-00, to: 1652-00-00 }
 sources:
   - "『명사』 본기·열전"
-  - "『청사고』 태조본기·태종본기·세조본기"
+  - "『청사고』 세조본기"
   - "『청실록』"
-  - "위키백과 「Transition from Ming to Qing」·「Later Jin (1616–1636)」·「Battle of Sarhū」·「Battle of Ningyuan」·「Battle of Song-Jin」·「Battle of Shanhai Pass」"
+  - "위키백과 「Transition from Ming to Qing」·「Battle of Shanhai Pass」"
   - "위키백과 각 전투·포위전 문서"
   - "위키데이터 좌표"
 
 theaters:
-  - id: liaodong
-    name: 명·후금 전쟁 (1618~1642)
-    # 연 단위 hugeum 1616~1620 판이 1619년 9월에 병합된 예허까지 덮어, 1619 장면은 후금 땅을 생성기 geojson(예허를 뺀 것)으로 칠한다.
-    #   바탕의 후금 영토가 예허를 칠하지 않게 hugeum을 replaces에 넣고, 범위 밖 북만주는 whole로 그대로 후금 색. 1621·1626 장면은 entities 그대로
-    replaces: [hugeum]
-    whole: [hugeum]
-    # 평소 지도의 전쟁 표시 위치 (요하 하류, 랴오양과 진저우 사이)
-    marker: [122.6, 41.3]
-    # 베이징·산해관에서 허투알라·카이위안·압록강까지
-    bounds: [[115.0, 37.5], [129.5, 45.5]]
-    battles:
-      - { name: 푸순 전투, at: [123.957, 41.881], date: 1618-05-07, winner: qing, summary: "칸에 오른 지 두 해 만에 누르하치가 명과 처음 맞붙은 싸움입니다. 성을 맡은 이영방은 맞서지 않고 항복했고, 뒤쫓아 온 명의 부총병 장승음은 들판에서 전사했습니다." }
-      - { name: 사르후 전투, at: [124.2, 41.85], date: 1619-04-14, winner: qing, summary: "명이 네 길로 나누어 보낸 원정군 가운데 가장 먼저 허투알라에 닿으려던 두송의 서로군이 혼하를 건너다 무너졌습니다. 후금은 군을 한곳에 모아 갈래마다 따로 상대했고, 이 첫 승리로 명의 협공 계획 전체가 흔들렸습니다." }
-      - { name: 심하 전투 (아부달리·부차), at: [124.84, 41.43], date: 1619-04-17, winner: qing, summary: "남쪽 산길로 허투알라를 향하던 유정의 동로군이 아부달리 고개에서 대선·홍타이지의 기병에게 둘러싸여 무너지고 유정도 전사했습니다. 함께 온 강홍립의 조선군은 이튿날 부차 들판에서 버티다 항복했습니다." }
-      - { name: 카이위안 전투, at: [124.038, 42.546], date: 1619-07-26, winner: qing, summary: "사르후 패전 석 달 뒤 명의 북쪽 거점 카이위안이 떨어졌습니다. 성을 맡은 마림은 사로잡혀 처형되었고, 톄링에서 보낸 구원군도 도중에 막혔습니다." }
-      - { name: 톄링 전투, at: [123.726, 42.2237], date: 1619-09-03, winner: qing, summary: "톄링까지 떨어지면서 선양 북쪽을 가리던 명의 성이 모두 사라졌습니다. 후금은 이 직후 예허를 병합해 여진 부족을 하나로 묶었습니다." }
-      - { name: 선양 전투, at: [123.4281, 41.8025], date: 1621-05-00, winner: qing, summary: "1621년 봄 후금은 선양을 떨어뜨린 뒤, 성을 구하러 온 쓰촨·저장 병사들을 혼하 가에서 무찔렀습니다. 화기와 수레로 진을 친 명 보병이 여러 차례 공격을 막았지만 끝내 둘러싸여 거의 모두 죽었습니다." }
-      - { name: 랴오양 전투, at: [123.176, 41.279], date: 1621-05-00, winner: qing, summary: "선양에 이어 요동 경략 원응태가 지키던 랴오양도 며칠 만에 떨어졌고 원응태는 스스로 목숨을 끊었습니다. 요하 동쪽의 성들이 잇달아 항복했고, 누르하치는 도읍을 랴오양으로 옮겼습니다." }
-      - { name: 광닝 전투, at: [121.8, 41.6], date: 1622-03-00, winner: qing, summary: "명이 산해관 밖 요서를 거의 다 비우게 된 계기는 성 하나를 싸움 없이 내준 일이었습니다. 들판에 내보낸 군이 진 뒤 순무 왕화정이 먼저 성을 버리고 떠나자, 남은 손득공이 후금군에게 광닝 성문을 열어 주었습니다." }
-      - { name: 영원 전투, at: [120.7075, 40.6208], date: 1626-02-00, winner: ming, summary: "여러 해 이기기만 하던 누르하치가 처음으로 물러선 싸움입니다. 경략 고제의 철수 명령을 따르지 않고 영원에 남은 원숭환은 성벽 위의 서양식 대포로 후금군을 막아 냈습니다." }
-      - { name: 영금 전투, at: [121.148, 41.129], date: 1627-06-00, winner: ming, summary: "누르하치의 뒤를 이은 홍타이지가 진저우와 영원을 한 달 가까이 번갈아 쳤으나 어느 쪽도 떨어뜨리지 못했습니다. 정묘년 조선 원정을 마친 직후였고, 명 조정은 이 승리 뒤 오히려 원숭환을 물러나게 했습니다." }
-      - { name: 준화 함락 (기사의 변), at: [117.966, 40.189], date: 1629-12-00, winner: qing, summary: "1630년 원숭환이 반역죄로 처형된 일은 이 겨울 원정에서 비롯되었습니다. 산해관을 피해 내몽골 쪽 고갯길로 장성을 넘은 홍타이지가 준화를 빼앗고 베이징 성 밖까지 내려오자 원숭환이 군을 몰고 와 도성을 지켰으나, 명 조정은 그가 적을 끌어들였다고 의심했습니다." }
-      - { name: 대릉하 전투, at: [121.35, 41.1667], date: 1631-11-00, winner: qing, summary: "명이 새로 쌓던 대릉하성을 후금이 석 달 가까이 에워싸, 굶주림을 견디지 못한 조대수의 항복을 받아 낸 싸움입니다. 한인 포수와 대포로 꾸린 후금의 새 부대가 처음 크게 쓰인 싸움이기도 합니다." }
-      - { name: 송금 전투, at: [121.148, 41.129], date: 1642-04-00, winner: qing, summary: "명이 요동에 남은 정예를 거의 다 잃은 싸움입니다. 진저우를 구하러 온 홍승주의 십여만 대군이 송산 둘레에서 무너져 1642년 3월 홍승주가 사로잡혔고, 이어 진저우의 조대수도 항복했습니다." }
-    snapshots:
-      - date: 1619-04-15
-        title: 사르후 전투
-        summary: 이 날짜 지도에서 명의 네 갈래 원정은 이미 끝나 있습니다. 양호가 보낸 명군 가운데 세 갈래가 나흘 사이에 차례로 깨졌는데, 누르하치가 군을 나누지 않고 한 갈래씩 몰아친 까닭이며, 유정의 군에 딸린 강홍립의 조선군도 항복했습니다. 금빛 후금 땅 북쪽, 카이위안 위의 빈 땅은 이해 9월 병합되기까지 명에 기대어 버틴 예허 부족의 땅입니다.
-        # 후금 땅은 생성기가 만든 것(연 단위 판 − 아직 병합 전인 예허 + 변장 바깥 건주 여진 땅). 예허는 어느 진영도 아님
-        areas:
-          - { faction: ming, entities: [ming] }
-          - { faction: qing, geojson: ming-qing-transition/liaodong/1619-04-15-qing.geojson }
-        arrows:
-          - { faction: ming, path: [[123.43, 41.8], [123.96, 41.88], [124.2, 41.85]], label: 두송의 서로군 (선양에서) }
-          - { faction: ming, path: [[124.04, 42.55], [124.3, 42.1]], label: 마림의 북로군 (카이위안에서) }
-          - { faction: ming, path: [[124.78, 40.73], [124.95, 41.15], [124.85, 41.43]], label: 유정의 동로군과 조선군 (콴뎬에서) }
-          - { faction: qing, path: [[124.86, 41.7], [124.45, 41.8], [124.22, 41.85]], label: 누르하치의 팔기 (허투알라에서) }
-
-      - date: 1621-05-00
-        title: 선양·랴오양 함락
-        summary: 요하 동쪽이 모두 후금 색으로 바뀐 것은 1621년 봄 선양과 랴오양이 잇달아 떨어졌기 때문입니다. 요동의 두 중심 도시를 잃은 명은 요하 서쪽의 광닝을 새 방어 거점으로 삼았고, 누르하치는 도읍을 산골의 허투알라에서 랴오양으로 옮겼습니다. 랴오둥반도 남쪽의 성들도 이 무렵 후금에 항복했습니다.
-        areas:
-          - { faction: qing, entities: [hugeum] }
-          - { faction: ming, entities: [ming] }
-        arrows:
-          - { faction: qing, path: [[124.0, 41.88], [123.45, 41.8]], label: 후금군 (선양으로) }
-          - { faction: qing, path: [[123.43, 41.76], [123.18, 41.3]], label: 후금군 (랴오양으로) }
-          - { faction: ming, path: [[123.18, 41.27], [123.35, 41.68]], label: 명 구원군 (혼하에서 패함) }
-          - { faction: qing, path: [[123.17, 41.26], [122.69, 40.88], [122.35, 40.4], [121.98, 39.63]], label: 요동 남부 접수 }
-
-      - date: 1626-02-00
-        title: 영원 전투
-        summary: 서양식 대포를 성벽에 올린 영원성에서 누르하치는 처음 졌고, 일곱 달 남짓 뒤 죽었습니다. 지도에서 요하 서쪽은 명 색이지만 사람과 군은 거의 없었습니다. 1622년 광닝을 얻은 후금은 요하 동쪽으로 돌아갔고, 1625년 말 경략 고제가 진저우 등 바깥 성을 산해관 안으로 물렸는데, 원숭환만 그 명령을 거스르고 영원에 남았습니다.
-        areas:
-          - { faction: qing, entities: [hugeum] }
-          - { faction: ming, entities: [ming] }
-        arrows:
-          - { faction: qing, path: [[123.43, 41.8], [122.3, 41.45], [121.15, 41.13], [120.93, 40.85], [120.75, 40.65]], label: 누르하치의 후금군 (영원으로) }
-          - { faction: ming, path: [[121.15, 41.13], [120.35, 40.33], [119.8, 40.03]], label: 고제의 철수 (산해관 안으로) }
-          - { faction: qing, path: [[120.8, 40.7], [121.15, 41.18], [122.3, 41.5]], label: 후금군의 퇴각 }
-        holds:
-          - { name: 영원, at: [120.71, 40.62], faction: ming }
-
-      - date: 1636-05-15
-        title: 청 국호
-        summary: 1636년 5월 홍타이지가 선양에서 황제에 올라 나라 이름을 대청으로 바꾸면서, 지도의 후금은 청이 되었습니다. 앞서 1635년 차하르를 복속시켜 내몽골이 청 쪽으로 들어왔고, 1627년에는 조선을 쳐 형제 관계를 맺게 했습니다(「정묘호란」). 명은 진저우에서 산해관까지 요서의 성들로 막아섰지만, 후금군은 이미 1629년 몽골 땅을 돌아 장성을 넘어 베이징 성 밖까지 휩쓴 적이 있었습니다. 이해 겨울 청은 다시 조선으로 쳐들어갔습니다(「병자호란」).
-        areas:
-          - { faction: qing, entities: [qing] }
-          - { faction: ming, entities: [ming] }
-        arrows:
-          - { faction: qing, path: [[123.43, 41.8], [119.5, 41.6], [118.3, 40.45], [117.97, 40.19], [116.5, 39.95]], label: 홍타이지의 장성 돌파 (1629) }
-          - { faction: qing, path: [[123.43, 41.8], [121.35, 41.17]], label: 대릉하 포위 (1631) }
-          - { faction: qing, path: [[123.0, 42.2], [119.0, 42.6], [114.5, 42.3], [111.75, 40.84]], label: 차하르 원정 (1634~1635) }
-
-      - date: 1642-05-00
-        title: 송금 전투 끝
-        summary: 명에게 남은 산해관 밖 땅은 영원에서 산해관까지 바닷가를 따라 난 좁은 길뿐입니다. 그 북쪽의 송산·진저우·탑산·행산은 1642년 3월부터 5월 사이에 모두 청에 넘어갔고, 그사이 명의 요동 정예를 이끌던 홍승주와 오래 진저우를 지킨 조대수도 청에 몸을 맡겼습니다. 홍승주는 이 뒤 청의 신하로 남쪽 평정을 이끌었습니다.
-        areas:
-          - { faction: qing, entities: [qing] }
-          - { faction: ming, entities: [ming] }
-          - { faction: qing, geojson: ming-qing-transition/liaodong/1642-05-00-qing.geojson }
-        arrows:
-          - { faction: qing, path: [[123.43, 41.8], [121.24, 41.53], [121.15, 41.15]], label: 청군의 진저우 포위 (의주에서) }
-          - { faction: ming, path: [[119.75, 40.01], [120.71, 40.62], [120.93, 40.85], [121.05, 41.03]], label: 홍승주의 구원군 (1641) }
-          - { faction: qing, path: [[121.15, 41.12], [120.93, 40.85]], label: 탑산·행산 함락 (5월) }
-
   - id: conquest
     name: 청의 중국 정복 (1644~1662)
     # 연 단위 qing 1644 판이 이미 중국 전체(전쟁 뒤 모습)라 영토 대신 장면마다 생성기 geojson으로 칠한다. 어느 진영도 칠하지 않은 땅은 빈 땅으로 보인다.
@@ -166,10 +76,10 @@ theaters:
           - { entity: ming, instead: [qing], at: [113.5, 27.0] }
           - { entity: qing, instead: [qing], at: [123.8, 41.6] }
         areas:
-          - { faction: ming, geojson: ming-qing-transition/conquest/1644-04-25-ming.geojson }
-          - { faction: qing, geojson: ming-qing-transition/conquest/1644-04-25-qing.geojson }
-          - { faction: shun, geojson: ming-qing-transition/conquest/1644-04-25-shun.geojson }
-          - { faction: daxi, geojson: ming-qing-transition/conquest/1644-04-25-daxi.geojson }
+          - { faction: ming, geojson: qing-conquest-of-china/conquest/1644-04-25-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1644-04-25-qing.geojson }
+          - { faction: shun, geojson: qing-conquest-of-china/conquest/1644-04-25-shun.geojson }
+          - { faction: daxi, geojson: qing-conquest-of-china/conquest/1644-04-25-daxi.geojson }
         arrows:
           - { faction: shun, path: [[108.94, 34.26], [110.4, 35.6], [112.55, 37.87], [113.37, 40.1], [115.05, 40.6], [116.07, 40.29], [116.4, 39.95]], label: 이자성의 본군 (시안에서) }
           - { faction: shun, path: [[114.35, 34.8], [114.35, 36.1], [114.57, 38.15], [115.6, 39.4], [116.3, 39.8]], label: 대순군 남쪽 갈래 (허난에서) }
@@ -182,10 +92,10 @@ theaters:
         labelAs:
           - { entity: qing, instead: [qing], at: [123.0, 41.5] }
         areas:
-          - { faction: qing, geojson: ming-qing-transition/conquest/1644-06-06-qing.geojson }
-          - { faction: shun, geojson: ming-qing-transition/conquest/1644-06-06-shun.geojson }
-          - { faction: daxi, geojson: ming-qing-transition/conquest/1644-06-06-daxi.geojson }
-          - { faction: southern-ming, geojson: ming-qing-transition/conquest/1644-06-06-southern-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1644-06-06-qing.geojson }
+          - { faction: shun, geojson: qing-conquest-of-china/conquest/1644-06-06-shun.geojson }
+          - { faction: daxi, geojson: qing-conquest-of-china/conquest/1644-06-06-daxi.geojson }
+          - { faction: southern-ming, geojson: qing-conquest-of-china/conquest/1644-06-06-southern-ming.geojson }
         arrows:
           - { faction: qing, path: [[119.75, 40.01], [118.9, 39.95], [117.4, 39.95], [116.45, 39.92]], label: 도르곤과 오삼계 (산해관에서) }
           - { faction: shun, path: [[116.35, 39.85], [115.46, 38.87], [114.57, 38.15], [113.9, 37.9], [112.55, 37.87]], label: 이자성의 퇴각 (산시로) }
@@ -197,9 +107,9 @@ theaters:
         labelAs:
           - { entity: qing, instead: [qing], at: [114.5, 36.0] }
         areas:
-          - { faction: qing, geojson: ming-qing-transition/conquest/1645-06-08-qing.geojson }
-          - { faction: daxi, geojson: ming-qing-transition/conquest/1645-06-08-daxi.geojson }
-          - { faction: southern-ming, geojson: ming-qing-transition/conquest/1645-06-08-southern-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1645-06-08-qing.geojson }
+          - { faction: daxi, geojson: qing-conquest-of-china/conquest/1645-06-08-daxi.geojson }
+          - { faction: southern-ming, geojson: qing-conquest-of-china/conquest/1645-06-08-southern-ming.geojson }
         arrows:
           - { faction: qing, path: [[110.26, 34.49], [108.94, 34.26]], label: 청군의 시안 점령 (퉁관을 깨고) }
           - { faction: shun, path: [[108.94, 34.26], [110.5, 33.0], [112.12, 32.01], [113.3, 30.9], [114.34, 30.56], [114.6, 29.6]], label: 이자성의 남쪽 도주 }
@@ -212,8 +122,8 @@ theaters:
         labelAs:
           - { entity: qing, instead: [qing], at: [113.0, 33.5] }
         areas:
-          - { faction: southern-ming, geojson: ming-qing-transition/conquest/1647-01-20-southern-ming.geojson }
-          - { faction: qing, geojson: ming-qing-transition/conquest/1647-01-20-qing.geojson }
+          - { faction: southern-ming, geojson: qing-conquest-of-china/conquest/1647-01-20-southern-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1647-01-20-qing.geojson }
         arrows:
           - { faction: qing, path: [[119.3, 26.07], [117.65, 24.51], [116.62, 23.66], [114.42, 23.11], [113.3, 23.15]], label: 이성동의 청군 (푸젠에서 광저우로) }
           - { faction: southern-ming, path: [[112.47, 23.05], [111.28, 23.48]], label: 영력제의 피란 (광시로) }
@@ -226,9 +136,9 @@ theaters:
         labelAs:
           - { entity: qing, instead: [qing], at: [113.0, 33.5] }
         areas:
-          - { faction: qing, geojson: ming-qing-transition/conquest/1650-11-28-qing.geojson }
-          - { faction: daxi, geojson: ming-qing-transition/conquest/1650-11-28-daxi.geojson }
-          - { faction: southern-ming, geojson: ming-qing-transition/conquest/1650-11-28-southern-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1650-11-28-qing.geojson }
+          - { faction: daxi, geojson: qing-conquest-of-china/conquest/1650-11-28-daxi.geojson }
+          - { faction: southern-ming, geojson: qing-conquest-of-china/conquest/1650-11-28-southern-ming.geojson }
         arrows:
           - { faction: qing, path: [[113.6, 24.81], [113.4, 23.9], [113.26, 23.2]], label: 상가희·경계무의 청군 (사오관에서 광저우로) }
           - { faction: qing, path: [[112.57, 26.89], [111.6, 26.4], [111.07, 25.93], [110.67, 25.6], [110.3, 25.3]], label: 공유덕의 청군 (후난에서 계림으로) }
@@ -241,8 +151,8 @@ theaters:
         labelAs:
           - { entity: qing, instead: [qing], at: [113.0, 33.5] }
         areas:
-          - { faction: qing, geojson: ming-qing-transition/conquest/1659-01-25-qing.geojson }
-          - { faction: southern-ming, geojson: ming-qing-transition/conquest/1659-01-25-southern-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1659-01-25-qing.geojson }
+          - { faction: southern-ming, geojson: qing-conquest-of-china/conquest/1659-01-25-southern-ming.geojson }
         arrows:
           - { faction: qing, path: [[106.55, 29.56], [107.03, 27.72], [105.3, 27.3], [103.8, 25.49], [102.75, 25.05]], label: 오삼계의 청군 (쓰촨에서) }
           - { faction: qing, path: [[112.94, 28.23], [109.7, 27.44], [106.63, 26.65], [104.5, 25.8], [103.85, 25.5]], label: 도니의 청군 (후난에서) }
@@ -255,8 +165,8 @@ theaters:
         labelAs:
           - { entity: qing, instead: [qing], at: [113.0, 33.5] }
         areas:
-          - { faction: qing, geojson: ming-qing-transition/conquest/1662-06-01-qing.geojson }
-          - { faction: southern-ming, geojson: ming-qing-transition/conquest/1662-06-01-southern-ming.geojson }
+          - { faction: qing, geojson: qing-conquest-of-china/conquest/1662-06-01-qing.geojson }
+          - { faction: southern-ming, geojson: qing-conquest-of-china/conquest/1662-06-01-southern-ming.geojson }
         arrows:
           - { faction: southern-ming, path: [[118.09, 24.48], [121.5, 28.5], [122.2, 30.0], [121.9, 31.5], [119.42, 32.19], [118.8, 32.1]], label: 정성공의 난징 원정 (1659) }
           - { faction: southern-ming, path: [[118.33, 24.44], [119.57, 23.57], [120.16, 23.0]], label: 정성공의 타이완 원정 (1661) }

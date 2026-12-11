@@ -247,7 +247,7 @@
     - { from: joseon, to: hugeum, note: "강홍립의 출병과 항복" }
   tags: [diplomacy, war]
   sources: ["『광해군일기』 광해군 11년"]
-  front: { war: ming-qing-transition, theater: liaodong, date: 1619-04-15 }
+  front: { war: ming-hugeum-war, theater: liaodong, date: 1619-04-15 }
   places: [{ name: "사르후", at: [124.2, 41.85] }]
 
 - id: mao-wenlong-1621
@@ -403,7 +403,7 @@
     - { from: qing, to: ming, note: "베이징 점령" }
   tags: [war, politics]
   sources: ["『인조실록』 인조 22년", "『청사고』"]
-  front: { war: ming-qing-transition, theater: conquest, date: 1644-06-06 }
+  front: { war: qing-conquest-of-china, theater: conquest, date: 1644-06-06 }
 
 - id: sohyeon-1645
   year: 1645

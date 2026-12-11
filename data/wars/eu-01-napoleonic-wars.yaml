@@ -1,20 +1,16 @@
-# 나폴레옹 전쟁 (DESIGN.md §4.5). 2026-12-10 작업 war-np
-# 전역 둘: revolution(프랑스 혁명 전쟁, 1792~1802 — 1·2차 대프랑스 동맹 전쟁과 이집트 원정)·empire(나폴레옹 전쟁, 1803~1815).
+# 나폴레옹 전쟁 (DESIGN.md §4.5). 2026-12-10 작업 war-np, 2026-12-11 앞선 프랑스 혁명 전쟁(1792~1802)을 eu-01-french-revolutionary-wars.yaml로 나눔
+# 1803~1815 — 3~7차 대프랑스 동맹 전쟁, 반도 전쟁, 러시아 원정, 백일천하.
 # 진영 셋: 프랑스와 동맹국(대표 프랑스, 바타비아·치살피나·리구리아·헬베티아 공화국 같은 자매 공화국과 위성국, 프랑스 편이 된 스페인 등도 같은 색)·
 #   대프랑스 동맹(대표 영국)·러시아 제국(러시아도 동맹국이지만 따로 둠 — 영토가 전역 범위 밖으로 길게 이어져, 제 나라색이라야 범위 밖의 평소 색과 이어짐).
 # 그리는 법(1차 대전 꼴): 장면마다 그 날짜에 교전 중인 나라만 진영 색으로 칠한다(entities = 그 해 나라 영토). 중립국과 강화·휴전 뒤의 나라는 칠하지 않아
-#   평소 영토로 보인다. 그 위에 남의 땅을 실제로 군이 쥔 곳(국경 넘은 침공·점령지, 이집트 등)을 geojson(napoleonic-wars/<전역>/<날짜>-<진영>.geojson)으로 덮는다.
-#   점령 geojson은 생성기 scripts/wars/napoleonic-wars/gen.mjs가 만든다(npm run gen:wars). 경유점은 '그 날짜에 어느 도시·요새를 누가 쥐었나'를 이은 어림이고,
+#   평소 영토로 보인다. 그 위에 남의 땅을 실제로 군이 쥔 곳(국경 넘은 침공·점령지)을 geojson(napoleonic-wars/empire/<날짜>-<진영>.geojson)으로 덮는다.
+#   점령 geojson은 생성기 scripts/wars/napoleonic-wars/gen.mjs가 만든다(npm run gen:wars, 장면은 empire.mjs). 경유점은 '그 날짜에 어느 도시·요새를 누가 쥐었나'를 이은 어림이고,
 #   지명 좌표는 위키백과 API, 점령·함락 날짜는 위키백과 전투·포위전 문서로 확인했다(지도 그림을 따라 그리지 않음). 포위되어 버틴 요새는 holds 점과 원 구멍.
-# 연 단위 영토는 그해 말 모습이다. 장면 날짜보다 뒤에 일어난 합병·할양이 영토에 들어 있으면 geojson으로 장면 날짜 모습에 맞춘다
-#   (1792년의 사보이아는 11월 병합 전이라 사르데냐 땅, 1797년의 베네치아 본토는 오스트리아에 넘기기 전이라 프랑스군 점령지).
-# 신성 로마 제국(영방 묶음 항목 하나)은 제국 전쟁 선포(1793-03-22)부터 뤼네빌 조약(1801-02-09)까지 동맹으로 칠하되,
-#   캄포포르미오 뒤 라슈타트 회의 중인 1797년 장면은 칠하지 않는다. 오스트리아·프로이센 땅은 각 항목으로 따로 칠한다.
-# 오스만 제국은 2차 동맹(1798~1802)의 참전국이지만 칠하지 않는다(영토가 전역 밖으로 길게 이어짐). 프랑스군이 쥔 이집트만 칠한다.
+# 연 단위 영토는 그해 말 모습이다. 장면 날짜보다 뒤에 일어난 합병·할양이 영토에 들어 있으면 geojson으로 장면 날짜 모습에 맞춘다.
 # 라인 동맹(영방 묶음 항목 하나)은 1806년 장면에서는 회원국 땅만 geojson으로 프랑스 쪽에 칠하고(그해 말 가입한 작센은 동맹, 헤센-카셀 같은 중립국은 칠하지 않음),
 #   1807~1813년 장면은 묶음 전체를 프랑스 쪽으로 칠하되 1813년에는 동맹 쪽으로 넘어간 바이에른·메클렌부르크와 동맹군이 쥔 작센을 geojson으로 덮는다.
 # 러시아는 틸지트 강화(1807)부터 1812년 침공 전까지 프랑스와 싸우지 않았으므로 1807·1809년 장면에서는 칠하지 않는다.
-# 영국 함대의 해전은 전투 점과 화살표로만 나타낸다. 아일랜드 봉기(1798)·생도맹그·인도 등 유럽·이집트 밖의 싸움과 프랑스 안의 반란(방데 등)은 그리지 않는다.
+# 영국 함대의 해전은 전투 점과 화살표로만 나타낸다. 유럽 밖의 싸움과 프랑스 안의 반란은 그리지 않는다.
 # 날짜는 양력(그레고리력). 러시아 쪽 사료의 율리우스력 날짜도 양력으로 바꿔 적는다.
 
 id: napoleonic-wars
@@ -33,38 +29,19 @@ participants:
   - { entity: batavian-republic, faction: france, from: 1795-05-16, to: 1806-06-05 }
   - { entity: ligurian-republic, faction: france, from: 1797-06-14, to: 1805-06-04 }
   - { entity: cisalpine-republic, faction: france, from: 1797-06-29, to: 1805-03-17 }
-  - { entity: switzerland, faction: france, from: 1798-04-12, to: 1803-02-19 }
-  # 스페인은 1795년 바젤에서 강화한 뒤 1796년 산일데폰소 조약으로 프랑스 편이 되었고, 1808년 반란 뒤 다시 동맹 쪽
-  - { entity: spain, faction: coalition, from: 1793-03-07, to: 1795-07-22 }
   - { entity: spain, faction: france, from: 1796-08-19, to: 1808-05-02 }
   - { entity: spain, faction: coalition, from: 1808-05-02 }
-  - { entity: habsburg-monarchy, faction: coalition, from: 1792-04-20, to: 1797-10-17 }
-  - { entity: habsburg-monarchy, faction: coalition, from: 1799-03-12, to: 1801-02-09 }
   - { entity: austria, faction: coalition, from: 1805-08-09, to: 1805-12-26 }
   - { entity: austria, faction: coalition, from: 1809-04-10, to: 1809-10-14 }
   - { entity: austria, faction: france, from: 1812-03-14, to: 1813-08-12 }
   - { entity: austria, faction: coalition, from: 1813-08-12 }
-  - { entity: prussia, faction: coalition, from: 1792-06-00, to: 1795-04-05 }
   - { entity: prussia, faction: coalition, from: 1806-10-09, to: 1807-07-09 }
   - { entity: prussia, faction: france, from: 1812-02-24, to: 1813-03-16 }
   - { entity: prussia, faction: coalition, from: 1813-03-16 }
-  - { entity: holy-roman-empire, faction: coalition, from: 1793-03-22, to: 1801-02-09 }
-  - { entity: sardinia, faction: coalition, from: 1792-09-21, to: 1796-05-15 }
-  - { entity: uk, faction: coalition, from: 1793-02-01, to: 1802-03-27 }
   - { entity: uk, faction: coalition, from: 1803-05-18 }
-  - { entity: ireland-kingdom, faction: coalition, from: 1793-02-01, to: 1801-01-01 }
-  - { entity: dutch-republic, faction: coalition, from: 1793-02-01, to: 1795-01-19 }
-  - { entity: portugal, faction: coalition, from: 1793-07-15, to: 1801-06-06 }
-  - { entity: two-sicilies, faction: coalition, from: 1793-07-12, to: 1796-10-10 }
-  - { entity: two-sicilies, faction: coalition, from: 1798-11-22, to: 1801-03-28 }
-  - { entity: tuscany, faction: coalition, from: 1793-10-08, to: 1795-02-09 }
-  - { entity: papal-states, faction: coalition, from: 1796-06-00, to: 1797-02-19 }
-  - { entity: ottoman, faction: coalition, from: 1798-09-02, to: 1802-06-25 }
-  - { entity: russia, faction: russia, from: 1798-12-29, to: 1799-10-22 }
   - { entity: russia, faction: russia, from: 1805-04-11, to: 1807-07-07 }
   - { entity: russia, faction: russia, from: 1812-06-24 }
   - { entity: denmark-norway, faction: france, from: 1807-10-31, to: 1814-01-14 }
-  # 나폴레옹 전쟁(1803~1815) 시기
   - { entity: sweden-kingdom, faction: coalition, from: 1805-10-31, to: 1810-01-06 }
   - { entity: sweden-kingdom, faction: coalition, from: 1813-03-03 }
   - { entity: two-sicilies, faction: coalition, from: 1805-11-20 }
@@ -82,134 +59,12 @@ participants:
   - { entity: german-states, faction: coalition, from: 1813-11-04 }
   - { entity: sardinia, faction: coalition, from: 1815-03-25 }
 sources:
-  - "「캄포포르미오 조약」(1797)·「뤼네빌 조약」(1801)·「바젤 조약」(1795)·「알레산드리아 협정」(1800)"
-  - "위키백과 「French Revolutionary Wars」·「War of the First Coalition」·「War of the Second Coalition」·「War of the Pyrenees」·「French invasion of Egypt and Syria」"
   - "위키백과 각 전투·포위전 문서"
   - "「프레스부르크 조약」(1805)·「틸지트 조약」(1807)·「쇤브룬 조약」(1809)·「퐁텐블로 조약」(1814)·「파리 조약」(1814)"
   - "위키백과 「Napoleonic Wars」·「War of the Third Coalition」·「War of the Fourth Coalition」·「War of the Fifth Coalition」·「Peninsular War」·「French invasion of Russia」·「War of the Sixth Coalition」·「Hundred Days」"
   - "위키데이터 좌표"
 
 theaters:
-  - id: revolution
-    name: 프랑스 혁명 전쟁 (1792~1802)
-    # 평소 지도의 전쟁 표시 위치 (프랑스 동부, 라인강·알프스 전선 사이)
-    marker: [5.5, 48.0]
-    # 리스본·카디스에서 이집트·아크레까지 (이집트 원정을 그리려 남쪽을 넓힘)
-    bounds: [[-10.0, 29.5], [36.5, 56.5]]
-    battles:
-      - { name: 발미 전투, at: [4.7672, 49.0803], date: 1792-09-20, winner: france, summary: "포격이 오간 끝에 브라운슈바이크 공이 보병 공격을 거두면서 파리로 향하던 프로이센군의 발이 묶였습니다. 9월 말 동맹군은 프랑스 땅에서 물러나기 시작했습니다." }
-      - { name: 제마프 전투, at: [3.8886, 50.4559], date: 1792-11-06, winner: france, summary: "뒤무리에의 프랑스 북부군이 몽스 서쪽 제마프 능선에 진을 친 오스트리아군을 몰아냈습니다. 프랑스군은 그달 안에 브뤼셀까지 들어갔습니다." }
-      - { name: 네르빈던 전투, at: [5.05, 50.7667], date: 1793-03-18, winner: coalition, summary: "코부르크 공의 오스트리아군이 뒤무리에의 공격을 막아 내자 프랑스군은 벨기에를 내주고 물러났습니다. 뒤무리에는 얼마 뒤 오스트리아 쪽으로 넘어갔습니다." }
-      - { name: 혼드스호터 전투, at: [2.5861, 50.9803], date: 1793-09-06, winner: france, summary: "우샤르가 이끈 프랑스군이 사흘 싸움 끝에 프라이타크의 하노버군을 물리쳤습니다. 됭케르크를 에워싸던 요크 공의 영국군도 포위를 풀고 물러났습니다." }
-      - { name: 툴롱 포위전, at: [5.9306, 43.1258], date: 1793-12-19, winner: france, summary: "왕당파가 영국·스페인 함대에 넘긴 군항을 공화국군이 석 달 넘게 포위한 끝에 되찾았습니다. 포병을 지휘한 젊은 보나파르트가 이 싸움으로 처음 이름을 알렸습니다." }
-      - { name: 플뢰뤼스 전투, at: [4.5333, 50.4833], date: 1794-06-26, winner: france, summary: "이 싸움으로 오스트리아는 벨기에를 영영 되찾지 못하게 되었습니다. 주르당의 프랑스군이 샤를루아 둘레에서 코부르크 공의 오스트리아·네덜란드 연합군을 물리쳤고, 정찰용 기구가 전장에 뜬 싸움으로도 알려졌습니다." }
-      - { name: 로디 전투, at: [9.5089, 45.3192], date: 1796-05-10, winner: france, summary: "보나파르트가 아다강을 건너 물러나던 오스트리아군 후위를 쳐서 이겼습니다. 이 승리 뒤 5월 15일 밀라노가 프랑스군 손에 들어갔습니다." }
-      - { name: 아르콜레 전투, at: [11.2775, 45.3572], date: 1796-11-15, winner: france, summary: "보나파르트가 사흘 동안 아디제강 건너 늪지의 아르콜레 다리를 공격해, 만토바를 구하러 온 알빈치의 오스트리아군을 물러나게 했습니다." }
-      - { name: 리볼리 전투, at: [10.8167, 45.5667], date: 1797-01-14, winner: france, summary: "1797년 2월 만토바가 항복하게 된 결정타가 이 싸움이었습니다. 가르다호 동쪽 고원에서 보나파르트의 프랑스군이 알빈치의 오스트리아군을 꺾어, 만토바를 구하려던 네 번째 시도가 무산되었습니다." }
-      - { name: 피라미드 전투, at: [31.2006, 30.0925], date: 1798-07-21, winner: france, summary: "맘루크 기병의 돌격이 번번이 프랑스 보병 방진 앞에서 꺾이면서 보나파르트는 카이로로 가는 길을 열었습니다. 임바바에서 치른 이 하루 싸움에서 프랑스군 손실은 300명 안팎이었습니다." }
-      - { name: 나일강 해전 (아부키르만 해전), at: [30.1167, 31.3333], date: 1798-08-01, winner: coalition, summary: "넬슨의 영국 함대가 아부키르만에 닻을 내린 프랑스 함대를 저녁에 덮쳐 전열함 13척 가운데 11척을 빼앗거나 부수었습니다. 이집트의 프랑스군은 본국과의 바닷길이 끊겼습니다." }
-      - { name: 아크레 포위전, at: [35.07, 32.922], date: 1799-03-20, winner: coalition, summary: "시리아로 올라간 보나파르트가 두 달 동안 아크레를 공격했으나, 오스만 수비대와 바다에서 돕던 영국 함대를 꺾지 못하고 5월에 이집트로 돌아갔습니다." }
-      - { name: 노비 전투, at: [8.7906, 44.7617], date: 1799-08-15, winner: coalition, summary: "수보로프가 이끈 러시아·오스트리아군이 노비 둘레 고지의 프랑스군을 아침부터 저녁까지 공격해 무너뜨렸습니다. 새로 부임한 프랑스 사령관 주베르는 싸움 초반에 전사했습니다." }
-      - { name: 2차 취리히 전투, at: [8.5411, 47.3744], date: 1799-09-25, winner: france, summary: "러시아가 2차 대프랑스 동맹에서 손을 떼는 계기가 된 싸움입니다. 1799년 9월 말 스위스에서 마세나가 취리히의 코르사코프 러시아군을 꺾었고, 이탈리아에서 올라오던 수보로프는 고립되어 알프스를 넘어 물러났습니다." }
-      - { name: 마렝고 전투, at: [8.6775, 44.8856], date: 1800-06-14, winner: france, summary: "제1통령 보나파르트가 직접 이끈 싸움으로, 오후까지 밀리던 프랑스군이 저녁에 드제 사단이 오면서 오스트리아군을 알레산드리아로 몰아넣었습니다. 이튿날 멜라스는 북이탈리아 요새들을 넘기는 휴전에 서명했습니다." }
-      - { name: 호엔린덴 전투, at: [11.9981, 48.1597], date: 1800-12-03, winner: france, summary: "1800년 겨울의 이 싸움 끝에 오스트리아는 싸움을 접고 이듬해 2월 뤼네빌 조약에 서명했습니다. 눈보라 속에서 모로의 프랑스군이 숲길을 지나던 요한 대공의 오스트리아·바이에른군을 흩어 놓은 결과였습니다." }
-    snapshots:
-      - date: 1792-09-21
-        title: 발미 포격전과 왕정 폐지
-        summary: 프랑스가 4월 20일 오스트리아에 선전 포고하면서 혁명 전쟁이 시작되었습니다. 브라운슈바이크 공의 프로이센군은 오스트리아군과 함께 국경을 넘어 롱위(8월 23일)와 베르됭(9월 2일)을 차지했으나, 9월 20일 발미에서 뒤무리에와 켈레르만의 프랑스군을 뚫지 못했습니다. 이튿날 국민 공회가 왕정을 폐지했고, 같은 날 사르데냐 왕국도 프랑스와 전쟁에 들어갔습니다.
-        areas:
-          - { faction: france, entities: [france] }
-          - { faction: coalition, entities: [habsburg-monarchy, prussia, sardinia] }
-          - { faction: coalition, geojson: napoleonic-wars/revolution/1792-09-21-coalition.geojson }
-        arrows:
-          - { faction: coalition, path: [[7.6, 50.36], [5.76, 49.52], [5.39, 49.16], [4.87, 49.34], [4.74, 49.08]], label: 브라운슈바이크 공의 프로이센군 }
-          - { faction: coalition, path: [[5.6, 50.0], [5.19, 49.49], [4.9, 49.36]], label: 클레르파이의 오스트리아군 }
-          - { faction: france, path: [[6.18, 49.12], [5.4, 48.95], [4.8, 49.07]], label: 켈레르만의 군 (메스에서) }
-          - { faction: france, path: [[4.94, 49.7], [4.87, 49.34], [4.9, 49.09]], label: 뒤무리에의 군 (스당에서) }
-        holds:
-          - { name: 티옹빌, at: [6.17, 49.36], faction: france }
-
-      - date: 1793-09-08
-        title: 동맹군의 프랑스 침입
-        summary: 1월 루이 16세가 처형된 뒤 프랑스가 영국·네덜란드(2월)와 스페인(3월)에 선전 포고하면서 1차 대프랑스 동맹이 갖추어졌습니다. 3월 네르빈던에서 진 프랑스군은 벨기에를 잃었고, 여름에는 오스트리아군이 콩데·발랑시엔을 함락하고 영국·스페인 함대가 왕당파에게서 툴롱을 넘겨받았으며 스페인군은 루시용으로 들어왔습니다. 9월 6~8일 혼드스호터에서 프랑스군이 이겨 됭케르크 포위를 풀었습니다.
-        areas:
-          - { faction: france, entities: [france] }
-          - { faction: coalition, entities: [uk, ireland-kingdom, habsburg-monarchy, prussia, holy-roman-empire, dutch-republic, spain, portugal, sardinia, two-sicilies] }
-          - { faction: coalition, geojson: napoleonic-wars/revolution/1793-09-08-coalition.geojson }
-        arrows:
-          - { faction: france, path: [[2.75, 50.8], [2.59, 50.98]], label: 우샤르의 반격 }
-          - { faction: coalition, path: [[3.2, 51.05], [2.5, 51.03]], label: 요크 공의 됭케르크 포위 }
-          - { faction: coalition, path: [[3.55, 50.4], [3.62, 50.27]], label: 르케누아 포위 }
-          - { faction: coalition, path: [[6.6, 42.7], [5.95, 43.1]], label: 영국·스페인 함대의 툴롱 입항 }
-          - { faction: coalition, path: [[2.86, 42.44], [2.8, 42.62]], label: 리카르도스의 루시용 침공 }
-        holds:
-          - { name: 르케누아, at: [3.64, 50.25], faction: france }
-
-      - date: 1795-04-05
-        title: 바젤 조약
-        summary: 1794년 6월 플뢰뤼스에서 이긴 프랑스군은 벨기에를 되찾고 가을에 라인강 왼쪽 기슭까지 나아갔으며, 이듬해 1월 얼어붙은 강을 건너 네덜란드 공화국을 무너뜨렸습니다(바타비아 공화국). 라인강 쪽에서는 마인츠와 룩셈부르크 요새만 동맹군이 지켰고, 피레네 쪽에서는 프랑스군이 카탈루냐의 피게레스·로세스와 바스크의 산세바스티안을 차지했습니다. 4월 5일 프로이센이 바젤에서 프랑스와 강화를 맺고 전쟁에서 빠졌습니다.
-        areas:
-          - { faction: france, entities: [france, batavian-republic] }
-          - { faction: coalition, entities: [uk, ireland-kingdom, habsburg-monarchy, holy-roman-empire, spain, portugal, sardinia, two-sicilies] }
-          - { faction: france, geojson: napoleonic-wars/revolution/1795-04-05-france.geojson }
-          - { faction: coalition, geojson: napoleonic-wars/revolution/1795-04-05-coalition.geojson }
-        arrows:
-          - { faction: france, path: [[4.4, 51.4], [4.9, 52.37]], label: 피슈그뤼의 네덜란드 진공 (1795년 1월) }
-          - { faction: france, path: [[5.7, 50.8], [6.95, 50.94]], label: 주르당의 라인강 진출 (1794년 가을) }
-          - { faction: france, path: [[2.86, 42.46], [2.97, 42.27], [3.18, 42.26]], label: 페리뇽의 카탈루냐 진공 }
-          - { faction: france, path: [[-1.79, 43.37], [-1.99, 43.32], [-2.08, 43.13]], label: 몽세의 기푸스코아 점령 }
-        holds:
-          - { name: 마인츠, at: [8.27, 50.0], faction: coalition }
-          - { name: 룩셈부르크, at: [6.13, 49.61], faction: coalition }
-
-      - date: 1797-10-17
-        title: 캄포포르미오 조약
-        summary: 1796년 봄 이탈리아 방면군을 맡은 보나파르트는 사르데냐를 강화로 물러나게 하고 로디·아르콜레·리볼리에서 오스트리아군을 잇달아 물리쳐 이듬해 2월 만토바를 얻었습니다. 10월 17일 캄포포르미오 조약으로 오스트리아는 벨기에를 넘기고 치살피나 공화국을 인정하는 대신, 5월에 프랑스군이 무너뜨린 베네치아 공화국의 본토와 이스트리아·달마티아를 받았습니다(베네치아 본토의 프랑스군은 이듬해 1월에 물러남). 이제 프랑스와 싸우는 나라는 영국과 포르투갈만 남았습니다.
-        areas:
-          - { faction: france, entities: [france, batavian-republic, cisalpine-republic, ligurian-republic, spain] }
-          - { faction: coalition, entities: [uk, ireland-kingdom, portugal] }
-          - { faction: france, geojson: napoleonic-wars/revolution/1797-10-17-france.geojson }
-        arrows:
-          - { faction: france, path: [[8.2, 44.3], [9.51, 45.32], [10.79, 45.16]], label: 보나파르트의 이탈리아 원정 (1796) }
-          - { faction: france, path: [[11.0, 45.44], [12.34, 45.44]], label: 베네치아 점령 (1797년 5월) }
-          - { faction: france, path: [[12.3, 45.9], [13.23, 46.07], [14.3, 46.62]], label: 오스트리아로 진격 (1797년 봄) }
-
-      - date: 1799-08-15
-        title: 2차 동맹의 반격 (노비 전투)
-        summary: 보나파르트의 이집트 원정(1798)과 프랑스의 로마·스위스 점령에 맞서 영국·오스트리아·러시아·오스만 제국·나폴리 등이 2차 대프랑스 동맹을 맺었습니다. 1799년 봄부터 수보로프가 이끈 러시아·오스트리아군이 북이탈리아를 되찾아 7월 말 만토바까지 얻었고, 스위스에서는 6월 1차 취리히 전투 뒤 카를 대공이 리마트강 동쪽을 쥐었습니다. 8월 15일 노비에서 프랑스군이 크게 졌으며, 이집트의 프랑스군과 몰타 발레타의 수비대는 바닷길이 끊긴 채 버텼습니다.
-        areas:
-          - { faction: france, entities: [france, batavian-republic, ligurian-republic, switzerland, spain, papal-states] }
-          - { faction: coalition, entities: [uk, ireland-kingdom, habsburg-monarchy, holy-roman-empire, portugal, two-sicilies] }
-          - { faction: russia, entities: [russia] }
-          - { faction: coalition, geojson: napoleonic-wars/revolution/1799-08-15-coalition.geojson }
-          - { faction: france, geojson: napoleonic-wars/revolution/1799-08-15-france.geojson }
-        arrows:
-          - { faction: russia, path: [[11.0, 45.44], [9.19, 45.47], [7.68, 45.08]], label: 수보로프의 북이탈리아 진격 (4~6월) }
-          - { faction: coalition, path: [[9.4, 47.65], [8.54, 47.37]], label: 카를 대공의 스위스 진입 }
-          - { faction: france, path: [[8.93, 44.41], [8.79, 44.76]], label: 주베르의 북진 }
-          - { faction: france, path: [[31.24, 30.04], [33.8, 31.1], [35.07, 32.92]], label: 시리아 원정 (1799년 2~5월) }
-        holds:
-          - { name: 발레타, at: [14.51, 35.9], faction: france }
-          - { name: 토르토나 성채, at: [8.87, 44.89], faction: france }
-
-      - date: 1800-06-15
-        title: 마렝고 전투와 알레산드리아 협정
-        summary: 1799년 11월 쿠데타로 제1통령이 된 보나파르트는 1800년 5월 예비군을 이끌고 그랑생베르나르 고개를 넘어 6월 2일 밀라노에 들어갔습니다. 6월 4일 굶주린 제노바가 오스트리아군에 항복했지만, 14일 마렝고에서 이긴 프랑스는 이튿날 알레산드리아 협정으로 오스트리아군을 민초강 동쪽으로 물러나게 했습니다. 독일에서는 모로가 라인강을 건너 크라이의 오스트리아군을 울름에 묶어 두었고, 이집트에서는 클레베르가 전날 암살되었습니다.
-        areas:
-          - { faction: france, entities: [france, batavian-republic, cisalpine-republic, ligurian-republic, switzerland, spain] }
-          - { faction: coalition, entities: [uk, ireland-kingdom, habsburg-monarchy, holy-roman-empire, portugal, two-sicilies] }
-          - { faction: coalition, geojson: napoleonic-wars/revolution/1800-06-15-coalition.geojson }
-          - { faction: france, geojson: napoleonic-wars/revolution/1800-06-15-france.geojson }
-        arrows:
-          - { faction: france, path: [[7.17, 45.87], [7.32, 45.73], [7.88, 45.47], [9.19, 45.47]], label: 예비군의 그랑생베르나르 고개 넘기 }
-          - { faction: france, path: [[9.19, 45.47], [9.01, 44.99], [8.68, 44.89]], label: 몽테벨로를 거쳐 마렝고로 }
-          - { faction: france, path: [[7.6, 47.6], [9.01, 47.85], [9.9, 48.3]], label: 모로의 라인강 도하와 울름 압박 }
-          - { faction: coalition, path: [[8.62, 44.92], [8.93, 44.41], [7.27, 43.7]], label: 멜라스의 리구리아 진격 (4~5월) }
-        holds:
-          - { name: 발레타, at: [14.51, 35.9], faction: france }
-          - { name: 울름, at: [9.99, 48.4], faction: coalition }
-          - { name: 토르토나 성채, at: [8.87, 44.89], faction: coalition }
-
   - id: empire
     name: 나폴레옹 전쟁 (1803~1815)
     # 평소 지도의 전쟁 표시 위치 (독일 가운데)

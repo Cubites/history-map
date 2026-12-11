@@ -706,6 +706,8 @@ export default function WorldMap({ data }: { data: StaticData }) {
 
   // 전역이 여럿인 전쟁 보기(제2차 세계 대전)에서는 지도가 멈추면 보는 곳에 맞춰 전역을 바꾼다(2026-11-23).
   // 화면 가운데가 다른 전역의 범위(bounds) 안이고 지금 전역의 범위 밖일 때만 바꾼다(두 범위 사이·바깥에서는 그대로).
+  // 가운데는 전역 범위를 맞출 때(fitBounds(visibleSize(size, true), …))와 같은 '판에 가리지 않은 보이는 곳'의 가운데다(2026-12-11 고침:
+  // 전에는 화면 전체 가운데라, 휴대폰에서 아래 정보판 때문에 지도를 위쪽에 맞춘 범위가 겹치는 두 전역 사이에서 다른 전역으로 되돌아갔다).
   // 날짜는 지금 장면의 날짜와 같거나 그 앞의 마지막 장면(없으면 첫 장면)으로 맞추고, 지도는 옮기지 않는다(shownWar를 먼저 맞춰 둠).
   // 세계 개관처럼 목록에서 바로 들어가지 않는 전역(hideMarker)은 스스로 고른 것이므로 거기서는 바꾸지 않고, 그리로 바꾸지도 않는다
   const followTheater = useCallback(() => {
@@ -715,7 +717,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (!view || view.theater.hideMarker) return;
     // 그 전역 범위로 옮겨 가기 전(처음 열 때)이나 옮겨 가는 중에는 바꾸지 않는다. 아직 앞 화면을 보고 있어 엉뚱한 전역으로 바뀐다
     if (flying.current || shownWar.current !== `${view.war.id}/${view.theater.id}`) return;
-    const center = invertPoint(createProjection(size, s0, viewRef.current), [size.width / 2 + viewRef.current.dx, size.height / 2]);
+    const center = invertPoint(createProjection(size, s0, viewRef.current), [size.width / 2 + viewRef.current.dx, visibleSize(size, true).height / 2]);
     if (!center) return;
     const lon = normalizeLon(center[0]);
     const inside = (t: TheaterOut) => {

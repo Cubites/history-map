@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { StaticData } from '../data/staticData.ts';
 import { entryYear, majorWars, WORLD_SCALE_WARS, type WarTheater } from '../lib/wars.ts';
 import { formatYear } from '../lib/year.ts';
+import type { WarIndexEntry } from '../schema/index.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
 import { useAppStore } from '../store/useAppStore.ts';
 
@@ -44,6 +45,9 @@ function ScopeIcon({ scope, color }: { scope: Scope; color?: string }) {
  * 목록은 전쟁 보기가 있는 전쟁이다. 어떤 전쟁을 넣는지는 lib/wars.ts의 majorWars(권역·고른 나라에 따름).
  * 누르면 그 전쟁의 전쟁 보기를 연다. 같은 전쟁이 지도에도 아이콘으로 뜬다(그 해에 진행 중일 때, WarMarkerLayer.tsx).
  */
+/** 줄에 적을 장면 수: 목록에서 들어갈 수 있는 전역(hideMarker가 아닌 것)의 장면을 모두 더한다(2026-12-11, 전에는 첫 전역만 셈) */
+const sceneCount = (war: WarIndexEntry) => war.theaters.filter((t) => !t.hideMarker).reduce((n, t) => n + t.snapshots.length, 0);
+
 export function MajorEvents({ data }: { data: StaticData }) {
   const year = useAppStore((s) => s.year);
   const regionFilter = useAppStore((s) => s.regionFilter);
@@ -161,7 +165,7 @@ export function MajorEvents({ data }: { data: StaticData }) {
                 >
                   <span className="major-events-name">{war.name}</span>
                   <span className="major-events-years">
-                    장면 {theater.snapshots.length} · {war.from === war.to ? formatYear(war.from, '') : `${formatYear(war.from, '')}–${formatYear(war.to, '')}`}
+                    장면 {sceneCount(war)} · {war.from === war.to ? formatYear(war.from, '') : `${formatYear(war.from, '')}–${formatYear(war.to, '')}`}
                   </span>
                 </button>
               </li>

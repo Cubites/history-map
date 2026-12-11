@@ -54,7 +54,7 @@
   subjects: [qing, ming, southern-ming, daxi]
   tags: [war, politics]
   sources: ["『명사』 제왕전", "『청사고』 세조본기", "Lynn A. Struve, The Southern Ming, 1644–1662 (Yale University Press, 1984)", "The Cambridge History of China, vol. 9, Part 1: The Ch'ing Empire to 1800 (Willard J. Peterson 편, Cambridge University Press, 2002)"]
-  front: { war: ming-qing-transition, theater: conquest, date: 1645-06-08 }
+  front: { war: qing-conquest-of-china, theater: conquest, date: 1645-06-08 }
 
 - id: queue-order-jiangnan-1645
   year: 1645
@@ -66,7 +66,7 @@
   subjects: [qing]
   tags: [war, society]
   sources: ["왕수초, 『양저우십일기』", "『청세조실록』", "Frederic Wakeman Jr., The Great Enterprise: The Manchu Reconstitution of Imperial Order in Seventeenth-Century China (University of California Press, 1985)", "Lynn A. Struve, Voices from the Ming-Qing Cataclysm: China in Tigers' Jaws (Yale University Press, 1993)"]
-  front: { war: ming-qing-transition, theater: conquest, date: 1645-06-08 }
+  front: { war: qing-conquest-of-china, theater: conquest, date: 1645-06-08 }
 
 - id: kaozheng-scholarship-1660
   year: 1660
@@ -89,7 +89,7 @@
   subjects: [qing, dutch-republic]
   tags: [war, politics]
   sources: ["『청사고』 성조본기", "『청사고』 시랑전", "Tonio Andrade, How Taiwan Became Chinese: Dutch, Spanish, and Han Colonization in the Seventeenth Century (Columbia University Press, 2008)", "Lynn A. Struve, The Southern Ming, 1644–1662 (Yale University Press, 1984)"]
-  front: { war: ming-qing-transition, theater: conquest, date: 1662-06-01 }
+  front: { war: qing-conquest-of-china, theater: conquest, date: 1662-06-01 }
 
 - id: kangxi-early-rule-1661
   year: 1661

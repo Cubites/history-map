@@ -1,0 +1,103 @@
+# 제2차 발칸 전쟁 (DESIGN.md §4.5). 2026-12-09 작업 war-bk, 2026-12-11 발칸 전쟁 보기를 1·2차 두 전쟁 보기로 나눔(기간이 겹치지 않는 전쟁은 다른 전쟁 보기)
+# 1913-06 ~ 1913-08 부쿠레슈티 조약. 앞선 1차 전쟁(1912-10 ~ 1913-05 런던 조약)은 eu-01-first-balkan-war.yaml.
+# 진영은 나라마다 하나다(오스만 제국·세르비아·몬테네그로·그리스·불가리아·루마니아). 1차 전쟁의 발칸 동맹을 한 색으로 묶지 않는 것은,
+#   동맹국끼리 나눠 가진 마케도니아 점령지가 2차 전쟁의 까닭이 되었기 때문이다. 두 전쟁에서 편이 바뀌어도 나라 색은 그대로다.
+# 그리는 법: 장면마다 그해 replaces 나라 영토를 합친 바탕을 진영별로 나눈다(겹침 없음). 점령선은 '그 날짜에 어느 도시를 누가 쥐었나'를
+#   이은 경유점 다각형이고, 층이 덮지 않은 땅은 처음 주인(1차 전쟁은 1912년 영토의 나라, 2차 전쟁은 1차 전쟁 끝 점령선)의 진영이다.
+#   점령 geojson(second-balkan-war/second/<날짜>-<진영>.geojson)은 생성기 scripts/wars/balkan-wars/gen.mjs가 두 전쟁을 함께 만든다(npm run gen:wars).
+#   지명 좌표는 위키백과 API·위키데이터로 받았고, 점령 날짜는 위키백과 각 전투 문서로 확인했다(지도 그림을 따라 그리지 않음).
+# 장면의 바탕은 전쟁 뒤(부쿠레슈티·콘스탄티노폴리스 조약 뒤) 국경이다. 알바니아는 전쟁 밖이라 replaces에 넣지 않아 평소 1913년 영토로 보인다.
+# 외국(오스트리아-헝가리·이탈리아·러시아)은 진영으로 칠하지 않는다. 이탈리아가 1912년부터 점령한 도데카니사 제도와 크레타(1912년 장면)는 평소 모습이다.
+# 전역 범위 밖 땅은 whole로 그린다: 오스만 제국·루마니아(몰다비아)·그리스(펠로폰네소스·크레타).
+# 날짜는 양력. 발칸 나라들은 그때 율리우스력, 오스만 제국은 루미력을 썼으므로 사료의 옛 달력 날짜는 13일을 더해 바꿨다.
+
+id: second-balkan-war
+name: 제2차 발칸 전쟁
+calendar: gregorian
+# 진영 색은 나라 색을 쓰고, 세르비아만 붉은색으로 따로 둔다(평소 색이 이웃 오스만 제국 색과 비슷해 마케도니아·코소보 전선이 안 보임)
+factions:
+  - { id: ottoman, name: 오스만 제국, entity: ottoman }
+  - { id: serbia, name: 세르비아, entity: serbia, color: "#c0443c" }
+  - { id: montenegro, name: 몬테네그로, entity: montenegro }
+  - { id: greece, name: 그리스, entity: greece }
+  - { id: bulgaria, name: 불가리아, entity: bulgaria }
+  - { id: romania, name: 루마니아, entity: romania }
+# 교전국만. 알바니아는 교전국이 아니라 넣지 않았다. 루마니아는 1913년 7월 10일 불가리아에 전쟁을 선포했다
+participants:
+  - { entity: ottoman, faction: ottoman }
+  - { entity: serbia, faction: serbia }
+  - { entity: montenegro, faction: montenegro }
+  - { entity: greece, faction: greece }
+  - { entity: bulgaria, faction: bulgaria }
+  - { entity: romania, faction: romania, from: 1913-07-10 }
+sources:
+  - "카네기 국제 평화 재단 『Report of the International Commission to Inquire into the Causes and Conduct of the Balkan Wars』(1914)"
+  - "Richard C. Hall 『The Balkan Wars 1912–1913』"
+  - "「부쿠레슈티 조약」(1913)·「콘스탄티노폴리스 조약」(1913)"
+  - "위키백과 「발칸 전쟁」·「Second Balkan War」와 각 전투 문서"
+  - "위키데이터 좌표"
+
+theaters:
+  - id: second
+    name: 2차 발칸 전쟁
+    replaces: [ottoman, serbia, montenegro, greece, bulgaria, romania]
+    whole: [ottoman, romania, greece]
+    marker: [24.6, 42.9]
+    bounds: [[19.3, 39.6], [29.6, 44.6]]
+    battles:
+      - { name: 브레갈니차 전투, at: [22.28, 41.85], date: 1913-06-30, winner: serbia, summary: "불가리아군이 밤사이 세르비아군 진지를 기습했으나, 세르비아군이 브레갈니차강과 즐레토브스카강 사이에서 맞서 7월 8일까지 이어진 2차 발칸 전쟁의 가장 큰 싸움에서 이겼습니다. 불가리아 제4군은 브레갈니차 골짜기를 거슬러 옛 국경 쪽으로 물러났습니다." }
+      - { name: 킬키스-라하나스 전투, at: [22.8754, 40.9937], date: 1913-07-02, winner: greece, summary: "그리스군이 킬키스와 라하나스의 불가리아 제2군 진지를 사흘 동안 공격해 무너뜨렸습니다. 불가리아군은 도이란과 스트루미차 쪽으로 물러났습니다." }
+      - { name: 칼리만치 전투, at: [22.6146, 41.9734], date: 1913-07-17, winner: bulgaria, summary: "불가리아군이 칼리만치 둘레 진지를 지켜 내면서 세르비아군의 동쪽 진격은 옛 국경 앞에서 멈췄습니다. 브레갈니차강 상류에서 벌어진 이 싸움에는 몬테네그로 사단도 세르비아 쪽으로 가담했습니다." }
+      - { name: 크레스나 협곡 전투, at: [23.1597, 41.8009], date: 1913-07-21, summary: "그리스군이 스트루마강의 크레스나 협곡을 지나 소피아 쪽으로 북진하자 불가리아군이 산지에서 반격해 그리스군을 거의 에워쌌습니다. 7월 31일 휴전으로 싸움이 멈췄습니다." }
+      - { name: 비딘 포위, at: [22.8722, 43.9931], date: 1913-07-25, winner: bulgaria, summary: "도나우강 가의 비딘은 세르비아군에게 둘러싸였지만 전쟁이 끝날 때까지 불가리아 땅으로 남았습니다. 세르비아 티모크군이 7월 25일 무렵 포위를 마치고 포격과 보병 공격을 이어 갔으나, 마리노프 장군의 수비대가 7월 31일 휴전 때까지 요새를 지켰습니다." }
+    snapshots:
+      - date: 1913-06-30
+        title: 불가리아의 기습
+        summary: 6월 29일 밤 불가리아군은 선전 포고 없이 브레갈니차강 쪽의 세르비아군과 테살로니키 둘레의 그리스군을 공격했습니다. 세르비아군은 6월 30일부터 7월 8일까지 이어진 브레갈니차 전투에서 불가리아군을 막아 냈고, 테살로니키에 함께 머물던 불가리아 부대는 그리스군에게 무장 해제되었습니다.
+        areas:
+          - { faction: ottoman, geojson: second-balkan-war/second/1913-06-30-ottoman.geojson }
+          - { faction: serbia, geojson: second-balkan-war/second/1913-06-30-serbia.geojson }
+          - { faction: montenegro, geojson: second-balkan-war/second/1913-06-30-montenegro.geojson }
+          - { faction: greece, geojson: second-balkan-war/second/1913-06-30-greece.geojson }
+          - { faction: bulgaria, geojson: second-balkan-war/second/1913-06-30-bulgaria.geojson }
+          - { faction: romania, geojson: second-balkan-war/second/1913-06-30-romania.geojson }
+        arrows:
+          - { faction: bulgaria, path: [[22.41, 41.92], [22.3, 41.86], [22.15, 41.86]], label: 브레갈니차 공격 }
+          - { faction: bulgaria, path: [[23.2, 40.95], [23.05, 40.8], [22.97, 40.69]], label: 테살로니키 쪽 공격 }
+          - { faction: serbia, path: [[21.85, 41.75], [22.03, 41.8], [22.2, 41.83]], label: 세르비아군 반격 }
+
+      - date: 1913-07-15
+        title: 그리스·세르비아의 반격과 루마니아 참전
+        summary: 그리스군은 7월 2~4일 킬키스와 라하나스에서 불가리아 제2군을 이기고 도이란(7월 5일)과 세레스를 거쳐 동쪽으로 나아갔으며, 해군의 도움으로 카발라에 올랐습니다. 세르비아군은 7월 7일 코차니를 차지해 불가리아 제4군을 옛 국경 쪽으로 밀어냈습니다. 루마니아는 7월 10일 불가리아에 전쟁을 선포하고 남도브루자로 들어왔으며 14~15일 밤 도나우강을 건넜고, 오스만군은 12일 엔오스-미디에 선까지 나아갔습니다.
+        areas:
+          - { faction: ottoman, geojson: second-balkan-war/second/1913-07-15-ottoman.geojson }
+          - { faction: serbia, geojson: second-balkan-war/second/1913-07-15-serbia.geojson }
+          - { faction: montenegro, geojson: second-balkan-war/second/1913-07-15-montenegro.geojson }
+          - { faction: greece, geojson: second-balkan-war/second/1913-07-15-greece.geojson }
+          - { faction: bulgaria, geojson: second-balkan-war/second/1913-07-15-bulgaria.geojson }
+          - { faction: romania, geojson: second-balkan-war/second/1913-07-15-romania.geojson }
+        arrows:
+          - { faction: greece, path: [[22.88, 40.99], [22.72, 41.18], [22.64, 41.44]], label: 도이란·스트루미차로 }
+          - { faction: greece, path: [[23.2, 40.93], [23.55, 41.09], [24.15, 41.15]], label: 세레스·드라마로 }
+          - { faction: serbia, path: [[22.19, 41.74], [22.41, 41.92], [22.55, 41.95]], label: 브레갈니차 골짜기 위로 }
+          - { faction: romania, path: [[24.45, 43.85], [24.48, 43.7], [24.55, 43.55]], label: 도나우강 도하 }
+          - { faction: ottoman, path: [[28.4, 41.15], [27.8, 41.15], [27.3, 41.25]], label: 엔오스-미디에 선으로 }
+
+      - date: 1913-08-10
+        title: 부쿠레슈티 조약
+        summary: 루마니아군은 저항을 거의 받지 않고 7월 18일 페르디난드(몬타나), 20일 브라차를 차지했고, 23일에는 기병이 소피아 바로 앞 브라즈데브나에 들어왔습니다. 오스만군은 7월 20일 무렵 엔오스-미디에 선을 넘어 23일 에디르네를 되찾았으며, 크레스나 협곡으로 북진하던 그리스군은 불가리아군의 반격에 둘러싸일 뻔했습니다. 7월 31일 휴전이 시작되었고, 8월 10일 부쿠레슈티 조약으로 불가리아는 남도브루자를 루마니아에, 마케도니아 대부분을 세르비아와 그리스에 넘겼습니다.
+        areas:
+          - { faction: ottoman, geojson: second-balkan-war/second/1913-08-10-ottoman.geojson }
+          - { faction: serbia, geojson: second-balkan-war/second/1913-08-10-serbia.geojson }
+          - { faction: montenegro, geojson: second-balkan-war/second/1913-08-10-montenegro.geojson }
+          - { faction: greece, geojson: second-balkan-war/second/1913-08-10-greece.geojson }
+          - { faction: bulgaria, geojson: second-balkan-war/second/1913-08-10-bulgaria.geojson }
+          - { faction: romania, geojson: second-balkan-war/second/1913-08-10-romania.geojson }
+        arrows:
+          - { faction: romania, path: [[24.48, 43.7], [23.56, 43.2], [23.42, 42.72]], label: 소피아 앞으로 }
+          - { faction: ottoman, path: [[27.36, 41.41], [26.9, 41.6], [26.58, 41.67]], label: 에디르네 되찾음 }
+          - { faction: greece, path: [[23.21, 41.4], [23.15, 41.73], [23.12, 41.88]], label: 크레스나 협곡 북진 }
+          - { faction: greece, path: [[24.4, 40.93], [24.88, 41.13], [25.4, 41.12], [25.87, 40.85]], label: 서트라키아로 }
+          - { faction: serbia, path: [[22.68, 43.62], [22.8, 43.85], [22.85, 43.97]], label: 비딘 포위 }
+        holds:
+          - { name: 비딘, at: [22.8722, 43.9931], faction: bulgaria }

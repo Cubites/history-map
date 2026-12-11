@@ -118,16 +118,33 @@ interface AppState {
   setRegionFilter: (filter: RegionFilter) => void;
 }
 
+/**
+ * 시기로 나뉜 전역을 다른 전쟁 보기로 나눈 전쟁(2026-12-11, 기간이 겹치지 않으면 다른 전쟁 보기)의 옛 공유 주소.
+ * 옛 전쟁 id → 옛 전역 id → 새 전쟁 id. 전역이 없거나 모르는 전역이면 ''의 전쟁으로 연다(전역 id는 새 전쟁에서도 같음)
+ */
+const SPLIT_WARS: Record<string, Record<string, string>> = {
+  'balkan-wars': { first: 'first-balkan-war', second: 'second-balkan-war', '': 'first-balkan-war' },
+  'napoleonic-wars': { revolution: 'french-revolutionary-wars' },
+  'ming-qing-transition': { liaodong: 'ming-hugeum-war', conquest: 'qing-conquest-of-china', '': 'ming-hugeum-war' },
+};
+/** 옛 공유 주소의 전쟁 id를 지금 id로 (나뉜 전쟁만, 나머지는 그대로) */
+function currentWarId(warId: string, theaterId: string | null): string {
+  const map = SPLIT_WARS[warId];
+  return (map && (map[theaterId ?? ''] ?? map[''])) || warId;
+}
+
 // 화면 상태는 쿼리 문자열로만 공유한다 (DESIGN.md §13: GitHub Pages는 경로 재작성 불가).
 function readUrl() {
   const params = new URLSearchParams(window.location.search);
   const year = Number(params.get('year'));
-  const warId = params.get('war');
+  const rawWarId = params.get('war');
+  const theaterId = rawWarId ? params.get('theater') : null;
+  const warId = rawWarId ? currentWarId(rawWarId, theaterId) : null;
   return {
     year: params.has('year') && Number.isInteger(year) ? year : DEFAULT_YEAR,
     selectedId: params.get('entity'),
     warId,
-    theaterId: warId ? params.get('theater') : null,
+    theaterId,
     frontDate: warId ? params.get('front') : null,
     returnYear: null,
     // 권역 필터도 다른 화면 상태처럼 쿼리 문자열에 둔다 (전체이면 적지 않음)

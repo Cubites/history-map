@@ -13,13 +13,14 @@
 //   6 russo-japanese-war data/wars/russo-japanese-war/<전역>/*.geojson (러일 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   7 chinese-civil-war  data/wars/chinese-civil-war/*.geojson (국공 내전, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   8 spanish-civil-war  data/wars/spanish-civil-war/*.geojson (스페인 내전, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
-//   9 balkan-wars        data/wars/balkan-wars/<전역>/*.geojson (발칸 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+//   9 balkan-wars        data/wars/first-balkan-war/first/*.geojson·second-balkan-war/second/*.geojson (제1차·제2차 발칸 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   10 american-civil-war data/wars/american-civil-war/*.geojson (남북 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
-//   11 napoleonic-wars    data/wars/napoleonic-wars/<전역>/*.geojson (나폴레옹 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+//   11 napoleonic-wars    data/wars/french-revolutionary-wars/revolution/*.geojson·napoleonic-wars/empire/*.geojson (프랑스 혁명 전쟁·나폴레옹 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   12 mongol-conquests   data/wars/mongol-conquests/<전역>/*.geojson (몽골의 정복 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
-//   13 ming-qing-transition data/wars/ming-qing-transition/<전역>/*.geojson (명청 교체 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+//   13 ming-qing-transition data/wars/ming-hugeum-war/liaodong/*.geojson·qing-conquest-of-china/conquest/*.geojson (명·후금 전쟁·청의 중국 정복, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   14 seven-years-war    data/wars/seven-years-war/<전역>/*.geojson (7년 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   15 franco-prussian-war data/wars/franco-prussian-war/<전역>/*.geojson (프로이센-프랑스 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+// 생성기 이름(balkan-wars·napoleonic-wars·ming-qing-transition)은 2026-12-11 전쟁 보기를 둘씩 나눈 뒤에도 그대로 두었다(한 생성기가 전쟁 보기 둘을 만든다).
 // 국경(data/geo)을 고친 뒤에는 npm run gen:geo → npm run gen:wars 순서로 돌린다. 생성기는 한 번 돌리면 같은 입력에서 바이트까지 같은 결과를 낸다.
 import { spawnSync } from 'node:child_process';
 import path from 'node:path';

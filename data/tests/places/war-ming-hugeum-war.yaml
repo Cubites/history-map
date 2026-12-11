@@ -1,0 +1,40 @@
+# 전쟁 보기 지점 정답표: ming-hugeum-war (liaodong 전역, 명·후금 전쟁). war-mq 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API en·zh).
+# 2026-12-11 war-ming-qing-transition.yaml에서 나눔(전쟁 보기를 시기별로 나눔). 전역이 하나라도 theater 칸은 그대로 둔다.
+# 기대: 진영 id(qing·ming·southern-ming·shun·daxi), none은 어느 진영도 아닌 땅(그 장면에 싸우지 않는 나라), front는 전선 위(경계에서 tolerance km 안).
+
+# liaodong 1619-04-15
+- { name: "허투알라", at: [124.858, 41.702], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: qing, url: "https://en.wikipedia.org/wiki/Hetu_Ala", from: "war-mq 구현 A", note: "후금의 도읍. 저장소 hugeum 1616 판 밖이라 생성기가 덮음" }
+- { name: "푸순", at: [123.957, 41.881], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Sarh%C5%AB", from: "war-mq 구현 A", note: "1618년 후금이 깨뜨리고 물러났고, 1619년 두송의 서로군이 비어 있던 성을 지나감" }
+- { name: "칭허", at: [124.2254, 41.4546], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Sarh%C5%AB", from: "war-mq 구현 A", note: "1618년 후금이 깨뜨리고 물러남(변장 안쪽)" }
+- { name: "카이위안", at: [124.038, 42.546], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Kaiyuan", from: "war-mq 구현 A", note: "1619년 7월 함락 전" }
+- { name: "톄링", at: [123.726, 42.2237], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Tieling", from: "war-mq 구현 A", note: "1619년 9월 함락 전" }
+- { name: "선양", at: [123.4281, 41.8025], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Sarh%C5%AB", from: "war-mq 구현 A", note: "두송의 서로군이 떠난 곳" }
+- { name: "예허(예허성)", at: [124.5314, 42.9446], war: ming-hugeum-war, theater: liaodong, date: "1619-04-15", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Tieling", from: "war-mq 반영", note: "1619년 9월 톄링 함락 직후 병합 전, 명의 보호를 받은 독립 부족 — 어느 진영도 아님(결정 MQ-37). 좌표는 zh 「叶赫满族镇」" }
+
+# liaodong 1621-05-00
+- { name: "선양", at: [123.4281, 41.8025], war: ming-hugeum-war, theater: liaodong, date: "1621-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A" }
+- { name: "랴오양", at: [123.176, 41.279], war: ming-hugeum-war, theater: liaodong, date: "1621-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A" }
+- { name: "하이청", at: [122.6852, 40.8824], war: ming-hugeum-war, theater: liaodong, date: "1621-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A", note: "요하 동쪽 성들이 랴오양 함락 뒤 항복" }
+- { name: "광닝(베이전)", at: [121.8, 41.6], war: ming-hugeum-war, theater: liaodong, date: "1621-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Guangning", from: "war-mq 구현 A", note: "1622년 함락 전, 명의 요서 거점" }
+- { name: "진저우", at: [121.148, 41.129], war: ming-hugeum-war, theater: liaodong, date: "1621-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Jinzhou", from: "war-mq 구현 A" }
+
+# liaodong 1626-02-00
+- { name: "영원(싱청 옛 성)", at: [120.7075, 40.6208], war: ming-hugeum-war, theater: liaodong, date: "1626-02-00", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Ningyuan", from: "war-mq 구현 A", note: "원숭환이 지켜 냄" }
+- { name: "산해관", at: [119.7542, 40.0094], war: ming-hugeum-war, theater: liaodong, date: "1626-02-00", expect: ming, url: "https://en.wikipedia.org/wiki/Shanhai_Pass", from: "war-mq 구현 A" }
+- { name: "선양", at: [123.4281, 41.8025], war: ming-hugeum-war, theater: liaodong, date: "1626-02-00", expect: qing, url: "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)", from: "war-mq 구현 A", note: "1625년 후금의 도읍" }
+- { name: "랴오양", at: [123.176, 41.279], war: ming-hugeum-war, theater: liaodong, date: "1626-02-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shen-Liao", from: "war-mq 구현 A" }
+- { name: "진저우", at: [121.148, 41.129], war: ming-hugeum-war, theater: liaodong, date: "1626-02-00", expect: ming, url: "https://zh.wikipedia.org/wiki/宁远之战", from: "war-mq 구현 A", note: "고제가 비웠으나 후금도 지키지 않음 — 바탕의 명 땅(결정 MQ-21)" }
+
+# liaodong 1636-05-15
+- { name: "선양", at: [123.4281, 41.8025], war: ming-hugeum-war, theater: liaodong, date: "1636-05-15", expect: qing, url: "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)", from: "war-mq 구현 A", note: "홍타이지가 황제에 오른 곳" }
+- { name: "푸신", at: [121.67, 42.022], war: ming-hugeum-war, theater: liaodong, date: "1636-05-15", expect: qing, url: "https://en.wikipedia.org/wiki/Later_Jin_(1616%E2%80%931636)", from: "war-mq 구현 A", note: "1635년 차하르 복속 뒤 내몽골 동부" }
+- { name: "진저우", at: [121.148, 41.129], war: ming-hugeum-war, theater: liaodong, date: "1636-05-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "조대수가 지킴(1642년 항복)" }
+- { name: "영원(싱청 옛 성)", at: [120.7075, 40.6208], war: ming-hugeum-war, theater: liaodong, date: "1636-05-15", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Ningyuan", from: "war-mq 구현 A" }
+- { name: "베이징", at: [116.3975, 39.9067], war: ming-hugeum-war, theater: liaodong, date: "1636-05-15", expect: ming, url: "https://en.wikipedia.org/wiki/Jisi_Incident", from: "war-mq 구현 A" }
+
+# liaodong 1642-05-00
+- { name: "진저우", at: [121.148, 41.129], war: ming-hugeum-war, theater: liaodong, date: "1642-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "1642년 4월 조대수 항복" }
+- { name: "탑산", at: [120.9339, 40.8468], war: ming-hugeum-war, theater: liaodong, date: "1642-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "음력 4월(양력 5월) 함락. 좌표는 zh 「塔山乡」" }
+- { name: "이저우(의주)", at: [121.239, 41.533], war: ming-hugeum-war, theater: liaodong, date: "1642-05-00", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "청군의 진저우 포위 거점" }
+- { name: "영원(싱청 옛 성)", at: [120.7075, 40.6208], war: ming-hugeum-war, theater: liaodong, date: "1642-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Battle_of_Song-Jin", from: "war-mq 구현 A", note: "산해관 밖에 명이 남긴 마지막 성" }
+- { name: "산해관", at: [119.7542, 40.0094], war: ming-hugeum-war, theater: liaodong, date: "1642-05-00", expect: ming, url: "https://en.wikipedia.org/wiki/Shanhai_Pass", from: "war-mq 구현 A" }

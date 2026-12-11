@@ -427,7 +427,7 @@
     - { from: hugeum, to: ming, note: "랴오양·선양 점령과 요동 장악 (1621)" }
   tags: [war, politics]
   sources: ["『청태조실록』", "『명사』 웅정필전", "『명사』 원숭환전", "The Cambridge History of China, vol. 9, Part 1: The Ch'ing Empire to 1800 (Willard J. Peterson 편, Cambridge University Press, 2002)", "Mark C. Elliott, The Manchu Way: The Eight Banners and Ethnic Identity in Late Imperial China (Stanford University Press, 2001)"]
-  front: { war: ming-qing-transition, theater: liaodong, date: 1626-02-00 }
+  front: { war: ming-hugeum-war, theater: liaodong, date: 1626-02-00 }
   places: [{ name: 영원성 전투, at: [120.73, 40.61], year: 1626 }]
 
 - id: chongzhen-yuan-chonghuan-1627
@@ -451,4 +451,4 @@
   subjects: [ming, qing, dashun]
   tags: [war, society]
   sources: ["『명사』 유적전 이자성", "『명사』 장렬제본기", "The Cambridge History of China, vol. 7: The Ming Dynasty, 1368–1644, Part 1 (Frederick W. Mote·Denis Twitchett 편, Cambridge University Press, 1988)"]
-  front: { war: ming-qing-transition, theater: conquest, date: 1644-04-25 }
+  front: { war: qing-conquest-of-china, theater: conquest, date: 1644-04-25 }

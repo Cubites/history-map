@@ -73,7 +73,7 @@
     - { from: france, to: sardinia, note: "사보이아 병합 (1792.11), 니스 병합 (1793.1)" }
   tags: [politics, war]
   sources: ["「필니츠 선언」(1791)", "「1795년 프랑스 헌법(공화력 3년 헌법)」", "조르주 르페브르, 『프랑스 혁명』"]
-  front: { war: napoleonic-wars, theater: revolution, date: 1792-09-21 }
+  front: { war: french-revolutionary-wars, theater: revolution, date: 1792-09-21 }
   places: [{ name: "발미", at: [4.77, 49.08] }]
 
 - id: campo-formio-1797
@@ -92,7 +92,7 @@
     - { from: france, to: holy-roman-empire, note: "라인강 왼쪽 기슭 획득 (1797~98)" }
   tags: [war, diplomacy]
   sources: ["「톨렌티노 조약」(1797)", "「캄포포르미오 조약」(1797)", "E. J. 홉스봄, 『혁명의 시대』"]
-  front: { war: napoleonic-wars, theater: revolution, date: 1797-10-17 }
+  front: { war: french-revolutionary-wars, theater: revolution, date: 1797-10-17 }
   places: [{ name: "로디", at: [9.5, 45.31] }, { name: "아르콜레", at: [11.28, 45.36] }, { name: "리볼리", at: [10.81, 45.57] }]
 
 - id: irish-union-1798
@@ -976,7 +976,7 @@
     - { from: greece, to: cretan-state, note: "통합 (1913)" }
   tags: [war, diplomacy]
   sources: ["「런던 조약」(1913)", "「부쿠레슈티 조약」(1913)", "Richard C. Hall, The Balkan Wars 1912–1913"]
-  front: { war: balkan-wars, theater: first, date: 1912-10-24 }
+  front: { war: first-balkan-war, theater: first, date: 1912-10-24 }
   places: [{ name: "쿠마노보", at: [21.71, 42.13] }, { name: "아드리아노플(에디르네)", at: [26.56, 41.68] }]
 
 - id: sarajevo-1914

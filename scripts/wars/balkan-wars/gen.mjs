@@ -1,5 +1,6 @@
-// 발칸 전쟁(1912~1913) 점령 지역 geojson 생성기 (scripts/wars, 사용: npm run gen:wars [-- --only balkan-wars])
-// - 진영은 나라마다 하나(ottoman·serbia·montenegro·greece·bulgaria·romania). 전역 둘: first(1차 전쟁)·second(2차 전쟁).
+// 제1차·제2차 발칸 전쟁(1912~1913) 점령 지역 geojson 생성기 (scripts/wars, 사용: npm run gen:wars [-- --only balkan-wars])
+// - 2026-12-11: 발칸 전쟁 한 보기의 전역 둘을 전쟁 보기 둘로 나눴다(기간이 겹치지 않으면 다른 전쟁 보기). 생성기 이름·전역 id는 그대로 두고 출력 폴더만 전쟁마다.
+// - 진영은 나라마다 하나(ottoman·serbia·montenegro·greece·bulgaria·romania). 전쟁 보기마다 전역 하나: first(제1차 발칸 전쟁 first-balkan-war)·second(제2차 발칸 전쟁 second-balkan-war).
 // - 바탕 = 장면 해의 replaces 나라 영토 합 ∩ 빌드가 진영 덩어리를 자르는 상자(전역 범위 + 폭의 1/4 여백).
 //   1912년 장면은 전쟁 전 국경, 1913년 장면은 전쟁 뒤 국경(알바니아 생김, 남도브루자는 루마니아)이 바탕이다.
 // - 칠하기: 장면마다 층(진영, 다각형)을 차례로 올리고 뒤 층이 앞 층을 덮는다. 층이 덮지 않은 바탕은 '처음 주인'의 진영이다.
@@ -13,13 +14,14 @@
 // - 경유점은 위키백과 전투 문서(en·bg·tr)의 점령 날짜(옛 달력은 +13일)로 정한 '그 날짜에 어느 도시를 누가 쥐었나'를 잇는 어림이다.
 //   지도 이미지를 따라 그리지 않았다. 이름 붙은 지명 좌표는 위키백과 API(좌표, en)와 위키데이터(P625)로 받았다(2026-12-09).
 //   이름 없는 점은 바다·산줄기·강줄기·두 도시 사이 어림이다.
-// 출력: <data/wars>/balkan-wars/<전역>/<날짜>-<진영>.geojson (좌표 소수 넷째 자리, 장면·진영마다 한 덩어리, 땅이 없는 진영은 파일을 만들지 않음).
-//   YAML(eu-01-balkan-wars.yaml)은 손으로 쓴 파일이라 쓰지 않는다.
+// 출력: <data/wars>/<전쟁 id>/<전역>/<날짜>-<진영>.geojson (first-balkan-war/first·second-balkan-war/second, 좌표 소수 넷째 자리, 장면·진영마다 한 덩어리, 땅이 없는 진영은 파일을 만들지 않음).
+//   YAML(eu-01-first-balkan-war.yaml·eu-01-second-balkan-war.yaml)은 손으로 쓴 파일이라 쓰지 않는다.
 import path from 'node:path';
 import { D, I, P, U, WARS, box, resetDir, roundSafe, terrOrEmpty, writeGeojson } from '../engine.mjs';
 
-const OUT = path.join(WARS, 'balkan-wars');
-resetDir(OUT);
+/** 전역 → 전쟁 id(출력 폴더) */
+const WAR_OF = { first: 'first-balkan-war', second: 'second-balkan-war' };
+for (const id of Object.values(WAR_OF)) resetDir(path.join(WARS, id));
 
 // ── 지명 좌표 [경도, 위도] (위키백과 API 좌표 en, 줄 끝 '위키데이터'는 P625) ──
 const C = {
@@ -253,8 +255,8 @@ const write = (theater, date, parts, note) => {
   for (const [f, g] of Object.entries(parts).sort(([a], [b]) => a.localeCompare(b))) {
     const r = roundSafe(g, 4);
     if (!r.length) continue;
-    writeGeojson(path.join(OUT, theater, `${date}-${f}.geojson`), r, { note: note(f) });
-    written.push(`${theater}/${date}-${f}`);
+    writeGeojson(path.join(WARS, WAR_OF[theater], theater, `${date}-${f}.geojson`), r, { note: note(f) });
+    written.push(`${WAR_OF[theater]}/${theater}/${date}-${f}`);
   }
 };
 
@@ -283,5 +285,5 @@ for (const s of SECOND) {
   write('second', s.date, parts, (f) => (f === 'bulgaria' ? '불가리아가 쥔 땅' : '본토와 점령지'));
 }
 
-console.log(`발칸 전쟁: geojson ${written.length}개`);
+console.log(`제1차·제2차 발칸 전쟁: geojson ${written.length}개`);
 console.log(written.join('\n'));
