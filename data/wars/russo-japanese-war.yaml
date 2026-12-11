@@ -26,6 +26,8 @@ theaters:
     name: 만주·한국
     marker: [123.4, 41.0]
     bounds: [[117.5, 33.0], [132.0, 44.5]]
+    # 범위 상자 밖 참전국 땅도 진영 색으로(scripts/build-data/war-rest.ts, 전역 시작 해 영토, 같은 진영이 상자 가장자리를 칠한 장면에만 보임). 결정 WH-1~5(인계 border-stages/war-whole/decisions.md)
+    whole: [russia]
     routes:
       - name: 일본 제1군 (구로키 다메모토)
         faction: japan
@@ -160,6 +162,8 @@ theaters:
     name: 사할린
     marker: [142.7, 49.5]
     bounds: [[141.0, 45.5], [144.5, 54.5]]
+    # 범위 상자 밖 참전국 땅도 진영 색으로(scripts/build-data/war-rest.ts, 전역 시작 해 영토, 같은 진영이 상자 가장자리를 칠한 장면에만 보임). 결정 WH-1~5(인계 border-stages/war-whole/decisions.md)
+    whole: [russia]
     battles:
       - { name: 사할린 남부 상륙, at: [142.77, 46.63], date: 1905-07-07, winner: japan, summary: "일본군이 사할린 남쪽 아니와만에 상륙해 이튿날 코르사코프, 10일 블라디미롭카를 차지했습니다. 남부의 러시아군은 산속으로 물러났다가 16일 항복했습니다." }
       - { name: 사할린 북부 상륙, at: [142.15, 50.9], date: 1905-07-24, winner: japan, summary: "일본군이 섬 북쪽 알렉산드롭스크 가까이 상륙하자 랴푸노프가 이끄는 러시아군은 도시를 버리고 물러났다가 31일 항복했습니다." }

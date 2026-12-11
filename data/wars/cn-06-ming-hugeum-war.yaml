@@ -37,7 +37,7 @@ theaters:
     # 연 단위 hugeum 1616~1620 판이 1619년 9월에 병합된 예허까지 덮어, 1619 장면은 후금 땅을 생성기 geojson(예허를 뺀 것)으로 칠한다.
     #   바탕의 후금 영토가 예허를 칠하지 않게 hugeum을 replaces에 넣고, 범위 밖 북만주는 whole로 그대로 후금 색. 1621·1626 장면은 entities 그대로
     replaces: [hugeum]
-    whole: [hugeum]
+    whole: [hugeum, ming]
     # 평소 지도의 전쟁 표시 위치 (요하 하류, 랴오양과 진저우 사이)
     marker: [122.6, 41.3]
     # 베이징·산해관에서 허투알라·카이위안·압록강까지

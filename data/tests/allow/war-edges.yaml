@@ -1,0 +1,8 @@
+# test:geo 허용 목록: 전쟁 보기 진영 색의 상자 변 잘림(war-edges) — whole로 덮을 수 없어 그대로 두는 것 (검사 scripts/test-geo/checks/war-edges.ts)
+# 한 항목: key(검사가 내는 열쇠 `잘림 <전쟁 id>/<전역 id> <나라 id>`), reason(이유), decided(누가 언제 정했는가).
+# whole은 전역이 시작된 해의 영토만 칠하므로(scripts/build-data/war-rest.ts) 전역이 시작된 뒤 상자 밖으로 넓어진 땅은 덮지 못한다. 아래는 모두 그 경우다.
+- { key: '잘림 mongol-conquests/jin-xixia mongol-empire', reason: '몽골 제국이 1210년(전역 시작) 뒤 서쪽(중앙아시아)·동쪽(만주)으로 넓힌 땅. whole의 mongol-empire는 1210년 영토', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
+- { key: '잘림 mongol-conquests/west mongol-empire', reason: '몽골 제국이 1220년(전역 시작) 뒤 넓힌 동쪽 땅(티베트 북부·칭하이). whole의 mongol-empire는 1220년 영토', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
+- { key: '잘림 mongol-conquests/song yuan', reason: '원(1271~)이 1236년(전역 시작) 뒤 넓힌 서쪽 땅(티베트). whole은 앞 나라 mongol-empire의 1236년 영토', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
+- { key: '잘림 ming-hugeum-war/liaodong qing', reason: '청(1636~)이 1619년(전역 시작) 뒤 얻은 북쪽 내몽골 땅. whole은 앞 나라 hugeum의 1619년 영토', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
+- { key: '잘림 napoleonic-wars/empire russia', reason: '러시아가 1809년 스웨덴에서 얻은 핀란드(1812 장면의 북쪽 변). whole의 russia는 1805년 영토이고, 그때 핀란드를 가진 스웨덴은 1812년에 대프랑스 동맹이 아니라 칠하지 않는다', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }

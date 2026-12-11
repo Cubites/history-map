@@ -20,6 +20,8 @@ theaters:
     replaces: [joseon]
     marker: [126.4, 38.9]
     bounds: [[122.8, 36.5], [129.3, 42.2]]
+    # 범위 상자 밖 참전국 땅도 진영 색으로(scripts/build-data/war-rest.ts, 전역 시작 해 영토, 같은 진영이 상자 가장자리를 칠한 장면에만 보임). 결정 WH-1~5(인계 border-stages/war-whole/decisions.md)
+    whole: [joseon]
     routes:
       - name: 청군 (청 태종·마부대)
         faction: qing

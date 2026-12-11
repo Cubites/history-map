@@ -24,6 +24,8 @@ theaters:
     replaces: [goguryeo]
     marker: [123.3, 41.3]
     bounds: [[118.8, 36.8], [129.5, 43.5]]
+    # 범위 상자 밖 참전국 땅도 진영 색으로(scripts/build-data/war-rest.ts, 전역 시작 해 영토, 같은 진영이 상자 가장자리를 칠한 장면에만 보임). 결정 WH-1~5(인계 border-stages/war-whole/decisions.md)
+    whole: [goguryeo]
     routes:
       - name: 수 별동대 (우중문·우문술)
         faction: sui

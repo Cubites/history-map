@@ -1,7 +1,7 @@
 // 지형 테스트 러너 (npm run test:geo): 검사 모음(scripts/test-geo/checks/*.ts)을 한 번에 돌리고 결과를 몇 줄로 요약한다.
 // 사용: npm run test:geo -- [--region <europe|east-asia|항목 파일 이름>] [--years 1500-1600] [--only places,lines] [--skip islands]
 //                         [--ci] [--update-baseline <검사 id>] [--report <경로>] [--changed [<기준 커밋>]] [--focus <항목 id,…|@파일>]
-// - 검사 파일: checks/places.ts(지점)·shapes.ts(도형 품질)·events.ts(사건 연결)·lines.ts(선 기준선)·colors.ts(이웃 색)·years.ts(글 속 해)·spelling.ts(표기 사전). 파일이 아직 없으면 '아직 없음'으로 건너뛴다.
+// - 검사 파일: checks/places.ts(지점)·shapes.ts(도형 품질)·events.ts(사건 연결)·lines.ts(선 기준선)·colors.ts(이웃 색)·years.ts(글 속 해)·spelling.ts(표기 사전)·war-edges.ts(전쟁 보기 상자 변 잘림). 파일이 아직 없으면 '아직 없음'으로 건너뛴다.
 //   각 파일은 `export const checks: Check[]`를 내보낸다(꼴은 types.ts). --only·--skip은 검사 id 또는 파일 이름을 받는다.
 // - 판정 순서: 검사가 낸 항목마다 열쇠(key)로 ① 허용 목록(data/tests/allow/<검사 id 또는 파일 이름>.yaml, 사람이 이유와 함께 적음: key·reason·decided,
 //   key 끝에 `*` 하나는 앞부분 일치) ② 기준선(data/tests/baseline/<검사 id>.txt, 한 줄에 열쇠 하나, `#`은 주석. --update-baseline이 지금 열쇠를 정렬해 씀) ③ 나머지는 새 실패. 기준선 파일 맨 위 `#` 줄(무엇인지·만든 날)은 다시 쓸 때도 그대로 둔다.
@@ -33,7 +33,7 @@ import { ChangedUsageError, RANGE_CHECKS, describePlan, planChanged, type Change
 import type { Check, Item, Options } from './types.ts';
 
 /** 검사 파일 이름(그룹). 파일이 없으면 '아직 없음' */
-const KNOWN_GROUPS = ['places', 'shapes', 'events', 'lines', 'colors', 'years', 'spelling'];
+const KNOWN_GROUPS = ['places', 'shapes', 'events', 'lines', 'colors', 'years', 'spelling', 'war-edges'];
 /** 느려서 --ci나 --only로 직접 고를 때만 도는 검사 id */
 const CI_ONLY = new Set(['gen']);
 /** TEST_GEO_MEM=1이면 검사마다 끝난 뒤 힙·RSS를 표준 오류에 한 줄(메모리 부족 원인 찾기용, 2026-11-18 개선 ⑤) */

@@ -24,6 +24,8 @@ theaters:
     name: 한반도
     marker: [127.0, 36.6]
     bounds: [[123.0, 33.6], [130.5, 41.8]]
+    # 범위 상자 밖 참전국 땅도 진영 색으로(scripts/build-data/war-rest.ts, 전역 시작 해 영토, 같은 진영이 상자 가장자리를 칠한 장면에만 보임). 결정 WH-1~5(인계 border-stages/war-whole/decisions.md)
+    whole: [goguryeo]
     routes:
       - name: 김유신의 신라군
         faction: silla

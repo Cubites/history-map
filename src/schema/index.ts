@@ -269,7 +269,8 @@ export const TheaterSchema = z.object({
   hideMarker: z.boolean().optional(),
   /**
    * 전역 범위(bounds) 밖의 땅도 진영 색으로 그릴 나라 (2026-11-23, 예: 제2차 세계 대전의 소련 — 전에는 범위 상자에서 잘려 시베리아가 비었다).
-   * 범위 밖 땅은 전역이 시작된 해의 영토 그대로 두고(전쟁 중 영토 변화는 전역 범위 안에만 적용), replaces와 bounds가 있는 전역에서만 쓴다
+   * 범위 밖 땅은 전역이 시작된 해의 영토 그대로 두고(전쟁 중 영토 변화는 전역 범위 안에만 적용), bounds가 있는 전역에서만 쓴다.
+   * replaces에 없는 나라도 된다(2026-12-11, 평소 영토 위에 칠함). 상자 밖으로 나가는 참전국이 빠지면 test:geo war-edges가 잡는다
    */
   whole: z.array(z.string()).default([]),
   routes: z.array(RouteSchema).default([]),
@@ -302,6 +303,10 @@ export interface FrontAreaOut {
   coords: MultiPolygonCoords;
   bbox: BBox;
 }
+/** 전역 범위 밖 땅 한 줄 (TheaterOut.rest). scenes가 있으면 그 장면(스냅샷 순서)에서만 보인다 — 없으면 모든 장면 (2026-12-11, scripts/build-data/war-rest.ts) */
+export interface RestAreaOut extends FrontAreaOut {
+  scenes?: number[];
+}
 export interface FrontSnapshotOut {
   date: string;
   year: Year;
@@ -332,7 +337,7 @@ export interface TheaterOut {
   hideMarker?: true;
   bounds: [[number, number], [number, number]];
   /** 전역 범위 밖에 그릴 땅(TheaterSchema.whole). 장면과 상관없이 늘 같다. 도형은 wars/<전쟁 id>.json의 `<전역 id>:rest`에 있다 (있을 때만) */
-  rest?: FrontAreaOut[];
+  rest?: RestAreaOut[];
   routes: Route[];
   battles: Battle[];
   snapshots: FrontSnapshotOut[];

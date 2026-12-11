@@ -405,7 +405,8 @@ export default function WorldMap({ data }: { data: StaticData }) {
   const frontShapes = useMemo(() => {
     if (!war || !theater || !snapshot || !warShapes) return undefined;
     // 도형은 따로 받은 wars/<전쟁 id>.json에서 (전역 → 스냅샷 순서 → 점령 지역 순서)
-    const snapshotShapes = warShapes[theater.id]?.[theater.snapshots.indexOf(snapshot)];
+    const snapshotIndex = theater.snapshots.indexOf(snapshot);
+    const snapshotShapes = warShapes[theater.id]?.[snapshotIndex];
     if (!snapshotShapes) return undefined;
     const lineBox = (line: [number, number][]): [number, number, number, number] => {
       const xs = line.map((p) => p[0]);
@@ -418,11 +419,13 @@ export default function WorldMap({ data }: { data: StaticData }) {
       rest,
       shape: { feature: { type: 'Feature', properties: null, geometry: { type: 'MultiPolygon', coordinates: coordinates ?? [] } }, bbox: a.bbox } as Shape,
     });
-    // 전역 범위 밖 땅(2026-11-23, 예: 2차 대전의 소련 시베리아): 장면과 상관없이 늘 같은 도형을 먼저(아래에) 칠한다
+    // 전역 범위 밖 땅(2026-11-23, 예: 2차 대전의 소련 시베리아): 늘 같은 도형을 먼저(아래에) 칠한다.
+    // scenes가 있으면 그 장면에서만(2026-12-11, 참전 기간이 전역보다 짧은 나라)
     const restShapes = warShapes[`${theater.id}:rest`]?.[0];
+    const rest = (theater.rest ?? []).flatMap((a, i) => (!a.scenes || a.scenes.includes(snapshotIndex) ? [area(a, restShapes?.[i], true)] : []));
     return {
       replaces: new Set(theater.replaces),
-      areas: [...(theater.rest ?? []).map((a, i) => area(a, restShapes?.[i], true)), ...snapshot.areas.map((a, i) => area(a, snapshotShapes[i], false))],
+      areas: [...rest, ...snapshot.areas.map((a, i) => area(a, snapshotShapes[i], false))],
       lines: snapshot.lines.map((line) => ({ feature: { type: 'Feature', properties: null, geometry: { type: 'LineString', coordinates: line } }, bbox: lineBox(line) }) as Shape),
     };
   }, [war, theater, snapshot, warShapes, data.entities]);

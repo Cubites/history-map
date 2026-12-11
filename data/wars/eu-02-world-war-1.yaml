@@ -63,6 +63,8 @@ theaters:
     # 평소 지도의 전쟁 표시 위치 (독일 서부, 서부 전선과 동부 전선 사이)
     marker: [8.0, 50.2]
     bounds: [[-6.0, 35.0], [46.0, 61.0]]
+    # 범위 상자 밖 참전국 땅도 진영 색으로(scripts/build-data/war-rest.ts, 전역 시작 해 영토, 같은 진영이 상자 가장자리를 칠한 장면에만 보임). 결정 WH-1~5(인계 border-stages/war-whole/decisions.md)
+    whole: [russia]
     battles:
       - { name: 리에주 전투, at: [5.57, 50.63], date: 1914-08-05, winner: central, summary: "독일군이 벨기에의 리에주 요새를 공격해 8월 16일 함락했습니다. 벨기에의 저항으로 독일군의 진격이 며칠 늦어졌습니다." }
       - { name: 체르 전투, at: [19.55, 44.6], date: 1914-08-16, winner: entente, summary: "세르비아군이 침공해 온 오스트리아-헝가리군을 체르산에서 물리쳤습니다. 연합국의 첫 승리로 꼽힙니다." }
