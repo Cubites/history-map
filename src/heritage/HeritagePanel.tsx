@@ -3,7 +3,16 @@ import type { LoadedEntity, StaticData } from '../data/staticData.ts';
 import { focusTarget } from '../lib/events.ts';
 import { barEndYear, formatYear, prehistoryStage } from '../lib/year.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
-import { useAppStore, type HeritageMakerFilter, type HeritageTab } from '../store/useAppStore.ts';
+import { heritageShareUrl, takeUrlHeritage, useAppStore, type HeritageMakerFilter, type HeritageTab } from '../store/useAppStore.ts';
+import { CopyLink } from '../panel/CopyLink.tsx';
+import { Collapse, afterCollapseMoves } from '../panel/Collapse.tsx';
+import { isBlockToggleClick, noteBlockPointerDown } from '../panel/blockClick.ts';
+
+/** 유산 바로 가기 링크: 지금 해·고른 나라(없으면 지금 권역)의 국가유산 모드에서 그 유산을 펼친 화면 */
+const shareLink = (heritageId: string) => {
+  const s = useAppStore.getState();
+  return heritageShareUrl(s.year, heritageId, s.selectedId, s.regionFilter);
+};
 import { CountryList } from '../panel/CountryList.tsx';
 import { ABOUT_LIST_MIN, Sentences, splitSentences } from '../panel/aboutText.tsx';
 import { scrollToPanelTop } from '../panel/scrollUnderHeader.ts';
@@ -209,7 +218,20 @@ function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: 
   // 아래에 줄이 적어 그만큼 내릴 수 없으면 맨 아래까지만 내려 아래에 빈 공간을 만들지 않는다(scrollToPanelTop)
   useEffect(() => {
     const item = itemRef.current;
-    if (expanded && item) scrollToPanelTop(item);
+    if (!expanded || !item) return;
+    scrollToPanelTop(item);
+    // 바로 가기 링크로 연 유산이면(2026-12-10) 줄을 누른 것처럼 지도를 그 자리로 옮긴다
+    if (takeUrlHeritage(h.id)) {
+      if (h.origin?.at) focusPoint(h.origin.at);
+      else if (h.madeBy) focusMap(h.madeBy);
+    }
+    // 펼침 움직임(이 줄, 함께 접히는 위 줄)이 끝나면 한 번 더 맞춘다: 움직이는 동안 위치와 내릴 수 있는 거리가 바뀐다(2026-12-10)
+    const panel = item.closest<HTMLElement>('.panel');
+    if (!panel) return;
+    return afterCollapseMoves(panel, () => {
+      if (item.isConnected && useAppStore.getState().heritageId === h.id) scrollToPanelTop(item);
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- 펼칠 때만 맞춘다
   }, [expanded]);
   // 펼친 줄을 접으면(다시 눌러서) 그 줄을 위에 둔다. 휴대폰은 판이 절반에서 접힘으로 내려온 뒤의 높이로 맞아야 하므로
   // 바로 한 번 맞추고 판의 높이 움직임이 끝나면(transitionend) 한 번 더 맞춘다(사건 줄과 같음). 다른 줄을 눌러 옮겨 간 것이면 하지 않는다
@@ -229,10 +251,13 @@ function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: 
     const first = setTimeout(place, 60);
     panel.addEventListener('transitionend', onEnd);
     const stop = setTimeout(() => panel.removeEventListener('transitionend', onEnd), 3000);
+    // 접힘 움직임이 끝나 내용이 줄어든 뒤에도 맞춘다(2026-12-10)
+    const stopCollapse = afterCollapseMoves(panel, place);
     return () => {
       clearTimeout(first);
       clearTimeout(stop);
       panel.removeEventListener('transitionend', onEnd);
+      stopCollapse();
     };
   }, [expanded]);
   const maker = h.madeBy ? data.entities.get(h.madeBy) : undefined;
@@ -252,7 +277,9 @@ function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: 
       ref={itemRef}
       aria-expanded={expanded}
       className={['event', 'heritage', expanded && 'event-pinned', current && 'event-current', h.attribution && `heritage-attr-${h.attribution}`].filter(Boolean).join(' ')}
-      onClick={activate}
+      // 펼친 내용을 눌러도 사건 블럭처럼 접는다. 블럭 안의 링크·단추를 누르거나 글을 끌어 고른 것은 펼침·접힘으로 치지 않는다(2026-12-10, blockClick.ts)
+      onPointerDown={noteBlockPointerDown}
+      onClick={(e) => isBlockToggleClick(e) && activate()}
       onKeyDown={(e) => {
         if (e.target !== e.currentTarget || (e.key !== 'Enter' && e.key !== ' ')) return;
         e.preventDefault();
@@ -267,14 +294,23 @@ function HeritageItem({ heritage: h, data, whole }: { heritage: Heritage; data: 
             {h.period?.label}
           </span>
         )}
+        {/* 펼친 유산만 이름 끝에 복사 아이콘(사건 블럭과 같음, 2026-12-10). 펼친 채 이름을 누르면 이 유산을 펼친 화면의 바로 가기 링크를 복사한다(접히지 않음) */}
         <span className="event-title">
           {makingYear !== null && <MakingIcon label={`${formatYear(makingYear)}에 만드는 중`} />}
-          {h.name}
+          {expanded ? (
+            <CopyLink url={() => shareLink(h.id)} label={h.name}>
+              {h.name}
+            </CopyLink>
+          ) : (
+            h.name
+          )}
           {maker && <span className="heritage-maker">{maker.names.ko}</span>}
         </span>
         <span className="event-toggle" aria-hidden="true">{expanded ? '▴' : '▾'}</span>
       </div>
-      {expanded && <HeritageDetails heritage={h} data={data} whole={whole} />}
+      <Collapse open={expanded}>
+        <HeritageDetails heritage={h} data={data} whole={whole} />
+      </Collapse>
     </li>
   );
 }
@@ -327,8 +363,8 @@ function HeritageDetails({ heritage: h, data, whole }: { heritage: Heritage; dat
     if (h.current) facts.push(['지금 있는 곳', placeText(h.current)]);
   }
   return (
-    // 펼친 내용 안의 링크·단추를 눌러도 줄이 접히지 않게 누름을 줄까지 올리지 않는다
-    <div className="heritage-details" onClick={(e) => e.stopPropagation()}>
+    // 펼친 내용을 누르면 줄이 접힌다(사건 블럭과 같음, 2026-12-10). 링크·단추·글 고르기는 줄의 누름 거르기(isBlockToggleClick)가 뺀다
+    <div className="heritage-details">
       {sentences.length > 0 && <Sentences sentences={sentences} className="event-summary" list={sentences.length >= ABOUT_LIST_MIN} />}
       {facts.length > 0 && (
         <dl className="heritage-facts">

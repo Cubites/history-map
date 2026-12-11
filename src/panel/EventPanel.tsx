@@ -8,6 +8,8 @@ import type { HistoryEvent } from '../schema/index.ts';
 import { REGION_FILTER_INFO, inRegionFilter } from '../schema/regions.ts';
 import { shareUrl, useAppStore } from '../store/useAppStore.ts';
 import { CopyLink } from './CopyLink.tsx';
+import { Collapse, afterCollapseMoves } from './Collapse.tsx';
+import { isBlockToggleClick, noteBlockPointerDown } from './blockClick.ts';
 import { ABOUT_LIST_MIN, Sentences, splitSentences } from './aboutText.tsx';
 import { CountryList } from './CountryList.tsx';
 import { CountryHeritage, HeritageBrowser } from '../heritage/HeritagePanel.tsx';
@@ -109,12 +111,13 @@ export function EventPanel({ data }: { data: StaticData }) {
   const mobile = useMediaQuery('(max-width: 768px)');
   const [detailOpen, setDetailOpen] = useState(false);
   const [warRaise, setWarRaise] = useState(false);
-  // 국가유산 모드에서 나라를 고르지 않고 유산을 펼치면(목록이나 지도 자리 표시를 눌러, 2026-12-04) 사건을 펼칠 때처럼 절반으로 올린다
-  const heritageOpen = useAppStore((s) => s.mapMode === 'heritage' && !s.selectedId && !!s.heritageId);
+  // 국가유산 모드에서 유산을 펼치면(목록이나 지도 자리 표시를 눌러, 2026-12-04) 사건을 펼칠 때처럼 절반으로 올린다.
+  // 나라를 고른 화면의 유산 목록에서 펼쳐도 같다(2026-12-10 운영자 지시: 사건 블럭의 판 높이 변화를 유산 블럭에도)
+  const heritageOpen = useAppStore((s) => s.mapMode === 'heritage' && !!s.heritageId);
   const sheet = useBottomSheet(
     true,
     warView ? `war:${warView.war.id}/${warView.theater.id}` : selectedId,
-    mobile && (inWar ? warRaise : selectedId ? detailOpen || !!pinned : heritageOpen),
+    mobile && (inWar ? warRaise : selectedId ? detailOpen || !!pinned || heritageOpen : heritageOpen),
     inWar,
   );
   const what = inWar ? '전쟁 정보' : '나라 정보';
@@ -358,7 +361,13 @@ function EventItem({ event, data, selectedId, highlight }: { event: HistoryEvent
     // 이름·기간 머리가 붙어 있는 패널이면(2026-10-18), 누르거나 지도·검색에서 고른 사건의 윗변을
     // 머리 바로 아래(사건 사이 간격만큼 띄움)에 맞춘다. 그만큼 내릴 수 없으면 맨 아래까지만 내린다 (scrollUnderHeader)
     if (!scrollUnderHeader(item) && focused) item.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }, [focused, pinned]);
+    // 펼침 움직임(이 사건, 함께 접히는 위 사건)이 끝나면 한 번 더 맞춘다: 움직이는 동안 위치와 내릴 수 있는 거리가 바뀐다(2026-12-10)
+    const panel = item.closest<HTMLElement>('.panel');
+    if (!pinned || !panel) return;
+    return afterCollapseMoves(panel, () => {
+      if (item.isConnected && useAppStore.getState().pinnedEventId === event.id) scrollUnderHeader(item);
+    });
+  }, [focused, pinned, event.id]);
   // 펼친 사건을 접으면(다시 누르거나 사건 밖을 눌러서) 그 사건을 머리 바로 아래에 둔다. 아래에 사건이 적어 그만큼 내릴 수 없으면 맨 아래까지(scrollUnderHeader) (2026-11-22).
   // 휴대폰은 판이 절반에서 접힘으로 내려온 뒤의 높이로 계산해야 맨 아래가 맞으므로, 바로 한 번 맞추고 판의 높이 움직임이 끝나면(transitionend) 한 번 더 맞춘다
   // (움직임 시간에 기대지 않는다: 창이 뒤에 있으면 훨씬 늦게 끝난다). 다른 사건을 눌러 옮겨 간 것이면 하지 않는다
@@ -378,10 +387,13 @@ function EventItem({ event, data, selectedId, highlight }: { event: HistoryEvent
     const first = setTimeout(place, 60);
     panel.addEventListener('transitionend', onEnd);
     const stop = setTimeout(() => panel.removeEventListener('transitionend', onEnd), 3000);
+    // 접힘 움직임이 끝나 내용이 줄어든 뒤에도 맞춘다(2026-12-10)
+    const stopCollapse = afterCollapseMoves(panel, place);
     return () => {
       clearTimeout(first);
       clearTimeout(stop);
       panel.removeEventListener('transitionend', onEnd);
+      stopCollapse();
     };
   }, [pinned]);
   const setYear = useAppStore((s) => s.setYear);
@@ -431,7 +443,9 @@ function EventItem({ event, data, selectedId, highlight }: { event: HistoryEvent
       onMouseLeave={() => hoverEvent(null)}
       onFocus={() => hoverEvent(event.id)}
       onBlur={() => hoverEvent(null)}
-      onClick={activate}
+      // 블럭 안의 링크·단추를 누르거나 글을 끌어 고른 것은 펼침·접힘으로 치지 않는다(2026-12-10, blockClick.ts)
+      onPointerDown={noteBlockPointerDown}
+      onClick={(e) => isBlockToggleClick(e) && activate()}
       onKeyDown={(e) => {
         if (e.target !== e.currentTarget || (e.key !== 'Enter' && e.key !== ' ')) return;
         e.preventDefault();
@@ -480,7 +494,9 @@ function EventItem({ event, data, selectedId, highlight }: { event: HistoryEvent
         </span>
         <span className="event-toggle" aria-hidden="true">{expanded ? '▴' : '▾'}</span>
       </div>
-      {expanded && <EventDetails event={event} war={war || undefined} inCurrentView={inCurrentView} openFront={openFront} name={name} selectedId={selectedId} />}
+      <Collapse open={expanded}>
+        <EventDetails event={event} war={war || undefined} inCurrentView={inCurrentView} openFront={openFront} name={name} selectedId={selectedId} />
+      </Collapse>
     </li>
   );
 }

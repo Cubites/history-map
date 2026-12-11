@@ -544,7 +544,12 @@ button {
 .event-year:has(.event-period), .event-relic .event-year { white-space: normal; max-width: 46%; }
 .era-title { margin: 0 0 2px; font-size: 13px; font-weight: 700; color: var(--muted); }
 .event-toggle { color: var(--muted); font-size: 11px; flex-shrink: 0; }
-.event-head + .event-summary { margin-top: 6px; }
+.collapse-inner > .event-summary:first-child { margin-top: 6px; }
+/* 사건·유산 블럭의 펼친 내용 칸(2026-12-10, panel/Collapse.tsx): 높이를 0fr ↔ 1fr로 바꿔 펼치고 접는다. 움직임을 줄이도록 한 화면에서는 바로 바꾼다 */
+.collapse { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.22s ease; }
+.collapse.open { grid-template-rows: 1fr; }
+.collapse-inner { min-height: 0; overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .collapse { transition: none; } }
 .event-summary { margin: 4px 0 6px; font-size: 13px; }
 .event-links { list-style: none; margin: 0 0 6px; padding: 0; font-size: 12px; }
 .event-link { display: flex; flex-wrap: wrap; gap: 0 6px; padding-left: 16px; position: relative; }
@@ -1396,7 +1401,7 @@ button.life-tag { cursor: pointer; }
 .heritage-attr-clear { border-left: 3px solid var(--mode-heritage); }
 .heritage-attr-disputed { border-left: 3px solid var(--heritage-disputed); }
 .heritage-attr-unknown { border-left: 3px dashed var(--muted); }
-.heritage-details { margin-top: 6px; cursor: auto; }
+.heritage-details { margin-top: 6px; }
 .heritage-facts { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; margin: 0 0 6px; font-size: 12.5px; }
 .heritage-facts > div { display: contents; }
 .heritage-facts dt { color: var(--muted); white-space: nowrap; }

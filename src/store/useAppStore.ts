@@ -163,6 +163,31 @@ export function warShareUrl(warId: string, theaterId: string, year: number, date
   return `${window.location.origin}${window.location.pathname}?${params}`;
 }
 
+/**
+ * 국가유산 바로 가기 링크 (2026-12-10, 유산 블럭의 링크 복사). 국가유산 모드에서 그 유산을 펼친 화면으로 열린다.
+ * 나라를 골라 둔 화면이면 그 나라의 유산 목록, 아니면 지금 권역의 유산 목록에서 펼친다
+ */
+export function heritageShareUrl(year: number, heritageId: string, entityId: string | null, regionFilter: RegionFilter): string {
+  const params = new URLSearchParams({ year: String(year), mode: 'heritage' });
+  if (entityId) params.set('entity', entityId);
+  else if (regionFilter !== 'all') params.set('region', regionFilter);
+  params.set('heritage', heritageId);
+  return `${window.location.origin}${window.location.pathname}?${params}`;
+}
+
+/** 바로 가기 링크로 연 국가유산(국가유산 모드에서만). 목록의 그 줄이 처음 그려질 때 지도를 그 자리로 옮긴다(HeritagePanel HeritageItem) */
+function readUrlHeritage() {
+  const params = new URLSearchParams(window.location.search);
+  return params.get('mode') === 'heritage' && !params.get('war') ? params.get('heritage') : null;
+}
+let urlHeritageId = readUrlHeritage();
+/** 바로 가기 링크로 연 유산이면 true를 한 번만 돌려준다(그 뒤로는 false) */
+export function takeUrlHeritage(id: string): boolean {
+  if (urlHeritageId !== id) return false;
+  urlHeritageId = null;
+  return true;
+}
+
 const initial = readUrl();
 
 export const useAppStore = create<AppState>((set) => ({
@@ -235,7 +260,7 @@ export const useAppStore = create<AppState>((set) => ({
   openLife: (lifeHighlight) => set({ heritageTab: 'life', lifeHighlight }),
   heritageMaker: 'all',
   setHeritageMaker: (heritageMaker) => set({ heritageMaker }),
-  heritageId: null,
+  heritageId: readUrlHeritage(),
   openHeritage: (heritageId) => set({ heritageId }),
   pointFocus: null,
   focusPoint: (at) => set((s) => ({ pointFocus: { at, n: (s.pointFocus?.n ?? 0) + 1 } })),
@@ -253,7 +278,8 @@ useAppStore.subscribe((state, prev) => {
     state.theaterId === prev.theaterId &&
     state.regionFilter === prev.regionFilter &&
     state.pinnedEventId === prev.pinnedEventId &&
-    state.mapMode === prev.mapMode
+    state.mapMode === prev.mapMode &&
+    state.heritageId === prev.heritageId
   )
     return;
   const params = new URLSearchParams(window.location.search);
@@ -273,6 +299,9 @@ useAppStore.subscribe((state, prev) => {
   // 펼친(고정한) 사건도 적어 둔다. 나라를 고른 평소 화면에서만(바로 가기 링크와 같은 모양)
   if (state.selectedId && !state.warId && state.pinnedEventId) params.set('event', state.pinnedEventId);
   else params.delete('event');
+  // 펼친 국가유산도 적어 둔다(국가유산 모드에서만, 바로 가기 링크와 같은 모양, 2026-12-10)
+  if (state.mapMode === 'heritage' && !state.warId && state.heritageId) params.set('heritage', state.heritageId);
+  else params.delete('heritage');
   // state는 그대로 둔다: 미니게임이 뒤로 가기 단계를 여기에 적어 둔다(minigame/MiniGame.tsx, 2026-11-29)
   window.history.replaceState(window.history.state, '', `${window.location.pathname}?${params}`);
 });
