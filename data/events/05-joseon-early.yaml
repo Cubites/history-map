@@ -498,6 +498,7 @@
     - { from: joseon, to: japan, note: "통신사 파견" }
   tags: [diplomacy]
   sources: ["『선조실록』 선조 23년·24년", "『선조수정실록』 선조 24년"]
+  front: { war: joseon-tongsinsa, date: 1607-06-06 }
 
 - id: geonjeoui-1591
   year: 1591

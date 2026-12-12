@@ -677,6 +677,7 @@
     - { from: japan, to: joseon, note: "쇼군 칭호 복원 등 의례 개정 요구" }
   tags: [diplomacy]
   sources: ["『숙종실록』 숙종 37년 5월 15일", "국사편찬위원회 『신편 한국사』 32"]
+  front: { war: joseon-tongsinsa, date: 1711-11-01 }
 
 - id: baekdusan-stele-1712
   year: 1712
@@ -873,6 +874,7 @@
     - { from: joseon, to: japan, note: "통신사 파견 (쓰시마)" }
   tags: [diplomacy]
   sources: ["『순조실록』 순조 11년"]
+  front: { war: joseon-tongsinsa, date: 1811-00-00 }
 
 - id: hong-gyeongnae-1811
   year: 1811
