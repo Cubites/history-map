@@ -38,7 +38,8 @@ function ScopeIcon({ scope, color }: { scope: Scope; color?: string }) {
 }
 
 /**
- * 지도 왼쪽 위 전쟁사 단추와 그 아래 목록 (2026-10-27 "주요 사건"으로 만듦, 2026-11-22 이름을 "주요 전쟁"으로, DESIGN.md §4.5).
+ * 지도 왼쪽 위 대사건 단추와 그 아래 목록 (2026-10-27 "주요 사건"으로 만듦, 2026-11-22 이름을 "주요 전쟁"으로, 2026-12-09 "전쟁사"로,
+ * 2026-12-12 흐름 보기 사건(십자군 원정 등)도 담으므로 "대사건"으로(운영자 결정), DESIGN.md §4.5).
  * 2026-12-09(운영자 지시): 단추 글자가 목록의 범위를 알린다 — 세계를 보면 "세계 전쟁사"(지구), 권역을 보면 "권역 전쟁사"(지도),
  * 나라를 고르면 "나라 전쟁사"(그 나라 색 깃발). 범위가 바뀌어도 단추 폭은 같다. 권역을 볼 때 목록은 '세계 규모'와 그 권역 두 칸으로 나누고,
  * 맨 위 안내 한 줄과 줄마다 장면 수로 "고르면 시간 순으로 장면을 넘겨 본다"를 알린다.
@@ -62,8 +63,8 @@ export function MajorEvents({ data }: { data: StaticData }) {
   const scope: Scope = selectedId ? 'country' : regionFilter === 'all' ? 'world' : 'region';
   const selected = selectedId ? data.entities.get(selectedId) : undefined;
   const scopeName = scope === 'country' ? (selected?.names.ko ?? '고른 나라') : REGION_FILTER_INFO[regionFilter].label;
-  const label = `${SCOPE_WORD[scope]} 전쟁사`;
-  const hint = scope === 'world' ? '세계 규모 전쟁' : scope === 'region' ? `세계 규모 전쟁과 ${scopeName}의 전쟁` : `${scopeName}${subjectParticle(scopeName)} 얽힌 전쟁`;
+  const label = `${SCOPE_WORD[scope]} 대사건`;
+  const hint = scope === 'world' ? '세계 규모 사건' : scope === 'region' ? `세계 규모 사건과 ${scopeName}의 사건` : `${scopeName}${subjectParticle(scopeName)} 얽힌 사건`;
   // 권역을 볼 때는 '세계 규모'와 그 권역 두 칸으로 나눈다(빈 칸은 뺀다). 세계를 보거나 나라를 고르면 한 칸
   const groups: { title: string | null; items: WarTheater[] }[] = useMemo(() => {
     if (scope !== 'region') return [{ title: null, items }];
@@ -128,12 +129,12 @@ export function MajorEvents({ data }: { data: StaticData }) {
         <ScopeIcon scope={scope} color={selected?.color} />
         {/* 좁은 휴대폰(폭 374px 이하)은 범위 낱말을 숨기고 아이콘으로만 범위를 알린다(styles.css .major-events-scope) */}
         <span className="major-events-scope">{SCOPE_WORD[scope]}</span>
-        전쟁사
+        대사건
       </button>
       {open && (
         <ul ref={listRef} id="major-events-list" className="major-events-list">
           {items.length === 0 ? (
-            <li className="major-events-empty">{selectedId ? '이 나라가 얽힌 전쟁이 없습니다' : '이 권역의 전쟁이 없습니다'}</li>
+            <li className="major-events-empty">{selectedId ? '이 나라가 얽힌 대사건이 없습니다' : '이 권역의 대사건이 없습니다'}</li>
           ) : (
             <li className="major-events-hint">
               <span className="major-events-steps" aria-hidden="true">
