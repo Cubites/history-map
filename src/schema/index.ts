@@ -273,6 +273,11 @@ export const TheaterSchema = z.object({
    * replaces에 없는 나라도 된다(2026-12-11, 평소 영토 위에 칠함). 상자 밖으로 나가는 참전국이 빠지면 test:geo war-edges가 잡는다
    */
   whole: z.array(z.string()).default([]),
+  /**
+   * 평소 지도에 아이콘을 둘 해 범위 [첫해, 끝해] 목록 (2026-12-12, 흐름 보기 십자군 원정: 원정이 없던 해에는 아이콘을 두지 않음).
+   * 없으면 전역 기간 내내. 전쟁사 목록·전쟁 보기 기간에는 쓰지 않는다
+   */
+  active: z.array(z.tuple([Year, Year])).optional(),
   routes: z.array(RouteSchema).default([]),
   battles: z.array(BattleSchema).default([]),
   snapshots: z.array(FrontSnapshotSchema).min(1),
@@ -343,6 +348,8 @@ export interface TheaterOut {
   bounds: [[number, number], [number, number]];
   /** 전역 범위 밖에 그릴 땅(TheaterSchema.whole). 장면과 상관없이 늘 같다. 도형은 wars/<전쟁 id>.json의 `<전역 id>:rest`에 있다 (있을 때만) */
   rest?: RestAreaOut[];
+  /** 평소 지도에 아이콘을 둘 해 범위 (TheaterSchema.active). 있을 때만 */
+  active?: [number, number][];
   routes: Route[];
   battles: Battle[];
   snapshots: FrontSnapshotOut[];

@@ -358,7 +358,10 @@ export default function WorldMap({ data }: { data: StaticData }) {
   // "전쟁사" 목록에 있는 전쟁 가운데 그 해에 진행 중인 것은 주 전장(전역의 marker)에 전쟁 아이콘을 둔다(2026-11-22, 누르면 전쟁 보기).
   // 2026-10-27에 없앤 전쟁 표시 ⚔를 목록과 같은 규칙(권역·고른 나라)으로 되살린 것
   const warMarkers = useMemo(
-    () => (warId || heritageMode ? [] : majorWars(data.wars, regionFilter, selectedId).filter(({ theater: t }) => t.from <= year && year <= t.to)),
+    () => (warId || heritageMode ? [] : majorWars(data.wars, regionFilter, selectedId).filter(
+            // 활동 기간(active, 2026-12-12 십자군 원정)이 있는 전역은 그 해들에만
+            ({ theater: t }) => t.from <= year && year <= t.to && (!t.active || t.active.some(([a, b]) => a <= year && year <= b)),
+          )),
     [data.wars, warId, heritageMode, regionFilter, selectedId, year],
   );
   const openBattlePin = (pin: BattlePin) => {
