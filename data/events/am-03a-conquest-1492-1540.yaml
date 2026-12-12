@@ -41,6 +41,7 @@
   subjects: [portugal]
   tags: [politics, economy]
   sources: ["Stuart B. Schwartz, Sugar Plantations in the Formation of Brazilian Society: Bahia, 1550–1835 (Cambridge University Press, 1985)", "The Cambridge History of Latin America, vol. 1 (Cambridge University Press, 1984)"]
+  front: { war: age-of-discovery, theater: voyages, date: 1500-04-24 }
 
 - id: moctezuma-1502
   year: 1502
@@ -125,6 +126,7 @@
   subjects: [spain]
   tags: [politics, society]
   sources: ["Laurence Bergreen, Over the Edge of the World: Magellan's Terrifying Circumnavigation of the Globe (William Morrow, 2003)", "Antonio Pigafetta, Relazione del primo viaggio intorno al mondo"]
+  front: { war: age-of-discovery, theater: voyages, date: 1520-11-28 }
 
 - id: oaxaca-mixteca-1521
   year: 1521

@@ -478,6 +478,7 @@
   subjects: [portugal, gujarat-sultanate]
   tags: [diplomacy, economy]
   sources: ["Sanjay Subrahmanyam, The Career and Legend of Vasco da Gama (Cambridge University Press, 1997)", "M. N. Pearson, The Portuguese in India (The New Cambridge History of India I.1, Cambridge University Press, 1987)"]
+  front: { war: age-of-discovery, theater: voyages, date: 1498-05-20 }
 
 - id: diu-naval-battle-1509
   year: 1509

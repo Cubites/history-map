@@ -306,6 +306,7 @@
     - { from: portugal, to: spain, note: "토르데시야스 조약 (1494)" }
   tags: [economy, diplomacy]
   sources: ["「토르데시야스 조약」(1494)", "크리스토퍼 콜럼버스, 『콜럼버스 항해록』(이종훈 옮김, 서해문집, 2004)"]
+  front: { war: age-of-discovery, theater: voyages, date: 1492-10-12 }
 
 # ── 이탈리아 전쟁과 르네상스, 동유럽의 변화 (1494 ~ 1522) ──────
 

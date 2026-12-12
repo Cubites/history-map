@@ -366,6 +366,7 @@
   tags: [diplomacy, war]
   places: [{ name: 막탄 전투, at: [124.0, 10.3], year: 1521 }]
   sources: ["Antonio Pigafetta, Primo viaggio intorno al mondo", "Anthony Reid, Southeast Asia in the Age of Commerce 1450–1680, vol. 2 (Yale University Press, 1993)"]
+  front: { war: age-of-discovery, theater: voyages, date: 1521-04-27 }
 
 - id: banjar-1526
   year: 1526

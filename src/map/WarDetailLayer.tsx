@@ -46,6 +46,38 @@ function chevronsAlong(pts: [number, number][]) {
   return out;
 }
 
+const wrapLon = (lon: number) => ((((lon + 180) % 360) + 360) % 360) - 180;
+
+/**
+ * 경위도 꺾은선을 도법 이음새(보는 경선 lon0의 반대편 = 세계 지도의 왼쪽·오른쪽 끝)에서 끊는다 (2026-12-12, 대항해 흐름 보기의 태평양 횡단).
+ * 화면은 지점 사이를 직선으로 잇는데, 짧은 쪽(경도 차 180° 안)으로 가는 구간이 이음새를 넘으면 지도를 거꾸로 가로지르는 선이 된다.
+ * 그런 구간은 이음새에서 위도를 경도에 비례해 나눠, 한쪽 끝까지 가는 조각과 반대쪽 끝에서 이어지는 조각으로 나눈다.
+ * 이음새를 넘지 않는 경로는 그대로 한 조각이다(지금까지의 전쟁·흐름 보기는 모두 이 경우)
+ */
+function seamRuns(pts: [number, number][], lon0: number): [number, number][][] {
+  const runs: [number, number][][] = [];
+  let cur: [number, number][] = [];
+  pts.forEach((p, i) => {
+    if (i > 0) {
+      const a = pts[i - 1];
+      const ra = wrapLon(a[0] - lon0);
+      const d = wrapLon(p[0] - a[0]);
+      const end = ra + d;
+      if (end > 180 || end < -180) {
+        const edge = end > 180 ? 180 : -180;
+        const lat = a[1] + ((p[1] - a[1]) * (edge - ra)) / d;
+        const e = Math.sign(edge) * 1e-6;
+        cur.push([lon0 + edge - e, lat]);
+        runs.push(cur);
+        cur = [[lon0 - edge + e, lat]];
+      }
+    }
+    cur.push(p);
+  });
+  runs.push(cur);
+  return runs;
+}
+
 /** 이보다 오래전(년)에 끝난 전투·진군로는 숨긴다. 6·25 전쟁(3년)처럼 짧은 전쟁은 모두 남는다 */
 const STALE_YEARS = 3;
 
@@ -74,15 +106,19 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
   const index = theater.snapshots.indexOf(snapshot);
   const prev = index > 0 ? dateKey(theater.snapshots[index - 1].date) : -Infinity;
   const xy = (p: [number, number]) => projection(p) ?? null;
-  const pathOf = (pts: ([number, number] | null)[]) => {
-    const ok = pts.filter((p): p is [number, number] => !!p);
-    return ok.length >= 2 ? `M${ok.join('L')}` : '';
-  };
+  // 경로 선은 이음새에서 끊은 조각(seamRuns)마다 화면 꺾은선으로
+  const lon0 = -projection.rotate()[0];
+  const screenRuns = (geo: [number, number][]) =>
+    seamRuns(geo, lon0)
+      .map((run) => run.map(xy).filter((p): p is [number, number] => !!p))
+      .filter((run) => run.length >= 2);
+  const pathOf = (runs: [number, number][][]) => runs.map((run) => `M${run.join('L')}`).join('');
 
-  // 지나온 길의 끝은 가장 최근에 닿은 지점의 점·이름에 화살촉이 겹치지 않게 조금 물린다 (2026-11-23)
-  const donePoints = (pts: ([number, number] | null)[]) => {
-    const ok = pts.filter((p): p is [number, number] => !!p);
-    return ok.length >= 2 ? pullBack(ok, ROUTE_PULL) : ok;
+  // 지나온 길의 끝은 가장 최근에 닿은 지점의 점·이름에 화살촉이 겹치지 않게 조금 물린다 (2026-11-23). 물리는 것은 마지막 조각만
+  const donePoints = (geo: [number, number][]) => {
+    const runs = screenRuns(geo);
+    if (runs.length) runs[runs.length - 1] = pullBack(runs[runs.length - 1], ROUTE_PULL);
+    return runs;
   };
 
   const routes = theater.routes.map((route, ri) => {
@@ -114,7 +150,10 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
     const hidden =
       (reached < 0 && !!firstDated && yearOfFrontDate(firstDated) > nowYear) ||
       (finished && !!lastDated && yearOfFrontDate(lastDated) < nowYear - STALE_YEARS);
-    return { ri, route, reached, screen, labeled, finished, hidden, stroke: apart(factionStroke(war, route.faction, entityColor)) };
+    const geo = route.points.map((p) => p.at);
+    const ahead = screenRuns(geo);
+    const done = reached >= 1 ? donePoints(geo.slice(0, reached + 1)) : [];
+    return { ri, route, reached, screen, ahead, done, labeled, finished, hidden, stroke: apart(factionStroke(war, route.faction, entityColor)) };
   }).filter((r) => !r.hidden);
 
   const battles = theater.battles
@@ -144,14 +183,12 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
 
       {routes.map((r) => (
         <g key={r.ri} className={`war-route${r.finished ? ' war-route-finished' : ''}`} aria-hidden>
-          <path className="war-route-ahead" d={pathOf(r.screen)} style={{ stroke: r.stroke }} />
-          {r.reached >= 1 && <path className="war-route-halo" d={pathOf(donePoints(r.screen.slice(0, r.reached + 1)))} markerEnd="url(#route-head-halo)" />}
-          {r.reached >= 1 && (
-            <path className="war-route-done" d={pathOf(donePoints(r.screen.slice(0, r.reached + 1)))} style={{ stroke: r.stroke }} markerEnd={`url(#route-head-${r.ri})`} />
-          )}
+          <path className="war-route-ahead" d={pathOf(r.ahead)} style={{ stroke: r.stroke }} />
+          {r.reached >= 1 && <path className="war-route-halo" d={pathOf(r.done)} markerEnd="url(#route-head-halo)" />}
+          {r.reached >= 1 && <path className="war-route-done" d={pathOf(r.done)} style={{ stroke: r.stroke }} markerEnd={`url(#route-head-${r.ri})`} />}
           {flow &&
             r.reached >= 1 &&
-            chevronsAlong(donePoints(r.screen.slice(0, r.reached + 1))).map((c, i) => (
+            r.done.flatMap(chevronsAlong).map((c, i) => (
               <polygon key={`c${i}`} className="war-route-chev" points={CHEV_SHAPE} transform={`translate(${c.x},${c.y}) rotate(${c.ang})`} />
             ))}
           {r.screen.slice(0, r.reached + 1).map((p, i) => {
