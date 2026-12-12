@@ -38,6 +38,7 @@
     - { from: rashidun-caliphate, to: sasanian-empire, note: "이라크 정복 (633~642)" }
   tags: [war, politics]
   sources: ["Hugh Kennedy, The Great Arab Conquests: How the Spread of Islam Changed the World We Live In (2007)", "Fred M. Donner, The Early Islamic Conquests (1981)", "The Cambridge History of Iran, vol. 4: The Period from the Arab Invasion to the Saljuqs (R. N. Frye 편, Cambridge University Press, 1975)", "al-Balādhurī, Futūḥ al-buldān (영역: The Origins of the Islamic State, Philip K. Hitti·Francis C. Murgotten 옮김, Columbia University, 1916~1924)"]
+  front: { war: arab-conquests, theater: east, date: 636-11-19 }
 
 - id: umar-administration-634
   year: 634
@@ -62,6 +63,7 @@
     - { from: rashidun-caliphate, to: byzantine-empire, note: "이집트·키레나이카·트리폴리타니아 해안 정복 (639~647)" }
   tags: [war, politics]
   sources: ["Hugh Kennedy, The Great Arab Conquests: How the Spread of Islam Changed the World We Live In (2007)", "Fred M. Donner, The Early Islamic Conquests (1981)", "Ibn ʿAbd al-Ḥakam, Futūḥ Miṣr wa-l-Maghrib wa-l-Andalus", "The Cambridge History of Egypt, vol. 1: Islamic Egypt, 640–1517 (Carl F. Petry 편, Cambridge University Press, 1998)"]
+  front: { war: arab-conquests, theater: west, date: 642-09-17 }
 
 - id: nihavand-iran-conquest-642
   year: 642
@@ -75,6 +77,7 @@
     - { from: rashidun-caliphate, to: sasanian-empire, note: "니하반드 전투와 이란 고원 정복 (642~651)" }
   tags: [war, politics]
   sources: ["The Cambridge History of Iran, vol. 4: The Period from the Arab Invasion to the Saljuqs (R. N. Frye 편, Cambridge University Press, 1975)", "Hugh Kennedy, The Great Arab Conquests: How the Spread of Islam Changed the World We Live In (2007)", "Fred M. Donner, The Early Islamic Conquests (1981)", "al-Ṭabarī, Taʾrīkh al-rusul wa-l-mulūk (영역: The History of al-Ṭabarī, 전 40권, State University of New York Press, 1985~2007)"]
+  front: { war: arab-conquests, theater: east, date: 642-00-00 }
   places: [{ name: 니하반드 전투, at: [48.37, 34.19], year: 642 }]
 
 - id: uthman-quran-644
@@ -183,6 +186,7 @@
     - { from: umayyad-caliphate, to: altava-kingdom, note: "알타바 왕국 합병 (708)" }
   tags: [war, politics]
   sources: ["Michael Brett·Elizabeth Fentress, The Berbers (Blackwell, 1996)", "Abdallah Laroui, The History of the Maghrib: An Interpretive Essay (Princeton University Press, 1977)", "Ibn ʿAbd al-Ḥakam, Futūḥ Miṣr wa-l-Maghrib wa-l-Andalus", "Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus (1996)"]
+  front: { war: arab-conquests, theater: west, date: 698-00-00 }
 
 - id: berber-great-revolt-739
   year: 739
