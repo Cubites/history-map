@@ -369,6 +369,7 @@
   tags: [society, economy]
   sources: ["Ole J. Benedictow, The Black Death, 1346–1353: The Complete History (2004)", "Maria A. Spyrou 외, 'The source of the Black Death in fourteenth-century central Eurasia', Nature 606 (2022)", "Samuel K. Cohn Jr., The Black Death Transformed: Disease and Culture in Early Renaissance Europe (2002)", "윌리엄 H. 맥닐, 『전염병의 세계사』(김우영 옮김, 이산, 2005)", "Mark Wheelis, 'Biological Warfare at the 1346 Siege of Caffa', Emerging Infectious Diseases 8 (2002)"]
   places: [{ name: "카파(페오도시야)", at: [35.38, 45.03], year: 1346 }]
+  front: { war: black-death, theater: spread, date: 1349-02-14 }
 
 - id: ottoman-rumelia-1354
   year: 1354

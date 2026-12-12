@@ -226,6 +226,7 @@
   subjects: [mamluk-sultanate]
   tags: [society, economy]
   sources: ["Michael W. Dols, The Black Death in the Middle East (Princeton University Press, 1977)", "The Travels of Ibn Battūta, A.D. 1325–1354 (H. A. R. Gibb·C. F. Beckingham 옮김, Hakluyt Society, 1958~2000)", "알마크리지, 『왕조들을 아는 길』", "Robert Irwin, The Middle East in the Middle Ages: The Early Mamluk Sultanate, 1250–1382 (Croom Helm, 1986)"]
+  front: { war: black-death, theater: spread, date: 1348-07-00 }
 
 - id: marinid-abu-inan-1348
   year: 1348

@@ -1,0 +1,241 @@
+# 흑사병 확산 흐름 보기 (DESIGN.md §4.5, 2026-12-12 작업 flow-bd — 흐름 보기 둘째)
+# 흐름 보기(kind: flow): 진영 땅을 칠하지 않고(replaces·areas·split 없음) 병이 번진 길(routes, 지점마다 처음 닿은 때)·사건 지점(battles, 승패 없음)·
+#   장면마다 주요 도시에 병이 닿았는지(holds)만 그린다.
+# 전역 하나(1346~1353): 볼가강 하류·카파 → 콘스탄티노폴리스 → 지중해 항구 → 내륙·북해·발트해 → 루스. 갈래마다 '처음 닿은 연월'이 앞으로만 간다.
+# 날짜는 처음 발병이 기록된 때(Benedictow 2004·Dols 1977의 연대를 위키백과 문서로 대조). 달이 갈리거나 확인되지 않은 곳은 해까지만(YYYY-00-00).
+# 좌표는 저장소 지명 사전 값(위키데이터 CC0)과 도시 중심 좌표. 바다로 건넌 구간은 항구만 찍어 직선으로 잇는다(뱃길 경유점은 그리지 않음).
+# 날짜는 율리우스력(14세기 기록 그대로).
+
+id: black-death
+name: 흑사병 확산
+kind: flow
+calendar: julian
+factions:
+  # 경로 선은 첫째 진영이 화면의 고정 빨강(--front-north). 진영은 '병이 닿은 곳'과 '아직 닿지 않은 곳' 둘이고, entity는 색을 정해 두었으므로 화면에 쓰이지 않는다
+  - { id: plague, name: 흑사병이 번진 길과 닿은 도시, entity: golden-horde, color: "#b23a31" }
+  - { id: spared, name: 아직 병이 닿지 않은 도시, entity: novgorod-republic, color: "#1d4f7a" }
+sources:
+  - "Ole J. Benedictow, The Black Death, 1346–1353: The Complete History (2004)"
+  - "Michael W. Dols, The Black Death in the Middle East (1977)"
+  - "Samuel K. Cohn Jr., The Black Death Transformed: Disease and Culture in Early Renaissance Europe (2002)"
+  - "Maria A. Spyrou 외, 'The source of the Black Death in fourteenth-century central Eurasia', Nature 606 (2022)"
+  - "위키데이터 지명 좌표(CC0)"
+theaters:
+  - id: spread
+    name: 유럽과 지중해
+    # 파일 권역(유럽)에 더해 서아시아 목록·지도 아이콘에도 보인다(이집트·시리아 갈래와 튀니스)
+    regions: [middle-east]
+    marker: [15.55, 38.19]
+    bounds: [[-11, 27], [50, 62]]
+    routes:
+      # ── 킵차크 칸국에서 흑해로 (1346) ──
+      - name: 볼가강 하류에서 카파로
+        faction: plague
+        points:
+          - { at: [48.03, 46.35], date: 1346-00-00, label: 아스트라한 }
+          - { at: [39.42, 47.11], date: 1346-00-00, label: "타나(아조프)" }
+          - { at: [35.38, 45.03], date: 1346-00-00, label: 카파 }
+      # ── 바닷길: 흑해에서 지중해로 (1347) ──
+      - name: 카파에서 메시나로
+        faction: plague
+        points:
+          - { at: [35.38, 45.03], date: 1346-00-00, label: 카파 }
+          - { at: [28.96, 41.01], date: 1347-07-00, label: 콘스탄티노폴리스 }
+          - { at: [15.55, 38.19], date: 1347-10-00, label: 메시나 }
+      - name: 이집트와 시리아로
+        faction: plague
+        points:
+          - { at: [28.96, 41.01], date: 1347-07-00, label: 콘스탄티노폴리스 }
+          - { at: [29.92, 31.2], date: 1347-10-00, label: 알렉산드리아 }
+          - { at: [34.47, 31.5], date: 1348-04-00, label: 가자 }
+          - { at: [36.29, 33.51], date: 1348-07-00, label: 다마스쿠스 }
+      # 카이로는 발병 달이 봄·늦여름·9월로 갈려 해까지만(가장 많이 죽은 때는 그해 가을)
+      - name: 나일강을 거슬러 카이로로
+        faction: plague
+        points:
+          - { at: [29.92, 31.2], date: 1347-10-00, label: 알렉산드리아 }
+          - { at: [31.24, 30.04], date: 1348-00-00, label: 카이로 }
+      - name: 아드리아해로
+        faction: plague
+        points:
+          - { at: [28.96, 41.01], date: 1347-07-00, label: 콘스탄티노폴리스 }
+          - { at: [12.33, 45.44], date: 1348-01-00, label: 베네치아 }
+      # ── 이탈리아·프랑스·이베리아 (1347~1348) ──
+      - name: 메시나에서 제노바로
+        faction: plague
+        points:
+          - { at: [15.55, 38.19], date: 1347-10-00, label: 메시나 }
+          - { at: [8.93, 44.41], date: 1348-01-00, label: 제노바 }
+      - name: 토스카나로
+        faction: plague
+        points:
+          - { at: [15.55, 38.19], date: 1347-10-00, label: 메시나 }
+          - { at: [10.4, 43.72], date: 1348-01-00, label: 피사 }
+          - { at: [11.26, 43.77], date: 1348-03-00, label: 피렌체 }
+          - { at: [11.33, 43.32], date: 1348-05-00, label: 시에나 }
+      - name: 론강을 따라 파리로
+        faction: plague
+        points:
+          - { at: [15.55, 38.19], date: 1347-10-00, label: 메시나 }
+          - { at: [5.37, 43.3], date: 1347-11-00, label: 마르세유 }
+          - { at: [4.81, 43.95], date: 1348-01-00, label: 아비뇽 }
+          - { at: [2.35, 48.86], date: 1348-06-00, label: 파리 }
+      - name: 이베리아로
+        faction: plague
+        points:
+          - { at: [5.37, 43.3], date: 1347-11-00, label: 마르세유 }
+          - { at: [2.65, 39.57], date: 1348-00-00, label: 팔마데마요르카 }
+          - { at: [2.17, 41.39], date: 1348-05-00, label: 바르셀로나 }
+          - { at: [-0.38, 39.47], date: 1348-05-00, label: 발렌시아 }
+      # ── 잉글랜드·아일랜드·노르웨이 (1348~1350) ──
+      - name: 잉글랜드 서부와 아일랜드로
+        faction: plague
+        points:
+          - { at: [-2.46, 50.61], date: 1348-06-00, label: "멜컴(웨이머스)" }
+          - { at: [-2.59, 51.45], date: 1348-08-00, label: 브리스틀 }
+          - { at: [-6.26, 53.35], date: 1348-08-00, label: 더블린 }
+      - name: 런던을 거쳐 스칸디나비아로
+        faction: plague
+        points:
+          - { at: [-2.46, 50.61], date: 1348-06-00, label: "멜컴(웨이머스)" }
+          - { at: [-0.13, 51.51], date: 1348-09-00, label: 런던 }
+          - { at: [5.32, 60.39], date: 1349-00-00, label: 베르겐 }
+          - { at: [18.07, 59.33], date: 1350-00-00, label: 스톡홀름 }
+      # ── 알프스 너머와 라인강 (1349~1350) ──
+      - name: 알프스를 넘어 빈으로
+        faction: plague
+        points:
+          - { at: [12.33, 45.44], date: 1348-01-00, label: 베네치아 }
+          - { at: [16.37, 48.21], date: 1349-00-00, label: 빈 }
+      - name: 라인강을 따라 한자 도시로
+        faction: plague
+        points:
+          - { at: [7.59, 47.56], date: 1349-00-00, label: 바젤 }
+          - { at: [7.75, 48.58], date: 1349-00-00, label: 스트라스부르 }
+          - { at: [8.68, 50.11], date: 1349-00-00, label: 프랑크푸르트암마인 }
+          - { at: [6.95, 50.94], date: 1349-00-00, label: 쾰른 }
+          - { at: [10.0, 53.55], date: 1350-00-00, label: 함부르크 }
+          - { at: [10.69, 53.87], date: 1350-00-00, label: 뤼베크 }
+      # ── 루스 (1352~1353) ──
+      - name: 프스코프에서 모스크바로
+        faction: plague
+        points:
+          - { at: [28.33, 57.82], date: 1352-00-00, label: 프스코프 }
+          - { at: [31.27, 58.52], date: 1352-08-00, label: 노브고로드 }
+          - { at: [37.62, 55.75], date: 1353-00-00, label: 모스크바 }
+    # 전투 대신 병과 얽힌 사건 지점(이긴 쪽 없음)
+    battles:
+      - { name: 카파 포위, at: [35.38, 45.03], date: 1346-00-00, summary: "킵차크 칸 자니베크의 군대가 제노바의 무역 도시를 에워싼 사이 포위군 안에 병이 돌았고, 병은 도시 안으로도 번졌습니다." }
+      - { name: 베네치아 위생 위원회, at: [12.33, 45.44], date: 1348-00-00, summary: "베네치아 정부가 병을 막을 일을 맡은 위원을 처음으로 따로 뽑았습니다." }
+      - { name: 툴롱 유대인 구역 습격, at: [5.93, 43.13], date: 1348-04-00, summary: "주민들이 유대인 구역을 덮쳐 40명쯤을 죽였습니다. 병과 얽힌 유대인 공격 가운데 이른 예입니다." }
+      - { name: 바젤 유대인 학살, at: [7.59, 47.56], date: 1349-01-00, summary: "병이 도시에 닿기 전에 우물에 독을 풀었다는 소문을 빌미로 유대인을 죽였습니다." }
+      - { name: 스트라스부르 유대인 학살, at: [7.75, 48.58], date: 1349-02-14, summary: "며칠 전 바뀐 시 당국 아래에서 유대인 공동체가 불에 타 죽었습니다. 희생자 수는 900명에서 2천 명까지로 갈립니다. 이때 도시에는 아직 병이 돌지 않았습니다." }
+      - { name: 노동자 조례, at: [-0.13, 51.51], date: 1349-06-00, summary: "일손이 줄어 품삯이 오르자 잉글랜드 왕이 임금을 병이 돌기 전 수준에 묶는 조례를 내렸습니다." }
+      - { name: 마인츠 유대인 학살, at: [8.27, 50.0], date: 1349-08-00, summary: "라인강 가의 큰 유대인 공동체가 공격을 받아 무너졌습니다." }
+    snapshots:
+      # 장면마다 holds는 그때 주요 도시에 병이 닿았는지(진영 땅은 칠하지 않음)
+      - date: 1346-00-00
+        title: 킵차크 칸국과 카파 포위
+        summary: "중앙아시아에서 퍼지기 시작한 것으로 보이는 페스트는 초원의 교역로를 따라 서쪽으로 옮겨 와 1346년 킵차크 칸국의 볼가강 하류 도시들에 이르렀습니다. 같은 해 칸 자니베크의 군대가 흑해 연안의 제노바 무역 도시 카파를 에워쌌고, 포위군 사이에 돈 병이 도시 안으로도 번졌습니다."
+        holds:
+          - { name: 아스트라한, at: [48.03, 46.35], faction: plague }
+          - { name: 카파, at: [35.38, 45.03], faction: plague }
+          - { name: 콘스탄티노폴리스, at: [28.96, 41.01], faction: spared }
+          - { name: 알렉산드리아, at: [29.92, 31.2], faction: spared }
+          - { name: 메시나, at: [15.55, 38.19], faction: spared }
+          - { name: 베네치아, at: [12.33, 45.44], faction: spared }
+          - { name: 파리, at: [2.35, 48.86], faction: spared }
+          - { name: 런던, at: [-0.13, 51.51], faction: spared }
+      - date: 1347-10-00
+        title: 메시나와 알렉산드리아 상륙
+        summary: "카파를 떠난 배들이 흑해와 보스포루스를 지나며 병을 옮겨, 1347년 여름 콘스탄티노폴리스에 병이 돌았습니다. 10월에는 제노바 갤리선이 들어온 시칠리아의 메시나에서 서유럽의 첫 유행이 시작되었고, 같은 가을 이집트의 알렉산드리아에도 바다를 건너온 병이 닿았습니다."
+        holds:
+          - { name: 카파, at: [35.38, 45.03], faction: plague }
+          - { name: 콘스탄티노폴리스, at: [28.96, 41.01], faction: plague }
+          - { name: 메시나, at: [15.55, 38.19], faction: plague }
+          - { name: 알렉산드리아, at: [29.92, 31.2], faction: plague }
+          - { name: 제노바, at: [8.93, 44.41], faction: spared }
+          - { name: 마르세유, at: [5.37, 43.3], faction: spared }
+          - { name: 베네치아, at: [12.33, 45.44], faction: spared }
+          - { name: 카이로, at: [31.24, 30.04], faction: spared }
+      - date: 1348-01-00
+        title: 지중해 북쪽 항구들
+        summary: "메시나에서 쫓겨난 배들과 동쪽에서 온 상선이 병을 지중해 북쪽 항구로 실어 날랐습니다. 1347년 11월 마르세유에 이어 1348년 1월에는 제노바·피사·베네치아에 병이 돌았고, 론강을 거슬러 교황이 머물던 아비뇽에도 닿았습니다. 사람이 몰려 사는 항구 도시에서는 몇 달 사이에 많은 주민이 죽었습니다."
+        holds:
+          - { name: 메시나, at: [15.55, 38.19], faction: plague }
+          - { name: 마르세유, at: [5.37, 43.3], faction: plague }
+          - { name: 아비뇽, at: [4.81, 43.95], faction: plague }
+          - { name: 제노바, at: [8.93, 44.41], faction: plague }
+          - { name: 베네치아, at: [12.33, 45.44], faction: plague }
+          - { name: 피렌체, at: [11.26, 43.77], faction: spared }
+          - { name: 바르셀로나, at: [2.17, 41.39], faction: spared }
+          - { name: 파리, at: [2.35, 48.86], faction: spared }
+      - date: 1348-07-00
+        title: 내륙으로, 시리아로
+        summary: "봄과 여름에 병은 항구에서 내륙으로 번졌습니다. 피렌체에서는 3월부터 크게 번졌고, 5월에는 바르셀로나, 6월 무렵에는 파리에 닿았습니다. 남쪽에서는 알렉산드리아에서 해안을 따라 가자를 거쳐 7월 다마스쿠스에 이르렀고, 나일강을 거슬러 카이로에도 번져 그해 가을에 가장 많은 사람이 죽었습니다. 북아프리카의 튀니스에도 4월에 병이 돌았습니다. 6월에는 가스코뉴에서 온 배가 잉글랜드 남부의 멜컴에 병을 옮겼습니다."
+        holds:
+          - { name: 피렌체, at: [11.26, 43.77], faction: plague }
+          - { name: 바르셀로나, at: [2.17, 41.39], faction: plague }
+          - { name: 파리, at: [2.35, 48.86], faction: plague }
+          - { name: 튀니스, at: [10.18, 36.8], faction: plague }
+          - { name: 가자, at: [34.47, 31.5], faction: plague }
+          - { name: 다마스쿠스, at: [36.29, 33.51], faction: plague }
+          - { name: "멜컴(웨이머스)", at: [-2.46, 50.61], faction: plague }
+          - { name: 런던, at: [-0.13, 51.51], faction: spared }
+          - { name: 쾰른, at: [6.95, 50.94], faction: spared }
+      - date: 1349-02-14
+        title: 스트라스부르의 유대인 학살
+        summary: "병이 닿기 전부터 유대인이 우물에 독을 풀었다는 소문이 퍼졌습니다. 1348년 4월 툴롱의 습격에 이어, 1349년 1월 바젤과 2월 14일 스트라스부르에서 유대인이 떼죽음을 당했습니다. 스트라스부르에는 그때 아직 병이 돌지 않았습니다. 그 사이 잉글랜드에서는 런던과 아일랜드의 더블린까지 병이 번졌습니다."
+        holds:
+          - { name: 런던, at: [-0.13, 51.51], faction: plague }
+          - { name: 더블린, at: [-6.26, 53.35], faction: plague }
+          - { name: 파리, at: [2.35, 48.86], faction: plague }
+          - { name: 아비뇽, at: [4.81, 43.95], faction: plague }
+          - { name: 스트라스부르, at: [7.75, 48.58], faction: spared }
+          - { name: 쾰른, at: [6.95, 50.94], faction: spared }
+          - { name: 빈, at: [16.37, 48.21], faction: spared }
+          - { name: 베르겐, at: [5.32, 60.39], faction: spared }
+      - date: 1349-12-00
+        title: 알프스와 라인강을 넘어
+        summary: "1349년에 병은 알프스를 넘어 빈으로, 라인강을 따라 바젤·스트라스부르·프랑크푸르트·쾰른으로 번졌고, 잉글랜드에서 온 배는 노르웨이의 베르겐에 병을 옮겼습니다. 잉글랜드는 일손이 줄어 품삯이 오르자 6월 노동자 조례로 임금을 묶으려 했고, 독일어권 도시들에서는 8월 마인츠처럼 유대인 공동체를 무너뜨리는 공격이 이어졌습니다."
+        holds:
+          - { name: 빈, at: [16.37, 48.21], faction: plague }
+          - { name: 스트라스부르, at: [7.75, 48.58], faction: plague }
+          - { name: 쾰른, at: [6.95, 50.94], faction: plague }
+          - { name: 런던, at: [-0.13, 51.51], faction: plague }
+          - { name: 베르겐, at: [5.32, 60.39], faction: plague }
+          - { name: 뤼베크, at: [10.69, 53.87], faction: spared }
+          - { name: 스톡홀름, at: [18.07, 59.33], faction: spared }
+          - { name: 노브고로드, at: [31.27, 58.52], faction: spared }
+      - date: 1350-12-00
+        title: 북해와 발트해
+        summary: "1350년에는 한자 도시 함부르크와 뤼베크, 스웨덴에 병이 번졌습니다. 그 무렵 남유럽과 서유럽에서는 첫 유행이 대체로 가라앉았지만, 도시와 마을마다 주민을 많이 잃은 뒤였습니다."
+        holds:
+          - { name: 함부르크, at: [10.0, 53.55], faction: plague }
+          - { name: 뤼베크, at: [10.69, 53.87], faction: plague }
+          - { name: 스톡홀름, at: [18.07, 59.33], faction: plague }
+          - { name: 베르겐, at: [5.32, 60.39], faction: plague }
+          - { name: 런던, at: [-0.13, 51.51], faction: plague }
+          - { name: 프스코프, at: [28.33, 57.82], faction: spared }
+          - { name: 노브고로드, at: [31.27, 58.52], faction: spared }
+          - { name: 모스크바, at: [37.62, 55.75], faction: spared }
+      - date: 1352-08-00
+        title: 프스코프와 노브고로드
+        summary: "병은 발트해 쪽에서 루스 땅으로 들어가 1352년 프스코프를 덮쳤고, 8월 무렵부터는 노브고로드에서도 많은 사람이 죽었습니다."
+        holds:
+          - { name: 프스코프, at: [28.33, 57.82], faction: plague }
+          - { name: 노브고로드, at: [31.27, 58.52], faction: plague }
+          - { name: 뤼베크, at: [10.69, 53.87], faction: plague }
+          - { name: 스톡홀름, at: [18.07, 59.33], faction: plague }
+          - { name: 빈, at: [16.37, 48.21], faction: plague }
+          - { name: 모스크바, at: [37.62, 55.75], faction: spared }
+      - date: 1353-04-00
+        title: 모스크바에 이른 병
+        summary: "1353년 병이 모스크바에 이르러 모스크바 대공 시메온과 그 아들들이 잇따라 죽었습니다. 카파에서 시작된 첫 큰 유행은 이렇게 유럽 동쪽까지 번졌고, 연구자들은 유럽 인구의 3분의 1에서 절반 안팎이 죽은 것으로 봅니다. 페스트는 그 뒤에도 여러 차례 되돌아왔습니다."
+        holds:
+          - { name: 모스크바, at: [37.62, 55.75], faction: plague }
+          - { name: 노브고로드, at: [31.27, 58.52], faction: plague }
+          - { name: 프스코프, at: [28.33, 57.82], faction: plague }
+          - { name: 카파, at: [35.38, 45.03], faction: plague }
+          - { name: 콘스탄티노폴리스, at: [28.96, 41.01], faction: plague }
+          - { name: 파리, at: [2.35, 48.86], faction: plague }
