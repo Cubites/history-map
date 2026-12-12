@@ -165,7 +165,8 @@ export function MajorEvents({ data }: { data: StaticData }) {
                 >
                   <span className="major-events-name">{war.name}</span>
                   <span className="major-events-years">
-                    장면 {sceneCount(war)} · {war.from === war.to ? formatYear(war.from, '') : `${formatYear(war.from, '')}–${formatYear(war.to, '')}`}
+                    {/* 흐름 보기(2026-12-12, 예: 십자군 원정)는 앞에 '흐름'을 붙여 전쟁과 나눈다 */}
+                    {war.kind === 'flow' && '흐름 · '}장면 {sceneCount(war)} · {war.from === war.to ? formatYear(war.from, '') : `${formatYear(war.from, '')}–${formatYear(war.to, '')}`}
                   </span>
                 </button>
               </li>

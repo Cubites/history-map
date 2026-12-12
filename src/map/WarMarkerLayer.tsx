@@ -1,5 +1,5 @@
 import type { GeoProjection } from 'd3-geo';
-import type { WarTheater } from '../lib/wars.ts';
+import { viewWord, type WarTheater } from '../lib/wars.ts';
 import { formatYear } from '../lib/year.ts';
 
 /**
@@ -14,6 +14,7 @@ export function WarMarkerLayer({ items, projection, onOpen }: { items: WarTheate
         const p = projection(theater.marker);
         if (!p) return null;
         const name = war.theaters.length > 1 ? `${war.name} · ${theater.name}` : war.name;
+        const flow = war.kind === 'flow';
         const open = () => onOpen(item);
         return (
           <g
@@ -22,7 +23,7 @@ export function WarMarkerLayer({ items, projection, onOpen }: { items: WarTheate
             transform={`translate(${p[0]},${p[1]})`}
             role="button"
             tabIndex={0}
-            aria-label={`${name} 전쟁 보기`}
+            aria-label={`${name} ${viewWord(war)}`}
             onClick={(e) => {
               e.stopPropagation();
               open();
@@ -36,14 +37,14 @@ export function WarMarkerLayer({ items, projection, onOpen }: { items: WarTheate
             }}
           >
             <circle className="war-marker-disc" r={13} />
-            {/* 교차한 두 칼 */}
-            <path className="war-marker-icon" d="M-6,-6 L6,6 M6,-6 L-6,6 M-7,2 L-2,7 M7,2 L2,7" />
+            {/* 교차한 두 칼. 흐름 보기(2026-12-12)는 굽은 화살표 */}
+            <path className="war-marker-icon" d={flow ? 'M-7,6 Q-6,-5 6,-4 M1,-8 L6,-4 L2,1' : 'M-6,-6 L6,6 M6,-6 L-6,6 M-7,2 L-2,7 M7,2 L2,7'} />
             {/* 이름은 아이콘의 세로 가운데에(2026-11-27: 글자 높이의 가운데가 원의 중심에 오게 밑줄을 0.35em 내림). 둘째 줄은 그 아래 */}
             <text className="war-marker-label" x={17} y={0} dy="0.35em">
               {name}
             </text>
             <text className="war-marker-sub" x={17} y={18}>
-              {formatYear(theater.from, '')}–{formatYear(theater.to, '')} · 전선 보기
+              {formatYear(theater.from, '')}–{formatYear(theater.to, '')} · {flow ? '흐름 보기' : '전선 보기'}
             </text>
           </g>
         );

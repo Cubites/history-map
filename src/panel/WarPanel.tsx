@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { StaticData } from '../data/staticData.ts';
-import { factionColor, formatFrontDate, snapshotFor, type WarTheater } from '../lib/wars.ts';
+import { factionColor, formatFrontDate, snapshotFor, viewWord, type WarTheater } from '../lib/wars.ts';
 import { formatYear } from '../lib/year.ts';
 import { activeEventId, useAppStore, warShareUrl } from '../store/useAppStore.ts';
 import { ABOUT_LIST_MIN, Sentences, splitSentences } from './aboutText.tsx';
@@ -68,7 +68,7 @@ export function WarPanel({ data, warView, onRaise }: { data: StaticData; warView
           </div>
         </div>
         {/* 전쟁 보기 닫기: 나라 선택 해제 ×와 같은 자리·모양. PC는 Esc도 같음(EventPanel) */}
-        <button type="button" className="panel-deselect" onClick={exitWar} aria-label="전쟁 보기 닫기" title="전쟁 보기 닫기 (Esc)">
+        <button type="button" className="panel-deselect" onClick={exitWar} aria-label={`${viewWord(war)} 닫기`} title={`${viewWord(war)} 닫기 (Esc)`}>
           <svg viewBox="0 0 14 14" width="14" height="14" aria-hidden>
             <path d="M2 2 12 12M12 2 2 12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </svg>

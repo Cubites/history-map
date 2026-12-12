@@ -30,6 +30,7 @@
   tags: [war, politics]
   sources: ["Donald E. Queller·Thomas F. Madden, The Fourth Crusade: The Conquest of Constantinople, 1201–1204 (2판, 1997)", "Jonathan Phillips, The Fourth Crusade and the Sack of Constantinople (2004)", "게오르크 오스트로고르스키, 『비잔티움 제국사』(한정숙·김경연 옮김, 까치글방)", "로저 크롤리, 『부의 도시, 베네치아』(우태영 옮김, 다른세상, 2012)"]
   places: [{ name: "자라(자다르)", at: [15.23, 44.12], year: 1202 }, { name: "콘스탄티노폴리스", at: [28.96, 41.01], year: [1203, 1204] }]
+  front: { war: crusades, theater: east, date: 1204-04-13 }
 
 - id: rum-sultanate-1204
   year: 1202

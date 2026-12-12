@@ -362,6 +362,7 @@
   tags: [war, politics]
   sources: ["Jonathan Riley-Smith, The First Crusade and the Idea of Crusading (1986)", "Thomas Asbridge, The First Crusade: A New History (2004)", "Peter Frankopan, The First Crusade: The Call from the East (2012)", "Carole Hillenbrand, The Crusades: Islamic Perspectives (1999)"]
   places: [{ name: "니카이아", at: [29.72, 40.43], year: 1097 }, { name: "안티오크", at: [36.16, 36.2], year: [1097, 1098] }, { name: "예루살렘", at: [35.23, 31.78], year: 1099 }]
+  front: { war: crusades, theater: east, date: 1099-07-15 }
 
 - id: crusade-pogroms-1096
   year: 1096
@@ -532,6 +533,7 @@
   tags: [war, politics]
   sources: ["Jonathan Phillips, The Second Crusade: Extending the Frontiers of Christendom (2007)", "Odo of Deuil, De profectione Ludovici VII in Orientem (Virginia Gingerick Berry 영역, 1948)", "Otto of Freising, The Two Cities (Charles Christopher Mierow 영역, 1928)", "Steven Runciman, A History of the Crusades, vol. 2 (1952)"]
   places: [{ name: "도릴라이온", at: [30.52, 39.78], year: 1147 }, { name: "다마스쿠스", at: [36.3, 33.51], year: 1148 }]
+  front: { war: crusades, theater: east, date: 1148-07-28 }
 
 - id: almohads-1145
   year: 1145
@@ -664,3 +666,4 @@
   tags: [war, politics]
   sources: ["Thomas Asbridge, The Crusades: The Authoritative History of the War for the Holy Land (2010)", "Jonathan Phillips, Holy Warriors: A Modern History of the Crusades (2009)", "Helen J. Nicholson 옮김, Chronicle of the Third Crusade: The Itinerarium Peregrinorum et Gesta Regis Ricardi (1997)", "Carole Hillenbrand, The Crusades: Islamic Perspectives (1999)"]
   places: [{ name: "하틴", at: [35.45, 32.8], year: 1187 }, { name: "예루살렘", at: [35.23, 31.78], year: 1187 }, { name: "아크레", at: [35.07, 32.92], year: [1189, 1191] }, { name: "아르수프", at: [34.82, 32.2], year: 1191 }]
+  front: { war: crusades, theater: east, date: 1187-10-02 }

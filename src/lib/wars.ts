@@ -16,6 +16,9 @@ const inRange = (r: { from: number; to: number }, year: number) => r.from <= yea
  */
 export const WORLD_SCALE_WARS: ReadonlySet<string> = new Set(['world-war-1', 'world-war-2']);
 
+/** 화면 글에 쓰는 보기 이름 (2026-12-12): 흐름 보기(WarSchema.kind 'flow', 예: 십자군 원정)는 '흐름 보기', 그 밖은 '전쟁 보기' */
+export const viewWord = (war: WarIndexEntry) => (war.kind === 'flow' ? '흐름 보기' : '전쟁 보기');
+
 /**
  * "전쟁사" 목록에 넣을 전쟁과 들어갈 전역 (MajorEvents.tsx 목록과 지도의 전쟁 아이콘 WarMarkerLayer.tsx가 함께 쓴다, 시작 해 순).
  * 세계적인 전쟁은 어느 권역을 보든 늘, 그 밖의 전쟁은 그 권역을 보고 있을 때만(세계를 보고 있으면 세계적인 전쟁만).

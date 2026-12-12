@@ -536,6 +536,8 @@ export async function buildWars(wars: RegionalWar[], geo: WarGeoSources, errors:
     out.push({
       id: w.id,
       name: w.name,
+      // 흐름 보기일 때만 적는다 (전쟁 보기의 wars.json 출력은 그대로)
+      ...(w.kind ? { kind: w.kind } : {}),
       calendar: w.calendar,
       from,
       to,

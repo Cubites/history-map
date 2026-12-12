@@ -281,6 +281,11 @@ export const TheaterSchema = z.object({
 export const WarSchema = z.object({
   id: Id,
   name: z.string().min(1),
+  /**
+   * 흐름 보기(2026-12-12, 예: 십자군 원정): 전쟁이 아닌 이동·확산. 진영 땅은 칠하지 않고(replaces·areas·split 없이) 경로·거점·전투만 그린다.
+   * 틀은 전쟁 보기와 같고, 화면 글(지도 아이콘·목록·닫기 단추)만 '흐름 보기'로 바뀐다 (lib/wars.ts viewWord)
+   */
+  kind: z.literal('flow').optional(),
   /** 날짜의 달력(전쟁 단위). 없으면 빌드가 권역과 첫 장면 해로 채운다 (defaultCalendar) */
   calendar: CalendarSchema.optional(),
   factions: z.array(FactionSchema).min(2),
@@ -345,6 +350,8 @@ export interface TheaterOut {
 export interface WarIndexEntry {
   id: string;
   name: string;
+  /** 흐름 보기일 때만 있다 (WarSchema.kind) */
+  kind?: 'flow';
   /** 날짜의 달력. YAML에 없으면 빌드가 채우므로 wars.json에서는 늘 있다 */
   calendar: Calendar;
   from: Year;
