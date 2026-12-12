@@ -30,7 +30,8 @@ export function majorWars(wars: WarIndexEntry[], regionFilter: RegionFilter, sel
   return wars
     .map((war) => {
       const theaters = war.theaters.filter((t) => !t.hideMarker);
-      const inRegion = theaters.filter((t) => inRegionFilter(regionFilter, t.region ?? war.region));
+      // 전역의 권역(region, 없으면 전쟁의 권역)과 더 보일 권역(regions, 2026-12-12) 가운데 하나라도 맞으면
+      const inRegion = theaters.filter((t) => [t.region ?? war.region, ...(t.regions ?? [])].some((r) => inRegionFilter(regionFilter, r)));
       const involved = !selectedId || war.participants.some((p) => p.entity === selectedId) || war.factions.some((f) => f.entity === selectedId);
       const shown = involved && (WORLD_SCALE_WARS.has(war.id) || (regionFilter === 'all' ? !!selectedId : inRegion.length > 0));
       return shown ? { war, theater: (regionFilter !== 'all' && inRegion[0]) || theaters[0] || war.theaters[0] } : null;

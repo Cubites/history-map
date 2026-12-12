@@ -256,6 +256,8 @@ export const TheaterSchema = z.object({
   replaces: z.array(z.string()).default([]),
   /** 권역(regions.ts의 REGION_FILTER_OF 키, 예: japan). 없으면 전쟁 파일의 권역. 한 전쟁의 전역이 여러 권역에 걸칠 때 쓴다 (예: 제2차 세계 대전의 아시아·태평양) */
   region: z.string().optional(),
+  /** region(없으면 전쟁 파일의 권역)에 더해 이 전역이 전쟁사 목록·지도 아이콘에 보일 권역 (2026-12-12, 예: 십자군 원정은 유럽에 더해 middle-east). 키는 region과 같다 */
+  regions: z.array(z.string()).optional(),
   /** 평소 지도에 전쟁 표시를 둘 곳. 없으면 첫 스냅샷 범위의 가운데 */
   marker: LonLatSchema.optional(),
   /** 전쟁 보기를 열 때 확대할 범위 [[서, 남], [동, 북]]. 없으면 점령 지역 범위에 여백을 둔다 */
@@ -342,6 +344,8 @@ export interface TheaterOut {
   replaces: string[];
   /** 전역의 권역. 없으면 전쟁의 권역 */
   region?: string;
+  /** 더 보일 권역 (TheaterSchema.regions). 있을 때만 */
+  regions?: string[];
   marker: LonLat;
   /** 평소 지도에 전쟁 표시를 두지 않음 (true일 때만 있다) */
   hideMarker?: true;

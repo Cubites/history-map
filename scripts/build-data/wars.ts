@@ -93,6 +93,9 @@ export async function readWars(files: string[], errors: string[], rel: (f: strin
       if (t.region !== undefined && !Object.hasOwn(REGION_FILTER_OF, t.region)) {
         errors.push(`${rel(file)} 전역 ${t.id}: region '${t.region}'을 모름. src/schema/regions.ts의 REGION_FILTER_OF 키(${Object.keys(REGION_FILTER_OF).join(', ')}) 가운데 하나`);
       }
+      for (const r of t.regions ?? []) {
+        if (!Object.hasOwn(REGION_FILTER_OF, r)) errors.push(`${rel(file)} 전역 ${t.id}: regions의 '${r}'을 모름. src/schema/regions.ts의 REGION_FILTER_OF 키 가운데 하나`);
+      }
     }
     // 달력은 YAML에 적은 값, 없으면 권역과 첫 장면 해로 정한 기본값 (src/schema/calendar.ts)
     const firstYear = Math.min(...result.data.theaters.map((t) => yearOfDate(t.snapshots[0].date)));
@@ -522,6 +525,8 @@ export async function buildWars(wars: RegionalWar[], geo: WarGeoSources, errors:
         to,
         replaces: t.replaces,
         ...(t.region ? { region: t.region } : {}),
+        // 더 보일 권역. 적은 전역만 내보낸다 (다른 전역의 wars.json 출력은 그대로)
+        ...(t.regions ? { regions: t.regions } : {}),
         marker: t.marker ?? [(first[0] + first[2]) / 2, (first[1] + first[3]) / 2],
         // 숨길 때만 적는다 (다른 전역의 wars.json 출력은 그대로). simplify는 빌드에서만 쓰므로 내보내지 않는다
         ...(t.hideMarker ? { hideMarker: true as const } : {}),
