@@ -10,6 +10,42 @@ const ROUTE_HEAD_REF = 6;
 const ROUTE_GAP = 6;
 const ROUTE_PULL = ROUTE_GAP + ((10 - ROUTE_HEAD_REF) * ROUTE_HEAD) / 10;
 
+/**
+ * 흐름 보기 경로 띠 안의 흰 화살 조각 (2026-12-12, 시안 flow-cr/mock/two-color-band.html ①).
+ * 띠는 짙은 테두리(.war-flow .war-route-halo, 11px) 안에 진영 색(.war-flow .war-route-done, 8px).
+ * 조각은 폭 CHEV_W·뾰족한 깊이 CHEV_D·반높이 CHEV_H(px)로 CHEV_PITCH마다, 선 끝 화살촉 앞 CHEV_END에서 멈춘다
+ */
+const CHEV_W = 5;
+const CHEV_D = 4;
+const CHEV_H = 4;
+const CHEV_PITCH = 14;
+const CHEV_START = 6;
+const CHEV_END = 16;
+const CHEV_X = -(CHEV_W + CHEV_D) / 2;
+const CHEV_SHAPE = `${CHEV_X},${-CHEV_H} ${CHEV_X + CHEV_W},${-CHEV_H} ${CHEV_X + CHEV_W + CHEV_D},0 ${CHEV_X + CHEV_W},${CHEV_H} ${CHEV_X},${CHEV_H} ${CHEV_X + CHEV_D},0`;
+
+/** 꺾은선(화면 px)을 따라 화살 조각의 가운데 자리와 방향(도)을 구한다 */
+function chevronsAlong(pts: [number, number][]) {
+  const segs: { a: [number, number]; b: [number, number]; len: number; from: number }[] = [];
+  let total = 0;
+  for (let i = 1; i < pts.length; i++) {
+    const len = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+    if (len === 0) continue;
+    segs.push({ a: pts[i - 1], b: pts[i], len, from: total });
+    total += len;
+  }
+  const out: { x: number; y: number; ang: number }[] = [];
+  let j = 0;
+  for (let s = CHEV_START; segs.length && s + CHEV_W + CHEV_D <= total - CHEV_END; s += CHEV_PITCH) {
+    const c = s + (CHEV_W + CHEV_D) / 2;
+    while (j < segs.length - 1 && segs[j].from + segs[j].len < c) j++;
+    const { a, b, len, from } = segs[j];
+    const t = (c - from) / len;
+    out.push({ x: a[0] + (b[0] - a[0]) * t, y: a[1] + (b[1] - a[1]) * t, ang: (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI });
+  }
+  return out;
+}
+
 /** 이보다 오래전(년)에 끝난 전투·진군로는 숨긴다. 6·25 전쟁(3년)처럼 짧은 전쟁은 모두 남는다 */
 const STALE_YEARS = 3;
 
@@ -89,9 +125,11 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
   // 고른 상황의 번호(전쟁 정보 목록·상황 막대의 번호와 같음)를 그 상황의 자리 위에 핀으로 단다 (2026-11-23)
   const spot = xy(snapshotSpot(theater, snapshot));
 
+  const flow = war.kind === 'flow';
+
   return (
-    // 흐름 보기(2026-12-12)는 땅을 칠하지 않아 경로 선이 평소 나라 색 위에 놓이므로 흰 테두리를 굵게 한다(styles.css .war-flow)
-    <g className={`war-details${war.kind === 'flow' ? ' war-flow' : ''}`}>
+    // 흐름 보기(2026-12-12)는 땅을 칠하지 않아 경로 선이 평소 나라 색 위에 놓이므로, 지나온 길을 짙은 테두리 띠 안의 진영 색 + 흰 화살 조각으로 그린다(styles.css .war-flow)
+    <g className={`war-details${flow ? ' war-flow' : ''}`}>
       <defs>
         {/* 화살촉의 흰 테두리(2026-11-23). 선의 테두리는 전부터 있던 바탕 선(.war-route-halo) */}
         <marker id="route-head-halo" viewBox="0 0 10 10" refX={ROUTE_HEAD_REF} refY="5" markerWidth={ROUTE_HEAD} markerHeight={ROUTE_HEAD} markerUnits="userSpaceOnUse" orient="auto" overflow="visible">
@@ -111,6 +149,11 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
           {r.reached >= 1 && (
             <path className="war-route-done" d={pathOf(donePoints(r.screen.slice(0, r.reached + 1)))} style={{ stroke: r.stroke }} markerEnd={`url(#route-head-${r.ri})`} />
           )}
+          {flow &&
+            r.reached >= 1 &&
+            chevronsAlong(donePoints(r.screen.slice(0, r.reached + 1))).map((c, i) => (
+              <polygon key={`c${i}`} className="war-route-chev" points={CHEV_SHAPE} transform={`translate(${c.x},${c.y}) rotate(${c.ang})`} />
+            ))}
           {r.screen.slice(0, r.reached + 1).map((p, i) => {
             if (!p) return null;
             const point = r.route.points[i];

@@ -824,9 +824,13 @@ button {
 /* 전쟁 보기의 진군 경로·전투·거점 (DESIGN.md §4.5) */
 .war-route-ahead { fill: none; stroke-width: 2; stroke-dasharray: 2 5; stroke-linecap: round; opacity: 0.55; }
 .war-route-halo { fill: none; stroke: var(--surface); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
-/* 흐름 보기(2026-12-12, 십자군 원정): 땅을 칠하지 않아 선이 평소 나라 색(동로마 보라 등) 위에 놓인다 — 테두리를 굵고 불투명하게 */
-.war-flow .war-route-halo { stroke-width: 10; opacity: 1; }
 .war-route-done { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+/* 흐름 보기(2026-12-12, 십자군 원정): 땅을 칠하지 않아 선이 평소 나라 색(동로마 보라 등) 위에 놓인다 —
+   지나온 길을 짙은 테두리 띠(11px) 안의 진영 색(8px) + 흰 화살 조각(WarDetailLayer CHEV_*)으로. 시안 flow-cr/mock/two-color-band.html ① */
+.war-flow .war-route-halo { stroke: #1c1c1c; stroke-width: 11; stroke-linecap: butt; opacity: 1; }
+.war-flow .war-route-done { stroke-width: 8; stroke-linecap: butt; }
+.war-flow .front-head-halo { fill: #1c1c1c; stroke: #1c1c1c; }
+.war-route-chev { fill: #fff; }
 .war-route-stop { fill: var(--surface); stroke-width: 2; }
 .war-route-finished { opacity: 0.4; }
 .war-route-label, .war-route-name, .war-hold-label, .war-battle-label {
