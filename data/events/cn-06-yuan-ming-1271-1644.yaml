@@ -247,6 +247,7 @@
   subjects: [ming, malacca-sultanate]
   tags: [diplomacy, economy]
   sources: ["『명사』 정화전", "『명사』 성조본기", "마환, 『영애승람』", "Edward L. Dreyer, Early Ming China: A Political History, 1355–1435 (Stanford University Press, 1982)", "The Cambridge History of China, vol. 7: The Ming Dynasty, 1368–1644, Part 1 (Frederick W. Mote·Denis Twitchett 편, Cambridge University Press, 1988)"]
+  front: { war: zheng-he-voyages, theater: voyages, date: 1405-07-11 }
 
 - id: hongxi-xuande-1424
   year: 1424
