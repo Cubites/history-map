@@ -90,7 +90,8 @@ export function WarDetailLayer({ war, theater, snapshot, projection, entityColor
   const spot = xy(snapshotSpot(theater, snapshot));
 
   return (
-    <g className="war-details">
+    // 흐름 보기(2026-12-12)는 땅을 칠하지 않아 경로 선이 평소 나라 색 위에 놓이므로 흰 테두리를 굵게 한다(styles.css .war-flow)
+    <g className={`war-details${war.kind === 'flow' ? ' war-flow' : ''}`}>
       <defs>
         {/* 화살촉의 흰 테두리(2026-11-23). 선의 테두리는 전부터 있던 바탕 선(.war-route-halo) */}
         <marker id="route-head-halo" viewBox="0 0 10 10" refX={ROUTE_HEAD_REF} refY="5" markerWidth={ROUTE_HEAD} markerHeight={ROUTE_HEAD} markerUnits="userSpaceOnUse" orient="auto" overflow="visible">

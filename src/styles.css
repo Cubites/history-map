@@ -824,6 +824,8 @@ button {
 /* 전쟁 보기의 진군 경로·전투·거점 (DESIGN.md §4.5) */
 .war-route-ahead { fill: none; stroke-width: 2; stroke-dasharray: 2 5; stroke-linecap: round; opacity: 0.55; }
 .war-route-halo { fill: none; stroke: var(--surface); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; opacity: 0.85; }
+/* 흐름 보기(2026-12-12, 십자군 원정): 땅을 칠하지 않아 선이 평소 나라 색(동로마 보라 등) 위에 놓인다 — 테두리를 굵고 불투명하게 */
+.war-flow .war-route-halo { stroke-width: 10; opacity: 1; }
 .war-route-done { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .war-route-stop { fill: var(--surface); stroke-width: 2; }
 .war-route-finished { opacity: 0.4; }
