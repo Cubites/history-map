@@ -263,6 +263,24 @@
     refs: ["앤터니 비버 『스페인 내전』"]
     foundingNote: 군부가 반란을 일으킨 1936년 7월부터
 
+# 30년 전쟁 전쟁 보기의 보헤미아 반란 진영 대표 항목(땅 없는 지역 항목, 도형 없음). 연 단위 지도는 반란기에도 보헤미아 왕관령을 합스부르크 군주국 안에 그림
+- id: bohemian-confederation
+  level: region
+  names: { ko: 보헤미아 신분 연합, en: Bohemian Confederation, native: Česká konfederace }
+  from: 1618
+  to: 1620
+  color: "#9b4fa0"
+  summary: 30년 전쟁 첫머리(1618~1620)에 합스부르크 왕가에 맞서 일어난 보헤미아 왕관령 신분회의 연합. 1619년 7월 보헤미아·모라비아·슐레지엔·오버라우지츠·니더라우지츠의 신분이 연합 헌장을 맺고 오스트리아 두 나라의 개신교 신분과 손잡았으며, 그해 8월 페르디난트를 폐위하고 팔츠 선제후 프리드리히 5세를 왕으로 뽑았음
+  mapNote: 지도에는 땅을 그리지 않음. 반란기 진영은 전쟁 보기에서만 나눔
+  endNote: 1620년 11월 8일 빌라호라 전투에서 진 뒤 프리드리히 5세가 달아나고 왕관령이 황제에게 다시 굴복하며 끝남
+  features:
+    - 프라하 창밖 투척(1618년 5월) 뒤 신분회가 세운 집정 정부에서 시작함
+    - 트란실바니아 공 베틀렌 가보르와 손잡았고, 1619년 6월 투른의 군이 빈 앞까지 나아감
+  basis:
+    type: primary_source
+    refs: ["보헤미아 연합 헌장(Confoederatio Bohemica, 1619)"]
+    foundingNote: 반란을 일으킨 1618년 5월부터, 연합 헌장은 1619년 7월
+
 - id: portugal
   level: polity
   names: { ko: 포르투갈, en: Portugal, native: Portugal }

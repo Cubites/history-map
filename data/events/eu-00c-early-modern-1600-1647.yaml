@@ -134,6 +134,7 @@
     - { from: spain, to: holy-roman-empire, note: "팔츠 점령 (1620~1622)" }
   tags: [war, politics]
   sources: ["「칙서(마예스타트)」(1609)", "Peter H. Wilson, Europe's Tragedy: A History of the Thirty Years War (2009)", "C. V. 웨지우드, 『30년 전쟁 1618~1648』(남경태 옮김, 휴머니스트, 2011)"]
+  front: { war: thirty-years-war, theater: empire, date: 1619-08-26 }
   places: [{ name: "빌라호라", at: [14.32, 50.08], year: 1620 }]
 
 - id: transylvania-seven-counties-1621
@@ -163,6 +164,7 @@
     - { from: holy-roman-empire, to: denmark-norway, note: "유틀란트 점령 (1627~1629), 뤼베크 조약" }
   tags: [war, diplomacy]
   sources: ["「복원 칙령」(1629)", "「뤼베크 조약」(1629)", "Peter H. Wilson, Europe's Tragedy: A History of the Thirty Years War (2009)", "C. V. 웨지우드, 『30년 전쟁 1618~1648』(남경태 옮김, 휴머니스트, 2011)"]
+  front: { war: thirty-years-war, theater: empire, date: 1626-08-27 }
   places: [{ name: "루터", at: [10.27, 51.98], year: 1626 }]
 
 - id: weltevree-1627
@@ -200,6 +202,7 @@
     - { from: holy-roman-empire, to: habsburg-monarchy, note: "프라하 평화, 작센의 라우지츠 획득 (1635)" }
   tags: [war, diplomacy]
   sources: ["「알트마르크 휴전 조약」(1629)", "「프라하 평화 조약」(1635)", "Peter H. Wilson, Europe's Tragedy: A History of the Thirty Years War (2009)", "C. V. 웨지우드, 『30년 전쟁 1618~1648』(남경태 옮김, 휴머니스트, 2011)"]
+  front: { war: thirty-years-war, theater: empire, date: 1631-09-17 }
   places: [{ name: "마그데부르크", at: [11.63, 52.13], year: 1631 }, { name: "브라이텐펠트", at: [12.4, 51.4], year: 1631 }, { name: "뤼첸", at: [12.14, 51.26], year: 1632 }, { name: "뇌르틀링겐", at: [10.49, 48.85], year: 1634 }]
 
 - id: kalmyk-nogai-1630
@@ -239,6 +242,7 @@
     - { from: france, to: habsburg-monarchy, note: "브라이자흐 점령 (1638)" }
   tags: [war, politics]
   sources: ["「알레 칙령」(1629)", "J. H. Elliott, Richelieu and Olivares (1984)", "Peter H. Wilson, Europe's Tragedy: A History of the Thirty Years War (2009)", "C. V. 웨지우드, 『30년 전쟁 1618~1648』(남경태 옮김, 휴머니스트, 2011)"]
+  front: { war: thirty-years-war, theater: empire, date: 1638-12-17 }
   places: [{ name: "코르비", at: [2.51, 49.91], year: 1636 }, { name: "브라이자흐", at: [7.58, 48.03], year: 1638 }, { name: "로크루아", at: [4.52, 49.93], year: 1643 }]
 
 - id: portuguese-restoration-1640

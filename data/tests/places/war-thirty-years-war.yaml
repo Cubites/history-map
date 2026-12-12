@@ -1,0 +1,87 @@
+# 전쟁 보기 지점 정답표: thirty-years-war (empire 전역). war-30y 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API, scripts/wars/thirty-years-war/places.mjs와 같은 값).
+# 기대: 진영 id(imperial·bohemia·denmark·sweden·france). 포위되어 버틴 요새는 점령지의 구멍(반지름 6~8km) 가운데라 지킨 쪽 진영.
+# 근거 주소는 그 장면의 점령·함락 날짜를 확인한 문서(전투·포위전·국면 문서). 장면 ①~⑤는 구현 A 차례, ⑥~⑩은 구현 B 차례가 더함.
+
+# empire 1619-08-26 (프리드리히 5세 선출)
+- { name: "프라하", at: [14.4214, 50.0875], war: thirty-years-war, date: "1619-08-26", expect: bohemia, url: "https://en.wikipedia.org/wiki/Bohemian_Revolt", from: "war-30y 구현" }
+- { name: "플젠", at: [13.3775, 49.7475], war: thirty-years-war, date: "1619-08-26", expect: bohemia, url: "https://en.wikipedia.org/wiki/Siege_of_Pilsen", from: "war-30y 구현", note: "1618-11 만스펠트가 얻음" }
+- { name: "체스케부데요비체", at: [14.4747, 48.9747], war: thirty-years-war, date: "1619-08-26", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Sablat", from: "war-30y 구현", note: "반란군이 에워싼 황제 쪽 거점" }
+- { name: "린츠", at: [14.2864, 48.3058], war: thirty-years-war, date: "1619-08-26", expect: bohemia, url: "https://en.wikipedia.org/wiki/Bohemian_Revolt", from: "war-30y 구현", note: "오버외스터라이히 신분이 반란 편" }
+- { name: "빈", at: [16.3725, 48.2083], war: thirty-years-war, date: "1619-08-26", expect: imperial, url: "https://en.wikipedia.org/wiki/Bohemian_Revolt", from: "war-30y 구현" }
+- { name: "브르노", at: [16.6083, 49.1925], war: thirty-years-war, date: "1619-08-26", expect: bohemia, url: "https://en.wikipedia.org/wiki/Bohemian_Revolt", from: "war-30y 구현" }
+- { name: "하이델베르크", at: [8.7167, 49.4167], war: thirty-years-war, date: "1619-08-26", expect: bohemia, url: "https://en.wikipedia.org/wiki/Palatinate_campaign", from: "war-30y 구현", note: "프리드리히 5세의 선제후령" }
+
+# empire 1620-11-08 (빌라호라 전투)
+- { name: "프라하", at: [14.4214, 50.0875], war: thirty-years-war, date: "1620-11-08", expect: bohemia, url: "https://en.wikipedia.org/wiki/Battle_of_White_Mountain", from: "war-30y 구현", note: "전투는 성 밖 서쪽 언덕" }
+- { name: "플젠", at: [13.3775, 49.7475], war: thirty-years-war, date: "1620-11-08", expect: bohemia, url: "https://en.wikipedia.org/wiki/Siege_of_Pilsen", from: "war-30y 구현", note: "만스펠트가 1621-03까지 쥠" }
+- { name: "체스케부데요비체", at: [14.4747, 48.9747], war: thirty-years-war, date: "1620-11-08", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_White_Mountain", from: "war-30y 구현" }
+- { name: "린츠", at: [14.2864, 48.3058], war: thirty-years-war, date: "1620-11-08", expect: imperial, url: "https://en.wikipedia.org/wiki/Bohemian_Revolt", from: "war-30y 구현", note: "틸리의 가톨릭 연맹군이 오버외스터라이히를 평정" }
+- { name: "바우첸", at: [14.4242, 51.1814], war: thirty-years-war, date: "1620-11-08", expect: imperial, url: "https://en.wikipedia.org/wiki/Bohemian_Revolt", from: "war-30y 구현", note: "황제 편 작센군이 라우지츠를 차지" }
+- { name: "브레슬라우(브로츠와프)", at: [17.0325, 51.11], war: thirty-years-war, date: "1620-11-08", expect: bohemia, url: "https://en.wikipedia.org/wiki/Battle_of_White_Mountain", from: "war-30y 구현", note: "슐레지엔은 1621년까지 반란 쪽" }
+- { name: "하이델베르크", at: [8.7167, 49.4167], war: thirty-years-war, date: "1620-11-08", expect: bohemia, url: "https://en.wikipedia.org/wiki/Palatinate_campaign", from: "war-30y 구현", note: "1622-09-19 틸리가 얻음" }
+- { name: "오펜하임", at: [8.3603, 49.8556], war: thirty-years-war, date: "1620-11-08", expect: imperial, url: "https://en.wikipedia.org/wiki/Palatinate_campaign", from: "war-30y 구현", note: "스피놀라의 스페인군(1620-08-30부터 라인강 왼쪽)" }
+- { name: "프랑켄탈", at: [8.35, 49.5333], war: thirty-years-war, date: "1620-11-08", expect: bohemia, url: "https://en.wikipedia.org/wiki/Palatinate_campaign", from: "war-30y 구현", note: "영국 지원군이 지킨 요새(1623년 넘김)" }
+
+# empire 1626-08-27 (루터 전투)
+- { name: "볼펜뷔텔", at: [10.5369, 52.1622], war: thirty-years-war, date: "1626-08-27", expect: denmark, url: "https://en.wikipedia.org/wiki/Battle_of_Lutter", from: "war-30y 구현", note: "덴마크군 근거지" }
+- { name: "괴팅겐", at: [9.9356, 51.5339], war: thirty-years-war, date: "1626-08-27", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Lutter", from: "war-30y 구현", note: "여름에 틸리가 얻음" }
+- { name: "할버슈타트", at: [11.0467, 51.8958], war: thirty-years-war, date: "1626-08-27", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Lutter", from: "war-30y 구현", note: "1625년 초 가톨릭 연맹군이 차지, 발렌슈타인 진지" }
+- { name: "슈타데", at: [9.4764, 53.6008], war: thirty-years-war, date: "1626-08-27", expect: denmark, url: "https://en.wikipedia.org/wiki/Thirty_Years%27_War", from: "war-30y 구현", note: "브레멘·페르덴(덴마크 왕자가 관리자)" }
+- { name: "하이델베르크", at: [8.7167, 49.4167], war: thirty-years-war, date: "1626-08-27", expect: imperial, url: "https://en.wikipedia.org/wiki/Palatinate_campaign", from: "war-30y 구현" }
+
+# empire 1629-03-06 (복원 칙령)
+- { name: "슈트랄준트", at: [13.0819, 54.3092], war: thirty-years-war, date: "1629-03-06", expect: sweden, url: "https://en.wikipedia.org/wiki/Siege_of_Stralsund_(1628)", from: "war-30y 구현", note: "포위를 견디고 스웨덴 수비대를 받음(반지름 8km 구멍)" }
+- { name: "글뤽슈타트", at: [9.4219, 53.7917], war: thirty-years-war, date: "1629-03-06", expect: denmark, url: "https://en.wikipedia.org/wiki/Gl%C3%BCckstadt", from: "war-30y 구현", note: "버틴 덴마크 요새(반지름 6km 구멍)" }
+- { name: "플렌스부르크", at: [9.4367, 54.7819], war: thirty-years-war, date: "1629-03-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Thirty_Years%27_War", from: "war-30y 구현", note: "1627년 말 유틀란트 점령" }
+- { name: "킬", at: [10.1394, 54.3233], war: thirty-years-war, date: "1629-03-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Thirty_Years%27_War", from: "war-30y 구현" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: thirty-years-war, date: "1629-03-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Siege_of_Stralsund_(1628)", from: "war-30y 구현", note: "1627-11 프란츠부르크 항복으로 포메른 점령" }
+- { name: "그라이프스발트", at: [13.3833, 54.0833], war: thirty-years-war, date: "1629-03-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Siege_of_Stralsund_(1628)", from: "war-30y 구현" }
+
+# empire 1631-09-17 (브라이텐펠트 전투)
+- { name: "마그데부르크", at: [11.6392, 52.1317], war: thirty-years-war, date: "1631-09-17", expect: imperial, url: "https://en.wikipedia.org/wiki/Sack_of_Magdeburg", from: "war-30y 구현", note: "05-20 함락 뒤 황제군 수비대" }
+- { name: "라이프치히", at: [12.375, 51.34], war: thirty-years-war, date: "1631-09-17", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1631)", from: "war-30y 구현", note: "틸리의 근거지(09-15 항복받음)" }
+- { name: "드레스덴", at: [13.74, 51.05], war: thirty-years-war, date: "1631-09-17", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1631)", from: "war-30y 구현", note: "작센이 스웨덴 편" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: thirty-years-war, date: "1631-09-17", expect: sweden, url: "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War", from: "war-30y 구현" }
+- { name: "그라이프스발트", at: [13.3833, 54.0833], war: thirty-years-war, date: "1631-09-17", expect: sweden, url: "https://en.wikipedia.org/wiki/Siege_of_Stralsund_(1628)", from: "war-30y 구현", note: "1631-06 황제군 수비대 항복" }
+- { name: "베를린", at: [13.405, 52.52], war: thirty-years-war, date: "1631-09-17", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1631)", from: "war-30y 구현", note: "브란덴부르크가 스웨덴 편" }
+
+# empire 1632-11-16 (뤼첸 전투)
+- { name: "라이프치히", at: [12.375, 51.34], war: thirty-years-war, date: "1632-11-16", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)", from: "war-30y 구현", note: "11월 초 발렌슈타인이 얻음" }
+- { name: "나움부르크", at: [11.8167, 51.15], war: thirty-years-war, date: "1632-11-16", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)", from: "war-30y 구현", note: "구스타브 2세 아돌프의 근거지" }
+- { name: "뉘른베르크", at: [11.0775, 49.4539], war: thirty-years-war, date: "1632-11-16", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_the_Alte_Veste", from: "war-30y 구현" }
+- { name: "뷔르츠부르크", at: [9.9333, 49.7833], war: thirty-years-war, date: "1632-11-16", expect: sweden, url: "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War", from: "war-30y 구현", note: "1631-10-18부터 1635년까지 스웨덴 쪽" }
+- { name: "뮌헨", at: [11.575, 48.1375], war: thirty-years-war, date: "1632-11-16", expect: imperial, url: "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War", from: "war-30y 구현", note: "5월 스웨덴군이 들어왔다가 떠남" }
+- { name: "글로가우(그워구프)", at: [16.0803, 51.6589], war: thirty-years-war, date: "1632-11-16", expect: sweden, url: "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War", from: "war-30y 구현", note: "슈타이나우 뒤 아르님의 작센·스웨덴군" }
+
+# empire 1634-09-06 (뇌르틀링겐 전투)
+- { name: "뇌르틀링겐", at: [10.4883, 48.8511], war: thirty-years-war, date: "1634-09-06", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)", from: "war-30y 구현", note: "스웨덴 수비대가 에워싸인 채 버팀" }
+- { name: "레겐스부르크", at: [12.0833, 49.0167], war: thirty-years-war, date: "1634-09-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)", from: "war-30y 구현", note: "07-26 황제군에 항복" }
+- { name: "도나우뵈르트", at: [10.8, 48.7], war: thirty-years-war, date: "1634-09-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)", from: "war-30y 구현", note: "08-26 페르디난트의 황제군이 옴" }
+- { name: "아우크스부르크", at: [10.8978, 48.3689], war: thirty-years-war, date: "1634-09-06", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)", from: "war-30y 구현", note: "7월 호른과 베른하르트가 만난 곳" }
+- { name: "뷔르츠부르크", at: [9.9333, 49.7833], war: thirty-years-war, date: "1634-09-06", expect: sweden, url: "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War", from: "war-30y 구현" }
+
+# empire 1638-12-17 (브라이자흐 함락)
+- { name: "브라이자흐", at: [7.5833, 48.0333], war: thirty-years-war, date: "1638-12-17", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Breisach", from: "war-30y 구현", note: "이날 항복" }
+- { name: "프라이부르크", at: [7.85, 47.995], war: thirty-years-war, date: "1638-12-17", expect: france, url: "https://en.wikipedia.org/wiki/Bernard_of_Saxe-Weimar", from: "war-30y 구현" }
+- { name: "낭시", at: [6.1846, 48.6936], war: thirty-years-war, date: "1638-12-17", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Breisach", from: "war-30y 구현", note: "1632~33년부터 프랑스군이 로렌을 쥠" }
+- { name: "에피날", at: [6.4512, 48.1744], war: thirty-years-war, date: "1638-12-17", expect: imperial, url: "https://en.wikipedia.org/wiki/Charles_IV,_Duke_of_Lorraine", from: "war-30y 구현", note: "8월 샤를 4세가 되찾음" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: thirty-years-war, date: "1638-12-17", expect: sweden, url: "https://en.wikipedia.org/wiki/Swedish_Pomerania", from: "war-30y 구현" }
+- { name: "라이프치히", at: [12.375, 51.34], war: thirty-years-war, date: "1638-12-17", expect: imperial, url: "https://en.wikipedia.org/wiki/Peace_of_Prague_(1635)", from: "war-30y 구현", note: "프라하 강화 뒤 작센은 황제 편" }
+
+# empire 1645-03-06 (얀카우 전투)
+- { name: "올로모우츠", at: [17.2508, 49.5939], war: thirty-years-war, date: "1645-03-06", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1642)", from: "war-30y 구현", note: "1642-06-14 토르스텐손이 얻음" }
+- { name: "라이프치히", at: [12.375, 51.34], war: thirty-years-war, date: "1645-03-06", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1642)", from: "war-30y 구현", note: "1642-12-07 항복" }
+- { name: "프라이부르크", at: [7.85, 47.995], war: thirty-years-war, date: "1645-03-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Freiburg", from: "war-30y 구현", note: "1644-07-28 바이에른군이 얻음" }
+- { name: "필립스부르크", at: [8.45, 49.2333], war: thirty-years-war, date: "1645-03-06", expect: france, url: "https://en.wikipedia.org/wiki/Battle_of_Freiburg", from: "war-30y 구현", note: "1644-09-12 항복" }
+- { name: "트르나바", at: [17.5883, 48.3775], war: thirty-years-war, date: "1645-03-06", expect: sweden, url: "https://en.wikipedia.org/wiki/George_I_R%C3%A1k%C3%B3czi", from: "war-30y 구현", note: "1645년 초 라코치 죄르지 1세가 얻은 너지솜바트" }
+- { name: "프라하", at: [14.4214, 50.0875], war: thirty-years-war, date: "1645-03-06", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Jankau", from: "war-30y 구현" }
+- { name: "코시체(카샤)", at: [21.25, 48.7167], war: thirty-years-war, date: "1645-03-06", expect: sweden, url: "https://en.wikipedia.org/wiki/George_I_R%C3%A1k%C3%B3czi", from: "war-30y 반영", note: "1644-03 라코치 죄르지 1세가 얻음 — 트란실바니아 1645 판 땅" }
+
+# empire 1648-10-24 (베스트팔렌 조약)
+- { name: "프라하", at: [14.4214, 50.0875], war: thirty-years-war, date: "1648-10-24", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Prague_(1648)", from: "war-30y 구현", note: "블타바강 동쪽 구시가는 수비대가 지킴" }
+- { name: "프라하 소지구", at: [14.4039, 50.0881], war: thirty-years-war, date: "1648-10-24", expect: sweden, url: "https://en.wikipedia.org/wiki/Battle_of_Prague_(1648)", from: "war-30y 구현", note: "7월 말 스웨덴군이 기습으로 얻음" }
+- { name: "슈테틴(슈체친)", at: [14.5481, 53.4325], war: thirty-years-war, date: "1648-10-24", expect: sweden, url: "https://en.wikipedia.org/wiki/Peace_of_Westphalia", from: "war-30y 구현" }
+- { name: "콜베르크(코워브제크)", at: [15.5761, 54.1761], war: thirty-years-war, date: "1648-10-24", expect: sweden, url: "https://en.wikipedia.org/wiki/Swedish_Pomerania", from: "war-30y 구현", note: "힌터포메른 — 1653년까지 스웨덴군" }
+- { name: "마인츠", at: [8.2736, 49.9994], war: thirty-years-war, date: "1648-10-24", expect: france, url: "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Mainz", from: "war-30y 반영", note: "1644-09-17 프랑스에 넘어가 1650년까지 프랑스 수비대" }
+- { name: "브라이자흐", at: [7.5833, 48.0333], war: thirty-years-war, date: "1648-10-24", expect: france, url: "https://en.wikipedia.org/wiki/Siege_of_Breisach", from: "war-30y 구현" }
+- { name: "뮌헨", at: [11.575, 48.1375], war: thirty-years-war, date: "1648-10-24", expect: imperial, url: "https://en.wikipedia.org/wiki/Battle_of_Zusmarshausen", from: "war-30y 구현", note: "10월 초 인강~레흐강 사이를 되찾음" }

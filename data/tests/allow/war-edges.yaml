@@ -6,3 +6,5 @@
 - { key: '잘림 mongol-conquests/song yuan', reason: '원(1271~)이 1236년(전역 시작) 뒤 넓힌 서쪽 땅(티베트). whole은 앞 나라 mongol-empire의 1236년 영토', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
 - { key: '잘림 ming-hugeum-war/liaodong qing', reason: '청(1636~)이 1619년(전역 시작) 뒤 얻은 북쪽 내몽골 땅. whole은 앞 나라 hugeum의 1619년 영토', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
 - { key: '잘림 napoleonic-wars/empire russia', reason: '러시아가 1809년 스웨덴에서 얻은 핀란드(1812 장면의 북쪽 변). whole의 russia는 1805년 영토이고, 그때 핀란드를 가진 스웨덴은 1812년에 대프랑스 동맹이 아니라 칠하지 않는다', decided: '상자 밖 칠하기 권장안 WH-4(2026-12-11)' }
+- { key: '잘림 thirty-years-war/empire sweden-kingdom', reason: '스웨덴이 1645년 브룀세브로 조약으로 덴마크에게서 얻은 할란드(1648 장면의 북쪽 변). whole의 sweden-kingdom은 1618년 영토라 덮지 못한다. 1645-03 장면은 1644년 판을 잘라 칠해 할란드가 들지 않음', decided: '30년 전쟁 구현 권장안 TY-33(2026-12-12)' }
+- { key: '잘림 thirty-years-war/empire transylvania', reason: '트란실바니아 1645년 판이 린츠 강화로 받은 상부 헝가리 동쪽 일곱 군(1645-03 장면의 동쪽 변, 사트마르 둘레 북위 47.6도). whole의 transylvania는 1618년 영토라 1645년 판 서쪽 끝을 덮지 못한다', decided: '30년 전쟁 반영 권장안 TY-37(2026-12-12)' }

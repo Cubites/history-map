@@ -33,6 +33,7 @@
     - { from: spain, to: dutch-republic, note: "뮌스터 조약, 독립 승인 (1648.1)" }
   tags: [war, diplomacy]
   sources: ["「오스나브뤼크 조약」·「뮌스터 조약」(1648)", "Peter H. Wilson, Europe's Tragedy: A History of the Thirty Years War (2009)"]
+  front: { war: thirty-years-war, theater: empire, date: 1648-10-24 }
 
 - id: khmelnytsky-1648
   year: 1648
