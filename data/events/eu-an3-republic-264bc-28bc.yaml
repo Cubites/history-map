@@ -117,6 +117,7 @@
     - { from: carthage, to: roman-republic, note: "트레비아·트라시메누스·칸나이(기원전 218~216)" }
   tags: [war]
   sources: ["Polybius(폴리비오스), Historiai(『역사』) 3.33~118 (W. R. Paton 영역, F. W. Walbank·Christian Habicht 개정, Loeb, 2010~2012)", "Livy(리비우스), Ab urbe condita(『로마사』) 21~22 (B. O. Foster 외 영역, Loeb, 1919~1959)", "Adrian Goldsworthy, Cannae (2001)", "Serge Lancel, Hannibal (1998, Antonia Nevill 영역)"]
+  front: { war: second-punic-war, theater: med, date: -215-08-02 }
   places:
     - { name: 엠포리온(암푸리아스), at: [3.12, 42.13], year: -217 }
     - { name: 티키누스 전투 터(위치 불확실), at: [9.0, 45.2], year: -217 }
@@ -136,6 +137,7 @@
     - { from: carthage, to: roman-republic, note: "메타우루스 전투(기원전 207)" }
   tags: [war]
   sources: ["Polybius(폴리비오스), Historiai(『역사』) 7~11 (W. R. Paton 영역, F. W. Walbank·Christian Habicht 개정, Loeb, 2010~2012)", "Livy(리비우스), Ab urbe condita(『로마사』) 23~30 (B. O. Foster 외 영역, Loeb, 1919~1959)", "J. F. Lazenby, Hannibal’s War: A Military History of the Second Punic War (1978)", "P. A. Brunt, Italian Manpower, 225 B.C.–A.D. 14 (1971)"]
+  front: { war: second-punic-war, theater: med, date: -206-06-24 }
   places:
     - { name: 타렌툼(타란토), at: [17.24, 40.47], year: -211 }
     - { name: 카푸아, at: [14.25, 41.09], year: -210 }
@@ -153,6 +155,7 @@
     - { from: roman-republic, to: syracuse, note: "시라쿠사 함락(기원전 212)" }
   tags: [war]
   sources: ["Polybius(폴리비오스), Historiai(『역사』) 7.3~8, 8.3~7 (W. R. Paton 영역, F. W. Walbank·Christian Habicht 개정, Loeb, 2010~2012)", "Livy(리비우스), Ab urbe condita(『로마사』) 24.21~39, 25.23~31 (B. O. Foster 외 영역, Loeb, 1919~1959)", "Plutarch(플루타르코스), Bioi paralleloi(『영웅전』) 『마르켈루스』 13~19 (Bernadotte Perrin 영역, Loeb, 1914~1926)", "J. F. Lazenby, Hannibal’s War: A Military History of the Second Punic War (1978)"]
+  front: { war: second-punic-war, theater: med, date: -211-10-00 }
   places:
     - { name: 시라쿠사, at: [15.29, 37.07], year: -211 }
 
@@ -179,6 +182,7 @@
     - { from: roman-republic, to: carthage, note: "자마 전투(기원전 202)와 강화(201)" }
   tags: [war, diplomacy]
   sources: ["Polybius(폴리비오스), Historiai(『역사』) 10.2~20, 11.20~33, 14.1~10, 15.1~19 (W. R. Paton 영역, F. W. Walbank·Christian Habicht 개정, Loeb, 2010~2012)", "Livy(리비우스), Ab urbe condita(『로마사』) 26.18~51, 27.17~20, 28~30 (B. O. Foster 외 영역, Loeb, 1919~1959)", "H. H. Scullard, Scipio Africanus: Soldier and Politician (1970)"]
+  front: { war: second-punic-war, theater: med, date: -201-10-00 }
   places:
     - { name: 카르타고 노바(카르타헤나), at: [-0.98, 37.6], year: -208 }
     - { name: 바이쿨라(바일렌 부근), at: [-3.78, 38.1], year: -207 }

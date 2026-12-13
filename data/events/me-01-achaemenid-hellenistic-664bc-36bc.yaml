@@ -268,6 +268,7 @@
   subjects: [masaesyli, numidia, carthage, roman-republic]
   tags: [war, politics]
   sources: ["Livy(리비우스), Ab urbe condita(『로마사』) 24.48~49, 28.17~18, 29.23, 29.28~35, 30.11~17, 30.44 (B. O. Foster 외 영역, Loeb, 1919~1959)", "Dexter Hoyos, Hannibal’s Dynasty: Power and Politics in the Western Mediterranean, 247–183 BC (2003)", "Michael Brett·Elizabeth Fentress, The Berbers (Blackwell, 1996)", "Dexter Hoyos, The Carthaginians (2010)"]
+  front: { war: second-punic-war, theater: med, date: -202-00-00 }
 
 - id: masinissa-kingdom-202bc
   year: -201

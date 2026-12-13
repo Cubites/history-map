@@ -1,0 +1,115 @@
+# 전쟁 보기 지점 정답표: second-punic-war (med 전역). war-pun2 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API·전투 문서 좌표, scripts/wars/second-punic-war/places.mjs와 같은 값).
+# 기대: 진영 id(rome·carthage) 또는 none(어느 진영도 칠하지 않음). 날짜는 천문 연도(기원전 218년 = -217)라 따옴표로 적는다.
+# 근거 주소는 그 장면의 점령·함락·이반 해를 확인한 문서. S1~S5는 구현 A 차례, S6~S10은 구현 B 차례가 더함.
+
+# -217-12-22 (기원전 218 트레비아 전투)
+- { name: "카르타고 노바", at: [-0.9842, 37.6019], war: second-punic-war, theater: med, date: "-217-12-22", expect: carthage, url: "https://en.wikipedia.org/wiki/Cartagena,_Spain", from: "war-pun2 구현 A" }
+- { name: "사군툼", at: [-0.2783, 39.68], war: second-punic-war, theater: med, date: "-217-12-22", expect: carthage, url: "https://en.wikipedia.org/wiki/Sagunto", from: "war-pun2 구현 A", note: "219년 한니발이 함락" }
+- { name: "타라코", at: [1.2528, 41.1175], war: second-punic-war, theater: med, date: "-217-12-22", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Cissa", from: "war-pun2 구현 A", note: "218년 가을 키사 뒤 로마" }
+- { name: "엠포리온", at: [3.1206, 42.1347], war: second-punic-war, theater: med, date: "-217-12-22", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A", note: "그나이우스 스키피오가 내린 곳" }
+- { name: "트레비아 전장", at: [9.5674, 44.9885], war: second-punic-war, theater: med, date: "-217-12-22", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_the_Trebia", from: "war-pun2 구현 A", note: "카르타고 편 켈트 부족 땅(포강 유역)" }
+- { name: "아리미눔", at: [12.5683, 44.0594], war: second-punic-war, theater: med, date: "-217-12-22", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A" }
+- { name: "로마", at: [12.4828, 41.8933], war: second-punic-war, theater: med, date: "-217-12-22", expect: rome, url: "https://en.wikipedia.org/wiki/Rome", from: "war-pun2 구현 A" }
+- { name: "카르타고", at: [10.3233, 36.8528], war: second-punic-war, theater: med, date: "-217-12-22", expect: carthage, url: "https://en.wikipedia.org/wiki/Carthage", from: "war-pun2 구현 A" }
+- { name: "시라쿠사", at: [15.2875, 37.0692], war: second-punic-war, theater: med, date: "-217-12-22", expect: rome, url: "https://en.wikipedia.org/wiki/Hiero_II_of_Syracuse", from: "war-pun2 구현 A", note: "히에론 2세의 로마 동맹" }
+
+# -216-06-21 (기원전 217 트라시메누스호 전투)
+- { name: "트라시메누스 전장", at: [12.085, 43.1975], war: second-punic-war, theater: med, date: "-216-06-21", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Lake_Trasimene", from: "war-pun2 구현 A", note: "한니발이 지나갔으나 쥐지 않음" }
+- { name: "아레티움", at: [11.8783, 43.4633], war: second-punic-war, theater: med, date: "-216-06-21", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A", note: "플라미니우스의 진영" }
+- { name: "실바 리타나", at: [11.0917, 44.4092], war: second-punic-war, theater: med, date: "-216-06-21", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Silva_Litana", from: "war-pun2 구현 A", note: "보이이족 땅" }
+- { name: "로마", at: [12.4828, 41.8933], war: second-punic-war, theater: med, date: "-216-06-21", expect: rome, url: "https://en.wikipedia.org/wiki/Rome", from: "war-pun2 구현 A" }
+- { name: "카르타고 노바", at: [-0.9842, 37.6019], war: second-punic-war, theater: med, date: "-216-06-21", expect: carthage, url: "https://en.wikipedia.org/wiki/Cartagena,_Spain", from: "war-pun2 구현 A" }
+- { name: "타라코", at: [1.2528, 41.1175], war: second-punic-war, theater: med, date: "-216-06-21", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Cissa", from: "war-pun2 구현 A" }
+- { name: "시라쿠사", at: [15.2875, 37.0692], war: second-punic-war, theater: med, date: "-216-06-21", expect: rome, url: "https://en.wikipedia.org/wiki/Hiero_II_of_Syracuse", from: "war-pun2 구현 A" }
+
+# -215-08-02 (기원전 216 칸나이 전투)
+- { name: "카푸아", at: [14.25, 41.0833], war: second-punic-war, theater: med, date: "-215-08-02", expect: rome, url: "https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)", from: "war-pun2 구현 A", note: "칸나이 뒤에 한니발 편으로" }
+- { name: "타렌툼", at: [17.2431, 40.4711], war: second-punic-war, theater: med, date: "-215-08-02", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(212_BC)", from: "war-pun2 구현 A", note: "212년에 넘어감" }
+- { name: "로크리", at: [16.2288, 38.216], war: second-punic-war, theater: med, date: "-215-08-02", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A", note: "215년 여름 넘어감" }
+- { name: "아르피", at: [15.6113, 41.553], war: second-punic-war, theater: med, date: "-215-08-02", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A", note: "칸나이 뒤에 넘어감" }
+- { name: "시라쿠사", at: [15.2875, 37.0692], war: second-punic-war, theater: med, date: "-215-08-02", expect: rome, url: "https://en.wikipedia.org/wiki/Hiero_II_of_Syracuse", from: "war-pun2 구현 A" }
+- { name: "사군툼", at: [-0.2783, 39.68], war: second-punic-war, theater: med, date: "-215-08-02", expect: carthage, url: "https://en.wikipedia.org/wiki/Sagunto", from: "war-pun2 구현 A" }
+- { name: "타라코", at: [1.2528, 41.1175], war: second-punic-war, theater: med, date: "-215-08-02", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Cissa", from: "war-pun2 구현 A" }
+
+# -211-10-00 (기원전 212 가을 시라쿠사 함락)
+- { name: "카푸아", at: [14.25, 41.0833], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)", from: "war-pun2 구현 A", note: "216~211 한니발 편, 212년부터 로마가 에워쌈" }
+- { name: "타렌툼", at: [17.2431, 40.4711], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(212_BC)", from: "war-pun2 구현 A", note: "212년 3월 도시가 넘어감(성채는 로마 수비대 — holds)" }
+- { name: "로크리", at: [16.2288, 38.216], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A" }
+- { name: "콘센티아", at: [16.25, 39.3], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Bruttians", from: "war-pun2 구현 A", note: "브루티이 도시" }
+- { name: "메타폰툼", at: [16.8244, 40.3833], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Metapontum", from: "war-pun2 구현 A" }
+- { name: "살라피아", at: [15.9599, 41.3986], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Salapia", from: "war-pun2 구현 A", note: "210년에 로마로 돌아감" }
+- { name: "레기움", at: [15.6619, 38.1114], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Bruttians", from: "war-pun2 구현 A", note: "전쟁 내내 로마 편" }
+- { name: "파이스툼", at: [15.0053, 40.4222], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Lucania", from: "war-pun2 구현 A", note: "로마 식민시" }
+- { name: "베누시아", at: [15.8148, 40.9618], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Lucania", from: "war-pun2 구현 A", note: "로마 식민시" }
+- { name: "놀라", at: [14.5275, 40.9261], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Nola_(216_BC)", from: "war-pun2 구현 A" }
+- { name: "아르피", at: [15.6113, 41.553], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A", note: "213년 파비우스가 되찾음" }
+- { name: "네아폴리스", at: [14.2486, 40.8358], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Naples", from: "war-pun2 구현 A" }
+- { name: "시라쿠사", at: [15.2875, 37.0692], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Hiero_II_of_Syracuse", from: "war-pun2 구현 A", note: "212년 가을 함락" }
+- { name: "아그리겐툼", at: [13.5747, 37.3123], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A", note: "카르타고군의 섬 거점(210 로마)" }
+- { name: "사군툼", at: [-0.2783, 39.68], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Sagunto", from: "war-pun2 구현 A", note: "212년 로마가 되찾음" }
+- { name: "카스툴로", at: [-3.6235, 38.0359], war: second-punic-war, theater: med, date: "-211-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_the_Upper_Baetis", from: "war-pun2 구현 A", note: "212년 스키피오 형제가 차지" }
+- { name: "카르타고 노바", at: [-0.9842, 37.6019], war: second-punic-war, theater: med, date: "-211-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Cartagena,_Spain", from: "war-pun2 구현 A" }
+
+# -210-00-00 (기원전 211 카푸아 함락)
+- { name: "카푸아", at: [14.25, 41.0833], war: second-punic-war, theater: med, date: "-210-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Siege_of_Capua_(211_BC)", from: "war-pun2 구현 A", note: "211년 함락" }
+- { name: "타렌툼", at: [17.2431, 40.4711], war: second-punic-war, theater: med, date: "-210-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(212_BC)", from: "war-pun2 구현 A" }
+- { name: "로크리", at: [16.2288, 38.216], war: second-punic-war, theater: med, date: "-210-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A" }
+- { name: "투리이", at: [16.4956, 39.7172], war: second-punic-war, theater: med, date: "-210-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Thurii", from: "war-pun2 구현 A", note: "212년 한니발 편" }
+- { name: "레기움", at: [15.6619, 38.1114], war: second-punic-war, theater: med, date: "-210-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Bruttians", from: "war-pun2 구현 A" }
+- { name: "아그리겐툼", at: [13.5747, 37.3123], war: second-punic-war, theater: med, date: "-210-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 A" }
+- { name: "시라쿠사", at: [15.2875, 37.0692], war: second-punic-war, theater: med, date: "-210-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Hiero_II_of_Syracuse", from: "war-pun2 구현 A" }
+- { name: "카스툴로", at: [-3.6235, 38.0359], war: second-punic-war, theater: med, date: "-210-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_the_Upper_Baetis", from: "war-pun2 구현 A", note: "211년 상부 바이티스 뒤 카르타고" }
+- { name: "타라코", at: [1.2528, 41.1175], war: second-punic-war, theater: med, date: "-210-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Cissa", from: "war-pun2 구현 A", note: "로마군이 물러난 에브로강 북쪽" }
+- { name: "살라피아", at: [15.9599, 41.3986], war: second-punic-war, theater: med, date: "-210-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Salapia", from: "war-pun2 구현 A" }
+- { name: "로마", at: [12.4828, 41.8933], war: second-punic-war, theater: med, date: "-210-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Rome", from: "war-pun2 구현 A" }
+
+# -208-00-00 (기원전 209 카르타고 노바 함락)
+- { name: "카르타고 노바", at: [-0.9842, 37.6019], war: second-punic-war, theater: med, date: "-208-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_New_Carthage", from: "war-pun2 구현 B", note: "209년 초 스키피오가 빼앗음" }
+- { name: "바이쿨라", at: [-3.119, 38.007], war: second-punic-war, theater: med, date: "-208-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Baecula", from: "war-pun2 구현 B", note: "하스드루발 바르카가 겨울을 난 곳" }
+- { name: "카스툴로", at: [-3.6235, 38.0359], war: second-punic-war, theater: med, date: "-208-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Baecula", from: "war-pun2 구현 B" }
+- { name: "타렌툼", at: [17.2431, 40.4711], war: second-punic-war, theater: med, date: "-208-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(209_BC)", from: "war-pun2 구현 B", note: "209년 파비우스가 되찾음" }
+- { name: "메타폰툼", at: [16.8244, 40.3833], war: second-punic-war, theater: med, date: "-208-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Metapontum", from: "war-pun2 구현 B", note: "207년까지 한니발 편" }
+- { name: "로크리", at: [16.2288, 38.216], war: second-punic-war, theater: med, date: "-208-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B", note: "205년 로마" }
+- { name: "레기움", at: [15.6619, 38.1114], war: second-punic-war, theater: med, date: "-208-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Bruttians", from: "war-pun2 구현 B" }
+- { name: "살라피아", at: [15.9599, 41.3986], war: second-punic-war, theater: med, date: "-208-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Salapia", from: "war-pun2 구현 B", note: "210년 로마로 돌아감" }
+- { name: "아그리겐툼", at: [13.5747, 37.3123], war: second-punic-war, theater: med, date: "-208-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 B", note: "210년 로마" }
+- { name: "트레비아 전장", at: [9.5674, 44.9885], war: second-punic-war, theater: med, date: "-208-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 B", note: "카르타고 편 켈트 부족 땅" }
+
+# -206-06-24 (기원전 207 메타우루스 전투)
+- { name: "메타우루스 전장", at: [13.0145, 43.7824], war: second-punic-war, theater: med, date: "-206-06-24", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_the_Metaurus", from: "war-pun2 구현 B", note: "로마 땅 안으로 들어온 하스드루발" }
+- { name: "세나", at: [13.2167, 43.7167], war: second-punic-war, theater: med, date: "-206-06-24", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_the_Metaurus", from: "war-pun2 구현 B" }
+- { name: "그루멘툼", at: [15.9061, 40.2839], war: second-punic-war, theater: med, date: "-206-06-24", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Grumentum", from: "war-pun2 구현 B", note: "루카니아 — 한니발이 메타우루스 뒤에 내줌" }
+- { name: "메타폰툼", at: [16.8244, 40.3833], war: second-punic-war, theater: med, date: "-206-06-24", expect: carthage, url: "https://en.wikipedia.org/wiki/Metapontum", from: "war-pun2 구현 B" }
+- { name: "타렌툼", at: [17.2431, 40.4711], war: second-punic-war, theater: med, date: "-206-06-24", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Tarentum_(209_BC)", from: "war-pun2 구현 B" }
+- { name: "카르타고 노바", at: [-0.9842, 37.6019], war: second-punic-war, theater: med, date: "-206-06-24", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_New_Carthage", from: "war-pun2 구현 B" }
+- { name: "일리파", at: [-5.9363, 37.5488], war: second-punic-war, theater: med, date: "-206-06-24", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Ilipa", from: "war-pun2 구현 B", note: "206년 봄 싸움 앞" }
+- { name: "가데스 맞은편 (산페르난도)", at: [-6.201, 36.4666], war: second-punic-war, theater: med, date: "-206-06-24", expect: carthage, url: "https://en.wikipedia.org/wiki/C%C3%A1diz", from: "war-pun2 반영(검토 R4)", note: "가데스 섬 좌표는 저장소 해안선 밖이라 뭍 쪽 산페르난도(위키데이터 좌표)로 봄 — 206년 로마로" }
+
+# -205-00-00 (기원전 206 일리파 전투)
+- { name: "일리파", at: [-5.9363, 37.5488], war: second-punic-war, theater: med, date: "-205-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Ilipa", from: "war-pun2 구현 B" }
+- { name: "가데스 맞은편 (산페르난도)", at: [-6.201, 36.4666], war: second-punic-war, theater: med, date: "-205-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/C%C3%A1diz", from: "war-pun2 반영(검토 R4)", note: "206년 스키피오에게 넘어감" }
+- { name: "카스툴로", at: [-3.6235, 38.0359], war: second-punic-war, theater: med, date: "-205-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Ilipa", from: "war-pun2 구현 B" }
+- { name: "로크리", at: [16.2288, 38.216], war: second-punic-war, theater: med, date: "-205-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B", note: "205년 로마가 빼앗음" }
+- { name: "크로톤", at: [17.1167, 39.0833], war: second-punic-war, theater: med, date: "-205-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B" }
+- { name: "콘센티아", at: [16.25, 39.3], war: second-punic-war, theater: med, date: "-205-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B", note: "204년 항복" }
+- { name: "레기움", at: [15.6619, 38.1114], war: second-punic-war, theater: med, date: "-205-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Bruttians", from: "war-pun2 구현 B" }
+- { name: "메타폰툼", at: [16.8244, 40.3833], war: second-punic-war, theater: med, date: "-205-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Metapontum", from: "war-pun2 구현 B", note: "207년 한니발이 비움" }
+- { name: "그루멘툼", at: [15.9061, 40.2839], war: second-punic-war, theater: med, date: "-205-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B", note: "루카니아는 207년 뒤 로마" }
+- { name: "카르타고", at: [10.3233, 36.8528], war: second-punic-war, theater: med, date: "-205-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Carthage", from: "war-pun2 구현 B" }
+
+# -202-00-00 (기원전 203 대평원 전투·시팍스 사로잡힘)
+- { name: "키르타", at: [6.6, 36.35], war: second-punic-war, theater: med, date: "-202-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Cirta", from: "war-pun2 구현 B", note: "시팍스가 사로잡힌 뒤 마시니사에게 항복" }
+- { name: "히포 레기우스", at: [7.75, 36.8825], war: second-punic-war, theater: med, date: "-202-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Masinissa", from: "war-pun2 구현 B", note: "마시니사의 누미디아" }
+- { name: "우티카", at: [10.0619, 37.0569], war: second-punic-war, theater: med, date: "-202-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Siege_of_Utica", from: "war-pun2 구현 B", note: "로마의 포위를 버팀" }
+- { name: "카르타고", at: [10.3233, 36.8528], war: second-punic-war, theater: med, date: "-202-00-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Carthage", from: "war-pun2 구현 B" }
+- { name: "크로톤", at: [17.1167, 39.0833], war: second-punic-war, theater: med, date: "-202-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B", note: "203년 한니발이 떠남" }
+- { name: "로크리", at: [16.2288, 38.216], war: second-punic-war, theater: med, date: "-202-00-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battles_of_Kroton", from: "war-pun2 구현 B" }
+- { name: "시가", at: [-1.4499, 35.2663], war: second-punic-war, theater: med, date: "-202-00-00", expect: none, url: "https://en.wikipedia.org/wiki/Vermina", from: "war-pun2 반영(검토 R2)", note: "시팍스 왕국 서쪽은 아들 베르미나가 쥠 — 칠하지 않음" }
+- { name: "트레비아 전장", at: [9.5674, 44.9885], war: second-punic-war, theater: med, date: "-202-00-00", expect: none, url: "https://en.wikipedia.org/wiki/Second_Punic_War", from: "war-pun2 구현 B", note: "마고가 인수브레스족 땅에서 지고 떠난 뒤 켈트 부족은 칠하지 않음" }
+
+# -201-10-00 (기원전 202년 10월 자마 전투)
+- { name: "카르타고", at: [10.3233, 36.8528], war: second-punic-war, theater: med, date: "-201-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Battle_of_Zama", from: "war-pun2 구현 B" }
+- { name: "우티카", at: [10.0619, 37.0569], war: second-punic-war, theater: med, date: "-201-10-00", expect: carthage, url: "https://en.wikipedia.org/wiki/Siege_of_Utica", from: "war-pun2 구현 B" }
+- { name: "키르타", at: [6.6, 36.35], war: second-punic-war, theater: med, date: "-201-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Battle_of_Cirta", from: "war-pun2 구현 B" }
+- { name: "시가", at: [-1.4499, 35.2663], war: second-punic-war, theater: med, date: "-201-10-00", expect: none, url: "https://en.wikipedia.org/wiki/Vermina", from: "war-pun2 반영(검토 R2)", note: "서누미디아는 베르미나 땅(기원전 200년 강화 뒤 마시니사에게 넘어감) — 칠하지 않음" }
+- { name: "로마", at: [12.4828, 41.8933], war: second-punic-war, theater: med, date: "-201-10-00", expect: rome, url: "https://en.wikipedia.org/wiki/Rome", from: "war-pun2 구현 B" }
