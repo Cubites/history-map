@@ -354,3 +354,4 @@
   subjects: [macedonia-kingdom, nanda-empire]
   tags: [war, politics]
   sources: ["Arrian(아리아노스), Anabasis Alexandri, trans. P. A. Brunt (Loeb Classical Library, Harvard University Press, 1976–1983)", "Quintus Curtius Rufus(쿠르티우스), History of Alexander, trans. John C. Rolfe (Loeb Classical Library, Harvard University Press, 1946)", "Romila Thapar, Early India: From the Origins to AD 1300 (University of California Press, 2002)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -325-05-00 }

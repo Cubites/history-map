@@ -483,6 +483,7 @@
     - { from: macedonia-kingdom, to: greek-city-states, note: "테베의 파괴(기원전 335)" }
   tags: [war]
   sources: ["Arrian(아리아노스), Anabasis Alexandrou(『알렉산드로스 원정기』) 1.1~10 (P. A. Brunt 영역, Loeb, 1976)", "Diodorus Siculus(디오도로스), Bibliotheke historike(『역사 총서』) 17.2~14 (C. Bradford Welles 영역, Loeb, 1963)", "Plutarch(플루타르코스), Bioi paralleloi(『영웅전』) 『알렉산드로스』 (Bernadotte Perrin 영역, Loeb, 1919)", "A. B. Bosworth, Conquest and Empire: The Reign of Alexander the Great (1988)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -334-00-00 }
   places:
     - { name: 테베(테바이), at: [23.32, 38.32], year: -334 }
 
@@ -498,6 +499,7 @@
     - { from: macedonia-kingdom, to: achaemenid-empire, note: "그라니코스(기원전 334)와 이소스(333)" }
   tags: [war]
   sources: ["Arrian(아리아노스), Anabasis Alexandrou(『알렉산드로스 원정기』) 1.11~2.24 (P. A. Brunt 영역, Loeb, 1976)", "Diodorus Siculus(디오도로스), Bibliotheke historike(『역사 총서』) 17.17~46 (C. Bradford Welles 영역, Loeb, 1963)", "Pierre Briant, Alexander the Great and His Empire (Amélie Kuhrt 영역, 2010)", "A. B. Bosworth, Conquest and Empire (1988)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -333-05-00 }
   places:
     - { name: 그라니코스강(비가), at: [27.28, 40.3], year: -333 }
     - { name: 이소스, at: [36.19, 36.75], year: -332 }
@@ -515,6 +517,7 @@
     - { from: macedonia-kingdom, to: greek-city-states, note: "아기스 3세의 반란 진압(기원전 331/330)" }
   tags: [war]
   sources: ["Arrian(아리아노스), Anabasis Alexandrou(『알렉산드로스 원정기』) 3~7 (P. A. Brunt 영역, Loeb, 1976·1983)", "Diodorus Siculus(디오도로스), Bibliotheke historike(『역사 총서』) 17.53~118 (C. Bradford Welles 영역, Loeb, 1963)", "Plutarch(플루타르코스), Bioi paralleloi(『영웅전』) 『알렉산드로스』 (Bernadotte Perrin 영역, Loeb, 1919)", "A. B. Bosworth, Conquest and Empire (1988)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -330-10-01 }
   places:
     - { name: 가우가멜라, at: [43.43, 36.55], year: -330 }
     - { name: 페르세폴리스, at: [52.89, 29.93], year: -329 }
@@ -542,6 +545,7 @@
     - { from: macedonia-kingdom, to: cappadocia-kingdom, note: "카파도키아의 정복(기원전 322)" }
   tags: [war, politics]
   sources: ["Diodorus Siculus(디오도로스), Bibliotheke historike(『역사 총서』) 18 (Russel M. Geer 영역, Loeb, 1947)", "Justin(유스티누스), Epitoma historiarum Philippicarum Pompei Trogi(『폼페이우스 트로구스 요약』) 13 (J. C. Yardley 영역, 1994)", "Waldemar Heckel, The Wars of Alexander’s Successors 323–281 BC (2008)", "Richard A. Billows, Antigonos the One-Eyed and the Creation of the Hellenistic State (1990)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -322-06-11 }
   places:
     - { name: 크란논, at: [22.3, 39.5], year: -321 }
     - { name: 라미아, at: [22.43, 38.9], year: -322 }

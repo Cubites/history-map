@@ -1,0 +1,91 @@
+# 전쟁 보기 지점 정답표: alexander-campaigns (campaign 전역). war-alex 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API·위키데이터, scripts/wars/alexander-campaigns/places.mjs와 같은 값).
+# 섬 도시 티레(문서 좌표 [35.1961, 33.2708])는 바탕 육지(Natural Earth) 밖이라 둑길 뭍 쪽 2km 안쪽 점으로, 반도 끝의 과다르도 같은 까닭으로 북쪽 5km 뭍 쪽 점으로 잰다.
+# 기대: 진영 id(macedon·persia·balkan) 또는 none(어느 진영도 칠하지 않음). 날짜는 천문 연도(기원전 334년 = -333)라 따옴표로 적는다.
+# 근거 주소는 그 장면의 점령·함락 날짜를 확인한 문서. S1~S5는 구현 A 차례, S6~S9는 구현 B 차례가 더함.
+
+# -334-00-00 (기원전 335 테베의 파괴)
+- { name: "펠라", at: [22.521, 40.7547], war: alexander-campaigns, theater: campaign, date: "-334-00-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Pella", from: "war-alex 구현 A", note: "마케도니아 왕도" }
+- { name: "암피폴리스", at: [23.84, 40.8183], war: alexander-campaigns, theater: campaign, date: "-334-00-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Amphipolis", from: "war-alex 구현 A" }
+- { name: "펠리온", at: [20.9599, 40.6413], war: alexander-campaigns, theater: campaign, date: "-334-00-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Siege_of_Pelium", from: "war-alex 구현 A", note: "335년 여름 클레이토스가 쥐었다가 테베 전에 되찾음(좌표 위키데이터 Q7161477)" }
+- { name: "짐니체아", at: [25.3681, 43.6522], war: alexander-campaigns, theater: campaign, date: "-334-00-00", expect: balkan, url: "https://en.wikipedia.org/wiki/Balkan_campaign_of_Alexander_the_Great", from: "war-alex 구현 A", note: "도나우강 북쪽 게타이 땅" }
+- { name: "테베", at: [23.3178, 38.3208], war: alexander-campaigns, theater: campaign, date: "-334-00-00", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_Thebes", from: "war-alex 구현 A", note: "그리스 도시 국가 묶음은 칠하지 않음" }
+- { name: "사르디스", at: [28.0403, 38.4883], war: alexander-campaigns, theater: campaign, date: "-334-00-00", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_the_Granicus", from: "war-alex 구현 A", note: "아케메네스는 그라니코스부터 칠함" }
+
+# -333-05-00 (기원전 334 그라니코스 전투)
+- { name: "아비도스", at: [26.48, 40.18], war: alexander-campaigns, theater: campaign, date: "-333-05-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_the_Granicus", from: "war-alex 구현 A", note: "원정 선발대의 교두보(반지름 20km 원). 문서 좌표 [26.405, 40.1953]이 바탕 육지(Natural Earth 50m) 밖이라 6km 안쪽" }
+- { name: "펠라", at: [22.521, 40.7547], war: alexander-campaigns, theater: campaign, date: "-333-05-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Pella", from: "war-alex 구현 A" }
+- { name: "사르디스", at: [28.0403, 38.4883], war: alexander-campaigns, theater: campaign, date: "-333-05-00", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_the_Granicus", from: "war-alex 구현 A", note: "전투 뒤 항복" }
+- { name: "에페소스", at: [27.3419, 37.9411], war: alexander-campaigns, theater: campaign, date: "-333-05-00", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_the_Granicus", from: "war-alex 구현 A", note: "전투 뒤 수비대가 떠남" }
+- { name: "밀레토스", at: [27.2783, 37.5303], war: alexander-campaigns, theater: campaign, date: "-333-05-00", expect: persia, url: "https://en.wikipedia.org/wiki/Siege_of_Miletus", from: "war-alex 구현 A" }
+- { name: "고르디온", at: [31.9782, 39.6504], war: alexander-campaigns, theater: campaign, date: "-333-05-00", expect: persia, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A" }
+
+# -332-11-05 (기원전 333 이소스 전투)
+- { name: "할리카르낫소스", at: [27.4242, 37.0378], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: macedon, url: "https://en.wikipedia.org/wiki/Siege_of_Halicarnassus", from: "war-alex 구현 A", note: "기원전 334년 가을 무렵 함락" }
+- { name: "고르디온", at: [31.9782, 39.6504], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A" }
+- { name: "타르소스", at: [34.8951, 36.9165], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_Issus", from: "war-alex 구현 A", note: "이소스 앞 알렉산드로스가 머문 곳" }
+- { name: "이소스", at: [36.1569, 36.8536], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_Issus", from: "war-alex 구현 A", note: "킬리키아 쪽, 아마노스 능선 서쪽" }
+- { name: "알레포", at: [37.16, 36.2], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_Issus", from: "war-alex 구현 A", note: "아마노스산맥 동쪽 시리아" }
+- { name: "다마스쿠스", at: [36.3094, 33.5131], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: persia, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A", note: "전투 뒤 파르메니온이 얻음" }
+- { name: "시돈", at: [35.3758, 33.5606], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: persia, url: "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)", from: "war-alex 구현 A", note: "이소스 뒤 항복" }
+- { name: "티레", at: [35.22, 33.27], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: persia, url: "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)", from: "war-alex 구현 A" }
+- { name: "가자", at: [34.4597, 31.5075], war: alexander-campaigns, theater: campaign, date: "-332-11-05", expect: persia, url: "https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)", from: "war-alex 구현 A" }
+
+# -331-10-00 (기원전 332 가자 함락)
+- { name: "티레", at: [35.22, 33.27], war: alexander-campaigns, theater: campaign, date: "-331-10-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)", from: "war-alex 구현 A", note: "기원전 332년 7월 함락" }
+- { name: "다마스쿠스", at: [36.3094, 33.5131], war: alexander-campaigns, theater: campaign, date: "-331-10-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A" }
+- { name: "가자", at: [34.4597, 31.5075], war: alexander-campaigns, theater: campaign, date: "-331-10-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)", from: "war-alex 구현 A", note: "이달 함락" }
+- { name: "펠루시움", at: [32.545, 31.0417], war: alexander-campaigns, theater: campaign, date: "-331-10-00", expect: persia, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A", note: "이집트 입성은 기원전 332년 말" }
+- { name: "멤피스", at: [31.255, 29.8494], war: alexander-campaigns, theater: campaign, date: "-331-10-00", expect: persia, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A" }
+- { name: "바빌론", at: [44.4211, 32.5425], war: alexander-campaigns, theater: campaign, date: "-331-10-00", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela", from: "war-alex 구현 A" }
+
+# -330-10-01 (기원전 331 가우가멜라 전투)
+- { name: "멤피스", at: [31.255, 29.8494], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A" }
+- { name: "알렉산드리아", at: [29.8925, 31.1975], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexandria", from: "war-alex 구현 A", note: "기원전 331년 건설" }
+- { name: "시와 오아시스", at: [25.5194, 29.2053], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 A" }
+- { name: "티레", at: [35.22, 33.27], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: macedon, url: "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)", from: "war-alex 구현 A" }
+- { name: "바빌론", at: [44.4211, 32.5425], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela", from: "war-alex 구현 A", note: "전투 뒤 항복" }
+- { name: "수사", at: [48.2578, 32.1906], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela", from: "war-alex 구현 A" }
+- { name: "에르빌(아르벨라)", at: [44.0092, 36.1912], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: persia, url: "https://en.wikipedia.org/wiki/Battle_of_Gaugamela", from: "war-alex 구현 A", note: "전투 뒤 다리우스를 쫓아 들어감" }
+- { name: "페르세폴리스", at: [52.89, 29.935], war: alexander-campaigns, theater: campaign, date: "-330-10-01", expect: persia, url: "https://en.wikipedia.org/wiki/Wars_of_Alexander_the_Great", from: "war-alex 구현 A" }
+
+# -329-07-00 (기원전 330 다리우스 3세의 죽음) — 구현 B
+- { name: "바빌론", at: [44.4211, 32.5425], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_the_Uxian_Defile", from: "war-alex 구현 B", note: "가우가멜라 뒤 태수 마자이오스가 문을 엶" }
+- { name: "페르세폴리스", at: [52.89, 29.935], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_the_Persian_Gate", from: "war-alex 구현 B", note: "기원전 330년 1월 페르시아 관문 뒤 입성" }
+- { name: "엑바타나", at: [48.5161, 34.8064], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Bessus", from: "war-alex 구현 B" }
+- { name: "멤피스", at: [31.255, 29.8494], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B" }
+- { name: "고르간", at: [54.4372, 36.8369], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: persia, url: "https://en.wikipedia.org/wiki/Bessus", from: "war-alex 구현 B", note: "히르카니아. 다리우스가 죽은 뒤에야 군이 들어감" }
+- { name: "니샤푸르", at: [58.7933, 36.2061], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: persia, url: "https://en.wikipedia.org/wiki/Bessus", from: "war-alex 구현 B", note: "헤카톰필로스 동쪽 파르티아" }
+- { name: "헤라트", at: [62.2031, 34.3419], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: persia, url: "https://en.wikipedia.org/wiki/Bessus", from: "war-alex 구현 B", note: "아리아" }
+- { name: "박트라", at: [66.8981, 36.7581], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: persia, url: "https://en.wikipedia.org/wiki/Bessus", from: "war-alex 구현 B", note: "베소스가 이해 가을 여기서 왕을 일컬음" }
+- { name: "마라칸다", at: [66.9758, 39.6547], war: alexander-campaigns, theater: campaign, date: "-329-07-00", expect: persia, url: "https://en.wikipedia.org/wiki/Spitamenes", from: "war-alex 구현 B" }
+
+# -326-03-00 (기원전 327 소그디아나 바위 함락) — 구현 B
+- { name: "박트라", at: [66.8981, 36.7581], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Siege_of_the_Sogdian_Rock", from: "war-alex 구현 B" }
+- { name: "마라칸다", at: [66.9758, 39.6547], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_the_Polytimetus", from: "war-alex 구현 B", note: "329년 스피타메네스에게 에워싸였다가 풀림" }
+- { name: "헤라트", at: [62.2031, 34.3419], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B", note: "연 단위 지도의 빈 땅을 군이 지난 날짜부터 덮음" }
+- { name: "칸다하르", at: [65.7158, 31.62], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B", note: "아라코시아" }
+- { name: "카프카스의 알렉산드리아", at: [69.3108, 34.9958], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Cophen_campaign", from: "war-alex 구현 B" }
+- { name: "알렉산드리아 에스카테", at: [69.6172, 40.2861], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Battle_of_Jaxartes", from: "war-alex 구현 B", note: "329년 세운 도시. 연 단위 지도 경계 밖 16km(전쟁 지점 허용 30km 안)" }
+- { name: "잘랄라바드", at: [70.4478, 34.4342], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: none, url: "https://en.wikipedia.org/wiki/Cophen_campaign", from: "war-alex 구현 B", note: "카불강 아래쪽 골짜기는 327년 5월 코펜 원정부터" }
+- { name: "케르만", at: [57.0575, 30.2625], war: alexander-campaigns, theater: campaign, date: "-326-03-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B", note: "카르마니아(연 단위 지도 그대로)" }
+
+# -325-05-00 (기원전 326 히다스페스강 전투) — 구현 B
+- { name: "잘랄라바드", at: [70.4478, 34.4342], war: alexander-campaigns, theater: campaign, date: "-325-05-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Cophen_campaign", from: "war-alex 구현 B" }
+- { name: "카불", at: [69.1783, 34.5253], war: alexander-campaigns, theater: campaign, date: "-325-05-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Cophen_campaign", from: "war-alex 구현 B" }
+- { name: "탁실라", at: [72.7875, 33.7458], war: alexander-campaigns, theater: campaign, date: "-325-05-00", expect: none, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B", note: "왕 옴피스가 항복해 나라를 그대로 다스림(칠하지 않음)" }
+- { name: "젤룸", at: [73.7256, 32.9425], war: alexander-campaigns, theater: campaign, date: "-325-05-00", expect: none, url: "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes", from: "war-alex 구현 B", note: "포로스의 나라" }
+- { name: "마라칸다", at: [66.9758, 39.6547], war: alexander-campaigns, theater: campaign, date: "-325-05-00", expect: macedon, url: "https://en.wikipedia.org/wiki/Spitamenes", from: "war-alex 구현 B" }
+
+# -322-06-11 (기원전 323 바빌론에서 죽음) — 구현 B
+- { name: "바빌론", at: [44.4211, 32.5425], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great", from: "war-alex 구현 B" }
+- { name: "멤피스", at: [31.255, 29.8494], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Death_of_Alexander_the_Great", from: "war-alex 구현 B", note: "이집트는 죽은 뒤 바빌론 분할에서 프톨레마이오스에게" }
+- { name: "펠라", at: [22.521, 40.7547], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Pella", from: "war-alex 구현 B" }
+- { name: "하이데라바드", at: [68.3683, 25.3792], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great", from: "war-alex 구현 B", note: "인더스강 하류(신드)" }
+- { name: "밤푸르", at: [60.4547, 27.195], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Indian_campaign_of_Alexander_the_Great", from: "war-alex 구현 B", note: "게드로시아" }
+- { name: "칸다하르", at: [65.7158, 31.62], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B" }
+- { name: "탁실라", at: [72.7875, 33.7458], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: none, url: "https://en.wikipedia.org/wiki/Alexander_the_Great", from: "war-alex 구현 B", note: "북쪽 펀자브(탁실레스의 나라)는 칠하지 않음" }
+- { name: "물탄", at: [71.4697, 30.1978], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Philip_(son_of_Machatas)", from: "war-alex 반영", note: "말리 원정 뒤 필리포스(마카타스의 아들)의 태수령에 더해진 말리 땅(검토 R1)" }
+- { name: "우치", at: [71.0667, 29.2333], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Philip_(son_of_Machatas)", from: "war-alex 반영", note: "인더스–아케시네스 합류점 쪽, 필리포스 태수령의 남쪽 끝(검토 R1)" }
+- { name: "벨라 (람바키아)", at: [66.3113, 26.2267], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Alexandria_Rhambacia", from: "war-alex 반영", note: "기원전 325 가을 오레이타이 땅에서 얻은 마을, 게드로시아 동부(검토 R2)" }
+- { name: "과다르", at: [62.3225, 25.17], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Gedrosia", from: "war-alex 반영", note: "마크란 해안, 진군로 '게드로시아' 점(검토 R2). 문서 좌표 [62.3225, 25.1264]는 바탕 육지 밖이라 북쪽 5km 뭍 쪽으로 잼" }
+- { name: "마라칸다", at: [66.9758, 39.6547], war: alexander-campaigns, theater: campaign, date: "-322-06-11", expect: macedon, url: "https://en.wikipedia.org/wiki/Spitamenes", from: "war-alex 구현 B" }

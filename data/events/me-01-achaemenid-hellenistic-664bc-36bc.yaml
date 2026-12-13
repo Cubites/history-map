@@ -179,6 +179,7 @@
   subjects: [macedonia-kingdom, ptolemaic-kingdom, cyrene-kingdom, achaemenid-empire]
   tags: [politics, war]
   sources: ["Arrian(아리아노스), Anabasis Alexandrou(『알렉산드로스 원정기』) 3.1~5 (P. A. Brunt 영역, Loeb, 1976~1983)", "Diodorus Siculus(디오도로스), Bibliotheke historike(『역사 총서』) 18.19~21, 18.28~36 (C. H. Oldfather 외 영역, Loeb, 1933~1967)", "Günther Hölbl, A History of the Ptolemaic Empire (Tina Saavedra 영역, Routledge, 2001)", "F. W. Walbank 외 엮음, The Cambridge Ancient History VII.1: The Hellenistic World (2판, 1984)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -331-10-00 }
 
 - id: atropatene-328bc
   year: -327

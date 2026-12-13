@@ -92,6 +92,7 @@
   subjects: [macedonia-kingdom, achaemenid-empire]
   tags: [war, politics]
   sources: ["Arrianos, Anabasis Alexandrou, 3~4권 (Loeb Classical Library, 1983)", "Frank L. Holt, Into the Land of Bones: Alexander the Great in Afghanistan (University of California Press, 2005)", "Pierre Briant, From Cyrus to Alexander: A History of the Persian Empire (Eisenbrauns, 2002)", "Waldemar Heckel, The Conquests of Alexander the Great (Cambridge University Press, 2008)"]
+  front: { war: alexander-campaigns, theater: campaign, date: -326-03-00 }
 
 - id: seleucid-east-bactria-304bc
   year: -303
