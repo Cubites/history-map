@@ -1357,6 +1357,15 @@ button {
 @media (max-width: 768px) {
   .mode-toggle { top: 59px; }
 }
+/* '이 시기로 이동' 단추(2026-12-13, 사본 시험 — map/WarJumpButton.tsx): 전쟁·흐름 보기에서 토글 자리(지도 위 가운데)에 둔다. 모양·바탕 칠하기는 토글과 같다 */
+.war-jump { position: absolute; top: 12px; left: 50%; z-index: 5; transform: translateX(-50%); height: 32px; padding: 0 14px; box-sizing: border-box; border: 0; border-radius: 16px; --ui-r: 16px; --ui-bw: 0px; --ui-bg: transparent; isolation: isolate; background: transparent; color: #fff; font: inherit; font-size: 14px; font-weight: 700; white-space: nowrap; cursor: pointer; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15); }
+.war-jump-paint { width: 100%; height: 100%; color: var(--mode-events); transition: filter 0.15s ease; }
+.war-jump:active .war-jump-paint { filter: brightness(1.18); }
+@media (hover: hover) { .war-jump:hover .war-jump-paint { filter: brightness(1.18); } }
+.war-jump:focus-visible { outline: 2px solid var(--mode-events); outline-offset: 2px; }
+@media (max-width: 768px) {
+  .war-jump { top: 59px; }
+}
 /* 왼쪽 위 묶음('전쟁사' + 나라를 골랐을 때의 사건 화살표 뜻)은 토글 왼쪽까지만 쓴다(토글 반폭 66px + 사이 20px).
    자리가 모자라면(휴대폰, 지도가 좁은 PC) 화살표 뜻이 '전쟁사' 단추 아래 줄로 내려간다 */
 .map-top-left { flex-wrap: wrap; max-width: calc(50% - 86px); }

@@ -8,6 +8,7 @@ import { WarStepBar } from './timeline/WarStepBar.tsx';
 import { SearchBox } from './search/SearchBox.tsx';
 import { UpdateNotice } from './UpdateNotice.tsx';
 import { ModeToggle } from './map/ModeToggle.tsx';
+import { WarJumpButton } from './map/WarJumpButton.tsx';
 import { useAppStore } from './store/useAppStore.ts';
 
 export default function App() {
@@ -43,6 +44,8 @@ export default function App() {
               )}
               {/* 사건 지도 ↔ 국가유산 화면 토글(2026-12-03, 사본 시험): 지도 위 가운데. 국가유산 모드의 시작 화면은 연도 막대 끝 해(2026-12-04) */}
               <ModeToggle startYear={data.timeline.range[0]} />
+              {/* 전쟁·흐름 보기에서 같은 자리(토글은 숨음): 고른 번호의 해로 평소 지도를 옮기는 '이 시기로 이동' 단추(2026-12-13, 사본 시험) */}
+              <WarJumpButton data={data} />
               {/* 사건·나라 검색창: 휴대폰은 지도 위쪽(2026-10-27: '역사 지도' 머리글을 없애고 옮김), PC는 아래 왼쪽 칸 맨 위(.side-search).
                   지도(.world-map) 밖이라 지도 끌기·휠이 닿지 않는다 */}
               <div className="map-search">

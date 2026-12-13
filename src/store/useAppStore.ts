@@ -100,6 +100,8 @@ interface AppState {
   enterWar: (warId: string, theaterId: string | null, year: number, date: string | null) => void;
   /** 전쟁 보기를 닫고 들어오기 전 연도로 돌아간다 */
   exitWar: () => void;
+  /** 전쟁·흐름 보기를 닫고 이 해의 평소 지도로 간다(2026-12-13, 지도 위 가운데 '이 시기로 이동' 단추 — map/WarJumpButton.tsx). 들어오기 전 해(returnYear)로 돌아가지 않는다 */
+  leaveWarAt: (year: number) => void;
   select: (id: string | null) => void;
   /**
    * 나라를 고르고 지도도 그 나라의 지금 연도 영토로 옮긴다 (select + focusMap, 2026-11-11).
@@ -223,6 +225,8 @@ export const useAppStore = create<AppState>((set) => ({
     set((s) => ({ warId, theaterId, year, frontDate, listYear: null, hoveredEventId: null, pinnedEventId: null, returnYear: s.warId ? s.returnYear : s.year })),
   exitWar: () =>
     set((s) => ({ warId: null, theaterId: null, frontDate: null, listYear: null, hoveredEventId: null, pinnedEventId: null, year: s.returnYear ?? s.year, returnYear: null })),
+  leaveWarAt: (year) =>
+    set({ warId: null, theaterId: null, frontDate: null, listYear: null, hoveredEventId: null, pinnedEventId: null, year, returnYear: null }),
   select: (selectedId) => set({ selectedId, listYear: null, hoveredEventId: null, listHoverId: null, pinnedEventId: null, focusedEventId: null, showAllEvents: false }),
   selectFocus: (selectedId) =>
     set((s) => ({
