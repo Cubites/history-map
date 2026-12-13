@@ -1,0 +1,52 @@
+# 전쟁 보기 지점 정답표: inca-conquest (andes 전역). war-conq 구현 B에서 근거 URL과 함께 만듦(좌표는 위키백과 API, scripts/wars/inca-conquest/places.mjs와 같은 값).
+# 기대: 진영 id(spain·inca). 스페인 쪽 덩어리는 페루 부왕령 판(같은 색)에서 잉카 쪽 땅을 뺀 것이라 부왕령 판 안 도시는 spain.
+# 1536-05-06 쿠스코는 땅이 아니라 거점(holds — 스페인 쪽이 두 건물에서 버팀)이라 넣지 않았다. 근거 주소는 그 장면의 날짜를 확인한 문서.
+
+# 1532-11-16 (카하마르카)
+- { name: "카하마르카", at: [-78.5175, -7.1575], war: inca-conquest, theater: andes, date: "1532-11-16", expect: spain, url: "https://en.wikipedia.org/wiki/Battle_of_Cajamarca", from: "war-conq 구현 B", note: "이날 차지(반지름 8km 원 가운데)" }
+- { name: "산미겔 (탕가라라)", at: [-80.8249, -4.8855], war: inca-conquest, theater: andes, date: "1532-11-16", expect: spain, url: "https://en.wikipedia.org/wiki/Francisco_Pizarro", from: "war-conq 구현 B", note: "1532년 세운 첫 정착지" }
+- { name: "쿠스코", at: [-71.9786, -13.5169], war: inca-conquest, theater: andes, date: "1532-11-16", expect: inca, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B", note: "4월 키파이판 뒤 아타우알파 쪽 장군들이 차지" }
+- { name: "키토", at: [-78.5125, -0.22], war: inca-conquest, theater: andes, date: "1532-11-16", expect: inca, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B" }
+- { name: "하우하", at: [-75.5, -11.775], war: inca-conquest, theater: andes, date: "1532-11-16", expect: inca, url: "https://en.wikipedia.org/wiki/Quizquiz", from: "war-conq 구현 B" }
+- { name: "코파카바나", at: [-69.0833, -16.1667], war: inca-conquest, theater: andes, date: "1532-11-16", expect: inca, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B" }
+
+# 1533-11-15 (쿠스코 입성)
+- { name: "쿠스코", at: [-71.9786, -13.5169], war: inca-conquest, theater: andes, date: "1533-11-15", expect: spain, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B", note: "이날 입성" }
+- { name: "하우하", at: [-75.5, -11.775], war: inca-conquest, theater: andes, date: "1533-11-15", expect: spain, url: "https://en.wikipedia.org/wiki/Quizquiz", from: "war-conq 구현 B", note: "스페인 수비대" }
+- { name: "카하마르카", at: [-78.5175, -7.1575], war: inca-conquest, theater: andes, date: "1533-11-15", expect: spain, url: "https://en.wikipedia.org/wiki/Battle_of_Cajamarca", from: "war-conq 구현 B" }
+- { name: "키토", at: [-78.5125, -0.22], war: inca-conquest, theater: andes, date: "1533-11-15", expect: inca, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B", note: "루미냐우이" }
+- { name: "리오밤바", at: [-78.6483, -1.6731], war: inca-conquest, theater: andes, date: "1533-11-15", expect: inca, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B", note: "티오카하스 북쪽" }
+- { name: "투메밤바", at: [-78.9967, -2.9067], war: inca-conquest, theater: andes, date: "1533-11-15", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B", note: "카냐리 땅(부왕령 판)" }
+- { name: "코파카바나", at: [-69.0833, -16.1667], war: inca-conquest, theater: andes, date: "1533-11-15", expect: inca, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B", note: "부왕령 1533 판 밖 옛 잉카 남부" }
+
+# 1535-01-18 (리마 건설)
+- { name: "키토", at: [-78.5125, -0.22], war: inca-conquest, theater: andes, date: "1535-01-18", expect: spain, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B", note: "1534년 산프란시스코데키토" }
+- { name: "리오밤바", at: [-78.6483, -1.6731], war: inca-conquest, theater: andes, date: "1535-01-18", expect: spain, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B" }
+- { name: "리마", at: [-77.0375, -12.06], war: inca-conquest, theater: andes, date: "1535-01-18", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B", note: "이날 세움" }
+- { name: "쿠스코", at: [-71.9786, -13.5169], war: inca-conquest, theater: andes, date: "1535-01-18", expect: spain, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B" }
+- { name: "코파카바나", at: [-69.0833, -16.1667], war: inca-conquest, theater: andes, date: "1535-01-18", expect: inca, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B" }
+
+# 1536-05-06 (쿠스코 포위 시작)
+- { name: "삭사이와만", at: [-71.9822, -13.5078], war: inca-conquest, theater: andes, date: "1536-05-06", expect: inca, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B", note: "5월 5일 잉카가 차지" }
+- { name: "오얀타이탐보", at: [-72.2633, -13.2581], war: inca-conquest, theater: andes, date: "1536-05-06", expect: inca, url: "https://en.wikipedia.org/wiki/Battle_of_Ollantaytambo", from: "war-conq 구현 B" }
+- { name: "칼카", at: [-71.956, -13.323], war: inca-conquest, theater: andes, date: "1536-05-06", expect: inca, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B", note: "망코의 본영" }
+- { name: "리마", at: [-77.0375, -12.06], war: inca-conquest, theater: andes, date: "1536-05-06", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B" }
+- { name: "하우하", at: [-75.5, -11.775], war: inca-conquest, theater: andes, date: "1536-05-06", expect: spain, url: "https://en.wikipedia.org/wiki/Quizquiz", from: "war-conq 구현 B" }
+- { name: "키토", at: [-78.5125, -0.22], war: inca-conquest, theater: andes, date: "1536-05-06", expect: spain, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B" }
+- { name: "코파카바나", at: [-69.0833, -16.1667], war: inca-conquest, theater: andes, date: "1536-05-06", expect: inca, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B" }
+
+# 1537-04-18 (알마그로의 쿠스코 차지)
+- { name: "쿠스코", at: [-71.9786, -13.5169], war: inca-conquest, theater: andes, date: "1537-04-18", expect: spain, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B", note: "이날 알마그로가 차지" }
+- { name: "오얀타이탐보", at: [-72.2633, -13.2581], war: inca-conquest, theater: andes, date: "1537-04-18", expect: inca, url: "https://en.wikipedia.org/wiki/Battle_of_Ollantaytambo", from: "war-conq 구현 B", note: "망코의 본영" }
+- { name: "비트코스", at: [-72.9319, -13.0983], war: inca-conquest, theater: andes, date: "1537-04-18", expect: inca, url: "https://en.wikipedia.org/wiki/Vitcos", from: "war-conq 구현 B" }
+- { name: "빌카밤바", at: [-73.203, -12.904], war: inca-conquest, theater: andes, date: "1537-04-18", expect: inca, url: "https://en.wikipedia.org/wiki/Neo-Inca_State", from: "war-conq 구현 B" }
+- { name: "칼카", at: [-71.956, -13.323], war: inca-conquest, theater: andes, date: "1537-04-18", expect: spain, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B", note: "빌카밤바 산지 밖" }
+- { name: "아방카이", at: [-72.8833, -13.6333], war: inca-conquest, theater: andes, date: "1537-04-18", expect: spain, url: "https://en.wikipedia.org/wiki/Battle_of_Abancay", from: "war-conq 구현 B" }
+- { name: "코파카바나", at: [-69.0833, -16.1667], war: inca-conquest, theater: andes, date: "1537-04-18", expect: inca, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B" }
+
+# 1572-06-24 (빌카밤바 함락)
+- { name: "빌카밤바", at: [-73.203, -12.904], war: inca-conquest, theater: andes, date: "1572-06-24", expect: spain, url: "https://en.wikipedia.org/wiki/Neo-Inca_State", from: "war-conq 구현 B", note: "이날 스페인군이 들어감" }
+- { name: "쿠스코", at: [-71.9786, -13.5169], war: inca-conquest, theater: andes, date: "1572-06-24", expect: spain, url: "https://en.wikipedia.org/wiki/Siege_of_Cusco", from: "war-conq 구현 B" }
+- { name: "리마", at: [-77.0375, -12.06], war: inca-conquest, theater: andes, date: "1572-06-24", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B" }
+- { name: "키토", at: [-78.5125, -0.22], war: inca-conquest, theater: andes, date: "1572-06-24", expect: spain, url: "https://en.wikipedia.org/wiki/Rumi%C3%B1awi_(Inca_warrior)", from: "war-conq 구현 B" }
+- { name: "코파카바나", at: [-69.0833, -16.1667], war: inca-conquest, theater: andes, date: "1572-06-24", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire", from: "war-conq 구현 B", note: "부왕령 1572 판" }

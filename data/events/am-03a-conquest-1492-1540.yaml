@@ -114,6 +114,7 @@
     - { from: spain, to: aztec, note: "1521년 8월 13일 테노치티틀란을 함락시켜 아즈텍 삼각 동맹을 무너뜨림" }
   tags: [war, politics]
   sources: ["Hugh Thomas, Conquest: Montezuma, Cortés, and the Fall of Old Mexico (Simon & Schuster, 1993)", "Matthew Restall, Seven Myths of the Spanish Conquest (Oxford University Press, 2003)", "Inga Clendinnen, Aztecs: An Interpretation (Cambridge University Press, 1991)"]
+  front: { war: aztec-conquest, theater: mexico, date: 1521-08-13 }
   places: [{ name: 테노치티틀란 함락, at: [-99.13, 19.43], year: 1521 }]
 
 - id: magellan-strait-1519
@@ -199,6 +200,7 @@
     - { from: spain, to: inca, note: "1532년 카하마르카에서 아타우알파를 사로잡고 1533년 쿠스코에 입성해 잉카 제국을 무너뜨림" }
   tags: [war, politics]
   sources: ["John Hemming, The Conquest of the Incas (Harcourt Brace Jovanovich, 1970)", "Matthew Restall, Seven Myths of the Spanish Conquest (Oxford University Press, 2003)", "The Cambridge History of Latin America, vol. 1 (Cambridge University Press, 1984)"]
+  front: { war: inca-conquest, theater: andes, date: 1532-11-16 }
   places: [{ name: 카하마르카 전투, at: [-78.51, -7.16], year: 1532 }]
 
 - id: brazil-captaincies-1534
@@ -244,6 +246,7 @@
   subjects: [neo-inca-state, peru-viceroyalty]
   tags: [war, politics]
   sources: ["John Hemming, The Conquest of the Incas (Harcourt Brace Jovanovich, 1970)", "Kim MacQuarrie, The Last Days of the Incas (Simon & Schuster, 2007)", "The Cambridge History of Latin America, vol. 1 (Cambridge University Press, 1984)"]
+  front: { war: inca-conquest, theater: andes, date: 1536-05-06 }
 
 - id: muisca-conquest-1537
   year: 1537

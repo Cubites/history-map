@@ -1,0 +1,51 @@
+# 전쟁 보기 지점 정답표: aztec-conquest (mexico 전역). war-conq 구현 A에서 근거 URL과 함께 만듦(좌표는 위키백과 API·위키데이터, scripts/wars/aztec-conquest/places.mjs와 같은 값).
+# 기대: 진영 id(spain·aztec) 또는 none(어느 진영도 칠하지 않음). 스페인 쪽 동맹 도시는 반지름 10~15km 원이라 원 가운데(도시 좌표)로 잰다.
+# 포위 때 스페인 진지(틀라코판·코요아칸·이스타팔라파)는 땅이 아니라 거점(holds)이라 넣지 않았다. 근거 주소는 그 장면의 날짜를 확인한 문서.
+
+# 1519-08-16 (내륙으로 출발)
+- { name: "셈포알라", at: [-96.4041, 19.4471], war: aztec-conquest, theater: mexico, date: "1519-08-16", expect: spain, url: "https://en.wikipedia.org/wiki/Cempoala", from: "war-conq 구현 A", note: "1519년 6월 동맹" }
+- { name: "키아우이스틀란", at: [-96.4149, 19.6697], war: aztec-conquest, theater: mexico, date: "1519-08-16", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire", from: "war-conq 구현 A", note: "6월 초 비야리카를 옮긴 곳" }
+- { name: "틀락스칼라", at: [-98.24, 19.3125], war: aztec-conquest, theater: mexico, date: "1519-08-16", expect: none, url: "https://en.wikipedia.org/wiki/Tlaxcala_(Nahua_state)", from: "war-conq 구현 A", note: "아직 어느 편도 아님(8월 31일부터 싸움)" }
+- { name: "테노치티틀란", at: [-99.1333, 19.4333], war: aztec-conquest, theater: mexico, date: "1519-08-16", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+- { name: "촐룰라", at: [-98.3064, 19.0633], war: aztec-conquest, theater: mexico, date: "1519-08-16", expect: aztec, url: "https://en.wikipedia.org/wiki/Cholula_massacre", from: "war-conq 구현 A", note: "1517년부터 아즈텍 조공국" }
+- { name: "텍스코코", at: [-98.8967, 19.5294], war: aztec-conquest, theater: mexico, date: "1519-08-16", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+
+# 1519-11-08 (테노치티틀란 입성)
+- { name: "틀락스칼라", at: [-98.24, 19.3125], war: aztec-conquest, theater: mexico, date: "1519-11-08", expect: spain, url: "https://en.wikipedia.org/wiki/Tlaxcala_(Nahua_state)", from: "war-conq 구현 A", note: "9월 중순 화친, 9월 23일 입성" }
+- { name: "촐룰라", at: [-98.3064, 19.0633], war: aztec-conquest, theater: mexico, date: "1519-11-08", expect: spain, url: "https://en.wikipedia.org/wiki/Cholula_massacre", from: "war-conq 구현 A", note: "10월 18일 학살 뒤 지도층 교체" }
+- { name: "셈포알라", at: [-96.4041, 19.4471], war: aztec-conquest, theater: mexico, date: "1519-11-08", expect: spain, url: "https://en.wikipedia.org/wiki/Cempoala", from: "war-conq 구현 A" }
+- { name: "테노치티틀란", at: [-99.1333, 19.4333], war: aztec-conquest, theater: mexico, date: "1519-11-08", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "손님으로 들어감" }
+- { name: "텍스코코", at: [-98.8967, 19.5294], war: aztec-conquest, theater: mexico, date: "1519-11-08", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+- { name: "테페아카", at: [-97.9042, 18.9656], war: aztec-conquest, theater: mexico, date: "1519-11-08", expect: aztec, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire", from: "war-conq 구현 A", note: "1520년 8월 원정 전" }
+
+# 1520-07-07 (오툼바 전투)
+- { name: "틀락스칼라", at: [-98.24, 19.3125], war: aztec-conquest, theater: mexico, date: "1520-07-07", expect: spain, url: "https://en.wikipedia.org/wiki/Tlaxcala_(Nahua_state)", from: "war-conq 구현 A", note: "7월 11~12일 물러나 든 곳" }
+- { name: "셈포알라", at: [-96.4041, 19.4471], war: aztec-conquest, theater: mexico, date: "1520-07-07", expect: spain, url: "https://en.wikipedia.org/wiki/Cempoala", from: "war-conq 구현 A", note: "5월 27일 나르바에스를 깬 곳" }
+- { name: "오툼바", at: [-98.7547, 19.6969], war: aztec-conquest, theater: mexico, date: "1520-07-07", expect: aztec, url: "https://en.wikipedia.org/wiki/Battle_of_Otumba", from: "war-conq 구현 A", note: "싸움터, 행렬이 뚫고 지나감" }
+- { name: "테노치티틀란", at: [-99.1333, 19.4333], war: aztec-conquest, theater: mexico, date: "1520-07-07", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "6월 30일 밤 스페인군이 빠져나감" }
+- { name: "텍스코코", at: [-98.8967, 19.5294], war: aztec-conquest, theater: mexico, date: "1520-07-07", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+
+# 1520-12-31 (텍스코코 입성)
+- { name: "텍스코코", at: [-98.8967, 19.5294], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "12월 말 화친, 익스틀릴소치틀 2세" }
+- { name: "테페아카", at: [-97.9042, 18.9656], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: spain, url: "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Aztec_Empire", from: "war-conq 구현 A", note: "8월 1일 원정 뒤" }
+- { name: "우아케출라", at: [-98.5447, 18.7711], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: spain, url: "https://es.wikipedia.org/wiki/Huaquechula", from: "war-conq 반영 R1", note: "1520년 9월 스페인 쪽에 복속" }
+- { name: "틀락스칼라", at: [-98.24, 19.3125], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: spain, url: "https://en.wikipedia.org/wiki/Tlaxcala_(Nahua_state)", from: "war-conq 구현 A" }
+- { name: "테노치티틀란", at: [-99.1333, 19.4333], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+- { name: "찰코", at: [-98.8975, 19.2647], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "1521년 1~2월 스페인 쪽으로" }
+- { name: "틀라코판", at: [-99.1857, 19.4559], war: aztec-conquest, theater: mexico, date: "1520-12-31", expect: aztec, url: "https://en.wikipedia.org/wiki/La_Noche_Triste", from: "war-conq 구현 A" }
+
+# 1521-05-26 (테노치티틀란 포위 시작)
+- { name: "찰코", at: [-98.8975, 19.2647], war: aztec-conquest, theater: mexico, date: "1521-05-26", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "1521년 1~2월 넘어옴" }
+- { name: "쿠아우나우악", at: [-99.2342, 18.9186], war: aztec-conquest, theater: mexico, date: "1521-05-26", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "4월 초 공격 뒤" }
+- { name: "텍스코코", at: [-98.8967, 19.5294], war: aztec-conquest, theater: mexico, date: "1521-05-26", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+- { name: "테노치티틀란", at: [-99.1333, 19.4333], war: aztec-conquest, theater: mexico, date: "1521-05-26", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+- { name: "아스카포찰코", at: [-99.1833, 19.4722], war: aztec-conquest, theater: mexico, date: "1521-05-26", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "4월 코르테스가 지날 때 비어 있었음" }
+- { name: "소치밀코", at: [-99.0982, 19.2476], war: aztec-conquest, theater: mexico, date: "1521-05-26", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "4월 중순 싸움, 테노치티틀란 편" }
+
+# 1521-08-13 (테노치티틀란 함락)
+- { name: "테노치티틀란", at: [-99.1333, 19.4333], war: aztec-conquest, theater: mexico, date: "1521-08-13", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "이날 항복" }
+- { name: "틀라텔롤코", at: [-99.1375, 19.4511], war: aztec-conquest, theater: mexico, date: "1521-08-13", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "마지막 저항, 쿠아우테목 붙잡힘" }
+- { name: "소치밀코", at: [-99.0982, 19.2476], war: aztec-conquest, theater: mexico, date: "1521-08-13", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "멕시코 분지" }
+- { name: "쿠아우나우악", at: [-99.2342, 18.9186], war: aztec-conquest, theater: mexico, date: "1521-08-13", expect: spain, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A" }
+- { name: "톨루카", at: [-99.6569, 19.2925], war: aztec-conquest, theater: mexico, date: "1521-08-13", expect: aztec, url: "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan", from: "war-conq 구현 A", note: "분지 밖 서쪽(마틀랄친코), 아직 복속 전" }
+- { name: "툴라", at: [-99.35, 20.05], war: aztec-conquest, theater: mexico, date: "1521-08-13", expect: aztec, url: "https://en.wikipedia.org/wiki/Tula_de_Allende", from: "war-conq 구현 A", note: "분지 밖 북쪽, 아직 복속 전" }
