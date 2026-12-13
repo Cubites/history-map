@@ -1,0 +1,105 @@
+# 전쟁 보기 지점 정답표: taiping-rebellion (yangtze 전역). war-taiping 구현에서 근거 URL과 함께 만듦(좌표는 위키백과 API·위키데이터, scripts/wars/taiping-rebellion/places.mjs와 같은 값).
+# 기대: 진영 id(qing·taiping). 청은 그해 청 영토 전체, 태평천국은 그 날짜에 태평군이 쥔 성 둘레라 청 땅 안의 섬처럼 보인다.
+# 근거 주소는 그 장면의 점령·함락·탈환 날짜를 확인한 문서. S1~S5는 구현 A 차례, S6~S10은 구현 B 차례가 더함.
+
+# yangtze 1851-09-25 (영안 점령)
+- { name: "영안(멍산)", at: [110.5, 24.7833], war: taiping-rebellion, theater: yangtze, date: "1851-09-25", expect: taiping, url: "https://zh.wikipedia.org/wiki/太平天国", from: "war-taiping 구현 A", note: "1851-09-25 점령, 1852-04-05 포위 돌파" }
+- { name: "금전", at: [110.1161, 23.5876], war: taiping-rebellion, theater: yangtze, date: "1851-09-25", expect: qing, url: "https://en.wikipedia.org/wiki/Jintian_Uprising", from: "war-taiping 구현 A", note: "봉기한 곳이나 태평군은 떠난 뒤" }
+- { name: "계림", at: [110.296, 25.275], war: taiping-rebellion, theater: yangtze, date: "1851-09-25", expect: qing, url: "https://zh.wikipedia.org/wiki/太平天国", from: "war-taiping 구현 A", note: "1852년 태평군이 쳤으나 얻지 못함" }
+- { name: "구이핑", at: [110.0833, 23.4], war: taiping-rebellion, theater: yangtze, date: "1851-09-25", expect: qing, url: "https://en.wikipedia.org/wiki/Jintian_Uprising", from: "war-taiping 구현 A" }
+
+# yangtze 1853-03-19 (난징 점령)
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1853-03-19", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Nanjing_(1853)", from: "war-taiping 구현 A" }
+- { name: "우창", at: [114.3404, 30.5619], war: taiping-rebellion, theater: yangtze, date: "1853-03-19", expect: qing, url: "https://zh.wikipedia.org/wiki/太平天国", from: "war-taiping 구현 A", note: "1853-01-12 태평군 점령, 2월 하순 향영이 되찾음" }
+- { name: "안칭", at: [117.1153, 30.5318], war: taiping-rebellion, theater: yangtze, date: "1853-03-19", expect: qing, url: "https://en.wikipedia.org/wiki/Western_Expedition", from: "war-taiping 구현 A", note: "2월에 지나감, 6월 10일 서정군이 다시 차지" }
+- { name: "전장", at: [119.424, 32.188], war: taiping-rebellion, theater: yangtze, date: "1853-03-19", expect: qing, url: "https://en.wikipedia.org/wiki/Zhenjiang", from: "war-taiping 구현 A", note: "3월 31일 점령 — 장면 뒤" }
+- { name: "양저우", at: [119.4128, 32.3944], war: taiping-rebellion, theater: yangtze, date: "1853-03-19", expect: qing, url: "https://zh.wikipedia.org/wiki/太平天国", from: "war-taiping 구현 A", note: "4월 점령 — 장면 뒤" }
+
+# yangtze 1853-10-30 (북벌군 톈진 앞)
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: taiping, url: "https://en.wikipedia.org/wiki/Taiping_Rebellion", from: "war-taiping 구현 A" }
+- { name: "전장", at: [119.424, 32.188], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: taiping, url: "https://en.wikipedia.org/wiki/Zhenjiang", from: "war-taiping 구현 A" }
+- { name: "양저우", at: [119.4128, 32.3944], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/太平天国", from: "war-taiping 구현 A", note: "강북대영에 에워싸임, 1853-12-26 철수" }
+- { name: "안칭", at: [117.1153, 30.5318], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: taiping, url: "https://en.wikipedia.org/wiki/Western_Expedition", from: "war-taiping 구현 A", note: "1853-06-10 서정군" }
+- { name: "주장", at: [115.954, 29.661], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/太平天國西征", from: "war-taiping 구현 A", note: "9월 난창 포위를 풀고 서쪽으로 가며 차지" }
+- { name: "난창", at: [115.858, 28.683], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: qing, url: "https://zh.wikipedia.org/wiki/太平天國西征", from: "war-taiping 구현 A", note: "6~9월 포위를 버팀" }
+- { name: "여주(허페이)", at: [117.2273, 31.8206], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: qing, url: "https://en.wikipedia.org/wiki/Western_Expedition", from: "war-taiping 구현 A", note: "1854-01-14 함락 — 장면 뒤" }
+- { name: "우창", at: [114.3404, 30.5619], war: taiping-rebellion, theater: yangtze, date: "1853-10-30", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Wuchang", from: "war-taiping 구현 A" }
+
+# yangtze 1856-09-02 (천경 사변)
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: taiping, url: "https://zh.wikipedia.org/wiki/天京之變", from: "war-taiping 구현 A" }
+- { name: "전장", at: [119.424, 32.188], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Zhenjiang", from: "war-taiping 구현 A", note: "1857년 말 청이 되찾음" }
+- { name: "우창", at: [114.3404, 30.5619], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Wuchang", from: "war-taiping 구현 A", note: "1855-04-03 세 번째 점령, 1856-12-19 상군이 되찾음" }
+- { name: "주장", at: [115.954, 29.661], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: taiping, url: "https://zh.wikipedia.org/wiki/林啟榮", from: "war-taiping 구현 A" }
+- { name: "안칭", at: [117.1153, 30.5318], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Anqing", from: "war-taiping 구현 A" }
+- { name: "지안", at: [114.9668, 27.0912], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: taiping, url: "https://zh.wikipedia.org/wiki/太平天國西征", from: "war-taiping 구현 A", note: "석달개가 차지한 장시 여덟 부 가운데 하나" }
+- { name: "난창", at: [115.858, 28.683], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: qing, url: "https://zh.wikipedia.org/wiki/石达开", from: "war-taiping 구현 A", note: "증국번이 에워싸인 성도" }
+- { name: "여주(허페이)", at: [117.2273, 31.8206], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: qing, url: "https://zh.wikipedia.org/wiki/和春", from: "war-taiping 구현 A", note: "1855년 화춘이 되찾음" }
+- { name: "창사", at: [112.939, 28.228], war: taiping-rebellion, theater: yangtze, date: "1856-09-02", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Changsha_(1852)", from: "war-taiping 구현 A" }
+
+# yangtze 1858-11-15 (삼하 전투)
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: taiping, url: "https://en.wikipedia.org/wiki/Taiping_Rebellion", from: "war-taiping 구현 A" }
+- { name: "안칭", at: [117.1153, 30.5318], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Sanhe", from: "war-taiping 구현 A", note: "청군에 에워싸임(11-27 풀림)" }
+- { name: "여주(허페이)", at: [117.2273, 31.8206], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Sanhe", from: "war-taiping 구현 A", note: "1858-08 태평군이 다시 차지" }
+- { name: "삼하", at: [117.2387, 31.5183], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Sanhe", from: "war-taiping 구현 A" }
+- { name: "푸커우", at: [118.6278, 32.0667], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: taiping, url: "https://zh.wikipedia.org/wiki/三河之战", from: "war-taiping 구현 A", note: "1858-09 강북대영을 깨고 차지" }
+- { name: "퉁청", at: [116.9367, 31.0358], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Sanhe", from: "war-taiping 구현 A", note: "10-13 이속빈이 되찾음, 11-24 태평군이 다시" }
+- { name: "수청", at: [116.949, 31.462], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Sanhe", from: "war-taiping 구현 A", note: "10-24 이속빈이 되찾음" }
+- { name: "주장", at: [115.954, 29.661], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: qing, url: "https://zh.wikipedia.org/wiki/林啟榮", from: "war-taiping 구현 A", note: "1858-05-19 상군" }
+- { name: "전장", at: [119.424, 32.188], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: qing, url: "https://en.wikipedia.org/wiki/Zhenjiang", from: "war-taiping 구현 A" }
+- { name: "우창", at: [114.3404, 30.5619], war: taiping-rebellion, theater: yangtze, date: "1858-11-15", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Wuchang", from: "war-taiping 구현 A", note: "1856-12-19 상군이 되찾음" }
+
+# yangtze 1860-06-02 (쑤저우 점령)
+- { name: "쑤저우", at: [120.6194, 31.3], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Eastern_Expedition", from: "war-taiping 구현 B", note: "1860-06-02 점령" }
+- { name: "창저우", at: [119.974, 31.811], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Eastern_Expedition", from: "war-taiping 구현 B", note: "1860-05-26 점령" }
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Jiangnan_(1860)", from: "war-taiping 구현 B", note: "5월 강남대영을 깨뜨려 포위가 풀림" }
+- { name: "안칭", at: [117.1153, 30.5318], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: taiping, url: "https://en.wikipedia.org/wiki/Battle_of_Anqing", from: "war-taiping 구현 B", note: "1853-06부터, 상군 포위는 1860년 가을" }
+- { name: "항저우", at: [120.153, 30.267], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: qing, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "3월 태평군이 성을 깼으나 곧 물러남" }
+- { name: "자싱", at: [120.756, 30.747], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: qing, url: "https://en.wikipedia.org/wiki/Eastern_Expedition", from: "war-taiping 구현 B", note: "6월 15일 점령 — 장면 뒤" }
+- { name: "상하이", at: [121.4692, 31.2325], war: taiping-rebellion, theater: yangtze, date: "1860-06-02", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shanghai_(1861–1862)", from: "war-taiping 구현 B" }
+
+# yangtze 1861-09-05 (안칭 함락)
+- { name: "안칭", at: [117.1153, 30.5318], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Anqing", from: "war-taiping 구현 B", note: "이날 증국전이 성을 깸" }
+- { name: "여주(허페이)", at: [117.2273, 31.8206], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: taiping, url: "https://zh.wikipedia.org/wiki/陈玉成", from: "war-taiping 구현 B", note: "1862-05 진옥성이 성을 버림" }
+- { name: "진화", at: [119.647, 29.079], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: taiping, url: "https://zh.wikipedia.org/wiki/李世贤", from: "war-taiping 구현 B", note: "1861년 5월 이세현이 점령" }
+- { name: "쑤저우", at: [120.6194, 31.3], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: taiping, url: "https://en.wikipedia.org/wiki/Eastern_Expedition", from: "war-taiping 구현 B" }
+- { name: "항저우", at: [120.153, 30.267], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: qing, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "1861-12-29 함락 — 장면 뒤" }
+- { name: "닝보", at: [121.6245, 29.8603], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: qing, url: "https://en.wikipedia.org/wiki/Occupation_of_Ningbo", from: "war-taiping 구현 B", note: "1861-12-09 함락 — 장면 뒤" }
+- { name: "후저우", at: [120.0875, 30.8925], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: qing, url: "https://zh.wikipedia.org/wiki/赵景贤", from: "war-taiping 구현 B", note: "1860년부터 여러 번 에워싸였으나 버팀" }
+- { name: "상하이", at: [121.4692, 31.2325], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: qing, url: "https://en.wikipedia.org/wiki/Battle_of_Shanghai_(1861–1862)", from: "war-taiping 구현 B" }
+- { name: "쉬안청(닝궈부)", at: [118.759, 30.939], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: taiping, url: "https://zh.wikipedia.org/wiki/杨辅清", from: "war-taiping 반영 R2", note: "1860년 양보청이 닝궈를 차지" }
+- { name: "광더", at: [119.421, 30.878], war: taiping-rebellion, theater: yangtze, date: "1861-09-05", expect: taiping, url: "https://zh.wikipedia.org/wiki/天京之役", from: "war-taiping 반영 R2", note: "1862년 7월에도 닝궈부·광더 일대에서 싸움" }
+
+# yangtze 1862-05-30 (증국전 우화대)
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/天京之役", from: "war-taiping 구현 B", note: "남쪽 우화대에 상군이 진을 침" }
+- { name: "항저우", at: [120.153, 30.267], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "1861-12-29 점령" }
+- { name: "사오싱", at: [120.5833, 30.0511], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "1861년 가을 점령" }
+- { name: "쑤저우", at: [120.6194, 31.3], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://en.wikipedia.org/wiki/Tan_Shaoguang", from: "war-taiping 구현 B" }
+- { name: "닝보", at: [121.6245, 29.8603], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: qing, url: "https://en.wikipedia.org/wiki/Occupation_of_Ningbo", from: "war-taiping 구현 B", note: "5월 10일 청·영국·프랑스가 되찾음" }
+- { name: "상하이", at: [121.4692, 31.2325], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: qing, url: "https://en.wikipedia.org/wiki/Ever_Victorious_Army", from: "war-taiping 구현 B", note: "둘레 30마일은 청" }
+- { name: "여주(허페이)", at: [117.2273, 31.8206], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: qing, url: "https://zh.wikipedia.org/wiki/陈玉成", from: "war-taiping 구현 B", note: "5월 진옥성이 성을 버림" }
+- { name: "취저우", at: [118.8593, 28.9702], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: qing, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "이세현에게 에워싸였으나 버팀" }
+- { name: "후저우", at: [120.0875, 30.8925], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/赵景贤", from: "war-taiping 구현 B", note: "1862년 정월 함락(문서 기준)" }
+- { name: "이우", at: [120.0753, 29.3069], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/李世贤", from: "war-taiping 반영 R1", note: "이세현의 진화 근거지 둘레" }
+- { name: "위야오", at: [121.15, 30.05], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/黄呈忠", from: "war-taiping 반영 R1", note: "1861년 황정충이 깸, 닝보를 내준 범여증이 물러난 곳" }
+- { name: "린하이(타이저우부)", at: [121.1167, 28.85], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 반영 R1", note: "청이 쥔 성은 취저우·원저우·딩하이뿐(탈환 날짜 찾지 못함)" }
+- { name: "리수이(추저우부)", at: [119.923, 28.468], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 반영 R1", note: "청이 쥔 성은 취저우·원저우·딩하이뿐(탈환 날짜 찾지 못함)" }
+- { name: "원저우", at: [120.6993, 27.9938], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: qing, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 반영 R1", note: "태평군이 깨뜨리지 못한 성" }
+- { name: "쉬안청(닝궈부)", at: [118.759, 30.939], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: taiping, url: "https://zh.wikipedia.org/wiki/天京之役", from: "war-taiping 반영 R2", note: "7월에 이 일대에서 싸움, 청이 되찾은 날짜 찾지 못함" }
+- { name: "당투", at: [118.498, 31.5712], war: taiping-rebellion, theater: yangtze, date: "1862-05-30", expect: qing, url: "https://zh.wikipedia.org/wiki/天京之役", from: "war-taiping 반영 R2", note: "증국전이 강을 따라 내려오며 차지, 9월 뒤 태평군이 금주관을 다시 침" }
+
+# yangtze 1863-12-04 (쑤저우 함락)
+- { name: "쑤저우", at: [120.6194, 31.3], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: qing, url: "https://zh.wikipedia.org/wiki/譚紹光", from: "war-taiping 구현 B", note: "이날 수비 장수들이 성문을 엶" }
+- { name: "창저우", at: [119.974, 31.811], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: taiping, url: "https://zh.wikipedia.org/wiki/陳坤書", from: "war-taiping 구현 B", note: "1864-05-11 함락 — 장면 뒤" }
+- { name: "우시", at: [120.0572, 31.5492], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: taiping, url: "https://zh.wikipedia.org/wiki/太平天国", from: "war-taiping 구현 B", note: "12월 12일 함락 — 장면 뒤" }
+- { name: "항저우", at: [120.153, 30.267], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: taiping, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "1864-03-31 함락 — 장면 뒤" }
+- { name: "후저우", at: [120.0875, 30.8925], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: taiping, url: "https://zh.wikipedia.org/wiki/洪仁玕", from: "war-taiping 구현 B" }
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: taiping, url: "https://en.wikipedia.org/wiki/Third_Battle_of_Nanjing", from: "war-taiping 구현 B", note: "성 둘레 50마일은 청" }
+- { name: "쿤산", at: [120.985, 31.322], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: qing, url: "https://en.wikipedia.org/wiki/Charles_George_Gordon", from: "war-taiping 구현 B", note: "1863-05-31 상승군이 되찾음" }
+- { name: "진화", at: [119.647, 29.079], war: taiping-rebellion, theater: yangtze, date: "1863-12-04", expect: qing, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "1863년 초 좌종당이 되찾음" }
+
+# yangtze 1864-07-19 (천경 함락)
+- { name: "난징", at: [118.7789, 32.0608], war: taiping-rebellion, theater: yangtze, date: "1864-07-19", expect: qing, url: "https://en.wikipedia.org/wiki/Third_Battle_of_Nanjing", from: "war-taiping 구현 B", note: "이날 상군이 성을 차지" }
+- { name: "후저우", at: [120.0875, 30.8925], war: taiping-rebellion, theater: yangtze, date: "1864-07-19", expect: taiping, url: "https://zh.wikipedia.org/wiki/洪仁玕", from: "war-taiping 구현 B", note: "홍인간이 머묾, 8월에 떠남" }
+- { name: "항저우", at: [120.153, 30.267], war: taiping-rebellion, theater: yangtze, date: "1864-07-19", expect: qing, url: "https://zh.wikipedia.org/wiki/杭州战役_(太平天国)", from: "war-taiping 구현 B", note: "1864-03-31 좌종당 군이 되찾음" }
+- { name: "창저우", at: [119.974, 31.811], war: taiping-rebellion, theater: yangtze, date: "1864-07-19", expect: qing, url: "https://zh.wikipedia.org/wiki/陳坤書", from: "war-taiping 구현 B", note: "1864-05-11 회군이 되찾음" }
+- { name: "쑤저우", at: [120.6194, 31.3], war: taiping-rebellion, theater: yangtze, date: "1864-07-19", expect: qing, url: "https://zh.wikipedia.org/wiki/譚紹光", from: "war-taiping 구현 B" }

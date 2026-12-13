@@ -269,6 +269,26 @@
     refs: ["『명사』 제왕전", "『청사고』 세조본기"]
     foundingNote: 복왕 주유숭이 난징에서 감국에 오른 1644년을 시작으로 봄
 
+- id: taiping
+  level: region
+  names: { ko: 태평천국, hanja: 太平天國, en: Taiping Heavenly Kingdom }
+  from: 1851
+  to: 1864
+  color: "#4b3a6e"
+  summary: 배상제회를 이끈 홍수전이 광시 금전에서 봉기해 세운 나라. 1853년 난징을 천경이라 이름 붙여 도읍으로 삼고, 열한 해 동안 창장강 중·하류의 성과 고을을 두고 청과 싸움
+  mapNote: 지도에는 땅을 그리지 않음. 태평천국과 청의 전선은 전쟁 보기에서만 나눔
+  endNote: 1864년 7월 19일 상군이 천경을 함락하며 무너짐. 홍수전은 그보다 앞선 6월에 죽었고, 흩어진 군 일부는 1866년 무렵까지 남쪽 여러 성에서 싸움
+  features:
+    - 1851년 1월 금전에서 봉기했고, 그해 말 영안에서 양수청·소조귀·풍운산·위창휘·석달개를 왕으로 봉함
+    - 1853년 3월 난징을 차지한 뒤 땅을 고르게 나눈다는 『천조전무제도』를 냄
+    - 1856년 천경 사변으로 양수청과 위창휘가 죽고, 이듬해 석달개가 군을 이끌고 떠나며 지도부가 갈라짐
+  startEvents: [taiping-rising-1843]
+  endEvents: [taiping-fall-1860]
+  basis:
+    type: primary_source
+    refs: ["『청사고』 홍수전전", "『천조전무제도』"]
+    foundingNote: 홍수전이 금전에서 봉기해 나라 이름을 태평천국이라 한 1851년을 시작으로 봄
+
 - id: qing
   level: polity
   names: { ko: 청, hanja: 淸, en: Qing }
