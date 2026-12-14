@@ -2,7 +2,7 @@
  * 흐름 보기의 '닿은 나라 칠하기' (2026-12-13, 사본 시험 — 운영자가 시안 B안을 고름, 시안: history-map-handoff/border-stages/flow-bd/mock-spread/).
  * 전쟁에 paintReached가 있으면(예: 흑사병 확산) 지도 바탕의 나라를 모두 회색으로 칠하고, 이 장면까지 첫째 진영(병)이 닿은 나라만 그 진영 색으로 칠한다.
  * '닿은 곳'은 자료에 이미 있는 것만 쓴다: 첫째 진영 경로의 점 가운데 날짜가 장면 이하인 것 + 지금까지 장면의 첫째 진영 거점(holds).
- * 점이 든 나라를 찾는 일은 장면이 바뀔 때 한 번만 하고(mid 단계 도형), 결과는 장면마다 기억해 둔다.
+ * 점이 든 나라를 찾는 일은 보기에 들어올 때 모든 장면을 한 번에 하고(mid 단계 도형), 결과는 기억해 둔다.
  * 해안 도시는 낮은 해상도 해안선 밖에 찍힐 수 있어, 점 자체가 어느 나라에도 들지 않으면 둘레 0.15°의 여덟 점으로 다시 찾는다
  */
 import { useEffect, useState } from 'react';
@@ -26,46 +26,62 @@ export function reachedPoints(war: WarIndexEntry, theater: TheaterOut, snapshot:
   return points;
 }
 
-const memo = new Map<string, Set<string>>();
+/** 전역마다 장면 날짜 → 닿은 나라. 한 번 계산하면 페이지를 떠날 때까지 둔다 */
+const memo = new Map<string, Map<string, Set<string>>>();
+/** 계산이 끝나기 전에 돌려주는 빈 목록: 원래 나라 색이 잠깐 보이지 않도록 모두 회색으로 그리게 한다 */
+const NONE: ReadonlySet<string> = new Set();
 
-/** 이 장면까지 닿은 나라(entity id). 칠하기를 쓰지 않는 보기나 계산 중에는 null */
-export function useReachedEntities(data: StaticData, war: WarIndexEntry | undefined, theater: TheaterOut | undefined, snapshot: FrontSnapshotOut | undefined): Set<string> | null {
-  const key = war?.paintReached && theater && snapshot ? `${war.id}|${theater.id}|${snapshot.date}` : null;
-  const [result, setResult] = useState<{ key: string; ids: Set<string> } | null>(null);
+/** 한 장면까지 닿은 나라 */
+async function computeScene(data: StaticData, war: WarIndexEntry, theater: TheaterOut, snapshot: FrontSnapshotOut): Promise<Set<string>> {
+  const points = reachedPoints(war, theater, snapshot);
+  const active = activeTerritories(data.territories, snapshot.year);
+  const inBox = ([x, y]: LonLat, [w, s, e, n]: number[], m: number) => w - m <= x && x <= e + m && s - m <= y && y <= n + m;
+  const shapes = await Promise.all(
+    active
+      .filter((t) => points.some((p) => inBox(p, t.bbox, NUDGE)))
+      .map(async (t) => ({ entityId: t.entityId, feature: (await loadEntityGeometry('mid', t.entityId)).get(t.key) })),
+  );
+  const ids = new Set<string>();
+  for (const p of points) {
+    let found = shapes.filter((s) => s.feature && geoContains(s.feature, p));
+    if (!found.length) {
+      const ring = Array.from({ length: 8 }, (_, i) => [p[0] + NUDGE * Math.cos((i * Math.PI) / 4), p[1] + NUDGE * Math.sin((i * Math.PI) / 4)] as LonLat);
+      found = shapes.filter((s) => s.feature && ring.some((q) => geoContains(s.feature!, q)));
+    }
+    for (const s of found) ids.add(s.entityId);
+  }
+  return ids;
+}
+
+/**
+ * 이 장면까지 닿은 나라(entity id). 칠하기를 쓰지 않는 보기면 null.
+ * 보기에 들어올 때 그 전역의 모든 장면을 한꺼번에 계산해 두어, 번호를 옮길 때 다시 계산하느라 원래 나라 색이 잠깐 보이지 않게 한다(2026-12-14 운영자 지적).
+ * 처음 계산이 끝나기 전에는 빈 목록을 돌려줘 모두 회색으로 그린다
+ */
+export function useReachedEntities(data: StaticData, war: WarIndexEntry | undefined, theater: TheaterOut | undefined, snapshot: FrontSnapshotOut | undefined): ReadonlySet<string> | null {
+  const key = war?.paintReached && theater ? `${war.id}|${theater.id}` : null;
+  const [ready, setReady] = useState<{ key: string; byDate: Map<string, Set<string>> } | null>(null);
   useEffect(() => {
-    if (!key || !war || !theater || !snapshot) return;
+    if (!key || !war || !theater) return;
     const hit = memo.get(key);
     if (hit) {
-      setResult({ key, ids: hit });
+      setReady({ key, byDate: hit });
       return;
     }
     let cancelled = false;
-    const points = reachedPoints(war, theater, snapshot);
-    const active = activeTerritories(data.territories, snapshot.year);
-    const inBox = ([x, y]: LonLat, [w, s, e, n]: number[], m: number) => w - m <= x && x <= e + m && s - m <= y && y <= n + m;
     (async () => {
-      const shapes = await Promise.all(
-        active
-          .filter((t) => points.some((p) => inBox(p, t.bbox, NUDGE)))
-          .map(async (t) => ({ entityId: t.entityId, feature: (await loadEntityGeometry('mid', t.entityId)).get(t.key) })),
-      );
-      const ids = new Set<string>();
-      for (const p of points) {
-        let found = shapes.filter((s) => s.feature && geoContains(s.feature, p));
-        if (!found.length) {
-          const ring = Array.from({ length: 8 }, (_, i) => [p[0] + NUDGE * Math.cos((i * Math.PI) / 4), p[1] + NUDGE * Math.sin((i * Math.PI) / 4)] as LonLat);
-          found = shapes.filter((s) => s.feature && ring.some((q) => geoContains(s.feature!, q)));
-        }
-        for (const s of found) ids.add(s.entityId);
-      }
-      memo.set(key, ids);
-      if (!cancelled) setResult({ key, ids });
+      const byDate = new Map<string, Set<string>>();
+      for (const s of theater.snapshots) byDate.set(s.date, await computeScene(data, war, theater, s));
+      memo.set(key, byDate);
+      if (!cancelled) setReady({ key, byDate });
     })();
     return () => {
       cancelled = true;
     };
-  }, [key, war, theater, snapshot, data.territories]);
-  return key && result?.key === key ? result.ids : null;
+  }, [key, war, theater, data]);
+  if (!key || !snapshot) return null;
+  const byDate = ready?.key === key ? ready.byDate : memo.get(key);
+  return byDate?.get(snapshot.date) ?? NONE;
 }
 
 const rgb = (hex: string): [number, number, number] | null => {
