@@ -37,8 +37,12 @@ export function WarMarkerLayer({ items, projection, onOpen }: { items: WarTheate
             }}
           >
             <circle className="war-marker-disc" r={13} />
-            {/* 교차한 두 칼. 흐름 보기(2026-12-12)는 굽은 화살표 */}
-            <path className="war-marker-icon" d={flow ? 'M-7,6 Q-6,-5 6,-4 M1,-8 L6,-4 L2,1' : 'M-6,-6 L6,6 M6,-6 L-6,6 M-7,2 L-2,7 M7,2 L2,7'} />
+            {/* 교차한 두 칼. 흐름 보기는 위→가운데→아래로 꺾여 내려와 오른쪽을 가리키는 세 줄 지그재그 화살표(2026-12-14 운영자 그림을 다듬은 시안 'A-가는 선',
+                history-map-handoff/border-stages/flow-icon/). 선 굵기는 CSS .war-marker-icon.flow(1.6px) */}
+            <path
+              className={flow ? 'war-marker-icon flow' : 'war-marker-icon'}
+              d={flow ? 'M-8,-5 H5 A2.5,2.5 0 0 1 5,0 H-5 A2.5,2.5 0 0 0 -5,5 H7.5 M4.6,2.1 L7.5,5 L4.6,7.9' : 'M-6,-6 L6,6 M6,-6 L-6,6 M-7,2 L-2,7 M7,2 L2,7'}
+            />
             {/* 이름은 아이콘의 세로 가운데에(2026-11-27: 글자 높이의 가운데가 원의 중심에 오게 밑줄을 0.35em 내림). 둘째 줄은 그 아래 */}
             <text className="war-marker-label" x={17} y={0} dy="0.35em">
               {name}

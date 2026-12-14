@@ -859,6 +859,8 @@ button {
 .war-marker-disc { fill: var(--surface); stroke: var(--front-line); stroke-width: 1.5; }
 .war-marker:hover .war-marker-disc, .war-marker:focus-visible .war-marker-disc { fill: var(--front-line); }
 .war-marker-icon { fill: none; stroke: var(--front-line); stroke-width: 2; stroke-linecap: round; }
+/* 흐름 보기의 세 줄 지그재그(2026-12-14): 줄 사이가 빽빽하지 않게 선을 가늘게, 화살촉 꺾임은 둥글게. 지도 캔버스가 이 값을 읽어 그린다(TextCanvasLayer) */
+.war-marker-icon.flow { stroke-width: 1.6; stroke-linejoin: round; }
 .war-marker:hover .war-marker-icon, .war-marker:focus-visible .war-marker-icon { stroke: var(--surface); }
 .war-marker:focus, .war-marker:focus-visible { outline: none; }
 .war-marker-label, .war-marker-sub { paint-order: stroke; stroke: var(--label-halo); stroke-width: 3.5px; }
