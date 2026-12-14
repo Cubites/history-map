@@ -1086,14 +1086,19 @@ export default function WorldMap({ data }: { data: StaticData }) {
       coverRef.current = target;
     };
   }, [size, s0, requestDraw, setMoving]);
-  // 전쟁 보기를 열면 전쟁 지역으로 확대하고, 닫으면 들어오기 전 위치로 돌아간다
+  // 전쟁 보기를 열면 전쟁 지역으로 확대하고, 닫으면 들어오기 전 위치로 돌아간다.
+  // 주소·링크·새로 고침으로 전쟁 보기부터 열었으면 들어오기 전 위치가 없다(처음 화면인 동아시아일 뿐). 그때는 닫아도 옮기지 않고
+  // 전쟁 지역에 머문다(2026-12-14 운영자 지시: 흑사병 보기를 닫으면 동아시아로 가던 것). 권역 단추는 멈춘 뒤 보는 곳에 맞춰 고른다(followRegion)
   const beforeWar = useRef<View | null>(null);
+  const firstWarCheck = useRef(true);
   useEffect(() => {
     if (!size) return;
     const target = war && theater ? `${war.id}/${theater.id}` : null;
+    const opening = firstWarCheck.current;
+    firstWarCheck.current = false;
     if (target === shownWar.current) return;
     if (target && theater) {
-      if (!shownWar.current) beforeWar.current = viewRef.current;
+      if (!shownWar.current) beforeWar.current = opening ? null : viewRef.current;
       animateTo(fitBounds(visibleSize(size, true), s0, theater.bounds));
     } else if (beforeWar.current) {
       animateTo(beforeWar.current);
