@@ -9,10 +9,13 @@
 id: black-death
 name: 흑사병 확산
 kind: flow
+# 닿은 나라 칠하기(2026-12-13, 운영자가 시안 B안을 고름): 바탕 나라를 회색으로 두고, 장면까지 병이 닿은 지점(경로 점·plague 거점)이 든 나라만 plague 색으로 칠한다(lib/reached.ts).
+#   한 도시만 닿아도 나라 전체가 칠해지는 과장이 있다(킵차크 칸국·맘루크 술탄국 등). 지점이 없는 나라는 실제로 번졌어도 칠하지 않는다
+paintReached: true
 calendar: julian
 factions:
   # 경로 선은 첫째 진영이 화면의 고정 빨강(--front-north). 진영은 '병이 닿은 곳'과 '아직 닿지 않은 곳' 둘이고, entity는 색을 정해 두었으므로 화면에 쓰이지 않는다
-  - { id: plague, name: 흑사병이 번진 길과 닿은 도시, entity: golden-horde, color: "#b23a31" }
+  - { id: plague, name: 흑사병이 번진 길과 닿은 도시·나라, entity: golden-horde, color: "#b23a31" }
   - { id: spared, name: 아직 병이 닿지 않은 도시, entity: novgorod-republic, color: "#1d4f7a" }
 sources:
   - "Ole J. Benedictow, The Black Death, 1346–1353: The Complete History (2004)"

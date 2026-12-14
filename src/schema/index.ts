@@ -293,6 +293,11 @@ export const WarSchema = z.object({
    * 틀은 전쟁 보기와 같고, 화면 글(지도 아이콘·목록·닫기 단추)만 '흐름 보기'로 바뀐다 (lib/wars.ts viewWord)
    */
   kind: z.literal('flow').optional(),
+  /**
+   * 닿은 나라 칠하기(2026-12-13, 흐름 보기만, 예: 흑사병 확산): 지도 바탕의 나라를 회색으로 두고, 장면까지 첫째 진영의 경로 점·거점이 닿은 나라만
+   * 그 진영 색으로 칠한다 (lib/reached.ts). 퍼진 범위가 나라 단위로 과장되는 점은 알고 쓴다(운영자가 시안 B안을 고름)
+   */
+  paintReached: z.literal(true).optional(),
   /** 날짜의 달력(전쟁 단위). 없으면 빌드가 권역과 첫 장면 해로 채운다 (defaultCalendar) */
   calendar: CalendarSchema.optional(),
   factions: z.array(FactionSchema).min(2),
@@ -363,6 +368,8 @@ export interface WarIndexEntry {
   name: string;
   /** 흐름 보기일 때만 있다 (WarSchema.kind) */
   kind?: 'flow';
+  /** 닿은 나라 칠하기를 쓸 때만 있다 (WarSchema.paintReached, lib/reached.ts) */
+  paintReached?: true;
   /** 날짜의 달력. YAML에 없으면 빌드가 채우므로 wars.json에서는 늘 있다 */
   calendar: Calendar;
   from: Year;

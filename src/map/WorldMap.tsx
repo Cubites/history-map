@@ -32,6 +32,7 @@ import { SHEET_LOWER_EVENT, SHEET_RESTORE_EVENT } from '../panel/useBottomSheet.
 import { apartFrom } from '../lib/apartColor.ts';
 import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
+import { greyOf, reachedTone, useReachedEntities } from '../lib/reached.ts';
 import { REGION_BUTTONS, REGION_FILTER_INFO, regionFocusBounds } from '../schema/regions.ts';
 import { useRegionChoice } from '../search/RegionFilter.tsx';
 import { LODS, type Lod, type TerritoryIndexEntry, type TheaterOut } from '../schema/index.ts';
@@ -321,6 +322,9 @@ export default function WorldMap({ data }: { data: StaticData }) {
   const snapshot = warView ? snapshotFor(warView, year, frontDate, hoveredEvent) : undefined;
   // 점령 지역 도형은 전쟁 보기를 열 때 따로 받는다 (받는 동안은 평소 영토를 그린다)
   const warShapes = useWarShapes(war?.id ?? null);
+  // 흐름 보기의 닿은 나라 칠하기(2026-12-13, lib/reached.ts): 쓰는 보기면 이 장면까지 닿은 나라, 아니면 null
+  const reached = useReachedEntities(data, war, theater, snapshot);
+  const reachedColor = reached && war ? war.factions[0].color : null;
   /**
    * 전쟁 보기에서 나라 경계·이름표를 보일 항목 (2026-10-13): 지역 항목이나 그해 점령된 땅이 아닌 나라, 그리고 전역이 시작되기 전부터
    * 있던 항목(예: 1910년부터의 일제 강점기 한국). 전쟁 중에 생긴 점령 지역 항목(임진왜란 점령지·중일 전쟁 점령지·총독부 등)은
@@ -623,19 +627,22 @@ export default function WorldMap({ data }: { data: StaticData }) {
         if (frontShapes?.replaces.has(entry.entityId)) continue;
       }
       const occupier = occupierAt(data.relations, entry.entityId, year);
+      // 닿은 나라 칠하기(흐름 보기): 닿은 나라는 진영 색, 나머지는 회색. 점령 빗금·속국 테두리·논쟁 빗금도 같은 규칙으로 바꾼다
+      const isReached = !!reached?.has(entry.entityId);
+      const tone = (c: string) => (reached && reachedColor ? (isReached ? reachedTone(c, reachedColor) : greyOf(c)) : c);
       const hatchColor = occupier && data.entities.get(occupier.object)?.color;
-      const hatch = hatchColor && paint(hatchColor);
+      const hatch = hatchColor && paint(tone(hatchColor));
       const overlord = overlordAt(data.relations, entry.entityId, year);
       const borderColor = overlord && data.entities.get(overlord.object)?.color;
       // 속국 테두리·점령 빗금도 종주국·점령국을 칠한 색과 같게 띄운다(다르면 어느 나라 색인지 읽히지 않음)
-      const border = borderColor && paint(borderColor);
+      const border = borderColor && paint(tone(borderColor));
       // 귀속 논쟁 지역: 후보 나라 색을 번갈아 빗금으로. 후보가 하나면 그 나라 색과 주인 없는 땅 색을 번갈아
       const claimants = claimantsAt(data.relations, entry.entityId, year);
       // 후보 나라를 고르면 선택 테두리에 논쟁 지역도 포함한다
       const isSelected = entry.entityId === selected || (!!selected && claimants.includes(selected));
       // 나라마다 고유색 그대로 칠한다(2026-11-26: 진하게·연하게·속국만 고르기를 없애고 진하게로 고정)
-      const color = paint(data.entities.get(entry.entityId)?.color ?? '#999999');
-      const claimantColors = claimants.map((id) => paint(data.entities.get(id)?.color ?? '#999999'));
+      const color = paint(tone(data.entities.get(entry.entityId)?.color ?? '#999999'));
+      const claimantColors = claimants.map((id) => paint(tone(data.entities.get(id)?.color ?? '#999999')));
       const stripes = claimants.length ? (claimantColors.length > 1 ? claimantColors : [claimantColors[0], paletteRef.current?.land ?? '#d9d5cd']) : undefined;
       const isHovered = entry.entityId === hoveredId || (!!hoveredId && claimants.includes(hoveredId));
       const highlight = isSelected ? SELECTED_WIDTH : isHovered ? HOVER_WIDTH : undefined;
@@ -664,7 +671,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
     drawMap(ctx, projection, createProjection(size, s0, v, true), v, size, land, territories, paletteRef.current, front);
     // 이름표·화살표(SVG)도 방금 그린 지도와 같은 프레임에 맞춘다. 늦게 그리면 움직이는 동안 지도에서 밀려 보인다
     flushSync(() => setView(v));
-  }, [size, s0, year, active, frontShapes, data.entities, data.relations, ensureLoaded, ensureTiled, featureFor, landFor, tiledFor, landTiledFor, isWarCountry]);
+  }, [size, s0, year, active, frontShapes, reached, reachedColor, data.entities, data.relations, ensureLoaded, ensureTiled, featureFor, landFor, tiledFor, landTiledFor, isWarCountry]);
 
   const requestDraw = useCallback(() => {
     cancelAnimationFrame(frame.current);

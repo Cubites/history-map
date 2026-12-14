@@ -112,6 +112,8 @@ export function checkWars(wars: RegionalWar[], entities: Map<string, Entity>, ev
     ids.add(w.id);
     const factions = new Set(w.factions.map((f) => f.id));
     if (factions.size !== w.factions.length) errors.push(`${where}: 진영 id 중복`);
+    // 닿은 나라 칠하기는 땅을 칠하지 않는 흐름 보기에만 (전쟁 보기는 진영 땅을 칠하므로 겹친다)
+    if (w.paintReached && w.kind !== 'flow') errors.push(`${where}: paintReached는 흐름 보기(kind: flow)에만 쓸 수 있음`);
     // 모든 날짜를 이 전쟁의 달력으로 검사 (장면·전투·진군로 지점·참전 기간. 사건의 front.date는 아래에서)
     const date = (value: string | undefined, what: string) => {
       const problem = value === undefined ? null : calendarDateProblem(value, w.calendar);
@@ -545,6 +547,8 @@ export async function buildWars(wars: RegionalWar[], geo: WarGeoSources, errors:
       name: w.name,
       // 흐름 보기일 때만 적는다 (전쟁 보기의 wars.json 출력은 그대로)
       ...(w.kind ? { kind: w.kind } : {}),
+      // 닿은 나라 칠하기를 쓸 때만 적는다 (다른 전쟁의 wars.json 출력은 그대로)
+      ...(w.paintReached ? { paintReached: true as const } : {}),
       calendar: w.calendar,
       from,
       to,
