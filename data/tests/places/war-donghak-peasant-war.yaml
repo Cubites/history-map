@@ -1,0 +1,70 @@
+# 전쟁 보기 지점 정답표: donghak-peasant-war (main 전역). war-donghak 구현에서 근거 주소와 함께 만듦(좌표는 위키백과 API·위키데이터, scripts/wars/donghak-peasant-war/places.mjs와 같은 값).
+# 기대: 진영 id(donghak·joseon). 조선 정부군은 그해 조선 영토 전체, 농민군은 그 날짜에 농민군·집강소가 쥔 고을 둘레라 조선 땅 안의 섬처럼 보인다.
+# 근거 주소는 그 장면의 점령·해산·탈환 날짜를 확인한 문서(영어 문서의 달·날은 음력이라 양력으로 바꿔 읽음).
+
+# main 1894-02-15 (고부 봉기)
+- { name: "고부", at: [126.7577, 35.6027], war: donghak-peasant-war, date: "1894-02-15", expect: donghak, url: "https://ko.wikipedia.org/wiki/고부_민란", from: "war-donghak 구현", note: "1894-02-15 관아 점령" }
+- { name: "전주", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1894-02-15", expect: joseon, url: "https://ko.wikipedia.org/wiki/고부_민란", from: "war-donghak 구현", note: "조병갑이 달아난 감영" }
+- { name: "정읍", at: [126.8561, 35.5653], war: donghak-peasant-war, date: "1894-02-15", expect: joseon, url: "https://ko.wikipedia.org/wiki/고부_민란", from: "war-donghak 구현", note: "이웃 고을 — 봉기는 고부 한 고을" }
+- { name: "태인", at: [126.9356, 35.6537], war: donghak-peasant-war, date: "1894-02-15", expect: joseon, url: "https://ko.wikipedia.org/wiki/고부_민란", from: "war-donghak 구현" }
+
+# main 1894-05-11 (황토현 전투)
+- { name: "황토현(덕천)", at: [126.8268, 35.6271], war: donghak-peasant-war, date: "1894-05-11", expect: donghak, url: "https://ko.wikipedia.org/wiki/황토현_전투", from: "war-donghak 구현" }
+- { name: "태인", at: [126.9356, 35.6537], war: donghak-peasant-war, date: "1894-05-11", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "음 4-1(양 5-5) 점령" }
+- { name: "고부", at: [126.7577, 35.6027], war: donghak-peasant-war, date: "1894-05-11", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }
+- { name: "전주", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1894-05-11", expect: joseon, url: "https://ko.wikipedia.org/wiki/황토현_전투", from: "war-donghak 구현", note: "감영군이 나온 곳" }
+- { name: "무장", at: [126.574, 35.4091], war: donghak-peasant-war, date: "1894-05-11", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "음 3-20 기포한 곳이나 떠난 뒤" }
+- { name: "영광", at: [126.5094, 35.275], war: donghak-peasant-war, date: "1894-05-11", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "농민군은 이 뒤에 내려감" }
+
+# main 1894-05-31 (전주성 점령)
+- { name: "전주성", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1894-05-31", expect: donghak, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현", note: "5-31(음 4-27) 입성" }
+- { name: "황룡촌", at: [126.7492, 35.2883], war: donghak-peasant-war, date: "1894-05-31", expect: joseon, url: "https://ko.wikipedia.org/wiki/황룡촌_전투", from: "war-donghak 구현", note: "5-27 싸운 곳 — 지나감" }
+- { name: "영광", at: [126.5094, 35.275], war: donghak-peasant-war, date: "1894-05-31", expect: joseon, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현", note: "지나간 고을" }
+- { name: "나주", at: [126.7206, 35.0297], war: donghak-peasant-war, date: "1894-05-31", expect: joseon, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현", note: "비협조한 고을(음 4-18 공문)" }
+- { name: "공주", at: [127.1247, 36.4556], war: donghak-peasant-war, date: "1894-05-31", expect: joseon, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현" }
+
+# main 1894-08-06 (집강소)
+- { name: "전주", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1894-08-06", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "전라좌우도 대도소" }
+- { name: "남원", at: [127.3845, 35.4129], war: donghak-peasant-war, date: "1894-08-06", expect: donghak, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현", note: "김개남의 남원 대도소" }
+- { name: "원평", at: [127.0305, 35.7128], war: donghak-peasant-war, date: "1894-08-06", expect: donghak, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현", note: "전봉준의 금구·원평 대도소" }
+- { name: "순천", at: [127.4875, 34.9506], war: donghak-peasant-war, date: "1894-08-06", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "김인배의 집강소" }
+- { name: "장흥", at: [126.9048, 34.6767], war: donghak-peasant-war, date: "1894-08-06", expect: donghak, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현", note: "전라도 53군 집강소" }
+- { name: "무주", at: [127.656, 36.0117], war: donghak-peasant-war, date: "1894-08-06", expect: donghak, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현", note: "전라좌도" }
+- { name: "나주", at: [126.7206, 35.0297], war: donghak-peasant-war, date: "1894-08-06", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "끝까지 온전히 넘어오지 않음" }
+- { name: "공주", at: [127.1247, 36.4556], war: donghak-peasant-war, date: "1894-08-06", expect: joseon, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현" }
+- { name: "함양", at: [127.7272, 35.5183], war: donghak-peasant-war, date: "1894-08-06", expect: joseon, url: "https://en.wikipedia.org/wiki/Hamyang_County", from: "war-donghak 구현", note: "경상도 — 껍질 밖" }
+- { name: "은진", at: [127.111, 36.1608], war: donghak-peasant-war, date: "1894-08-06", expect: joseon, url: "https://en.wikipedia.org/wiki/Eunjin", from: "war-donghak 구현", note: "충청도 — 껍질 밖" }
+- { name: "금산", at: [127.4727, 36.0952], war: donghak-peasant-war, date: "1894-08-06", expect: joseon, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 반영", note: "김개남 군이 음 10-23(양 11-20)에야 차지 — 집강소 땅 밖" }
+
+# main 1894-10-16 (2차 봉기)
+- { name: "삼례", at: [127.0817, 35.9156], war: donghak-peasant-war, date: "1894-10-16", expect: donghak, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현", note: "남접 집결" }
+- { name: "남원", at: [127.3845, 35.4129], war: donghak-peasant-war, date: "1894-10-16", expect: donghak, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현", note: "김개남 군이 아직 머묾(음 10-14 출발)" }
+- { name: "보은", at: [127.7176, 36.4917], war: donghak-peasant-war, date: "1894-10-16", expect: donghak, url: "https://ko.wikipedia.org/wiki/우금치_전투", from: "war-donghak 구현", note: "북접 집결" }
+- { name: "나주", at: [126.7206, 35.0297], war: donghak-peasant-war, date: "1894-10-16", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }
+- { name: "공주", at: [127.1247, 36.4556], war: donghak-peasant-war, date: "1894-10-16", expect: joseon, url: "https://ko.wikipedia.org/wiki/우금치_전투", from: "war-donghak 구현" }
+- { name: "청주", at: [127.4897, 36.6372], war: donghak-peasant-war, date: "1894-10-16", expect: joseon, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현" }
+- { name: "금산", at: [127.4727, 36.0952], war: donghak-peasant-war, date: "1894-10-16", expect: joseon, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 반영", note: "김개남 군이 음 10-23(양 11-20)에야 차지" }
+
+# main 1894-12-07 (우금치 전투)
+- { name: "논산", at: [127.0847, 36.2039], war: donghak-peasant-war, date: "1894-12-07", expect: donghak, url: "https://en.wikipedia.org/wiki/Battle_of_Ugeumchi", from: "war-donghak 구현", note: "11일(음) 오후 물러난 곳" }
+- { name: "노성", at: [127.1135, 36.2879], war: donghak-peasant-war, date: "1894-12-07", expect: donghak, url: "https://en.wikipedia.org/wiki/Battle_of_Ugeumchi", from: "war-donghak 구현" }
+- { name: "전주", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1894-12-07", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "패한 뒤 이리로 물러남" }
+- { name: "남원", at: [127.3845, 35.4129], war: donghak-peasant-war, date: "1894-12-07", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "음 11-13(양 12-9)에야 정부 쪽이 공격" }
+- { name: "공주", at: [127.1247, 36.4556], war: donghak-peasant-war, date: "1894-12-07", expect: joseon, url: "https://ko.wikipedia.org/wiki/우금치_전투", from: "war-donghak 구현" }
+- { name: "청주", at: [127.4897, 36.6372], war: donghak-peasant-war, date: "1894-12-07", expect: joseon, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 구현", note: "12-9 공격받으나 지킴" }
+- { name: "나주", at: [126.7206, 35.0297], war: donghak-peasant-war, date: "1894-12-07", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }
+- { name: "금산", at: [127.4727, 36.0952], war: donghak-peasant-war, date: "1894-12-07", expect: donghak, url: "https://ko.wikipedia.org/wiki/김개남", from: "war-donghak 반영", note: "음 10-23(양 11-20) 김개남 군 점령 뒤" }
+
+# main 1894-12-28 (전봉준 체포)
+- { name: "순천", at: [127.4875, 34.9506], war: donghak-peasant-war, date: "1894-12-28", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "김인배 — 음 12-7(양 1895-01-02) 죽음" }
+- { name: "광양", at: [127.6032, 34.9571], war: donghak-peasant-war, date: "1894-12-28", expect: donghak, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }
+- { name: "장흥", at: [126.9048, 34.6767], war: donghak-peasant-war, date: "1894-12-28", expect: joseon, url: "https://ko.wikipedia.org/wiki/이방언", from: "war-donghak 반영", note: "이방언이 장흥부를 차지한 것은 음 12-5(양 12-31) — 장면 날짜 뒤" }
+- { name: "태인", at: [126.9356, 35.6537], war: donghak-peasant-war, date: "1894-12-28", expect: joseon, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현", note: "12-23 패전·12-27 김개남 체포" }
+- { name: "전주", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1894-12-28", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }
+- { name: "피노리(쌍치)", at: [126.9913, 35.5018], war: donghak-peasant-war, date: "1894-12-28", expect: joseon, url: "https://ko.wikipedia.org/wiki/동학_농민_혁명", from: "war-donghak 구현", note: "이날 전봉준 체포" }
+- { name: "광주", at: [126.9167, 35.1667], war: donghak-peasant-war, date: "1894-12-28", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "손화중·최경선 해산(음 12-1)" }
+
+# main 1895-02-18 (대둔산)
+- { name: "장흥", at: [126.9048, 34.6767], war: donghak-peasant-war, date: "1895-02-18", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현", note: "1895-01-10 석대들 패전 뒤" }
+- { name: "순천", at: [127.4875, 34.9506], war: donghak-peasant-war, date: "1895-02-18", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }
+- { name: "전주", at: [127.1475, 35.8136], war: donghak-peasant-war, date: "1895-02-18", expect: joseon, url: "https://en.wikipedia.org/wiki/Tonghak_Peasant_Revolution", from: "war-donghak 구현" }

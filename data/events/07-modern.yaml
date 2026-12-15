@@ -184,6 +184,7 @@
   tags: [society, war]
   sources: ["『고종실록』 고종 31년", "전봉준 공초"]
   places: [{ name: "황토현", at: [126.85, 35.62] }, { name: "황룡촌", at: [126.72, 35.3] }, { name: "전주성", at: [127.15, 35.82] }]
+  front: { war: donghak-peasant-war, date: 1894-05-31 }
 
 - id: sino-japanese-war-1894
   year: 1894
@@ -227,6 +228,7 @@
   tags: [society, war]
   sources: ["『고종실록』 고종 31년", "『동학란 기록』"]
   places: [{ name: "우금치", at: [127.1, 36.45] }]
+  front: { war: donghak-peasant-war, date: 1894-12-07 }
 
 - id: triple-intervention-1895
   year: 1895
