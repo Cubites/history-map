@@ -3,7 +3,7 @@
 //   저장소 경로   없으면 이 스크립트가 든 저장소. 입력(data/geo·data/base·node_modules)은 여기서 읽는다.
 //   --out 폴더    data/wars를 저장소 대신 <폴더>/data/wars에 쓰고 거기서 읽는다(저장소 data/wars는 건드리지 않음. test:geo의 gen 검사가 씀).
 //                 처음에는 저장소 data/wars 맨 위 파일(YAML)만 복사해 시작하고 geojson 폴더는 새로 만든다.
-//   --only 이름   그 생성기만 돈다(쉼표로 여럿). 이름: world-war-1, europe, asia-pacific, overview, sino-japanese-war, russo-japanese-war, chinese-civil-war, spanish-civil-war, balkan-wars, american-civil-war, napoleonic-wars, mongol-conquests, ming-qing-transition, seven-years-war, franco-prussian-war, thirty-years-war, arab-conquests, alexander-campaigns, aztec-conquest, inca-conquest, second-punic-war, taiping-rebellion, donghak-peasant-war, russian-civil-war, american-revolutionary-war (world-war-2 = europe·asia-pacific·overview 셋). 다른 이름·옵션은 오류
+//   --only 이름   그 생성기만 돈다(쉼표로 여럿). 이름: world-war-1, europe, asia-pacific, overview, sino-japanese-war, russo-japanese-war, chinese-civil-war, spanish-civil-war, balkan-wars, american-civil-war, napoleonic-wars, mongol-conquests, ming-qing-transition, seven-years-war, franco-prussian-war, thirty-years-war, arab-conquests, alexander-campaigns, aztec-conquest, inca-conquest, second-punic-war, taiping-rebellion, donghak-peasant-war, russian-civil-war, american-revolutionary-war, spanish-american-independence (world-war-2 = europe·asia-pacific·overview 셋). 다른 이름·옵션은 오류
 // 순서와 하는 일 (앞 결과를 뒤가 읽으므로 순서를 바꾸지 않는다):
 //   1 world-war-1    data/wars/world-war-1/*.geojson
 //   2 europe         data/wars/world-war-2/europe/*.geojson + eu-02-world-war-2.yaml의 머리와 europe 전역(뒤에 붙은 다른 전역은 그대로 둠)
@@ -30,6 +30,7 @@
 //   23 donghak-peasant-war data/wars/donghak-peasant-war/*.geojson (동학 농민 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일. 전역 하나라 청일 전쟁처럼 전역 폴더 없이 씀. 도우미는 ming-qing-transition/lib.mjs)
 //   24 russian-civil-war data/wars/russian-civil-war/*.geojson (러시아 내전, 1차 대전 결과 world-war-1/1918-07-15·1918-11-11-central.geojson을 읽음 — 저장소 data/wars에서. YAML은 손으로 쓴 파일. 전역 하나라 전역 폴더 없이 씀. 도우미는 ming-qing-transition/lib.mjs)
 //   25 american-revolutionary-war data/wars/american-revolutionary-war/*.geojson (미국 독립 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일. 전역 하나라 전역 폴더 없이 씀. 도우미는 ming-qing-transition/lib.mjs)
+//   26 spanish-american-independence data/wars/spanish-american-independence/<전역>/*.geojson (스페인령 남아메리카 독립 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일. 전역 south·north. 도우미는 ming-qing-transition/lib.mjs)
 // 생성기 이름(balkan-wars·napoleonic-wars·ming-qing-transition)은 2026-12-11 전쟁 보기를 둘씩 나눈 뒤에도 그대로 두었다(한 생성기가 전쟁 보기 둘을 만든다).
 // 국경(data/geo)을 고친 뒤에는 npm run gen:geo → npm run gen:wars 순서로 돌린다. 생성기는 한 번 돌리면 같은 입력에서 바이트까지 같은 결과를 낸다.
 import { spawnSync } from 'node:child_process';
@@ -62,6 +63,7 @@ const STEPS = [
   { id: 'donghak-peasant-war', file: 'donghak-peasant-war/gen.mjs' },
   { id: 'russian-civil-war', file: 'russian-civil-war/gen.mjs' },
   { id: 'american-revolutionary-war', file: 'american-revolutionary-war/gen.mjs' },
+  { id: 'spanish-american-independence', file: 'spanish-american-independence/gen.mjs' },
 ];
 const args = parseArgs(process.argv.slice(2));
 const want = (args.only ?? STEPS.map((s) => s.id)).flatMap((n) => (n === 'world-war-2' ? ['europe', 'asia-pacific', 'overview'] : [n]));

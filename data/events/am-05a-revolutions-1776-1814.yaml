@@ -260,6 +260,7 @@
     - { from: spain, to: spanish-falkland-islands, note: "1811년 푸에르토솔레다드의 주민과 병사를 몬테비데오로 철수시킴" }
   tags: [politics, war]
   sources: ["John Lynch, The Spanish American Revolutions 1808–1826 (W. W. Norton, 1973)", "The Cambridge History of Latin America, vol. 3 (Cambridge University Press, 1985)", "Richard Alan White, Paraguay's Autonomous Revolution, 1810–1840 (University of New Mexico Press, 1978)"]
+  front: { war: spanish-american-independence, theater: south, date: 1810-05-25 }
   places: [{ name: 타쿠아리 전투, at: [-57.2, -26.1], year: 1811 }]
 
 - id: grito-de-dolores-1810
@@ -284,6 +285,7 @@
   subjects: [venezuela-captaincy-general, new-granada-viceroyalty, spain]
   tags: [war, politics]
   sources: ["John Lynch, Simón Bolívar: A Life (Yale University Press, 2006)", "John Lynch, The Spanish American Revolutions 1808–1826 (W. W. Norton, 1973)", "The Cambridge History of Latin America, vol. 3 (Cambridge University Press, 1985)"]
+  front: { war: spanish-american-independence, theater: north, date: 1811-07-05 }
 
 - id: anglo-american-war-1812
   year: 1812

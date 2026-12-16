@@ -25,6 +25,7 @@
     - { from: chile, to: chile-captaincy-general, note: "오히긴스가 독립을 선언 (1818-02-12)" }
   tags: [war, politics]
   sources: ["John Lynch, The Spanish American Revolutions 1808–1826 (W. W. Norton, 2nd ed., 1986)", "John Lynch, San Martín: Argentine Soldier, American Hero (Yale University Press, 2009)", "The Cambridge History of Latin America, vol. 3: From Independence to c. 1870 (Cambridge University Press, 1985)"]
+  front: { war: spanish-american-independence, theater: south, date: 1817-02-12 }
 
 - id: cisplatine-uruguay-1816
   year: 1816
@@ -65,6 +66,7 @@
     - { from: gran-colombia, to: venezuela-captaincy-general, note: "앙고스투라 의회가 합쳐 세움 (1819-12-17)" }
   tags: [war, politics]
   sources: ["John Lynch, Simón Bolívar: A Life (Yale University Press, 2006)", "David Bushnell, The Making of Modern Colombia: A Nation in Spite of Itself (University of California Press, 1993)", "The Cambridge History of Latin America, vol. 3: From Independence to c. 1870 (Cambridge University Press, 1985)"]
+  front: { war: spanish-american-independence, theater: north, date: 1819-08-10 }
 
 - id: adams-onis-1819
   year: 1819
@@ -118,6 +120,7 @@
     - { from: bolivia, to: peru-viceroyalty, note: "상페루 의회가 독립을 선언 (1825-08-06)" }
   tags: [war, politics]
   sources: ["John Lynch, The Spanish American Revolutions 1808–1826 (W. W. Norton, 2nd ed., 1986)", "Peter F. Klarén, Peru: Society and Nationhood in the Andes (Oxford University Press, 2000)", "Herbert S. Klein, A Concise History of Bolivia (Cambridge University Press, 2nd ed., 2011)"]
+  front: { war: spanish-american-independence, theater: south, date: 1824-12-09 }
 
 - id: brazil-independence-1822
   year: 1822
