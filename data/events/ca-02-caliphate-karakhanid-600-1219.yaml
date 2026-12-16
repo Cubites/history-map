@@ -50,7 +50,7 @@
   subjects: [umayyad-caliphate, tokhara-yabghus, sogdian-city-states]
   tags: [war, politics]
   sources: ["H. A. R. Gibb, The Arab Conquests in Central Asia (Royal Asiatic Society, 1923)", "Svat Soucek, A History of Inner Asia (Cambridge University Press, 2000)", "R. N. Frye, ed., The Cambridge History of Iran, vol. 4: The Period from the Arab Invasion to the Saljuqs (Cambridge University Press, 1975)", "Hugh Kennedy, The Great Arab Conquests (Weidenfeld & Nicolson, 2007)"]
-  front: { war: arab-conquests, theater: east, date: 651-00-00 }
+  front: { war: arab-conquests, theater: main, date: 651-00-00 }
 
 - id: zunbil-kabul-680
   year: 680
@@ -86,7 +86,7 @@
     - { from: umayyad-caliphate, to: sogdian-city-states, note: "부하라와 사마르칸트를 차지함 (709·712)" }
   tags: [war, politics]
   sources: ["H. A. R. Gibb, The Arab Conquests in Central Asia (Royal Asiatic Society, 1923)", "R. N. Frye, ed., The Cambridge History of Iran, vol. 4 (Cambridge University Press, 1975)", "Étienne de la Vaissière, Sogdian Traders: A History (Brill, 2005)", "Svat Soucek, A History of Inner Asia (Cambridge University Press, 2000)"]
-  front: { war: arab-conquests, theater: east, date: 712-00-00 }
+  front: { war: arab-conquests, theater: main, date: 712-00-00 }
 
 - id: talas-aftermath-751
   year: 751

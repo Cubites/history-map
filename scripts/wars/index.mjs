@@ -21,7 +21,7 @@
 //   14 seven-years-war    data/wars/seven-years-war/<전역>/*.geojson (7년 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   15 franco-prussian-war data/wars/franco-prussian-war/<전역>/*.geojson (프로이센-프랑스 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   16 thirty-years-war  data/wars/thirty-years-war/<전역>/*.geojson (30년 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
-//   17 arab-conquests    data/wars/arab-conquests/<전역>/*.geojson (아랍의 정복 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+//   17 arab-conquests    data/wars/arab-conquests/main/*.geojson (아랍의 정복 전쟁, 전역 하나 — 2026-12-16 west·east를 합침. 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   18 alexander-campaigns data/wars/alexander-campaigns/<전역>/*.geojson (알렉산드로스 원정, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일. 날짜가 기원전이라 파일 이름이 '-'로 시작)
 //   19 aztec-conquest    data/wars/aztec-conquest/<전역>/*.geojson (스페인의 아즈텍 정복, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   20 inca-conquest     data/wars/inca-conquest/<전역>/*.geojson (스페인의 잉카 정복, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일. 도우미는 aztec-conquest/lib.mjs)

@@ -355,7 +355,7 @@
     - { from: umayyad-caliphate, to: byzantine-empire, note: "시리아·이집트·아르메니아·키프로스의 상실과 변경" }
   tags: [war, politics]
   sources: ["Hugh Kennedy, The Great Arab Conquests: How the Spread of Islam Changed the World We Live In (2007)", "Fred M. Donner, The Early Islamic Conquests (1981)", "John F. Haldon, Byzantium in the Seventh Century: The Transformation of a Culture (개정판, 1997)", "Cyril Mango·Roger Scott 옮김, The Chronicle of Theophanes Confessor (1997)"]
-  front: { war: arab-conquests, theater: west, date: 636-08-20 }
+  front: { war: arab-conquests, theater: main, date: 636-11-19 }
   places: [{ name: 야르무크, at: [35.95, 32.81], year: 636 }]
 
 - id: khazars-650
@@ -386,7 +386,7 @@
     - { from: first-bulgarian-empire, to: umayyad-caliphate, note: "테르벨의 아랍 야영지 공격(718)" }
   tags: [war]
   sources: ["Cyril Mango·Roger Scott 옮김, The Chronicle of Theophanes Confessor (1997)", "John F. Haldon, Byzantium in the Seventh Century: The Transformation of a Culture (개정판, 1997)", "Warren Treadgold, A History of the Byzantine State and Society (1997)", "Hugh Kennedy, The Great Arab Conquests: How the Spread of Islam Changed the World We Live In (2007)"]
-  front: { war: arab-conquests, theater: west, date: 718-08-15 }
+  front: { war: arab-conquests, theater: main, date: 718-08-15 }
   places: [{ name: 콘스탄티노폴리스, at: [28.95, 41.01], year: [674, 678] }, { name: 콘스탄티노폴리스, at: [28.95, 41.01], year: [717, 718] }]
 
 - id: mayors-palace-687
@@ -402,7 +402,7 @@
     - { from: frankish-kingdom, to: umayyad-caliphate, note: "투르-푸아티에(732)" }
   tags: [politics, war]
   sources: ["Paul Fouracre, The Age of Charles Martel (2000)", "The Fourth Book of the Chronicle of Fredegar with Its Continuations (J. M. Wallace-Hadrill 영역, 1960)", "Roger Collins, The Arab Conquest of Spain, 710–797 (1989)", "Pierre Riché, The Carolingians: A Family Who Forged Europe (Michael Idomir Allen 옮김, 1993)", "Kenneth Baxter Wolf 옮김, Conquerors and Chroniclers of Early Medieval Spain (2판, 1999)"]
-  front: { war: arab-conquests, theater: west, date: 732-10-10 }
+  front: { war: arab-conquests, theater: main, date: 732-10-10 }
   places: [{ name: 툴루즈, at: [1.44, 43.6], year: 721 }, { name: 투르-푸아티에, at: [0.54, 46.78], year: 732 }, { name: 나르본, at: [3.0, 43.18], year: 737 }]
 
 - id: north-sea-690
@@ -432,7 +432,7 @@
     - { from: umayyad-caliphate, to: asturias, note: "코바동가(718), 베르베르인의 반란 뒤 북부의 공백(741)" }
   tags: [war, politics]
   sources: ["Roger Collins, The Arab Conquest of Spain, 710–797 (1989)", "Kenneth Baxter Wolf 옮김, Conquerors and Chroniclers of Early Medieval Spain (2판, 1999)", "Hugh Kennedy, Muslim Spain and Portugal: A Political History of al-Andalus (1996)", "Joseph F. O'Callaghan, A History of Medieval Spain (1975)", "Roger Collins, Early Medieval Spain: Unity in Diversity, 400–1000 (2판, 1995)"]
-  front: { war: arab-conquests, theater: west, date: 711-07-19 }
+  front: { war: arab-conquests, theater: main, date: 712-00-00 }
   places: [{ name: 과달레테, at: [-6.22, 36.6], year: 711 }, { name: 나르본, at: [3.0, 43.18], year: 720 }, { name: 코바동가, at: [-5.06, 43.31], year: 718 }]
 
 - id: iconoclasm-726

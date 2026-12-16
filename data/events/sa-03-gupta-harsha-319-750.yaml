@@ -379,7 +379,7 @@
     - { from: umayyad-caliphate, to: chach-dynasty, note: "무함마드 이븐 카심이 신드를 정복 (711~713)" }
   tags: [war, politics, religion]
   sources: ["Mirza Kalichbeg Fredunbeg, trans., The Chachnamah, an Ancient History of Sind (Commissioner's Press, 1900)", "André Wink, Al-Hind: The Making of the Indo-Islamic World, vol. 1 (Brill, 1990)", "Manan Ahmed Asif, A Book of Conquest: The Chachnama and Muslim Origins in South Asia (Harvard University Press, 2016)"]
-  front: { war: arab-conquests, theater: east, date: 712-00-00 }
+  front: { war: arab-conquests, theater: main, date: 712-00-00 }
 
 - id: pratihara-arabs-730
   year: 730

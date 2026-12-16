@@ -1,6 +1,6 @@
 // 아랍의 정복 전쟁 생성기 지명 좌표 [경도, 위도] — 위키백과 API(en, prop=coordinates) 2026-12-13에 받은 값을 소수 넷째 자리로 줄임.
 // 주석은 문서 제목. 전투 이름 붙은 점은 전투 문서의 좌표다. 기억으로 옮긴 좌표는 없다.
-// west 전역(차례 A)이 쓰는 점. east 전역 점은 아래 '동방' 칸에 더한다.
+// 서방 점(옛 west 전역, 차례 A)과 동방 점(옛 east 전역, 차례 B). 2026-12-16 전역 하나(main)로 합치며 받은 점은 각 칸 끝 '합치기' 줄(같은 API).
 export const C = {
   // ── 서방: 레반트 ──
   damascus: [36.3094, 33.5131], // Damascus
@@ -23,6 +23,12 @@ export const C = {
   edessa: [38.7825, 37.15], // Edessa
   samosata: [38.4814, 37.5794], // Samsat
   tripoliLebanon: [35.8344, 34.4367], // Tripoli, Lebanon
+  // 합치기(2026-12-16 위키백과 API)
+  baalbek: [36.2073, 34.0063], // Baalbek
+  banias: [35.6944, 33.2486], // Banias
+  sidon: [35.3758, 33.5606], // Sidon
+  beirut: [35.5058, 33.8981], // Beirut
+  palmyra: [38.2681, 34.5514], // Palmyra
   // ── 서방: 이집트·북아프리카 ──
   alexandria: [29.8925, 31.1975], // Alexandria
   fustat: [31.2375, 30.005], // Fustat
@@ -36,6 +42,7 @@ export const C = {
   carthage: [10.3233, 36.8528], // Carthage (Battle of Carthage (698) 좌표와 같음)
   tangier: [-5.8039, 35.7767], // Tangier
   ceuta: [-5.3156, 35.8883], // Ceuta
+  aswan: [32.8997, 24.0889], // Aswan (합치기 2026-12-16)
   // ── 서방: 이베리아·갈리아 ──
   tarifa: [-5.606, 36.014], // Tarifa
   algeciras: [-5.4539, 36.1275], // Algeciras
@@ -56,6 +63,16 @@ export const C = {
   poitiers: [0.34, 46.58], // Poitiers
   tours: [0.6892, 47.3936], // Tours
   toursBattle: [0.5406, 46.7811], // Battle of Tours
+  // 합치기(2026-12-16 위키백과 API)
+  caboDaRoca: [-9.5006, 38.7808], // Cabo da Roca (포르투갈 서쪽 끝)
+  lugo: [-7.55, 43.0167], // Lugo (정답표의 갈리시아 점)
+  carmona: [-5.6333, 37.4667], // Carmona, Spain
+  niebla: [-6.6833, 37.3667], // Niebla, Spain
+  badajoz: [-6.9753, 38.8803], // Badajoz
+  talavera: [-4.8328, 39.9583], // Talavera de la Reina
+  murcia: [-1.1303, 37.9833], // Murcia
+  lorca: [-1.6944, 37.6798], // Lorca, Spain
+  orihuela: [-0.9469, 38.0856], // Orihuela
   // ── 서방: 아나톨리아·콘스탄티노폴리스·바다 ──
   constantinople: [28.98, 41.0125], // Constantinople
   hagiaSophia: [28.98, 41.0083], // Hagia Sophia (정답표의 콘스탄티노폴리스 지점 — 도시 문서 좌표는 골든혼 물 위)
@@ -89,6 +106,10 @@ export const C = {
   istakhr: [52.9094, 29.9808], // Istakhr
   kerman: [57.0575, 30.2625], // Kerman
   zaranj: [61.86, 30.96], // Zaranj
+  // 합치기(2026-12-16 위키백과 API)
+  bost: [64.3692, 31.5831], // Lashkargah (옛 보스트)
+  kandahar: [65.7158, 31.62], // Kandahar
+  ghazni: [68.4233, 33.5492], // Ghazni
   // ── 동방: 호라산·트란스옥시아나 ──
   nishapur: [58.7933, 36.2061], // Nishapur
   tus: [59.5097, 36.4792], // Tus, Iran
