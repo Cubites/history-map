@@ -21,10 +21,11 @@
 id: russian-civil-war
 name: 러시아 내전
 calendar: gregorian
-# 적군은 짙은 자주빛 빨강(전선 빨강과 갈리게), 백군은 밝은 회백색, 간섭군은 황토색(폴란드 나라색과 갈리게). ΔE76 값은 결정 RC-18
+# 적군은 짙은 자주빛 빨강(전선 빨강과 갈리게), 백군은 짙은 남색, 간섭군은 황토색(폴란드 나라색과 갈리게). ΔE76 값은 결정 RC-18
+# 백군은 처음에 밝은 회백색 #ece8dc였으나 빈 땅(#d9d5cd, ΔE 7)과 갈리지 않아 남색으로 바꿨다(2026-12-16 운영자 지시). 빈 땅 65·어두운 화면 빈 땅 35·적군 41·폴란드 61·간섭군 105·이웃 나라 35 이상
 factions:
   - { id: red, name: 적군, entity: soviet-union, color: "#5e1f3c" }
-  - { id: white, name: 백군, entity: white-movement, color: "#ece8dc" }
+  - { id: white, name: 백군, entity: white-movement, color: "#2f4f86" }
   - { id: poland, name: 폴란드, entity: poland }
   - { id: intervention, name: 외국 간섭군, entity: japan, color: "#d9b03a" }
 participants:
@@ -45,6 +46,8 @@ theaters:
     regions: [inner-asia, central-asia]
     marker: [40.0, 55.0]
     bounds: [[20.0, 38.0], [180.0, 72.0]]
+    # 열 때·상황을 고를 때 전역 전체(세계 권역 축척) 대신 그 상황 사이 전투 범위로 옮긴다(2026-12-16 운영자 지시)
+    sceneFocus: true
     battles:
       - { name: 예카테리노다르 공격, at: [38.97, 45.03], date: 1918-04-13, winner: red, summary: "데니킨이 의용군 지휘를 맡게 된 싸움입니다. 얼음 행군 끝에 다다른 쿠반의 중심 도시를 차지하지 못한 채 지휘관 코르닐로프가 포격에 숨졌고, 의용군은 북쪽 돈 지방으로 발길을 돌렸습니다." }
       - { name: 카잔 함락, at: [49.11, 55.8], date: 1918-08-07, winner: white, summary: "카잔에 옮겨 두었던 옛 제국의 금이 반볼셰비키 쪽 손에 들어간 싸움입니다. 볼가강을 거슬러 올라온 체코슬로바키아 군단과 코무치 군에게 도시를 내준 적군은 강 건너 스비야시스크에 남아 반격을 준비했습니다." }

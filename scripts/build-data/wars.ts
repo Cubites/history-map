@@ -532,6 +532,8 @@ export async function buildWars(wars: RegionalWar[], geo: WarGeoSources, errors:
         marker: t.marker ?? [(first[0] + first[2]) / 2, (first[1] + first[3]) / 2],
         // 숨길 때만 적는다 (다른 전역의 wars.json 출력은 그대로). simplify는 빌드에서만 쓰므로 내보내지 않는다
         ...(t.hideMarker ? { hideMarker: true as const } : {}),
+        // 상황마다 그 전투 범위로 옮김. 적은 전역만 내보낸다 (다른 전역의 wars.json 출력은 그대로)
+        ...(t.sceneFocus ? { sceneFocus: true as const } : {}),
         bounds: t.bounds ?? [[all[0] - 1.5, all[1] - 1], [all[2] + 1.5, all[3] + 1]],
         // 아이콘을 둘 해 범위. 적은 전역만 내보낸다 (다른 전역의 wars.json 출력은 그대로)
         ...(t.active ? { active: t.active } : {}),

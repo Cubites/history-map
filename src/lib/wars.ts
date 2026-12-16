@@ -93,6 +93,21 @@ export function snapshotSpot(theater: TheaterOut, snapshot: FrontSnapshotOut): L
 }
 
 /**
+ * 장면(상황) 사이에 일어난 전투만의 범위 [서, 남, 동, 북]. 직전 장면 뒤부터 이 장면 날짜까지. 전투가 없으면 null.
+ * sceneFocus 전역(러시아 내전)에서 쓴다: 그 전역은 버틴 항구(블라디보스토크 등)·화살표가 장면마다 동서 끝까지 걸쳐 snapshotFocusBox가 전역 전체와 같아진다(2026-12-16)
+ */
+export function sceneBattleBox(theater: TheaterOut, snapshot: FrontSnapshotOut): [number, number, number, number] | null {
+  const i = theater.snapshots.indexOf(snapshot);
+  const now = sceneKey(snapshot.date);
+  const prev = i > 0 ? sceneKey(theater.snapshots[i - 1].date) : -Infinity;
+  const points = theater.battles.filter((b) => dateKey(b.date) > prev && dateKey(b.date) <= now).map((b) => b.at);
+  if (!points.length) return null;
+  const lons = points.map((p) => p[0]);
+  const lats = points.map((p) => p[1]);
+  return [Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)];
+}
+
+/**
  * 장면(상황)이 그리는 일의 범위 [서, 남, 동, 북] (2026-12-16, 장면을 고르면 그 범위로 옮기기).
  * 직전 장면 뒤부터 이 장면 날짜까지 일어난 전투 + 이 장면의 작전 화살표 + 버틴 성. 하나도 없으면 null.
  * 칠한 땅(areas)은 나라 영토 전체를 덮어 전역 상자와 거의 같으므로 넣지 않는다

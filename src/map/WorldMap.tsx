@@ -30,12 +30,12 @@ import { inRegion, moveYearOf, onMapAt, shownAt, useHeritage, type Heritage } fr
 import { useWarShapes } from '../data/warShapes.ts';
 import { SHEET_LOWER_EVENT, SHEET_RESTORE_EVENT } from '../panel/useBottomSheet.ts';
 import { apartFrom } from '../lib/apartColor.ts';
-import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFocusBox, snapshotFor, snapshotSpot } from '../lib/wars.ts';
+import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, sceneBattleBox, snapshotFocusBox, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
 import { greyOf, reachedTone, useReachedEntities } from '../lib/reached.ts';
-import { REGION_BUTTONS, REGION_FILTER_INFO, regionFocusBounds } from '../schema/regions.ts';
+import { REGION_BUTTONS, REGION_FILTER_INFO, regionFocusBounds, type RegionFilter } from '../schema/regions.ts';
 import { useRegionChoice } from '../search/RegionFilter.tsx';
-import { LODS, type Lod, type TerritoryIndexEntry, type TheaterOut } from '../schema/index.ts';
+import { LODS, type FrontSnapshotOut, type Lod, type TerritoryIndexEntry, type TheaterOut } from '../schema/index.ts';
 import { activeEventId, useAppStore } from '../store/useAppStore.ts';
 import { ArrowLayer } from './ArrowLayer.tsx';
 import { FrontArrowLayer } from './FrontArrowLayer.tsx';
@@ -105,6 +105,8 @@ const POINT_FOCUS_SPAN = 18;
 const SCENE_FOCUS_MIN = 2.5;
 /** 그때 확대할 최대 배율(전역 전체 배율의 배수). 전투 하나뿐인 상황도 둘레와 함께 보이게 한다 */
 const SCENE_FOCUS_MAX = 4;
+/** sceneFocus 전역(러시아 내전)에서 상황 범위로 옮길 때 보여 줄 가장 좁은 경도 폭(°, 위도는 0.6배). 전투 하나·둘뿐인 상황도 둘레 지방이 함께 보이게 한다(2026-12-16) */
+const SCENE_FOCUS_SPAN = 18;
 /** 지도 위에 띄운 단추·블럭(.map-ui) 위의 포인터인가. 그 위에서는 지도가 강조·툴팁·끌기·휠·클릭에 반응하지 않는다(2026-10-27) */
 const onMapUi = (target: EventTarget | null) => target instanceof Element && !!target.closest('.map-ui');
 
@@ -304,9 +306,15 @@ export default function WorldMap({ data }: { data: StaticData }) {
   // 주소에 나라가 있으면(바로 가기 링크, 2026-11-11) 아래 나라 이동과 같게 맞춘다: PC는 첫 화면 배율 그대로 본토를 가운데에(2026-11-12),
   // 휴대폰은 그 해 영토 전체가 보이게(fitFocus). 이후(창 크기 변경, 모바일 회전)에는 보던 곳과 배율을 유지한다.
   const sized = useRef<{ size: Size; s0: number } | null>(null);
+  // 권역 단추로(또는 권역이 적힌 주소로 처음 열어) 그 권역 범위로 옮긴 시점이면 그 권역 id(2026-12-16).
+  // 손으로 지도를 옮기거나 다른 이동(animateTo)이 있기 전까지는 화면 가운데로 권역을 다시 고르지 않는다(followRegion).
+  // 폭 좁은 휴대폰에서 북아메리카를 누르면 지도 위 끝(북극 쪽)이 화면 위에 붙어 더 내려오지 못해 화면 가운데가 멕시코 남쪽에 놓이고,
+  // 멈춘 뒤 라틴아메리카로 바뀌었다(운영자 보고). 창 크기가 바뀌어도(휴대폰 회전) 그대로 둔다
+  const heldRegion = useRef<RegionFilter | null>(null);
   if (size && sized.current?.size !== size) {
     const prev = sized.current;
     const linked = !prev && selectedId && !warId ? focusBox(data.territories, selectedId, year) : null;
+    if (!prev && !linked && regionFilter !== 'all') heldRegion.current = regionFilter;
     const shown = visibleSize(size);
     const first = fitBounds(shown, s0, regionFocusBounds(regionFilter) ?? EAST_ASIA_BOUNDS);
     viewRef.current = prev
@@ -771,6 +779,11 @@ export default function WorldMap({ data }: { data: StaticData }) {
       followTheater();
       return;
     }
+    // 권역 단추로 옮긴 그대로면 고른 권역을 둔다(위 heldRegion). 그사이 다른 곳에서 권역이 바뀌었으면 붙잡기를 풀고 화면을 따른다
+    if (heldRegion.current !== null) {
+      if (heldRegion.current === current) return;
+      heldRegion.current = null;
+    }
     let next = regionOfView(size, s0, viewRef.current);
     const s = useAppStore.getState();
     const open = s.mapMode === 'heritage' ? s.heritageId : null;
@@ -857,6 +870,8 @@ export default function WorldMap({ data }: { data: StaticData }) {
         // 세밀한 단계로 그려, 권역 배율에서 끌기 시작의 첫 한두 프레임이 약 200ms씩 걸렸다. 그동안의 움직임은 버리지 않고
         // (lastTransform을 그대로 둠) 끌기로 판정된 첫 프레임에 한꺼번에 반영한다
         if (!movingRef.current) return;
+        // 손으로 끌거나 확대·축소했으므로 권역 단추로 고른 권역을 더 붙잡지 않는다(멈추면 보는 곳으로 고름)
+        heldRegion.current = null;
         lastTransform.current = t1;
         // 새 화면 가운데에 올 점을, 옮기기 전 화면 좌표로 구한다 (끌기와 기준점 확대 모두 처리)
         const center: [number, number] = [size.width / 2, size.height / 2];
@@ -932,6 +947,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
         dropPending();
         cancelAnimationFrame(animation.current);
         gesture = { y0: y, view: viewRef.current };
+        heldRegion.current = null;
         setMoving(true);
         swallow(e);
         return;
@@ -1018,6 +1034,8 @@ export default function WorldMap({ data }: { data: StaticData }) {
     (target: GeoView | View) => {
       if (!size) return;
       cancelAnimationFrame(animation.current);
+      // 다른 곳으로 옮기므로 권역 붙잡기를 푼다(권역 단추 이동은 이 뒤에 다시 붙잡음)
+      heldRegion.current = null;
       const startView = viewRef.current;
       const from = toGeoView(size, s0, startView);
       const to = 'lat' in target ? target : toGeoView(size, s0, target);
@@ -1098,6 +1116,21 @@ export default function WorldMap({ data }: { data: StaticData }) {
   // 전쟁 지역에 머문다(2026-12-14 운영자 지시: 흑사병 보기를 닫으면 동아시아로 가던 것). 권역 단추는 멈춘 뒤 보는 곳에 맞춰 고른다(followRegion)
   const beforeWar = useRef<View | null>(null);
   const firstWarCheck = useRef(true);
+  // sceneFocus 전역: 상황 사이 전투 범위(없으면 화살표·버틴 성 범위, 그것도 없으면 그 자리)를 SCENE_FOCUS_SPAN 넘게 둘레와 함께 보인다. 전역 전체 배율보다 축소하지는 않는다(2026-12-16 운영자 지시, 러시아 내전)
+  const sceneFocusView = useCallback(
+    (shown: Size, t: TheaterOut, snapshot: FrontSnapshotOut): View => {
+      const whole = fitBounds(shown, s0, t.bounds);
+      const spot = snapshotSpot(t, snapshot);
+      const [w, s, e, n] = sceneBattleBox(t, snapshot) ?? snapshotFocusBox(t, snapshot) ?? [spot[0], spot[1], spot[0], spot[1]];
+      const lon = (w + e) / 2;
+      const lat = (s + n) / 2;
+      const halfLon = Math.max(e - w, SCENE_FOCUS_SPAN) / 2;
+      const halfLat = Math.max(n - s, SCENE_FOCUS_SPAN * 0.6) / 2;
+      const fit = fitFocus(shown, s0, [lon - halfLon, lat - halfLat, lon + halfLon, lat + halfLat]);
+      return fit.k >= whole.k ? fit : toView(shown, s0, { lon, lat, k: whole.k });
+    },
+    [s0],
+  );
   useEffect(() => {
     if (!size) return;
     const target = war && theater ? `${war.id}/${theater.id}` : null;
@@ -1106,13 +1139,14 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (target === shownWar.current) return;
     if (target && theater) {
       if (!shownWar.current) beforeWar.current = opening ? null : viewRef.current;
-      animateTo(fitBounds(visibleSize(size, true), s0, theater.bounds));
+      const snapshot = theater.sceneFocus && warView ? snapshotFor(warView, year, frontDate, undefined) : undefined;
+      animateTo(snapshot ? sceneFocusView(visibleSize(size, true), theater, snapshot) : fitBounds(visibleSize(size, true), s0, theater.bounds));
     } else if (beforeWar.current) {
       animateTo(beforeWar.current);
       beforeWar.current = null;
     }
     shownWar.current = target;
-  }, [war, theater, size, s0, animateTo]);
+  }, [war, theater, size, s0, animateTo, sceneFocusView, warView, year, frontDate]);
   // 권역 단추를 누르면 지도를 그 권역 범위로 한 번 옮긴다 (DESIGN.md §6.4.2).
   // '전체'는 옮기지 않고, 전쟁 보기 중에는 전쟁 지역을 보고 있으므로 옮기지 않는다 (닫으면 들어오기 전 위치로 돌아감)
   const shownRegionFocus = useRef(regionFocus);
@@ -1120,7 +1154,10 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (!size || regionFocus === shownRegionFocus.current) return;
     shownRegionFocus.current = regionFocus;
     const bounds = regionFocusBounds(regionFilter);
-    if (bounds && !warId) animateTo(fitBounds(visibleSize(size), s0, bounds));
+    if (bounds && !warId) {
+      animateTo(fitBounds(visibleSize(size), s0, bounds));
+      heldRegion.current = regionFilter;
+    }
   }, [regionFocus, regionFilter, warId, size, s0, animateTo]);
   // 검색·패널·지도에서 나라(사건은 사건의 나라)를 고르면 그 나라의 그 해 영토로 옮긴다 (2026-11-11). 영토가 없는 해면 옮기지 않는다.
   // PC(2026-11-12): 확대·축소하지 않고 지금 배율 그대로 본토(가장 큰 영토)의 이름표 자리를 화면 가운데로 옮긴다
@@ -1179,6 +1216,10 @@ export default function WorldMap({ data }: { data: StaticData }) {
     shownSnapshot.current = key;
     if (!before || before === key || !before.startsWith(scope)) return;
     const shown = visibleSize(size, true);
+    if (theater.sceneFocus) {
+      animateTo(sceneFocusView(shown, theater, chosenSnapshot));
+      return;
+    }
     const whole = fitBounds(shown, s0, theater.bounds).k;
     const zoomed = viewRef.current.k > whole * 1.15;
     const box = snapshotFocusBox(theater, chosenSnapshot);
@@ -1195,7 +1236,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (!zoomed) return;
     const [lon, lat] = snapshotSpot(theater, chosenSnapshot);
     animateTo(toView(shown, s0, { lon, lat, k: viewRef.current.k }));
-  }, [war, theater, chosenSnapshot, size, s0, animateTo]);
+  }, [war, theater, chosenSnapshot, size, s0, animateTo, sceneFocusView]);
   // 전쟁 보기 중에 전쟁 기간 밖의 연도로 옮기면(사건 목록의 이동 등) 전쟁 보기를 닫는다
   useEffect(() => {
     if (!warId) return;

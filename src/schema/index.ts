@@ -270,6 +270,11 @@ export const TheaterSchema = z.object({
   /** true면 "전쟁사" 목록에서 이 전역으로 바로 들어가지 않는다(2026-10-27 전에는 평소 지도의 전쟁 표시를 숨김). 전쟁 보기 안의 전역 버튼으로만 들어간다 (예: 세계 개관) */
   hideMarker: z.boolean().optional(),
   /**
+   * true면 전쟁 보기를 열 때와 상황을 고를 때 전역 전체(bounds) 대신 그 상황 사이 전투 범위로 옮겨 확대한다 (2026-12-16 운영자 지시, 러시아 내전).
+   * 전역이 시베리아·극동까지 넓어 전체를 보이면 세계 권역 축척이 되어 땅이 거의 안 보이는 전역용. bounds는 그대로 둔다(진영 덩어리 자르기·전역 따라가기에 씀)
+   */
+  sceneFocus: z.boolean().optional(),
+  /**
    * 전역 범위(bounds) 밖의 땅도 진영 색으로 그릴 나라 (2026-11-23, 예: 제2차 세계 대전의 소련 — 전에는 범위 상자에서 잘려 시베리아가 비었다).
    * 범위 밖 땅은 전역이 시작된 해의 영토 그대로 두고(전쟁 중 영토 변화는 전역 범위 안에만 적용), bounds가 있는 전역에서만 쓴다.
    * replaces에 없는 나라도 된다(2026-12-11, 평소 영토 위에 칠함). 상자 밖으로 나가는 참전국이 빠지면 test:geo war-edges가 잡는다
@@ -354,6 +359,8 @@ export interface TheaterOut {
   marker: LonLat;
   /** 평소 지도에 전쟁 표시를 두지 않음 (true일 때만 있다) */
   hideMarker?: true;
+  /** 상황마다 그 전투 범위로 옮김 (TheaterSchema.sceneFocus, true일 때만 있다) */
+  sceneFocus?: true;
   bounds: [[number, number], [number, number]];
   /** 전역 범위 밖에 그릴 땅(TheaterSchema.whole). 장면과 상관없이 늘 같다. 도형은 wars/<전쟁 id>.json의 `<전역 id>:rest`에 있다 (있을 때만) */
   rest?: RestAreaOut[];
