@@ -1,5 +1,5 @@
 import type { GeoProjection } from 'd3-geo';
-import { dateKey, factionColor, factionStroke, formatFrontDate, formatShortFrontDate, snapshotSpot, yearOfFrontDate } from '../lib/wars.ts';
+import { dateKey, factionColor, sceneKey, factionStroke, formatFrontDate, formatShortFrontDate, snapshotSpot, yearOfFrontDate } from '../lib/wars.ts';
 import type { FrontSnapshotOut, TheaterOut, WarIndexEntry } from '../schema/index.ts';
 import { pullBack } from './FrontArrowLayer.tsx';
 import { useApart } from '../lib/apartColor.ts';
@@ -101,10 +101,10 @@ interface Props {
 export function WarDetailLayer({ war, theater, snapshot, projection, entityColor }: Props) {
   // 진군로·거점·전투 색은 지도의 진영 칠하기와 같게 띄운다(lib/apartColor). 첫째·둘째 진영 전용 색(var(--front-…))은 그대로 둔다
   const apart = useApart();
-  const now = dateKey(snapshot.date);
+  const now = sceneKey(snapshot.date);
   const nowYear = yearOfFrontDate(snapshot.date);
   const index = theater.snapshots.indexOf(snapshot);
-  const prev = index > 0 ? dateKey(theater.snapshots[index - 1].date) : -Infinity;
+  const prev = index > 0 ? sceneKey(theater.snapshots[index - 1].date) : -Infinity;
   const xy = (p: [number, number]) => projection(p) ?? null;
   // 경로 선은 이음새에서 끊은 조각(seamRuns)마다 화면 꺾은선으로
   const lon0 = -projection.rotate()[0];

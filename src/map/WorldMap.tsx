@@ -30,7 +30,7 @@ import { inRegion, moveYearOf, onMapAt, shownAt, useHeritage, type Heritage } fr
 import { useWarShapes } from '../data/warShapes.ts';
 import { SHEET_LOWER_EVENT, SHEET_RESTORE_EVENT } from '../panel/useBottomSheet.ts';
 import { apartFrom } from '../lib/apartColor.ts';
-import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFor, snapshotSpot } from '../lib/wars.ts';
+import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, snapshotFocusBox, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
 import { greyOf, reachedTone, useReachedEntities } from '../lib/reached.ts';
 import { REGION_BUTTONS, REGION_FILTER_INFO, regionFocusBounds } from '../schema/regions.ts';
@@ -98,6 +98,13 @@ const PRUNE_IDLE_MS = 60_000;
 const PRUNE_EVERY_MS = 20_000;
 /** 국가유산의 자리로 옮길 때 화면에 들어오게 할 둘레의 경도 폭(°). 나라 하나 정도가 보이는 넓이(2026-12-04) */
 const POINT_FOCUS_SPAN = 18;
+/**
+ * 전쟁 보기에서 상황을 고를 때: 상황 범위에 맞춘 배율이 전역 전체 배율의 이 배수 이상이면(범위가 전역의 약 2/5 아래) 그 범위로 확대한다 (2026-12-16).
+ * 2로 두면 한국 전쟁·러일 전쟁·30년 전쟁처럼 전역이 좁은 전쟁에서도 상황마다 확대해 거슬려서 2.5로 올렸다(그런 전쟁은 상황 범위가 가장 좁은 범위 8°에 걸려 2.3배 안팎)
+ */
+const SCENE_FOCUS_MIN = 2.5;
+/** 그때 확대할 최대 배율(전역 전체 배율의 배수). 전투 하나뿐인 상황도 둘레와 함께 보이게 한다 */
+const SCENE_FOCUS_MAX = 4;
 /** 지도 위에 띄운 단추·블럭(.map-ui) 위의 포인터인가. 그 위에서는 지도가 강조·툴팁·끌기·휠·클릭에 반응하지 않는다(2026-10-27) */
 const onMapUi = (target: EventTarget | null) => target instanceof Element && !!target.closest('.map-ui');
 
@@ -1152,25 +1159,43 @@ export default function WorldMap({ data }: { data: StaticData }) {
     const fit = fitFocus(shown, s0, [lon - half, lat - half * 0.6, lon + half, lat + half * 0.6]);
     animateTo(fit.k > viewRef.current.k ? fit : toView(shown, s0, { lon, lat, k: viewRef.current.k }));
   }, [pointFocus, warId, size, s0, animateTo]);
-  // 전쟁 보기에서 확대해 보고 있을 때 다른 상황을 고르면(목록·상황 막대) 그 상황의 자리(지도 번호 핀, snapshotSpot)를 화면 가운데로 옮긴다(2026-11-23).
-  // 배율은 그대로 둔다. 전역 전체가 보이는 배율(전쟁 보기를 열었을 때의 배율의 1.15배까지)에서는 옮기지 않는다.
+  // 전쟁 보기에서 다른 상황을 고르면(목록·상황 막대·번호) 지도를 그 상황 자리로 옮긴다(2026-11-23, 2026-12-16 고침).
+  // 1. 상황의 범위(그 사이 전투·작전 화살표·버틴 성, snapshotFocusBox)가 전역보다 훨씬 좁으면(맞춘 배율이 전역 배율의 SCENE_FOCUS_MIN배 이상)
+  //    그 범위가 보이게 옮기고 확대한다(전역 배율의 SCENE_FOCUS_MAX배까지). 아랍의 정복처럼 넓은 전역에서 멀리 떨어진 장면을 찾아가게 한다
+  // 2. 범위가 넓은 상황인데 확대해 보고 있으면(전역 배율의 1.15배 넘게) 그 범위가 다 보이게 옮긴다(전역 배율보다 축소하지는 않음)
+  // 3. 범위가 넓고 전역 전체가 보이는 배율이면 옮기지 않는다. 범위가 없는 상황은 예전처럼, 확대해 보고 있을 때만 그 자리(snapshotSpot)를 가운데로.
+  // 마우스를 올린 사건으로 잠깐 바뀐 상황에는 움직이지 않는다(고른 상황 chosenSnapshot만 본다).
   // 전쟁 보기를 열 때·전역이 바뀔 때(지도를 옮겨 전역이 따라 바뀐 경우 포함)는 상황이 바뀌어도 옮기지 않는다
+  const chosenSnapshot = warView ? snapshotFor(warView, year, frontDate, undefined) : undefined;
   const shownSnapshot = useRef<string | null>(null);
   useEffect(() => {
-    if (!size || !war || !theater || !snapshot) {
+    if (!size || !war || !theater || !chosenSnapshot) {
       shownSnapshot.current = null;
       return;
     }
     const scope = `${war.id}/${theater.id}/`;
-    const key = scope + snapshot.date;
+    const key = scope + chosenSnapshot.date;
     const before = shownSnapshot.current;
     shownSnapshot.current = key;
     if (!before || before === key || !before.startsWith(scope)) return;
     const shown = visibleSize(size, true);
-    if (viewRef.current.k <= fitBounds(shown, s0, theater.bounds).k * 1.15) return;
-    const [lon, lat] = snapshotSpot(theater, snapshot);
+    const whole = fitBounds(shown, s0, theater.bounds).k;
+    const zoomed = viewRef.current.k > whole * 1.15;
+    const box = snapshotFocusBox(theater, chosenSnapshot);
+    if (box) {
+      const fit = fitFocus(shown, s0, box);
+      if (fit.k >= whole * SCENE_FOCUS_MIN) {
+        const [w, s, e, n] = box;
+        animateTo(fit.k <= whole * SCENE_FOCUS_MAX ? fit : toView(shown, s0, { lon: (w + e) / 2, lat: (s + n) / 2, k: whole * SCENE_FOCUS_MAX }));
+      } else if (zoomed) {
+        animateTo(fit.k >= whole ? fit : fitBounds(shown, s0, theater.bounds));
+      }
+      return;
+    }
+    if (!zoomed) return;
+    const [lon, lat] = snapshotSpot(theater, chosenSnapshot);
     animateTo(toView(shown, s0, { lon, lat, k: viewRef.current.k }));
-  }, [war, theater, snapshot, size, s0, animateTo]);
+  }, [war, theater, chosenSnapshot, size, s0, animateTo]);
   // 전쟁 보기 중에 전쟁 기간 밖의 연도로 옮기면(사건 목록의 이동 등) 전쟁 보기를 닫는다
   useEffect(() => {
     if (!warId) return;

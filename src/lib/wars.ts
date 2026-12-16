@@ -83,13 +83,33 @@ export function snapshotFor(
  */
 export function snapshotSpot(theater: TheaterOut, snapshot: FrontSnapshotOut): LonLat {
   const i = theater.snapshots.indexOf(snapshot);
-  const now = dateKey(snapshot.date);
-  const prev = i > 0 ? dateKey(theater.snapshots[i - 1].date) : -Infinity;
+  const now = sceneKey(snapshot.date);
+  const prev = i > 0 ? sceneKey(theater.snapshots[i - 1].date) : -Infinity;
   const fresh = theater.battles.filter((b) => dateKey(b.date) > prev && dateKey(b.date) <= now);
   if (fresh.length) return fresh[fresh.length - 1].at;
   const arrow = snapshot.arrows[0];
   if (arrow) return arrow.path[arrow.path.length - 1];
   return snapshot.holds[0]?.at ?? theater.marker;
+}
+
+/**
+ * 장면(상황)이 그리는 일의 범위 [서, 남, 동, 북] (2026-12-16, 장면을 고르면 그 범위로 옮기기).
+ * 직전 장면 뒤부터 이 장면 날짜까지 일어난 전투 + 이 장면의 작전 화살표 + 버틴 성. 하나도 없으면 null.
+ * 칠한 땅(areas)은 나라 영토 전체를 덮어 전역 상자와 거의 같으므로 넣지 않는다
+ */
+export function snapshotFocusBox(theater: TheaterOut, snapshot: FrontSnapshotOut): [number, number, number, number] | null {
+  const i = theater.snapshots.indexOf(snapshot);
+  const now = sceneKey(snapshot.date);
+  const prev = i > 0 ? sceneKey(theater.snapshots[i - 1].date) : -Infinity;
+  const points: LonLat[] = [
+    ...theater.battles.filter((b) => dateKey(b.date) > prev && dateKey(b.date) <= now).map((b) => b.at),
+    ...snapshot.arrows.flatMap((a) => a.path),
+    ...snapshot.holds.map((h) => h.at),
+  ];
+  if (!points.length) return null;
+  const lons = points.map((p) => p[0]);
+  const lats = points.map((p) => p[1]);
+  return [Math.min(...lons), Math.min(...lats), Math.max(...lons), Math.max(...lats)];
 }
 
 /** 전쟁 보기를 열 때의 연도: 지금 연도가 기간 안이면 그대로, 아니면 첫해 */
@@ -130,6 +150,16 @@ export function formatShortFrontDate(date: string): string {
 /** YYYY-MM-DD의 연도 (천문 연도) */
 export function yearOfFrontDate(date: string): number {
   return Number(date.match(/^(-?\d+)-/)![1]);
+}
+
+/**
+ * 장면(상황) 날짜의 비교용 수 (2026-12-16). 장면 날짜는 그 기간이 끝날 때의 모습이라(해 규칙: 그해 말),
+ * 달이 00이면 그해 끝, 날이 00이면 그달 끝으로 본다: 712-00-00 장면에는 712-06-20 전투도 든다.
+ * 장면 날짜와 전투·경로 날짜를 견줄 때 장면 쪽에만 쓴다(전투 날짜는 dateKey 그대로)
+ */
+export function sceneKey(date: string): number {
+  const [, y, m, d] = date.match(/^(-?\d+)-(\d+)-(\d+)$/)!;
+  return Number(y) * 10000 + (Number(m) === 0 ? 1299 : Number(m) * 100 + (Number(d) === 0 ? 99 : Number(d)));
 }
 
 /** 날짜 비교용 수 (기원전 날짜도 순서대로) */

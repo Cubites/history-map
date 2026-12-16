@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import { geoContains } from 'd3-geo';
 import { activeTerritories, loadEntityGeometry, type StaticData } from '../data/staticData.ts';
 import type { FrontSnapshotOut, LonLat, TheaterOut, WarIndexEntry } from '../schema/index.ts';
-import { dateKey } from './wars.ts';
+import { dateKey, sceneKey } from './wars.ts';
 
 /** 회색 바탕에서 닿은 나라 색의 진하기 (진영 색을 그 나라 회색 위에 이만큼 덮는다) */
 const REACHED_ALPHA = 0.62;
@@ -19,10 +19,10 @@ const NUDGE = 0.15;
 /** 이 장면까지 첫째 진영이 닿은 지점 */
 export function reachedPoints(war: WarIndexEntry, theater: TheaterOut, snapshot: FrontSnapshotOut): LonLat[] {
   const faction = war.factions[0].id;
-  const until = dateKey(snapshot.date);
+  const until = sceneKey(snapshot.date);
   const points: LonLat[] = [];
   for (const r of theater.routes) if (r.faction === faction) for (const p of r.points) if (p.date && dateKey(p.date) <= until) points.push(p.at);
-  for (const s of theater.snapshots) if (dateKey(s.date) <= until) for (const h of s.holds) if (h.faction === faction) points.push(h.at);
+  for (const s of theater.snapshots) if (sceneKey(s.date) <= until) for (const h of s.holds) if (h.faction === faction) points.push(h.at);
   return points;
 }
 
