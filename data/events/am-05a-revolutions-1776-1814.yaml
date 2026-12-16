@@ -20,6 +20,7 @@
     - { from: france, to: usa, note: "1778년 동맹을 맺고 참전해 요크타운 포위에 힘을 보탬" }
   tags: [war, politics]
   sources: ["Gordon S. Wood, The American Revolution: A History (Modern Library, 2002)", "Alan Taylor, American Revolutions: A Continental History, 1750–1804 (W. W. Norton, 2016)", "Edmund S. Morgan, The Birth of the Republic, 1763–89 (University of Chicago Press, 1956)"]
+  front: { war: american-revolutionary-war, theater: north-america, date: 1781-10-19 }
   places: [{ name: 요크타운 포위전, at: [-76.51, 37.24], year: 1781 }]
 
 - id: rio-de-la-plata-1776
@@ -72,6 +73,7 @@
     - { from: uk, to: spanish-florida, note: "1783년 두 플로리다를 스페인에 돌려줌" }
   tags: [diplomacy, politics]
   sources: ["Richard B. Morris, The Peacemakers: The Great Powers and American Independence (Harper & Row, 1965)", "Maya Jasanoff, Liberty's Exiles: American Loyalists in the Revolutionary World (Alfred A. Knopf, 2011)", "The Oxford History of the British Empire, vol. 2 (Oxford University Press, 1998)"]
+  front: { war: american-revolutionary-war, theater: north-america, date: 1783-09-03 }
 
 - id: us-constitution-1787
   year: 1787

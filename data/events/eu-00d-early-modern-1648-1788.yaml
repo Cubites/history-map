@@ -750,6 +750,7 @@
     - { from: uk, to: dutch-republic, note: "선전 포고, 4차 영국-네덜란드 전쟁 (1780~1784)" }
   tags: [war, politics]
   sources: ["「독립 선언서」(1776)", "「파리 조약」(1783)", "「베르사유 조약」(1783)"]
+  front: { war: american-revolutionary-war, theater: north-america, date: 1775-04-19 }
   places: [{ name: "지브롤터 (대포위)", at: [-5.35, 36.14], year: [1779, 1783] }]
 
 - id: joseph-ii-1780
