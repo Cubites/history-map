@@ -1,8 +1,8 @@
-// 몽골의 정복 전쟁 생성기 공통 도우미 (gen.mjs와 전역 파일 jin-xixia.mjs·west.mjs·song.mjs가 씀)
+// 몽골의 정복 전쟁 생성기 공통 도우미 (gen.mjs와 지역 파일 jin-xixia.mjs·west.mjs·song.mjs가 씀)
 // - 나라 영토: T(id, 해)는 저장소 연 단위 국경(engine.mjs, 뒤 권역이 늘린 나라는 원래 권역 모양 home/)을 넷째 자리로 정리한 것.
 //   연 단위 영토는 그해 '말' 모습이라, 장면이 그해 중간이면 멸망·합병 뒤 모습이 나올 수 있다(전역 파일에서 장면마다 확인).
 // - Tfull(id, 해)은 home/이 아닌 data/geo/<id>.geojson 전체 모양. 전쟁 장면(entities)은 home/ 판을 칠하므로, 뒤 권역이 늘린 땅
-//   (mongol-empire의 트란스옥시아나·이란, khwarazmian-empire의 트란스옥시아나·호라산·아프가니스탄 등)을 칠할 때만 쓴다(west 전역).
+//   (mongol-empire의 트란스옥시아나·이란, khwarazmian-empire의 트란스옥시아나·호라산·아프가니스탄 등)을 칠할 때만 쓴다(west.mjs 장면).
 // - 도형: P(경유점 다각형)·box(상자)·disc(점 둘레 원)·corridor(줄기를 따라 폭을 둔 띠). 합·교·차는 engine.mjs의 U·I·D.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';

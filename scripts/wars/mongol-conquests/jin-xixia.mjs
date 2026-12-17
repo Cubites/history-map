@@ -1,4 +1,4 @@
-// 몽골의 정복 전쟁 jin-xixia 전역(서하·금 정복, 1205~1234) 장면별 점령 도형
+// 몽골의 정복 전쟁 서하·금 장면(1205~1234, 2026-12-17 전역 main으로 합치기 전의 jin-xixia 전역) 점령 도형
 // scenes()가 [{ date, parts: { 진영: [도형, 설명] } }]를 돌려준다(gen.mjs가 씀).
 // 진영 본토는 YAML의 entities(그 해 나라 영토)로 칠하고, 여기서는 '군이 실제로 쥔 남의 땅'과 '연 단위 영토(그해 말 모습)가 장면 날짜와 어긋나는 땅'만 만든다.
 // 근거: 위키백과 en 「Mongol conquest of Western Xia」·「Mongol conquest of the Jin dynasty」·「Yehuling Campaign」·「Sieges of Zhongdu」·「Siege of Caizhou」,

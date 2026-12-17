@@ -1,12 +1,11 @@
-// 몽골의 정복 전쟁 west 전역(호라즘·서방 원정, 1219~1258) 장면별 점령 도형
+// 몽골의 정복 전쟁 호라즘·서방 장면(1219~1258, 2026-12-17 전역 main으로 합치기 전의 west 전역) 점령 도형
 // scenes()가 [{ date, parts: { 진영: [도형, 설명] } }]를 돌려준다(gen.mjs가 씀).
 // 진영 본토는 YAML의 entities(그 해 나라 영토)로 칠하고, 여기서는 '군이 실제로 쥔 남의 땅'과 '연 단위 영토(그해 말 모습)가 장면 날짜와 어긋나는 땅'만 만든다.
 // 근거: 위키백과 en 「Mongol invasion of the Khwarazmian Empire」·「Otrar Catastrophe」·「Siege of Bukhara」·「Siege of Samarkand (1220)」·「Siege of Gurganj」·
 //   「Battle of Parwan」·「Battle of the Indus」·「Battle of the Kalka River」·「Siege of Kiev (1240)」·「First Mongol invasion of Poland」·「First Mongol invasion of Hungary」·
 //   「Battle of Mohi」·「Siege of Baghdad」. 지도 그림을 따라 그리지 않았다. 이름 붙은 점은 아래 표 C(위키백과 API 좌표), 이름 없는 점은 강줄기·두 도시 사이 어림이다.
 //
-// home 판 주의: 전쟁 장면의 entities는 data/geo/home/ 판(뒤 권역이 늘리기 전 모양)을 칠한다. mongol-empire의 home 판은 이 전역 상자(빌드 여백 포함)
-//   안에서 동경 85도 동쪽에만 있고, khwarazmian-empire의 home 판은 이란 쪽(동경 61.3도 서쪽)뿐이다. 그래서 몽골 진영은 entities를 쓰지 않고
+// home 판 주의: 전쟁 장면의 entities는 data/geo/home/ 판(뒤 권역이 늘리기 전 모양)을 칠한다. mongol-empire의 home 판은 동경 85도 동쪽에만 있고, khwarazmian-empire의 home 판은 이란 쪽(동경 61.3도 서쪽)뿐이다. 그래서 몽골 진영은 entities를 쓰지 않고
 //   전체 판(Tfull) mongol-empire를 장면 날짜에 맞게 고친 geojson 한 덩어리로 칠하고, 호라즘 진영은 entities(home)에 전체 판에만 있는 땅을 geojson으로 더한다.
 //   이 전역에서 서방 칸국(golden-horde·chagatai-khanate·ilkhanate)은 따로 칠하지 않는다(YAML 머리 주석).
 //
@@ -94,8 +93,9 @@ export const C = {
   basra: [47.81, 30.515],
 };
 
-// 빌드가 진영 덩어리를 자르는 상자와 같은 범위(전역 bounds [[14, 25], [80, 60]]에 폭의 1/4 여백: scripts/build-data/wars.ts boundsBox)
-const BUILD_BOX = box(-2.5, 16.25, 96.5, 68.75);
+// 빌드가 진영 덩어리를 자르는 상자와 같은 범위(전역 main의 bounds [[14, 18], [127, 60]]에 폭의 1/4 여백: scripts/build-data/wars.ts boundsBox).
+//   2026-12-17 세 전역을 합치기 전에는 west 전역 상자 [-2.5, 16.25, 96.5, 68.75]였다. 합친 뒤에는 몽골 제국 전체 판이 동쪽(몽골 고원·화북)까지 한 덩어리로 칠해진다
+const BUILD_BOX = box(-14.25, 7.5, 155.25, 70.5);
 /** 그 해 mongol-empire 전체 판을 빌드 상자로 자른 것 */
 const MG = (year) => I(Tfull('mongol-empire', year), BUILD_BOX);
 
@@ -123,6 +123,15 @@ const s1220 = () => {
 const EAST1221 = box(56.5, 31.8, 75.0, 46.0);
 const s1221 = () => ({
   mongol: [D(U(MG(1221), I(Tfull('khwarazmian-empire', 1220), EAST1221)), T('khwarazmian-empire', 1221)), '몽골 제국 땅(트란스옥시아나·구르간지·호라산·발흐·가즈니까지)'],
+});
+
+// ══ 1223-05-31 (칼카강 전투) ══ — 2026-12-17 세 전역을 합칠 때 더한 장면(결정 MG-34)
+// 제베·수부타이의 군이 이란 서부를 지나 캅카스(데르벤트)를 넘어 쿠만 초원으로 들어와 5월 31일 칼카강에서 쿠만·루스 연합군을 무찌르고 동쪽으로 돌아갔다
+//   (위키백과 en 「Battle of the Kalka River」). 루스 땅을 쥐지는 않았으므로 칠하지 않고 화살표로 보인다. 몽골 진영은 1221년 장면과 같은 식:
+//   연 단위 mongol-empire 1223 전체 판(1221년 판과 넓이가 같음) + 1220년 호라즘 땅 가운데 1223년 판 어느 나라에도 들지 않은 동쪽(약 25.7만 km², 같은 EAST1221 상자).
+//   그 상자 안 쿠틀루그 칸조(1222~, 키르만) 땅(약 1,300 km²)은 뺀다. 호라즘 진영은 entities(home 1223 = 전체 판, 이란 서부·케르만 약 42만 km²)라 geojson을 만들지 않는다.
+const s1223 = () => ({
+  mongol: [D(U(MG(1223), I(Tfull('khwarazmian-empire', 1220), EAST1221)), T('khwarazmian-empire', 1223), Tfull('qutlugh-khanid-dynasty', 1223)), '몽골 제국 땅(트란스옥시아나·구르간지·호라산·발흐·가즈니까지)'],
 });
 
 // ══ 1240-12-06 (키예프 함락) ══
@@ -172,6 +181,7 @@ export function scenes() {
   return [
     { date: '1220-03-00', parts: s1220() },
     { date: '1221-11-24', parts: s1221() },
+    { date: '1223-05-31', parts: s1223() },
     { date: '1240-12-06', parts: s1240() },
     { date: '1241-04-11', parts: s1241() },
     { date: '1258-02-10', parts: s1258() },

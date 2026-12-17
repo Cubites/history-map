@@ -16,7 +16,7 @@
 //   9 balkan-wars        data/wars/first-balkan-war/first/*.geojson·second-balkan-war/second/*.geojson (제1차·제2차 발칸 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   10 american-civil-war data/wars/american-civil-war/*.geojson (남북 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   11 napoleonic-wars    data/wars/french-revolutionary-wars/revolution/*.geojson·napoleonic-wars/empire/*.geojson (프랑스 혁명 전쟁·나폴레옹 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
-//   12 mongol-conquests   data/wars/mongol-conquests/<전역>/*.geojson (몽골의 정복 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
+//   12 mongol-conquests   data/wars/mongol-conquests/main/*.geojson (몽골의 정복 전쟁, 전역 하나 — 2026-12-17 jin-xixia·west·song을 합침. 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   13 ming-qing-transition data/wars/ming-hugeum-war/liaodong/*.geojson·qing-conquest-of-china/conquest/*.geojson (명·후금 전쟁·청의 중국 정복, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   14 seven-years-war    data/wars/seven-years-war/<전역>/*.geojson (7년 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
 //   15 franco-prussian-war data/wars/franco-prussian-war/<전역>/*.geojson (프로이센-프랑스 전쟁, 앞 결과를 읽지 않음. YAML은 손으로 쓴 파일)
