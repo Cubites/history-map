@@ -148,6 +148,18 @@ export function entryYear(range: { from: number; to: number }, year: number): nu
   return inRange(range, year) ? year : range.from;
 }
 
+/**
+ * 보기를 열 때 고를 장면의 해·날짜 (2026-12-17 운영자 지시). 보던 해가 전역 기간 밖이면 1번 장면,
+ * 기간 안이면 그 해와 가장 가까운 장면(같은 거리면 앞 장면)을 골라, 장면 번호를 누른 것과 같은 화면으로 연다
+ */
+export function entryFront(theater: TheaterOut, year: number): { year: number; date: string | null } {
+  const list = theater.snapshots;
+  if (!list.length) return { year: entryYear(theater, year), date: null };
+  let best = list[0];
+  if (inRange(theater, year)) for (const s of list) if (Math.abs(s.year - year) < Math.abs(best.year - year)) best = s;
+  return { year: best.year, date: best.date };
+}
+
 /** 진영 색: 지정한 색, 없으면 대표 나라 색 */
 export function factionColor(war: WarIndexEntry, factionId: string, entityColor: (id: string) => string | undefined): string {
   const f = war.factions.find((x) => x.id === factionId);

@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { StaticData } from '../data/staticData.ts';
-import { entryYear, majorWars, WORLD_SCALE_WARS, type WarTheater } from '../lib/wars.ts';
+import { entryFront, majorWars, WORLD_SCALE_WARS, type WarTheater } from '../lib/wars.ts';
 import { formatYear } from '../lib/year.ts';
 import type { WarIndexEntry } from '../schema/index.ts';
 import { REGION_FILTER_INFO } from '../schema/regions.ts';
@@ -161,7 +161,8 @@ export function MajorEvents({ data }: { data: StaticData }) {
                   type="button"
                   onClick={() => {
                     setOpen(false);
-                    enterWar(war.id, theater.id, entryYear(theater, year), null);
+                    const front = entryFront(theater, year);
+                    enterWar(war.id, theater.id, front.year, front.date);
                   }}
                 >
                   <span className="major-events-name">{war.name}</span>

@@ -30,7 +30,7 @@ import { inRegion, moveYearOf, onMapAt, shownAt, useHeritage, type Heritage } fr
 import { useWarShapes } from '../data/warShapes.ts';
 import { SHEET_LOWER_EVENT, SHEET_RESTORE_EVENT } from '../panel/useBottomSheet.ts';
 import { apartFrom } from '../lib/apartColor.ts';
-import { activeWarView, dateKey, entryYear, factionColor, frontBattleSpots, majorWars, nearBy, sceneBattleBox, snapshotFocusBox, snapshotFor, snapshotSpot } from '../lib/wars.ts';
+import { activeWarView, dateKey, entryFront, factionColor, frontBattleSpots, majorWars, nearBy, sceneBattleBox, snapshotFocusBox, snapshotFor, snapshotSpot } from '../lib/wars.ts';
 import { formatRange } from '../lib/year.ts';
 import { greyOf, reachedTone, useReachedEntities } from '../lib/reached.ts';
 import { REGION_BUTTONS, REGION_FILTER_INFO, regionFocusBounds, type RegionFilter } from '../schema/regions.ts';
@@ -1155,6 +1155,20 @@ export default function WorldMap({ data }: { data: StaticData }) {
     },
     [s0],
   );
+  // 장면 범위(snapshotFocusBox)가 전역보다 SCENE_FOCUS_MIN배 넘게 좁으면 그 범위로 옮겨 확대한 화면, 아니면 null(2026-12-17 장면 고르기·보기 열기 공용).
+  // 나라용 최대 배율로 자르지 않는 맞춤(fitFocus는 24에서 잘림). 확대는 전역 배율의 1~SCENE_FOCUS_MAX배 안에서
+  const sceneZoomView = useCallback(
+    (shown: Size, t: TheaterOut, snapshot: FrontSnapshotOut): View | null => {
+      const box = snapshotFocusBox(t, snapshot);
+      if (!box || sceneSpanRatio(t.bounds, box) < SCENE_FOCUS_MIN) return null;
+      const whole = fitBounds(shown, s0, t.bounds).k;
+      const fit = fitBounds(shown, s0, scenePadded(box));
+      const [w, s, e, n] = box;
+      const k = Math.min(Math.max(fit.k, whole), whole * SCENE_FOCUS_MAX);
+      return k === fit.k ? fit : toView(shown, s0, { lon: (w + e) / 2, lat: (s + n) / 2, k });
+    },
+    [s0],
+  );
   useEffect(() => {
     if (!size) return;
     const target = war && theater ? `${war.id}/${theater.id}` : null;
@@ -1163,14 +1177,20 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (target === shownWar.current) return;
     if (target && theater) {
       if (!shownWar.current) beforeWar.current = opening ? null : viewRef.current;
-      const snapshot = theater.sceneFocus && warView ? snapshotFor(warView, year, frontDate, undefined) : undefined;
-      animateTo(snapshot ? sceneFocusView(visibleSize(size, true), theater, snapshot) : fitBounds(visibleSize(size, true), s0, theater.bounds));
+      // 연 장면 자리로 바로 보인다(2026-12-17 운영자 지시): 장면 번호를 고를 때와 같은 규칙(sceneZoomView)으로, 장면 범위가 전역보다 훨씬 좁을 때만 옮겨 확대하고 아니면 전역 전체
+      const shown = visibleSize(size, true);
+      const snapshot = warView ? snapshotFor(warView, year, frontDate, undefined) : undefined;
+      animateTo(
+        snapshot && theater.sceneFocus
+          ? sceneFocusView(shown, theater, snapshot)
+          : (snapshot && sceneZoomView(shown, theater, snapshot)) || fitBounds(shown, s0, theater.bounds),
+      );
     } else if (beforeWar.current) {
       animateTo(beforeWar.current);
       beforeWar.current = null;
     }
     shownWar.current = target;
-  }, [war, theater, size, s0, animateTo, sceneFocusView, warView, year, frontDate]);
+  }, [war, theater, size, s0, animateTo, sceneFocusView, sceneZoomView, warView, year, frontDate]);
   // 권역 단추를 누르면 지도를 그 권역 범위로 한 번 옮긴다 (DESIGN.md §6.4.2).
   // '전체'는 옮기지 않고, 전쟁 보기 중에는 전쟁 지역을 보고 있으므로 옮기지 않는다 (닫으면 들어오기 전 위치로 돌아감)
   const shownRegionFocus = useRef(regionFocus);
@@ -1248,12 +1268,10 @@ export default function WorldMap({ data }: { data: StaticData }) {
     const zoomed = viewRef.current.k > whole * 1.15;
     const box = snapshotFocusBox(theater, chosenSnapshot);
     if (box) {
-      // 나라용 최대 배율로 자르지 않는 맞춤(fitFocus는 24에서 잘림). 확대는 전역 배율의 1~SCENE_FOCUS_MAX배 안에서
       const fit = fitBounds(shown, s0, scenePadded(box));
-      if (sceneSpanRatio(theater.bounds, box) >= SCENE_FOCUS_MIN) {
-        const [w, s, e, n] = box;
-        const k = Math.min(Math.max(fit.k, whole), whole * SCENE_FOCUS_MAX);
-        animateTo(k === fit.k ? fit : toView(shown, s0, { lon: (w + e) / 2, lat: (s + n) / 2, k }));
+      const near = sceneZoomView(shown, theater, chosenSnapshot);
+      if (near) {
+        animateTo(near);
       } else if (zoomed) {
         animateTo(fit.k >= whole ? fit : fitBounds(shown, s0, theater.bounds));
       }
@@ -1262,7 +1280,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
     if (!zoomed) return;
     const [lon, lat] = snapshotSpot(theater, chosenSnapshot);
     animateTo(toView(shown, s0, { lon, lat, k: viewRef.current.k }));
-  }, [war, theater, chosenSnapshot, size, s0, animateTo, sceneFocusView]);
+  }, [war, theater, chosenSnapshot, size, s0, animateTo, sceneFocusView, sceneZoomView]);
   // 전쟁 보기 중에 전쟁 기간 밖의 연도로 옮기면(사건 목록의 이동 등) 전쟁 보기를 닫는다
   useEffect(() => {
     if (!warId) return;
@@ -1386,7 +1404,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
           <LabelLayer mode="hit" territories={labelTerritories} entities={data.entities} selectedId={selectedId} projection={projection} view={view} size={size} />
           {battlePins.length > 0 && <BattlePinLayer pins={battlePins} projection={projection} onOpen={openBattlePin} />}
           {warMarkers.length > 0 && (
-            <WarMarkerLayer items={warMarkers} projection={projection} onOpen={({ war: w, theater: t }) => enterWar(w.id, t.id, year, null)} />
+            <WarMarkerLayer items={warMarkers} projection={projection} onOpen={({ war: w, theater: t }) => { const front = entryFront(t, year); enterWar(w.id, t.id, front.year, front.date); }} />
           )}
           {hoveredEvent && selectedId && !heritageMode && (
             <ArrowLayer data={data} event={hoveredEvent} selectedId={selectedId} projection={projection} />
@@ -1481,7 +1499,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
               type="button"
               aria-pressed={t.id === theater.id}
               style={{ '--i': war.theaters.length - 1 - i } as CSSProperties}
-              onClick={() => pickRegion(() => (t.id === theater.id ? undefined : enterWar(war.id, t.id, entryYear(t, year), null)), t.id !== theater.id)}
+              onClick={() => pickRegion(() => (t.id === theater.id ? undefined : enterWar(war.id, t.id, entryFront(t, year).year, entryFront(t, year).date)), t.id !== theater.id)}
             >
               <span className="ui-bg" aria-hidden="true" />
               {t.name}
