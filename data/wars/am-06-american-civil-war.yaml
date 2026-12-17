@@ -42,6 +42,8 @@ sources:
 theaters:
   - id: main
     name: 남북 전쟁
+    # 권역: 북아메리카(파일 앞머리 am-의 기본 단위는 라틴아메리카라 따로 적음, 2026-12-17 운영자 지시)
+    region: north-america
     replaces: [usa]
     whole: [usa]
     marker: [-84.0, 34.8]

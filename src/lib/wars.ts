@@ -79,7 +79,7 @@ export function snapshotFor(
 
 /**
  * 장면(상황)을 지도에서 가리킬 자리 (2026-11-23, 지도의 상황 번호 아이콘).
- * 직전 장면 뒤부터 이 장면 날짜까지 일어난 전투 가운데 가장 늦은 것 → 없으면 첫 작전 화살표의 끝 → 첫 거점 → 전역의 표시 자리
+ * 직전 장면 뒤부터 이 장면 날짜까지 일어난 전투 가운데 가장 늦은 것 → 없으면 첫 작전 화살표의 끝 → 그 사이 지난 항로의 마지막 점(2026-12-17) → 첫 거점 → 전역의 표시 자리
  */
 export function snapshotSpot(theater: TheaterOut, snapshot: FrontSnapshotOut): LonLat {
   const i = theater.snapshots.indexOf(snapshot);
@@ -89,7 +89,21 @@ export function snapshotSpot(theater: TheaterOut, snapshot: FrontSnapshotOut): L
   if (fresh.length) return fresh[fresh.length - 1].at;
   const arrow = snapshot.arrows[0];
   if (arrow) return arrow.path[arrow.path.length - 1];
+  const reached = routeReach(theater, prev, now);
+  if (reached.length) return reached[reached.length - 1].at;
   return snapshot.holds[0]?.at ?? theater.marker;
+}
+
+/**
+ * 직전 장면 뒤부터 이 장면 날짜까지 지난 항로 점(날짜가 적힌 것만), 날짜 순 (2026-12-17 운영자 지시, 대항해 보기).
+ * 흐름 보기의 배가 간 길은 장면 화살표가 아니라 전역 항로(routes)에 날짜와 함께 들어 있다. 이것을 보지 않으면
+ * 지점이 없는 장면(콜럼버스가 과나아니에 닿은 날 등)의 핀과 화면이 첫 거점(세비야·리스본, 곧 출발지)으로 갔다
+ */
+function routeReach(theater: TheaterOut, prev: number, now: number) {
+  return theater.routes
+    .flatMap((r) => r.points)
+    .filter((p): p is typeof p & { date: string } => !!p.date && dateKey(p.date) > prev && dateKey(p.date) <= now)
+    .sort((a, b) => dateKey(a.date) - dateKey(b.date));
 }
 
 /**
@@ -109,17 +123,19 @@ export function sceneBattleBox(theater: TheaterOut, snapshot: FrontSnapshotOut):
 
 /**
  * 장면(상황)이 그리는 일의 범위 [서, 남, 동, 북] (2026-12-16, 장면을 고르면 그 범위로 옮기기).
- * 직전 장면 뒤부터 이 장면 날짜까지 일어난 전투 + 이 장면의 작전 화살표 + 버틴 성. 하나도 없으면 null.
+ * 직전 장면 뒤부터 이 장면 날짜까지 일어난 전투 + 이 장면의 작전 화살표 + 버틴 성(그 사이 지난 항로가 있으면 버틴 성 대신 항로 점, 2026-12-17). 하나도 없으면 null.
  * 칠한 땅(areas)은 나라 영토 전체를 덮어 전역 상자와 거의 같으므로 넣지 않는다
  */
 export function snapshotFocusBox(theater: TheaterOut, snapshot: FrontSnapshotOut): [number, number, number, number] | null {
   const i = theater.snapshots.indexOf(snapshot);
   const now = sceneKey(snapshot.date);
   const prev = i > 0 ? sceneKey(theater.snapshots[i - 1].date) : -Infinity;
+  // 지난 항로 점이 있으면(흐름 보기) 버틴 곳 대신 그 길을 본다: 거점은 출발 항구(세비야·리스본)부터 먼 상관까지 늘 펼쳐져 있어 배가 간 곳을 가린다(2026-12-17)
+  const reached = routeReach(theater, prev, now).map((p) => p.at);
   const points: LonLat[] = [
     ...theater.battles.filter((b) => dateKey(b.date) > prev && dateKey(b.date) <= now).map((b) => b.at),
     ...snapshot.arrows.flatMap((a) => a.path),
-    ...snapshot.holds.map((h) => h.at),
+    ...(reached.length ? reached : snapshot.holds.map((h) => h.at)),
   ];
   if (!points.length) return null;
   const lons = points.map((p) => p[0]);

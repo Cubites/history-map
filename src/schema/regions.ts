@@ -75,6 +75,9 @@ export const REGION_FILTER_OF: Record<string, RegionFilterUnit> = {
   oceania: 'oceania', // 오세아니아 M1(2026-11-17): 새 단위 oceania
   'oceania-modern': 'oceania', // 오세아니아 M1(2026-11-17): 새 단위 oceania
   'oceania-colonial': 'oceania', // 오세아니아 M2(2026-11-18): M1과 같은 단위 oceania
+  // 나라·사건 파일은 없고 전쟁 전역의 region에만 쓴다(2026-12-17 운영자 지시). 아메리카 전쟁 파일(am-)의 기본 단위가 라틴아메리카라
+  // 미국 독립 전쟁·남북 전쟁이 북아메리카 단추에서 안 보이던 것. 나라는 region-units.ts로 따로 보내지만 전쟁에는 그런 표가 없다
+  'north-america': 'north-america',
 };
 
 /** 사건·전쟁 파일 이름 앞머리 → 권역. 앞에서부터 처음 맞는 것을 쓴다 (예: eu-01-revolutions-1789-1914.yaml → europe) */
