@@ -379,3 +379,36 @@ export function regionOfView(size: Size, s0: number, view: View): RegionFilter {
   for (const id of REGION_FILTERS) if (inBox(REGION_FILTER_INFO[id].bounds!) && zoomedIn(id)) return id;
   return 'all';
 }
+
+/**
+ * 지금 권역을 그대로 둘 만큼 아직 그 권역을 보고 있는지 (2026-12-16 운영자 지시).
+ * 그 권역 단추가 옮겨 주는 범위(focus, 없으면 bounds)의 가운데가 보이는 화면 안(아래 가린 곳 제외)에 있고, 배율이 regionOfView와 같은 기준 이상이며,
+ * 화면 가운데에서 그 가운데까지가 새로 골라질 권역(rival)의 가운데까지보다 가까우면 참(rival이 'all'이거나 세로로 옮길 수 없는 배율이면 거리는 보지 않음).
+ * 폭 좁은 휴대폰에서 북아메리카를 보면 지도 위 끝이 막혀 화면 가운데가 멕시코 위도(라틴아메리카 범위)에 머물므로,
+ * 화면 가운데만으로 고르면 조금만 끌어도 라틴아메리카로 바뀌던 것을 막는다(WorldMap의 followRegion에서 씀).
+ * 거리 비교가 없으면 PC에서 유럽을 보다 끌어 서아시아를 지나도 유럽 가운데가 화면에 남아 서아시아를 건너뛴다
+ */
+export function regionStillShown(size: Size, s0: number, view: View, id: RegionFilter, rival: RegionFilter): boolean {
+  if (id === 'all') return false;
+  const info = REGION_FILTER_INFO[id];
+  if (view.k < fitBounds(size, s0, info.bounds!).k * REGION_ZOOM_MIN) return false;
+  const projection = createProjection(size, s0, view);
+  const middle = (filter: RegionFilterUnit) => {
+    const [[west, south], [east, north]] = regionFocus(filter);
+    return projection([(west + east) / 2, (south + north) / 2]);
+  };
+  // 도법 좌표의 가로는 화면보다 dx만큼 밀려 있다(regionOfView와 같음)
+  const center = [size.width / 2 + view.dx, size.height / 2];
+  const p = middle(id);
+  if (!p || p[0] - view.dx < 0 || p[0] - view.dx > size.width || p[1] < 0 || p[1] > size.height - (size.cover ?? 0)) return false;
+  // 세계 높이가 화면 높이 안이면 세로로 옮길 수 없어(constrain) 화면 가운데가 늘 적도 근처다. 이때는 거리를 재면 적도에 가까운 권역이 늘 이기므로 보지 않는다
+  if (rival === 'all' || 2 * HALF_HEIGHT * s0 * view.k <= size.height) return true;
+  const q = middle(rival);
+  if (!q) return true;
+  return Math.hypot(p[0] - center[0], p[1] - center[1]) < Math.hypot(q[0] - center[0], q[1] - center[1]);
+}
+
+function regionFocus(id: RegionFilterUnit): Bounds {
+  const info = REGION_FILTER_INFO[id];
+  return (info.focus ?? info.bounds)!;
+}

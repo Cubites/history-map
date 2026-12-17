@@ -73,6 +73,7 @@ import {
   normalizeLon,
   recenter,
   regionOfView,
+  regionStillShown,
   zoomAround,
   toGeoView,
   toView,
@@ -806,6 +807,8 @@ export default function WorldMap({ data }: { data: StaticData }) {
       heldRegion.current = null;
     }
     let next = regionOfView(size, s0, viewRef.current);
+    // 화면 가운데가 다른 권역(또는 바다)이어도 지금 권역의 가운데가 아직 화면 안이고 새 권역의 가운데보다 가까우면 그대로 둔다(2026-12-16, view.ts regionStillShown)
+    if (next !== current && regionStillShown(size, s0, viewRef.current, current, next)) next = current;
     const s = useAppStore.getState();
     const open = s.mapMode === 'heritage' ? s.heritageId : null;
     if (open) {
