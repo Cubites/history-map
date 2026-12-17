@@ -642,6 +642,9 @@ export default function WorldMap({ data }: { data: StaticData }) {
         borders: [],
       };
     }
+    // 그해 점령지 지역 항목(임진왜란의 imjin-occupied 등)이 replaces에 있으면, 그 땅을 내준 나라의 연 단위 외곽선은 점령지 경계를 따라 돈다.
+    // 그 선을 진영 색 위에 다시 그으면 장면의 점령선과 다른 흰 선이 나라 안에 남아(조선 땅의 흰 점선) replaces 나라의 경계는 긋지 않는다 (2026-12-17 운영자 지적)
+    const regionReplaced = !!frontShapes && active.some((t) => frontShapes.replaces.has(t.entityId) && data.entities.get(t.entityId)?.level === 'region');
     for (const entry of active) {
       if (!seen(entry.bbox)) continue;
       const feature = featureFor(entry, lod);
@@ -655,7 +658,7 @@ export default function WorldMap({ data }: { data: StaticData }) {
       if (front) {
         // 전쟁 보기: 진영 색 위에 그해 나라 경계를 다시 긋는다. 점령 지역용 항목(지역 항목·그해 점령된 땅)의 연 단위 경계는
         // 날짜별 점령선과 어긋나므로 긋지 않는다 (2026-10-13)
-        if (isWarCountry(entry.entityId)) front.borders.push({ stroke: shapes.stroke, certainty: entry.certainty });
+        if (isWarCountry(entry.entityId) && !(regionReplaced && frontShapes?.replaces.has(entry.entityId))) front.borders.push({ stroke: shapes.stroke, certainty: entry.certainty });
         // replaces 나라는 영토 대신 점령 지역을 칠한다
         if (frontShapes?.replaces.has(entry.entityId)) continue;
       }

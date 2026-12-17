@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { StaticData } from '../data/staticData.ts';
 import { factionColor, formatFrontDate, snapshotFor, viewWord, type WarTheater } from '../lib/wars.ts';
 import { formatYear } from '../lib/year.ts';
@@ -58,14 +58,7 @@ export function WarPanel({ data, warView, onRaise }: { data: StaticData; warView
               {war.theaters.length > 1 && ` · ${theater.name}`}
             </span>
           </h2>
-          <div className="war-legend">
-            {war.factions.map((f) => (
-              <span key={f.id} className="war-legend-item">
-                <i className="war-legend-swatch" style={{ background: apart(factionColor(war, f.id, entityColor)) }} />
-                {f.name}
-              </span>
-            ))}
-          </div>
+          <WarLegend key={war.id} items={war.factions.map((f) => ({ id: f.id, name: f.name, color: apart(factionColor(war, f.id, entityColor)) }))} />
         </div>
         {/* 전쟁 보기 닫기: 나라 선택 해제 ×와 같은 자리·모양. PC는 Esc도 같음(EventPanel) */}
         <button type="button" className="panel-deselect" onClick={exitWar} aria-label={`${viewWord(war)} 닫기`} title={`${viewWord(war)} 닫기 (Esc)`}>
@@ -124,5 +117,50 @@ export function WarPanel({ data, warView, onRaise }: { data: StaticData; warView
         })}
       </ol>
     </>
+  );
+}
+
+/**
+ * 진영 색 설명 (2026-12-17 운영자 지시). 한 줄에 들어가는 만큼만 보이고, 넘치면 나머지를 '외 N개' 단추로 접는다. 누르면 모두 펼치고 '접기'로 다시 접는다.
+ * 아랍·몽골의 정복처럼 진영이 8개 넘는 보기에서 이 설명이 두세 줄을 차지해 아래 날짜 목록 자리가 좁아지던 것(휴대폰 아래 판에서 특히).
+ * 지도에 나라 이름이 적혀 있으므로 접힌 진영 색은 지도에서도 알 수 있다. 몇 개가 들어가는지는 그려 본 뒤 첫 줄 아래로 넘친 것을 세어 정한다(폭이 바뀌면 다시)
+ */
+function WarLegend({ items }: { items: { id: string; name: string; color: string }[] }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const [open, setOpen] = useState(false);
+  const [shown, setShown] = useState(items.length);
+  const [width, setWidth] = useState(0);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const observer = new ResizeObserver(() => {
+      setWidth(el.clientWidth);
+      setShown(items.length);
+    });
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [items.length]);
+  // 첫 줄 아래로 넘친 것(진영이든 '외 N개' 단추든)이 있으면 하나씩 줄인다. 한 번 그릴 때마다 하나라 화면에 보이기 전에 맞춰진다
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el || open || shown <= 1) return;
+    const kids = [...el.children] as HTMLElement[];
+    if (kids.length && kids.some((k) => k.offsetTop > kids[0].offsetTop)) setShown((n) => n - 1);
+  }, [shown, open, width, items.length]);
+  const hidden = open ? 0 : items.length - shown;
+  return (
+    <div ref={ref} className="war-legend">
+      {items.slice(0, items.length - hidden).map((f) => (
+        <span key={f.id} className="war-legend-item">
+          <i className="war-legend-swatch" style={{ background: f.color }} />
+          {f.name}
+        </span>
+      ))}
+      {(hidden > 0 || open) && (
+        <button type="button" className="war-legend-more" onClick={() => setOpen(!open)} aria-expanded={open}>
+          {open ? '접기' : `외 ${hidden}개`}
+        </button>
+      )}
+    </div>
   );
 }
