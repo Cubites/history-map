@@ -820,9 +820,12 @@ button {
 .war-legend-item { display: inline-flex; align-items: center; gap: 5px; }
 .war-legend-swatch { flex-shrink: 0; width: 12px; height: 10px; border-radius: 2px; }
 .war-legend-item { white-space: nowrap; }
-/* 한 줄에 넘치는 진영을 접은 단추 '외 N개'·펼친 뒤 '접기' (2026-12-17, WarPanel WarLegend) */
-.war-legend-more { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); cursor: pointer; white-space: nowrap; }
-.war-legend-more:hover { text-decoration: underline; }
+/* 한 줄에 넘치는 진영을 접은 둥근 단추: 접힌 진영 색 동그라미를 겹쳐 보이고 '+N ▾', 펼친 뒤 '접기 ▴' (2026-12-17 운영자 지시, 시안 B. WarPanel WarLegend) */
+.war-legend-more { display: inline-flex; align-items: center; gap: 4px; padding: 1px 7px 1px 5px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); font: inherit; font-size: 12px; font-weight: 600; line-height: 16px; color: var(--accent); cursor: pointer; white-space: nowrap; }
+.war-legend-more:hover { border-color: var(--accent); }
+.war-legend-peek { display: inline-flex; }
+.war-legend-peek i { width: 10px; height: 10px; margin-left: -4px; border: 1.5px solid var(--surface); border-radius: 50%; }
+.war-legend-peek i:first-child { margin-left: 0; }
 .war-fronts { margin-top: 12px; }
 
 /* 전쟁 보기의 진군 경로·전투·거점 (DESIGN.md §4.5) */

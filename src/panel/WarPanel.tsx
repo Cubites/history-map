@@ -121,7 +121,8 @@ export function WarPanel({ data, warView, onRaise }: { data: StaticData; warView
 }
 
 /**
- * 진영 색 설명 (2026-12-17 운영자 지시). 한 줄에 들어가는 만큼만 보이고, 넘치면 나머지를 '외 N개' 단추로 접는다. 누르면 모두 펼치고 '접기'로 다시 접는다.
+ * 진영 색 설명 (2026-12-17 운영자 지시). 한 줄에 들어가는 만큼만 보이고, 넘치면 나머지를 둥근 단추 하나로 접는다. 단추에는 접힌 진영 색 동그라미를 겹쳐 보이고 '+N ▾'를 적는다
+ * (처음의 글자 단추 '외 N개'는 단추로 보이지 않아 있는 줄 모른다는 지적에 시안 B를 골랐다). 누르면 모두 펼치고 '접기 ▴'로 다시 접는다.
  * 아랍·몽골의 정복처럼 진영이 8개 넘는 보기에서 이 설명이 두세 줄을 차지해 아래 날짜 목록 자리가 좁아지던 것(휴대폰 아래 판에서 특히).
  * 지도에 나라 이름이 적혀 있으므로 접힌 진영 색은 지도에서도 알 수 있다. 몇 개가 들어가는지는 그려 본 뒤 첫 줄 아래로 넘친 것을 세어 정한다(폭이 바뀌면 다시)
  */
@@ -157,8 +158,25 @@ function WarLegend({ items }: { items: { id: string; name: string; color: string
         </span>
       ))}
       {(hidden > 0 || open) && (
-        <button type="button" className="war-legend-more" onClick={() => setOpen(!open)} aria-expanded={open}>
-          {open ? '접기' : `외 ${hidden}개`}
+        <button
+          type="button"
+          className="war-legend-more"
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          aria-label={open ? '진영 목록 접기' : `진영 ${hidden}개 더 보기`}
+          title={open ? '진영 목록 접기' : items.slice(items.length - hidden).map((f) => f.name).join(', ')}
+        >
+          {!open && (
+            <span className="war-legend-peek" aria-hidden>
+              {items.slice(items.length - hidden).map((f) => (
+                <i key={f.id} style={{ background: f.color }} />
+              ))}
+            </span>
+          )}
+          {open ? '접기' : `+${hidden}`}
+          <svg viewBox="0 0 10 10" width="10" height="10" aria-hidden>
+            <path d={open ? 'M2 6.5 5 3.5 8 6.5' : 'M2 3.5 5 6.5 8 3.5'} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
         </button>
       )}
     </div>
