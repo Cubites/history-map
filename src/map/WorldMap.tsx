@@ -99,10 +99,28 @@ const PRUNE_EVERY_MS = 20_000;
 /** 국가유산의 자리로 옮길 때 화면에 들어오게 할 둘레의 경도 폭(°). 나라 하나 정도가 보이는 넓이(2026-12-04) */
 const POINT_FOCUS_SPAN = 18;
 /**
- * 전쟁 보기에서 상황을 고를 때: 상황 범위에 맞춘 배율이 전역 전체 배율의 이 배수 이상이면(범위가 전역의 약 2/5 아래) 그 범위로 확대한다 (2026-12-16).
- * 2로 두면 한국 전쟁·러일 전쟁·30년 전쟁처럼 전역이 좁은 전쟁에서도 상황마다 확대해 거슬려서 2.5로 올렸다(그런 전쟁은 상황 범위가 가장 좁은 범위 8°에 걸려 2.3배 안팎)
+ * 전쟁 보기에서 상황을 고를 때: 전역 범위가 상황 범위(여백·가장 좁은 폭을 둔 것)의 이 배수 이상이면 그 범위로 옮겨 확대한다 (2026-12-16, 2026-12-17 고침).
+ * 경위도로 견줘 화면 크기와 상관없이 같은 장면이 옮겨진다(sceneSpanRatio). 한국 전쟁·러일 전쟁·30년 전쟁·스페인 내전처럼 전역이 좁은 전쟁은 1.9 아래라 옮기지 않는다.
+ * 12-16에는 화면 배율로 견주고 문턱이 2.5였는데, 배율이 나라용 최대 배율(view.ts FOCUS_MAX_ZOOM 24)에서 잘려 유럽 크기 전역(프랑스 혁명 전쟁·나폴레옹 전쟁 등)은
+ * 장면이 아무리 좁아도 2.4배를 넘지 못해 한 번도 옮기지 않았다(2026-12-17 운영자 지적)
  */
-const SCENE_FOCUS_MIN = 2.5;
+const SCENE_FOCUS_MIN = 2;
+/** 상황 범위의 가장 좁은 경도 폭(°, 위도는 0.6배)과 둘레 여백(폭에 대한 비율, 한쪽). view.ts fitFocus와 같은 값 */
+const SCENE_MIN_SPAN = 8;
+const SCENE_MARGIN = 0.15;
+/** 상황 범위에 여백·가장 좁은 폭을 둔 [[서, 남], [동, 북]] */
+const scenePadded = ([w, s, e, n]: [number, number, number, number]): [[number, number], [number, number]] => {
+  const lonSpan = Math.max(SCENE_MIN_SPAN, (e - w) * (1 + 2 * SCENE_MARGIN));
+  const latSpan = Math.max(SCENE_MIN_SPAN * 0.6, (n - s) * (1 + 2 * SCENE_MARGIN));
+  const lon = (w + e) / 2;
+  const lat = (s + n) / 2;
+  return [[lon - lonSpan / 2, Math.max(-85, lat - latSpan / 2)], [lon + lonSpan / 2, Math.min(85, lat + latSpan / 2)]];
+};
+/** 전역 범위가 상황 범위의 몇 배인가: 경도 폭·위도 폭 비 가운데 작은 것 */
+const sceneSpanRatio = ([[bw, bs], [be, bn]]: [[number, number], [number, number]], box: [number, number, number, number]) => {
+  const [[w, s], [e, n]] = scenePadded(box);
+  return Math.min((be - bw) / (e - w), (bn - bs) / (n - s));
+};
 /** 그때 확대할 최대 배율(전역 전체 배율의 배수). 전투 하나뿐인 상황도 둘레와 함께 보이게 한다 */
 const SCENE_FOCUS_MAX = 4;
 /** sceneFocus 전역(러시아 내전)에서 상황 범위로 옮길 때 보여 줄 가장 좁은 경도 폭(°, 위도는 0.6배). 전투 하나·둘뿐인 상황도 둘레 지방이 함께 보이게 한다(2026-12-16) */
@@ -1224,10 +1242,12 @@ export default function WorldMap({ data }: { data: StaticData }) {
     const zoomed = viewRef.current.k > whole * 1.15;
     const box = snapshotFocusBox(theater, chosenSnapshot);
     if (box) {
-      const fit = fitFocus(shown, s0, box);
-      if (fit.k >= whole * SCENE_FOCUS_MIN) {
+      // 나라용 최대 배율로 자르지 않는 맞춤(fitFocus는 24에서 잘림). 확대는 전역 배율의 1~SCENE_FOCUS_MAX배 안에서
+      const fit = fitBounds(shown, s0, scenePadded(box));
+      if (sceneSpanRatio(theater.bounds, box) >= SCENE_FOCUS_MIN) {
         const [w, s, e, n] = box;
-        animateTo(fit.k <= whole * SCENE_FOCUS_MAX ? fit : toView(shown, s0, { lon: (w + e) / 2, lat: (s + n) / 2, k: whole * SCENE_FOCUS_MAX }));
+        const k = Math.min(Math.max(fit.k, whole), whole * SCENE_FOCUS_MAX);
+        animateTo(k === fit.k ? fit : toView(shown, s0, { lon: (w + e) / 2, lat: (s + n) / 2, k }));
       } else if (zoomed) {
         animateTo(fit.k >= whole ? fit : fitBounds(shown, s0, theater.bounds));
       }
