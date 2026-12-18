@@ -5,3 +5,5 @@ public/data/
 .DS_Store
 .cache/
 *.tsbuildinfo
+# 작업 문서(설계·지침·권역 진행 표·후보 장부)는 로컬에만 둔다(2026-12-18 운영자 지시)
+docs/

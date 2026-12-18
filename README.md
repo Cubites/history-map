@@ -3,15 +3,13 @@
 연도를 고르면 그 시기의 세계 지도가 나라 단위로 나타나고, 나라를 누르면 그 시기의 사건과 영향 관계를 보여주는 웹 서비스입니다.
 
 - 사이트: https://cubites.github.io/history-map/
-- 설계: [docs/DESIGN.md](docs/DESIGN.md)
-- 데이터 추가 방법 (YAML, QGIS): [docs/DATA_GUIDE.md](docs/DATA_GUIDE.md)
 
 ## 개발
 
 ```bash
 npm install
 npm run check:data   # 데이터 검증만
-npm run test:geo     # 지형 테스트(지점·빈 땅·겹침·사건 연결·선), 요약 15줄 — 사용법은 docs/guides/border.md 5.1
+npm run test:geo     # 지형 테스트(지점·빈 땅·겹침·사건 연결·선), 요약 15줄
 npm run build:data -- --war <전쟁 id>   # 전쟁 하나만 빌드 (--no-wars, --events-only도 됨)
 npm run dev      # http://localhost:5173/history-map/
 npm run build    # dist/ 생성
