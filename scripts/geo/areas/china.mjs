@@ -14,7 +14,7 @@
 // 명은 통킹을 교지 시기(1407~1427)에만 넣되 교지(베트남 북부·북중부) 전체로, 윈난은 평정(1382) 전에는 빼고 뒤에는 윈난 서부·남부까지 넣음. 청(1720~)·중화민국·중화인민공화국에 악사이친 서부를 실효 지배선까지 채움
 // 2026-10-15(작업 N3): 전한은 남월·민월·동구·서남이(광둥·광시·하이난·통킹·푸젠·저장 남부·구이저우·공도)를 기원전 112년까지, 전(윈난)을 기원전 110년까지 빼고(HAN_SOUTH_OUT·YN),
 // 촉에서 광시·통킹을 빼 오에 주며(통킹은 263~270년 위·서진), 당은 751년부터 윈난(남조)을 뺌. 공유 도형 CHINA·HAN_EMPIRE와 진·후한·신 도형은 그대로
-import { D, I, P, U, box, bx, rev, ring } from '../lib.mjs';
+import { D, I, P, U, box, bx, loadFragments, rev, ring } from '../lib.mjs';
 import { AMUR_BAND, CHINA, HUABEI, HUABEI_938, ISLANDS_W, KWANTUNG, L33, LIAODONG, LIAOXI, LX916, LX923, L_NORTH, NORTH_OF_YANYUN, OM_LEFT, OM_RIGHT, OUTER_MANCHURIA, PRIMORYE, TAIWAN, UDA, XIXIA, YANYUN } from '../shared.mjs';
 import { BAEKJE, GOGURYEO, HYEONDO_2, L_YALU_TUMEN, YT_I, noNokdun } from './korea.mjs';
 import { ALXA, DALI, EASTERN_TURKS, ET_NE, HUGEUM_1621, JIANCHANG, JIAOZHI, KHITAN_W, L_YN_E, MANCHURIA_NORTH, NE_FAR, OUT_SW, OUTER_MONGOLIA, QH_N, TIBET, XILIN_N, cnBorders, mcMahon, swEarly } from './inner-asia.mjs';
@@ -37,6 +37,52 @@ const MING_1621 = D(MING_1387, [LIAODONG]);
 const QING_1636 = U(HUGEUM_1621, KHITAN_W);
 const QING_1644 = U(QING_1636, [CHINA]);
 const QING_1691 = U(QING_1644, [EASTERN_TURKS], [ALXA]); // 알라산 호쇼트부는 1686년 목지를 받고 1697년 기로 편성됐으나 외몽골과 함께 1691년부터 (2026-09-29)
+// ── SM 남명 (2026-12-19 중국 SM 구현, 인계 border-stages/southern-ming/decisions.md '권장안 자동 채택 기록' 절) ──
+// 남명을 땅으로 그리고 청 1644~1683 한 버전을 셋으로 나눈다(해는 그해 말 모습, geojson to는 다음 구간 from):
+//   1644~1649: 남명 = 윈난·구이저우·광시·광둥(하이난 포함)·후난, 쓰촨·충칭은 비움(대서·혼란기 — 대서는 땅을 그리지 않음)
+//   1650~1658: 남명 = 윈난·구이저우·광시 서남부, 쓰촨은 북부(명 바오닝부·순경부·룽안부)만 청이고 청두 분지·서남부·서쪽 고원·남·동부와 충칭은 비움.
+//     광둥·하이난·후난·광시 동북부는 청(1650.11 광저우·구이린 함락). 청은 1652.2에야 청두에 들었다가 그해 류원슈에게 밀려 바오닝만 지킴(인계 border-stages/southern-ming/sm/decisions-end.md C-SM-1)
+//   1659~: 지금 청 모양 그대로(1659.1 쿤밍 함락, 영력제 버마 입국). 남명 + 빈칸 + 청 = 청 1644~1683 바깥 모양(SM_QING_FULL)
+// 성 경계는 저장소 성 조각(data/base/fragments/china — Natural Earth admin-1, 지금 성 경계). 청 손그림 바깥 테와 성 조각 사이 띠(서남 국경 띠·남쪽 바다 쪽)는 그 성의 주인이 갖는다(SM_EDGE)
+const { F: SM_F, ids: SM_FRAG_IDS } = loadFragments('china');
+const SM_QING_FULL = noNokdun(swEarly(U(QING_1644, NE_FAR))); // 지금 청 1644~1683 식 그대로(1659~ 버전과 같은 도형)
+// 성 조각 밖 띠: 윈난 서남 국경(북위 29.5° 남쪽, 동경 104.5° 서쪽)과 광시·광둥·하이난 앞바다(동경 117.2° 서쪽, 광둥·푸젠 경계).
+//   티베트 조각(CN-XZ)이 청 바깥 모양에 걸친 윈난 서북 끝 3국 접경 옆 몫(약 90 km²)도 윈난에 붙인다(남겨 두면 청 월경지)
+const SM_EDGE = D(U(box(96.0, 17.0, 117.2, 24.6), box(96.0, 24.6, 104.5, 29.5)), SM_F(...SM_FRAG_IDS.filter((id) => id !== 'CN-XZ')));
+// SM_CUT_GX: 광시 동북부(구이린·허저우·우저우·위린·구이강·류저우·라이빈·친저우·베이하이)와 서남부(난닝·바이써·허츠·충쭤·팡청강)를 가르는 손그림 선(북 → 남, 대략 지금 지급시 경계).
+//   허츠|류저우(룽수이·뤄청 사이) → 허츠|라이빈(이저우·두안|신청) → 난닝|라이빈(마산·상린|허산·싱빈) → 난닝|구이강(빈양·헝저우|강난) → 난닝|친저우(융닝|링산·친베이) → 팡청강|친저우 → 바다.
+//   고리는 선 서쪽을 넓게 닫아(윈난 서남 국경 띠까지) 남명 1650~1658 몫(광시 서남부와 그 앞바다·서남 국경 띠)을 잡는다
+const SM_CUT_GX = [
+  [108.75, 26.2], [108.95, 25.1], [109.05, 24.75], [109.0, 24.45], [108.6, 24.33], [108.35, 24.25], [108.4, 23.95], [108.45, 23.85],
+  [108.7, 23.6], [109.0, 23.5], [109.3, 23.4], [109.5, 23.0], [109.55, 22.75], [109.4, 22.55], [109.0, 22.5], [108.6, 22.4], [108.25, 22.35],
+  [108.3, 22.1], [108.45, 21.8], [108.5, 21.55], [108.5, 17.0],
+];
+const SM_GX_SW = ring(SM_CUT_GX, [[96.0, 17.0], [96.0, 30.0], [108.75, 30.0]]);
+// SM_CUT_SC: 1650~1658년 청이 쥔 쓰촨 북부(명 바오닝부·순경부·룽안부 — 지금 광위안·바중·랑중·난충·광안·몐양 북부(장유·핑우·베이촨), 취현·다주까지)와
+//   비운 나머지(청두 분지·서남부 — 청두·더양·몐양 남부·쯔양·쑤이닝·메이산·러산·야안, 서쪽 고원 아바·간쯔, 남·동부 이빈·루저우·네이장·쯔궁, 충칭, 명 기주부 쪽 다저우 동부)를 가르는 손그림 선(서 → 동, 대략 선).
+//   룽안부 서쪽 경계(쑹판은 비운 쪽) → 몐양|더양(안현·장유|뤄장·중장) → 몐양 남부·쑤이닝|난충(옌팅·싼타이·서훙|난부·시충) → 쑤이닝|광안(우성 남쪽)
+//   → 충칭 서·북 경계(허촨·창서우·뎬장|광안·다주) → 다저우 동부(다촨·쉬안한·완위안)|취현·바중(핑창·퉁장) → 산시 경계. 고리는 선 북쪽을 닫는다
+const SM_CUT_SC = [
+  [104.0, 33.6], [104.0, 33.2], [103.95, 32.6], [104.3, 31.75], [104.65, 31.62], [105.05, 31.55], [105.3, 31.35], [105.6, 31.15], [105.7, 30.75], [105.75, 30.45],
+  [106.0, 30.35], [106.45, 30.15], [106.85, 30.1], [107.15, 30.25], [107.35, 30.5], [107.5, 30.8], [107.3, 31.05], [107.2, 31.35], [107.35, 31.5],
+  [107.55, 31.85], [107.7, 32.1], [107.8, 32.4], [107.8, 33.0],
+];
+const SM_SC_N = [ring(SM_CUT_SC, [[107.8, 34.6], [104.0, 34.6]])];
+// 범위(…_R)는 청 바깥 모양으로 자르기 전 땅. 청은 바깥 모양에서 범위를 바로 빼서(자른 도형을 빼면 바깥 테를 따라 넓이 0 조각이 남음) 남명 + 빈칸 + 청 = SM_QING_FULL
+const SM_LAND_1644_R = U(SM_F('CN-YN', 'CN-GZ', 'CN-GX', 'CN-GD', 'CN-HI', 'CN-HN'), SM_EDGE);
+const SM_LAND_1650_R = U(SM_F('CN-YN', 'CN-GZ'), I(U(SM_F('CN-GX'), SM_EDGE), [SM_GX_SW]));
+// 간쑤 조각 남쪽 끝(마취·루취 남쪽, 약 490 km²)은 청 바깥 모양 안에서 쓰촨 서쪽 고원으로만 이어지므로 1644~1658년은 쓰촨과 함께 비운다(남겨 두면 청 월경지)
+const SM_GS_TIP = I(SM_F('CN-GS'), box(102.2, 33.3, 102.5, 33.8));
+const SM_VAC_1644_R = U(SM_F('CN-SC', 'CN-CQ'), SM_GS_TIP);
+const SM_VAC_1650_R = U(SM_F('CN-CQ'), D(SM_F('CN-SC'), SM_SC_N), SM_GS_TIP); // 충칭은 통째로(칼선은 쓰촨 안만 가름)
+const SM_LAND_1644 = I(SM_QING_FULL, SM_LAND_1644_R);
+const SM_LAND_1650 = I(SM_QING_FULL, SM_LAND_1650_R);
+const SM_VAC_1644 = I(SM_QING_FULL, SM_VAC_1644_R);
+const SM_VAC_1650 = I(SM_QING_FULL, SM_VAC_1650_R);
+// 비운 땅(joinEras voids): 쓰촨·충칭 1644~1649 전체, 1650~1658 북부(바오닝·순경·룽안)를 뺀 쓰촨과 충칭 — 대서·대서 잔군·남명 장수(류원슈 등)·청이 다투고
+//   청은 1652년 반년만 청두에 들었을 뿐 손이 바오닝·순경에 머물러 주인 없이 둠(대서는 땅을 그리지 않음)
+const SM_VOIDS = [[1644, 1650, SM_VAC_1644], [1650, 1659, SM_VAC_1650]];
+// ── SM 남명 끝 ──
 const QING_1720 = U(QING_1691, [TIBET]);
 const QING_1724 = U(QING_1720, QH_N); // 롭상 단진의 난(1723~1724)을 진압하고 칭하이 호쇼트부를 병합 (2026-09-29)
 // 1858년(아이훈 조약) 뒤에는 외만주(흑룡강 북쪽)도 뺀다. 발해 북쪽 경계(MANCHURIA_NORTH의 북쪽 변) 안쪽이 퉁장·뤄베이 쪽에서 흑룡강 북쪽(유대인 자치주 남부)까지 걸치기 때문(작업 C1)
@@ -340,8 +386,11 @@ const ownVersions = {
   // 1860년까지는 조선 땅 녹둔도를 뺀다. 1689년(네르친스크 조약)부터 1857년까지 외만주(고르비차까지, 우다강 유역 빼고)와 흑룡강 띠, 1858~1859년은 흑룡강 왼쪽 기슭을 뺀다(작업 C1).
   // 1689~1690년은 아직 칼카(외몽골)가 복속하기 전이라 흑룡강 띠가 몽골 초원과 겹치는 후룬베이얼 서쪽 모서리를 뺀다
   // 서남 국경(작업 L1): 1644~1719년은 윈난 서부·남부를 넣고 통킹을 빼며(swEarly), 1720년부터는 중화민국과 같은 선(cnBorders, 네팔·시킴·부탄·미얀마 북쪽 끝·라다크 동남부를 뺌).
+  // 1644~1658년(SM 블록)은 남명 땅(1644~1649 다섯 성, 1650~1658 윈난·구이저우·광시 서남부)과 비운 쓰촨을 빼고, 1659년부터 지금 모양 그대로
   // 홍콩섬은 1842년, 바운더리가 남쪽 주룽은 1860년, 신계는 1898년부터, 마카오는 1887년부터 뺀다
-  qing: [[1636, 1644, noNokdun(U(QING_1636, NE_FAR))], [1644, 1683, noNokdun(swEarly(U(QING_1644, NE_FAR)))], [1683, 1689, noNokdun(swEarly(U(QING_1644, [TAIWAN], NE_FAR)))], [1689, 1691, noNokdun(swEarly(U(QING_1644, [TAIWAN], D(QING_NORTH, [EASTERN_TURKS]))))], [1691, 1720, noNokdun(swEarly(U(QING_1691, [TAIWAN], QING_NORTH)))], [1720, 1724, noNokdun(cnBorders(U(QING_1720, [TAIWAN], QING_NORTH)))], [1724, 1842, noNokdun(cnBorders(U(QING_1724, [TAIWAN], QING_NORTH)))], [1842, 1858, noNokdun(cut(cnBorders(U(QING_1724, [TAIWAN], QING_NORTH)), HK_1842))], [1858, 1860, noNokdun(cut(cnBorders(D(U(QING_1724, [TAIWAN], QING_NORTH_1858), [OM_LEFT])), HK_1842))], [1860, 1883, cut(cnBorders(U(QING_BASE, [TAIWAN])), HK_1860)], [1883, 1887, cut(cnBorders(D(U(QING_BASE, [TAIWAN]), GANDO)), HK_1860)], [1887, 1895, cut(cnBorders(D(U(QING_BASE, [TAIWAN]), GANDO)), HK_1860, MACAU)], [1895, 1898, cut(cnBorders(D(QING_1895, GANDO)), HK_1860, MACAU)], [1898, 1909, cut(cnBorders(D(QING_1898, GANDO)), HK, MACAU)], [1909, 1912, cut(cnBorders(QING_1898), HK, MACAU)]],
+  qing: [[1636, 1644, noNokdun(U(QING_1636, NE_FAR))], [1644, 1650, D(SM_QING_FULL, SM_LAND_1644_R, SM_VAC_1644_R)], [1650, 1659, D(SM_QING_FULL, SM_LAND_1650_R, SM_VAC_1650_R)], [1659, 1683, noNokdun(swEarly(U(QING_1644, NE_FAR)))], [1683, 1689, noNokdun(swEarly(U(QING_1644, [TAIWAN], NE_FAR)))], [1689, 1691, noNokdun(swEarly(U(QING_1644, [TAIWAN], D(QING_NORTH, [EASTERN_TURKS]))))], [1691, 1720, noNokdun(swEarly(U(QING_1691, [TAIWAN], QING_NORTH)))], [1720, 1724, noNokdun(cnBorders(U(QING_1720, [TAIWAN], QING_NORTH)))], [1724, 1842, noNokdun(cnBorders(U(QING_1724, [TAIWAN], QING_NORTH)))], [1842, 1858, noNokdun(cut(cnBorders(U(QING_1724, [TAIWAN], QING_NORTH)), HK_1842))], [1858, 1860, noNokdun(cut(cnBorders(D(U(QING_1724, [TAIWAN], QING_NORTH_1858), [OM_LEFT])), HK_1842))], [1860, 1883, cut(cnBorders(U(QING_BASE, [TAIWAN])), HK_1860)], [1883, 1887, cut(cnBorders(D(U(QING_BASE, [TAIWAN]), GANDO)), HK_1860)], [1887, 1895, cut(cnBorders(D(U(QING_BASE, [TAIWAN]), GANDO)), HK_1860, MACAU)], [1895, 1898, cut(cnBorders(D(QING_1895, GANDO)), HK_1860, MACAU)], [1898, 1909, cut(cnBorders(D(QING_1898, GANDO)), HK, MACAU)], [1909, 1912, cut(cnBorders(QING_1898), HK, MACAU)]],
+  // 남명(SM 블록): 1644~1649 다섯 성, 1650~1658 윈난·구이저우·광시 서남부. 1659년 1월 쿤밍 함락·영력제 버마 입국으로 땅이 없어짐(항목 끝 1662는 영력제 죽음)
+  'southern-ming': [[1644, 1650, SM_LAND_1644], [1650, 1659, SM_LAND_1650]],
   roc: [[1912, 1921, ROC_1912], [1921, 1932, ROC_1921], [1932, 1933, ROC_1932], [1933, 1937, ROC_1933], [1937, 1938, ROC_1937], [1938, 1939, ROC_1938], [1939, 1940, ROC_1939], [1940, 1941, ROC_1940], [1941, 1942, ROC_1941], [1942, 1943, ROC_1942], [1943, 1944, ROC_1943], [1944, 1945, ROC_1944], [1945, 1946, ROC_1945], [1946, 1949, ROC_1946], [1949, null, [[TAIWAN]]]],
   prc: [[1949, 1997, PRC_MH_1949], [1997, 1999, PRC_1997], [1999, 2008, PRC_M], [2008, null, PRC_2008]],
   manchukuo: [[1932, 1933, MANCHUKUO_1932], [1933, 1946, MANCHUKUO]],
@@ -439,4 +488,4 @@ const ownVersions = {
 };
 
 // 시대 파일 잇기 (npm run new:area): 이 파일의 나라 다음에 시대 파일(areas/china/<시대>.mjs)의 나라·빈 땅 검사 구역·비운 땅을 붙인다(shared.mjs joinEras)
-export const { versions, gapZones, voids, sourceOf } = joinEras('china', { versions: ownVersions }, [preQinEra, warringStatesEra, sixteenKingdomsEra, tenKingdomsEra]);
+export const { versions, gapZones, voids, sourceOf } = joinEras('china', { versions: ownVersions, voids: SM_VOIDS }, [preQinEra, warringStatesEra, sixteenKingdomsEra, tenKingdomsEra]);

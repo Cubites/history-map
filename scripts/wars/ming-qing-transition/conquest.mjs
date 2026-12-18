@@ -1,10 +1,10 @@
 // 명청 교체 전쟁 conquest 전역(청의 중국 정복, 1644~1662) 장면별 점령 도형
 // scenes()가 [{ date, parts: { 진영: [도형, 설명] } }]를 돌려준다(gen.mjs가 씀). liaodong.mjs와 같은 꼴로 쓴다.
-// 이 전역은 YAML에서 qing을 replaces에 넣는다: 연 단위 qing 1644~1682 판이 이미 중국 전체(= ming 1643 판 + qing 1643 판, 넓이 차이 0)라
-//   전쟁 뒤 모습이기 때문이다. 그래서 청 진영도 entities 없이 여기서 만든 geojson으로만 칠하고, 어느 진영도 칠하지 않은 땅은 빈 땅으로 보인다.
-//   qing은 home/ 판과 전체 판이 1643~1650년 모두 같다(차이 0 km², 2026-12-10 구현 B가 잼) — Tfull을 쓸 까닭이 없다.
+// 이 전역은 YAML에서 qing·southern-ming을 replaces에 넣는다: 연 단위 영토(그해 말 모습)가 장면 날짜와 맞지 않아, 청·남명 진영 모두 entities 없이 여기서 만든 geojson으로만 칠하고,
+//   어느 진영도 칠하지 않은 땅은 빈 땅으로 보인다. 연 단위 국경은 1644~1658년 남명 땅(1644~1649 다섯 성, 1650~1658 윈난·구이저우·광시 서남부)과 비운 쓰촨을 청에서 빼므로,
+//   장면 바탕은 청이 중국 전체를 덮는 1659년 판(CN_FULL — 1659~1683 판, 예전 1644~1683 판과 같은 도형)으로 한다. qing은 home/ 판과 전체 판이 1643·1659년 모두 같아 Tfull을 쓸 까닭이 없다.
 // 진영 덩어리는 장면마다 서로 빼서 겹치지 않게 만든다: 청 = 그 해 바탕 − (대순·대서·남명·빈 땅).
-// 장면 1644-04-25는 연 단위 1644 판(청이 중국 전체, 명 판 없음)을 쓰지 않고 1643년 ming·qing 판을 바탕으로 한다.
+// 장면 1644-04-25는 연 단위 1644 판(청·남명 땅과 비운 쓰촨, 명 판 없음)을 쓰지 않고 1643년 ming·qing 판을 바탕으로 한다.
 // 근거: 위키백과 en 「Transition from Ming to Qing」·「Southern Ming」·「Li Zicheng」·「Shun dynasty」·「Zhang Xianzhong」·「Battle of Shanhai Pass」·
 //   「Dodo, Prince Yu」, zh 「张献忠」·「大順 (政權)」·「何騰蛟」·「沙定洲」·「沐天波」. 지도 그림을 따라 그리지 않았다.
 //   뒤 세 장면(1650·1659·1662, 구현 C)은 en 「Southern Ming」·「Transition from Ming to Qing」·「Siege of Fort Zeelandia」·「Koxinga」,
@@ -17,6 +17,8 @@ import { D, I, P, T, U, box, corridor } from './lib.mjs';
 
 const { loadFragments } = await repoModule('scripts/geo/lib.mjs');
 const { F } = loadFragments('china');
+// 장면 바탕: 청이 중국 전체를 덮는 1659년 판(1644~1658년 판에는 남명 땅·비운 쓰촨이 빠져 있음 — 머리 주석)
+const CN_FULL = () => T('qing', 1659);
 
 /** 지명 좌표 [경도, 위도] — 위키백과 API(en, prop=coordinates)로 받은 문서 좌표(2026-12-10). 괄호는 문서 제목 */
 export const C = {
@@ -131,7 +133,7 @@ const DAXI_KUI = P([
 ]);
 
 // ══ 1644-04-25 (이자성의 베이징 함락) ══
-// 바탕은 1643년 판: ming 1643 + qing 1643 = 연 단위 qing 1644 판(넓이 차이 0). 1644 판으로 칠하면 청이 중국 전체가 되므로 쓰지 않는다.
+// 바탕은 1643년 판: ming 1643 + qing 1643 = 청이 중국 전체를 덮는 1659년 판(CN_FULL, 넓이 차이 0). 1644 판(청·남명·빈 땅)이나 CN_FULL로 칠하면 명 땅이 사라지므로 쓰지 않는다.
 // 대순: 위 남쪽 선 북쪽 + 동쪽 선(허베이·산둥 쪽) 서쪽. 이자성은 1644년 음력 2~3월 타이위안·다퉁·쉬안푸·쥐융관을 지나 4월 24일 베이징 외성을 깨뜨렸고,
 //   다른 갈래가 허난 북부에서 장더·정딩으로 올라왔다(zh 「大順 (政權)」, en 「Li Zicheng」). 바오딩은 이 날 아직 명(밖),
 //   산둥·톈진·허젠도 아직 명이다(대순이 산둥에 관리를 보낸 것은 베이징 함락 뒤).
@@ -165,7 +167,7 @@ const QING_ZHILI = P([
 const SHUN_EAST_0606 = [[116.7, 34.75], [117.6, 34.85], [118.4, 34.85], [119.3, 35.05], [119.8, 35.0], [124.0, 35.0], [124.0, 43.0], [88.0, 43.0]];
 const SHUN_0606 = P([...SHUN_SOUTH, ...SHUN_EAST_0606]);
 const s0606 = () => {
-  const cn = T('qing', 1644);
+  const cn = CN_FULL();
   const qing = U(T('qing', 1643), I(cn, U(OUTSIDE_WALL, QING_ZHILI)));
   const shun = D(I(cn, SHUN_0606), qing);
   const daxi = D(I(cn, DAXI_KUI), shun, qing);
@@ -198,7 +200,7 @@ const DAXI_SC_0608 = P([
   [107.5, 30.5], [106.9, 30.0], [106.2, 29.7], [105.6, 29.2], [104.9, 28.95], [104.2, 29.0], [103.7, 29.1],
 ]);
 const s0608 = () => {
-  const cn = T('qing', 1645);
+  const cn = CN_FULL();
   const qing = I(cn, U(QING_0608, OUTSIDE_WALL));
   const daxi = D(I(cn, DAXI_SC_0608), qing);
   return {
@@ -250,7 +252,7 @@ const VAC_YN_0120 = P([
 // 남명 윈난 서부(목천파·추슝)
 const SM_YN_0120 = P([[96.5, 21.0], [96.5, 30.5], [101.8, 30.5], [101.8, 21.0]]);
 const s0120 = () => {
-  const cn = T('qing', 1647);
+  const cn = CN_FULL();
   const vacant = I(cn, U(D(VAC_SC_0120, QING_SC_0120, SM_SC_0120), VAC_YN_0120));
   const sm = D(I(cn, U(SM_SW_0120, SM_SC_0120, SM_YN_0120)), vacant, QING_SC_0120);
   return {
@@ -300,7 +302,7 @@ const GX_GDW = D(U(box(105.6, 17.0, 112.1, 26.5), box(104.0, 23.6, 105.6, 26.5),
 //   성 경계보다 북쪽을 지나 생기는 틈을 남명(명 장수들) 쪽으로 메운다. 구이저우·윈난은 대서가 먼저 가져가므로 이 상자의 그 부분은 남지 않는다.
 const SC_SOUTH_1650 = D(box(101.8, 25.5, 109.0, 28.95), F('CN-HN'));
 const s1128 = () => {
-  const cn = T('qing', 1650);
+  const cn = CN_FULL();
   const daxi = I(cn, D(YN_GZ, GX_GDW));
   const vacant = D(I(cn, D(VAC_SC_0120, QING_SC_0120, SM_SC_0120)), daxi);
   // SM_YN_0120(1647년 장면의 윈난 서부 상자)은 여기서는 윈난을 대서가 먼저 가져가므로 쓰촨 서남 끝(무리·옌위안)만 남명으로 남긴다(1647년 장면과 같음)

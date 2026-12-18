@@ -2580,3 +2580,122 @@
   url: "https://zh.wikipedia.org/wiki/营州_(唐末)"
   from: "요서 회랑 수정 결과노트"
   note: "동경 119.8° 서쪽의 랴오닝 땅(요의 유관 동쪽 해안 도형 밖). 노룡군 관할은 유관 서쪽 평주·교치 영주까지라 916~922년은 요 땅으로 그림(2026-10-26 운영자 승인)"
+
+# ── 중국 SM SM(2026-12-19): 남명 땅·비운 쓰촨·청 (해는 그해 말, 좌표는 도시 중심) ──
+- name: "쿤밍(남명)"
+  at: [102.71, 25.04]
+  years: [1645, 1655]
+  expect: southern-ming
+  url: "https://en.wikipedia.org/wiki/Southern_Ming"
+  from: "중국 SM 구현 결과노트"
+  note: "윈난은 1644~1658년 남명 쪽(1647~1651 손가망 군 포함), 1659년 1월 청군이 쿤밍을 차지"
+
+- name: "구이양(남명)"
+  at: [106.63, 26.65]
+  years: [1645, 1655]
+  expect: southern-ming
+  url: "https://en.wikipedia.org/wiki/Southern_Ming"
+  from: "중국 SM 구현 결과노트"
+
+- name: "난닝(광시 서남부)"
+  at: [108.37, 22.82]
+  years: [1645, 1655]
+  expect: southern-ming
+  url: "https://en.wikipedia.org/wiki/Li_Dingguo"
+  from: "중국 SM 구현 결과노트"
+  note: "광시 서남부는 1658년까지 남명"
+
+- name: "구이린(광시 동북부)"
+  at: [110.29, 25.27]
+  year: 1645
+  expect: southern-ming
+  url: "https://en.wikipedia.org/wiki/Southern_Ming"
+  from: "중국 SM 구현 결과노트"
+
+- name: "구이린(광시 동북부)"
+  at: [110.29, 25.27]
+  year: 1655
+  expect: qing
+  url: "https://en.wikipedia.org/wiki/Southern_Ming"
+  from: "중국 SM 구현 결과노트"
+  note: "1650년 11월 청군이 구이린을 차지(1652년 한 해 되찾음은 붙임)"
+
+- name: "광저우(남명)"
+  at: [113.26, 23.13]
+  year: 1645
+  expect: southern-ming
+  url: "https://en.wikipedia.org/wiki/Southern_Ming"
+  from: "중국 SM 구현 결과노트"
+
+- name: "광저우(청)"
+  at: [113.26, 23.13]
+  year: 1655
+  expect: qing
+  url: "https://en.wikipedia.org/wiki/Southern_Ming"
+  from: "중국 SM 구현 결과노트"
+  note: "1650년 11월 청군이 광저우를 차지(1647년 한 해 청은 붙임)"
+
+- name: "창사(남명)"
+  at: [112.94, 28.23]
+  year: 1645
+  expect: southern-ming
+  url: "https://en.wikipedia.org/wiki/He_Tengjiao"
+  from: "중국 SM 구현 결과노트"
+
+- name: "창사(청)"
+  at: [112.94, 28.23]
+  year: 1655
+  expect: qing
+  url: "https://en.wikipedia.org/wiki/He_Tengjiao"
+  from: "중국 SM 구현 결과노트"
+  note: "1649년 하등교가 사로잡힌 뒤 청"
+
+- name: "청두(비운 쓰촨)"
+  at: [104.07, 30.66]
+  year: 1645
+  expect: none
+  region: east-asia
+  url: "https://en.wikipedia.org/wiki/Zhang_Xianzhong"
+  from: "중국 SM 구현 결과노트"
+  note: "대서와 그 뒤 싸움으로 1644~1649년 주인 없이 비움(대서는 땅을 그리지 않음)"
+
+- name: "청두(비운 쓰촨 1650~1658)"
+  at: [104.07, 30.66]
+  year: 1655
+  expect: none
+  region: east-asia
+  url: "https://zh.wikipedia.org/wiki/保寧之戰"
+  from: "중국 SM 검토 1 F1"
+  note: "1652년 반년 말고는 1658년까지 청이 청두를 쥐지 못함"
+
+- name: "랑중(청)"
+  at: [105.97, 31.58]
+  year: 1655
+  expect: qing
+  region: east-asia
+  url: "https://zh.wikipedia.org/wiki/保寧之戰"
+  from: "중국 SM 검토 1 F1"
+  note: "1647년부터 청이 바오닝을 지킴"
+
+- name: "충칭(비운 쓰촨 남·동부)"
+  at: [106.55, 29.56]
+  years: [1645, 1655]
+  expect: none
+  region: east-asia
+  url: "https://zh.wikipedia.org/wiki/吳三桂"
+  from: "중국 SM 구현 결과노트"
+  note: "1644~1658년 주인 없이 비움, 1658년 오삼계가 충칭에서 구이저우로 내려감"
+
+- name: "쿤밍(청)"
+  at: [102.71, 25.04]
+  year: 1659
+  expect: qing
+  url: "https://en.wikipedia.org/wiki/Yongli_Emperor"
+  from: "중국 SM 구현 결과노트"
+
+- name: "충칭(청)"
+  at: [106.55, 29.56]
+  year: 1659
+  expect: qing
+  url: "https://zh.wikipedia.org/wiki/吳三桂"
+  from: "중국 SM 구현 결과노트"
