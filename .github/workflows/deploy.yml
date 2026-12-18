@@ -8,6 +8,9 @@ name: Build and deploy
 # 순서: test-geo → build → deploy. test-geo가 실패하거나 취소되면 build·deploy는 시작하지 않아 사이트는 앞 버전 그대로다.
 # 비상구: 수동 실행(workflow_dispatch)에서 skip_test를 고르면 지형 테스트를 건너뛰고 빌드·배포한다(거짓 실패로 급한 배포가 막혔을 때만).
 # 지형 테스트만 따로 돌리려면 test-geo.yml을 수동 실행한다.
+# 화면만 바뀐 푸시는 지형 테스트를 건너뛴다(2026-12-18 운영자 지시, changes job): 마지막으로 성공한 main 푸시 실행과 견줘 바뀐 파일이
+# 모두 지형 검사가 읽지 않는 것(src/schema 밖 src·public/data 밖 public·index.html·vite.config.ts·맨 위 *.md·LICENSE·.gitignore)일 때만.
+# 그 밖이거나 판단이 서지 않으면(앞 성공 실행 없음·API 실패·커밋을 못 받음·수동 실행) 늘 테스트한다. 스크립트가 src에서 가져다 쓰는 것은 src/schema뿐이다(12-18 확인).
 
 on:
   push:
@@ -33,11 +36,53 @@ env:
   PUBLISH: ${{ github.event.repository.private == false && github.event_name != 'pull_request' }}
 
 jobs:
+  # 바뀐 파일 보기: 지형 테스트가 필요한지(geo=true/false). 이 job이 실패해도 지형 테스트는 돈다(아래 test-geo의 if).
+  changes:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      geo: ${{ steps.diff.outputs.geo }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: diff
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set +e
+          geo=true; reason=""
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base="$PR_BASE"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            # 마지막으로 성공한 main 푸시 실행의 커밋(지금 실행은 아직 성공이 아니라 빠진다). 그 실행이 테스트를 건너뛰었어도 그 앞이 같은 규칙으로 확인돼 있다
+            base=$(gh api "repos/${{ github.repository }}/actions/workflows/deploy.yml/runs?branch=main&event=push&status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')
+          fi
+          if [ -z "$base" ]; then
+            reason="견줄 앞 커밋 없음(${{ github.event_name }})"
+          elif ! git fetch --no-tags --depth=1 origin "$base"; then
+            reason="앞 커밋 $base 받기 실패"
+          else
+            files=$(git diff --name-only "$base" "$GITHUB_SHA")
+            if [ $? -ne 0 ]; then
+              reason="git diff 실패"
+            else
+              other=$(printf '%s\n' "$files" | awk 'NF && !((/^src\// && !/^src\/schema\//) || (/^public\// && !/^public\/data\//) || /^index\.html$/ || /^vite\.config\.ts$/ || /^[^\/]+\.md$/ || /^LICENSE$/ || /^\.gitignore$/)')
+              if [ -z "$other" ]; then geo=false; reason="화면만 바뀜($base 뒤 $(printf '%s\n' "$files" | grep -c .)개 파일)"
+              else reason="지형 관련 파일 바뀜: $(printf '%s\n' "$other" | head -5 | tr '\n' ' ')"; fi
+            fi
+          fi
+          echo "geo=$geo" >> "$GITHUB_OUTPUT"
+          echo "지형 테스트 필요: $geo — $reason" | tee -a "$GITHUB_STEP_SUMMARY"
+
   # 지형 테스트: test-geo.yml의 job과 같은 단계다(바꿀 때는 둘을 함께). 계산 캐시(.cache)를 복원해 두 번째 실행부터 빠르다.
   # 첫 실행·엔진 코드가 바뀐 커밋은 캐시를 다시 만들어 30~40분 걸린다(2026-10-13 36분, 10-21 33분). 평소 1~2분.
   # 캐시 저장은 실패한 실행에서도 되도록 restore/save로 나누고 save를 `if: always()`로 둔다.
   test-geo:
-    if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.skip_test) }}
+    needs: changes
+    # changes가 '화면만 바뀜'(geo=false)이라고 한 때와 수동 skip_test만 건너뛴다. changes가 실패하면 돈다
+    if: ${{ !cancelled() && !(github.event_name == 'workflow_dispatch' && inputs.skip_test) && !(needs.changes.result == 'success' && needs.changes.outputs.geo == 'false') }}
     # 러너 이미지도 고정(2026-10-27): ubuntu-latest는 10-19부터 Ubuntu 26으로 차례로 옮겨져 작업마다 이미지가 달라질 수 있다
     runs-on: ubuntu-24.04
     timeout-minutes: 150
@@ -96,9 +141,9 @@ jobs:
           if-no-files-found: ignore
 
   build:
-    needs: test-geo
-    # 지형 테스트가 성공했거나, 수동 실행에서 일부러 건너뛴 때만 (실패·취소면 시작하지 않음)
-    if: ${{ !cancelled() && (needs.test-geo.result == 'success' || needs.test-geo.result == 'skipped') }}
+    needs: [changes, test-geo]
+    # 지형 테스트가 성공했거나, 화면만 바뀌어(changes geo=false) 또는 수동 skip_test로 건너뛴 때만 (실패·취소면 시작하지 않음)
+    if: ${{ !cancelled() && (needs.test-geo.result == 'success' || (needs.test-geo.result == 'skipped' && ((needs.changes.result == 'success' && needs.changes.outputs.geo == 'false') || (github.event_name == 'workflow_dispatch' && inputs.skip_test)))) }}
     # 러너 이미지도 고정(2026-10-27): ubuntu-latest는 10-19부터 Ubuntu 26으로 차례로 옮겨져 작업마다 이미지가 달라질 수 있다
     runs-on: ubuntu-24.04
     outputs:
